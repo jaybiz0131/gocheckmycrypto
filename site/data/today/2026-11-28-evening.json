@@ -1,0 +1,175 @@
+{
+ "date_et": "2026-11-28",
+ "slot": "evening",
+ "published_utc": "2026-11-28T23:14:47Z",
+ "first_utc": "2026-11-28T23:14:47Z",
+ "direction": "down",
+ "direction_basis": "et_day",
+ "title": "Why is crypto down today? Saturday, November 28, 2026",
+ "h1": "Why is crypto down today? Saturday, November 28, 2026",
+ "stamp_label": "Evening Brief, 6:14 PM ET",
+ "composed_utc": "2026-11-28T23:15:32Z",
+ "board_stamp_et": "6:13 PM ET on Nov 28",
+ "answer": [
+  "On Saturday, November 28, Bitcoin was down 0.91% since midnight ET, to $59,373.",
+  "Over the last 24 hours it was down 0.64%.",
+  "Ether was down 0.62% over the same 24 hours.",
+  "Among the Top 100, XMR gained 7.46% and WLFI lost 53.32% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 59373,
+  "chg": -0.64,
+  "chg_day": -0.91
+ },
+ "eth": {
+  "price": 1646.98,
+  "chg": -0.62
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "XMR",
+   "name": "Monero",
+   "chg": 7.46,
+   "slug": "xmr"
+  },
+  {
+   "symbol": "MNT",
+   "name": "Mantle",
+   "chg": 6.58,
+   "slug": "mnt"
+  },
+  {
+   "symbol": "NIGHT",
+   "name": "Midnight",
+   "chg": 4.91,
+   "slug": "night"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "WLFI",
+   "name": "World Liberty Financial",
+   "chg": -53.32,
+   "slug": "wlfi"
+  },
+  {
+   "symbol": "M",
+   "name": "MemeCore",
+   "chg": -15.57,
+   "slug": "m"
+  },
+  {
+   "symbol": "SKY",
+   "name": "Sky",
+   "chg": -9.48,
+   "slug": "sky"
+  }
+ ],
+ "reported": [
+  {
+   "line": "Bank of Japan exploring how stablecoins and tokenized finance could integrate with conventional payment systems and banking settlement.",
+   "time": "12:01 PM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "Decrypt",
+     "url": "https://decrypt.co/384221/bank-of-japan-stablecoins-tokenized-finance-banking"
+    },
+    {
+     "outlet": "Crypto Briefing",
+     "url": "https://cryptobriefing.com/bank-of-japan-explores-blockchain-integration-with-stablecoins-tokenized-finance/"
+    }
+   ]
+  },
+  {
+   "line": "Binance received in-principle approval to establish Asia hub in Bhutan's Gelephu, expanding presence after 2025 national crypto-tourism payment system launch.",
+   "time": "2:43 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan"
+    },
+    {
+     "outlet": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/binance-receives-in-principle-approval-plans-asia-hub-in-bhutan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ]
+  },
+  {
+   "line": "Binance moving $500M USDC into its SAFU insurance fund and returning 7,500 BTC to treasury rather than selling, post-October breach.",
+   "time": "1:35 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Defiant",
+     "url": "https://thedefiant.io/news/cefi/binance-to-move-500-million-usdc-into-its-safu-fund"
+    }
+   ]
+  },
+  {
+   "line": "ASEAN+3 working group formed to enhance cross-border digital payment connectivity and align crypto regulations among member economies.",
+   "time": "5:31 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation"
+    },
+    {
+     "outlet": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/asean3-agrees-on-initiative-to-explore-crypto-payments-cooperation?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -389.0,
+   "window": "one trading day, 27 Nov 2026",
+   "source": "Farside Investors",
+   "stamp": "6:13 PM ET on Nov 28",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 361084,
+   "shorts": 66863,
+   "window": "last 6 hours",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Nov 28",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0068,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Nov 28",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 10,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:13 PM ET on Nov 28",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}
