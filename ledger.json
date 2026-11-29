@@ -4240,6 +4240,57 @@
    "usd": 0.06,
    "wf": "Crypto Cronkite daily brief",
    "wrap": "synthesis"
+  },
+  {
+   "breaking": false,
+   "cap_usd": 1.5,
+   "chartmaster_calls": 2,
+   "chartmaster_published": true,
+   "chartmaster_tokens": 13790,
+   "chartmaster_usd": 0.0257,
+   "coingecko_429": 0,
+   "coingecko_calls": 2,
+   "cron": "",
+   "edition_published": true,
+   "ev": "workflow_dispatch",
+   "guard": "true",
+   "outcome": "ran",
+   "path": "wire",
+   "pinged": false,
+   "pushed": true,
+   "run": "46321843942",
+   "slot": "evening-brief",
+   "slot_day": "2026-11-29",
+   "stage_tokens": {
+    "editor": 34328,
+    "verifier": 8119
+   },
+   "stage_usd": {
+    "editor": 0.0433,
+    "verifier": 0.014
+   },
+   "stages_absent": [
+    "3.5-researcher",
+    "4-writer",
+    "4.5-approver",
+    "5-digest"
+   ],
+   "t": "2026-11-29T23:20:33Z",
+   "tokens": 42447,
+   "twins_drops": 1,
+   "twins_log": [
+    {
+     "k": "wrong",
+     "s": "the Brief's body paragraph 3",
+     "t": "Yet despite the panic selling and extreme fear readings, the boards show a disconnect: on November 29, the desk's Whale Watch board reports net $696,563,742 in bitcoin moving onto exchanges over the prior 24 hours, the net direction shown by inflows of $767.8 million and outflows of $71.2 million.",
+     "why": "'outflows' about whale net in our text while the snapshot reads whale net -696,563,742 USD"
+    }
+   ],
+   "twins_unparsed": 0,
+   "usd": 0.0574,
+   "wf": "Crypto Cronkite daily brief",
+   "wrap": "synthesis",
+   "wrap_repairs": 3
   }
  ],
  "since": "2026-09-16T16:27Z"
