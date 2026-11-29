@@ -2475,5 +2475,52 @@
   "coins": {
    "WLFI": "Unclear (phrases)"
   }
+ },
+ {
+  "kind": "call",
+  "date": "2026-11-29",
+  "slot": "evening",
+  "t": "2026-11-29T23:16:55Z",
+  "stage": "verdict_draft",
+  "model": "claude-haiku-5-5",
+  "est_usd": 0.001534,
+  "usd": 0.000107,
+  "tokens": 512,
+  "status": "settled"
+ },
+ {
+  "kind": "call",
+  "date": "2026-11-29",
+  "slot": "evening",
+  "t": "2026-11-29T23:16:56Z",
+  "stage": "verdict_check",
+  "model": "claude-sonnet-5-5",
+  "est_usd": 0.060707,
+  "usd": 0.000732,
+  "tokens": 366,
+  "status": "settled"
+ },
+ {
+  "kind": "run",
+  "date": "2026-11-29",
+  "slot": "evening",
+  "t": "2026-11-29T23:16:55Z",
+  "calls": 2,
+  "tokens": 878,
+  "usd": 0.000839,
+  "by_stage": {
+   "verdict_draft": 0.000107,
+   "verdict_check": 0.000732
+  },
+  "models": {
+   "verdict_draft": "claude-haiku-5-5",
+   "verdict_check": "claude-sonnet-5-5"
+  },
+  "day_usd": 0.002655,
+  "cap_usd": 1.5,
+  "coins": {
+   "BTC": "Unclear (phrases)",
+   "ETH": "with_btc"
+  }
  }
 ]

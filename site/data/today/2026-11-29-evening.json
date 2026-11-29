@@ -1,0 +1,167 @@
+{
+ "date_et": "2026-11-29",
+ "slot": "evening",
+ "published_utc": "2026-11-29T23:15:09Z",
+ "first_utc": "2026-11-29T23:15:09Z",
+ "direction": "down",
+ "direction_basis": "et_day",
+ "title": "Why is crypto down today? Sunday, November 29, 2026",
+ "h1": "Why is crypto down today? Sunday, November 29, 2026",
+ "stamp_label": "Evening Brief, 6:15 PM ET",
+ "composed_utc": "2026-11-29T23:16:15Z",
+ "board_stamp_et": "6:13 PM ET on Nov 29",
+ "answer": [
+  "On Sunday, November 29, Bitcoin was down 0.62% since midnight ET, to $58,947.",
+  "Over the last 24 hours it was down 0.66%.",
+  "Ether was down 1.09% over the same 24 hours.",
+  "Among the Top 100, LIT gained 8.68% and XMR lost 7.43% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 58947,
+  "chg": -0.66,
+  "chg_day": -0.62
+ },
+ "eth": {
+  "price": 1628.21,
+  "chg": -1.09
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "LIT",
+   "name": "Lighter",
+   "chg": 8.68,
+   "slug": "lit"
+  },
+  {
+   "symbol": "M",
+   "name": "MemeCore",
+   "chg": 7.76,
+   "slug": "m"
+  },
+  {
+   "symbol": "JUP",
+   "name": "Jupiter",
+   "chg": 3.37,
+   "slug": "jup"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "XMR",
+   "name": "Monero",
+   "chg": -7.43,
+   "slug": "xmr"
+  },
+  {
+   "symbol": "WLFI",
+   "name": "World Liberty Financial",
+   "chg": -5.6,
+   "slug": "wlfi"
+  },
+  {
+   "symbol": "MORPHO",
+   "name": "Morpho",
+   "chg": -5.48,
+   "slug": "morpho"
+  }
+ ],
+ "reported": [
+  {
+   "line": "Bitcoin spot ETFs posted record monthly outflows of $5.5B in November, the worst month since inception, after eight consecutive days of exits.",
+   "time": "12:01 PM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "Decrypt",
+     "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
+    }
+   ]
+  },
+  {
+   "line": "Latvia's FIU says Russia's crypto evasion networks persist despite sanctions effectiveness, warning of EU task force strain as illicit networks adapt.",
+   "time": "5:37 PM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says"
+    }
+   ]
+  },
+  {
+   "line": "A PancakeSwap pool on BNB Chain was drained of $5.72M USDT in two trades after an attacker used a privileged governance account to mint tokens.",
+   "time": "12:11 AM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Defiant",
+     "url": "https://thedefiant.io/news/hacks/pots-money-pool-loses-5-72-million-usdt-in-two-trades"
+    },
+    {
+     "outlet": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain"
+    }
+   ]
+  },
+  {
+   "line": "One U.S. state succeeded in barring prediction market platform Kalshi from its borders; regulatory litigation against prediction markets is accelerating.",
+   "time": "5:22 PM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -389.0,
+   "window": "one trading day, 27 Nov 2026",
+   "source": "Farside Investors",
+   "stamp": "6:13 PM ET on Nov 29",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 3558734,
+   "shorts": 0,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Nov 29",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0077,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Nov 29",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 11,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:13 PM ET on Nov 29",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}

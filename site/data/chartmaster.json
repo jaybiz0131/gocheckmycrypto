@@ -1,60 +1,15 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "generated_by": "chartmaster.py (auto, from the live boards)",
   "mode": "live",
-  "path": "data-only",
-  "headline": "Chart data card: levels, 50-day and 200-day lines, RSI",
-  "paragraphs": [],
-  "data_only": true,
-  "levels": [
-    {
-      "symbol": "BTC",
-      "price": 59373,
-      "sma50": 73804.74,
-      "sma200": 71714.87,
-      "rsi14": 26.0
-    },
-    {
-      "symbol": "ETH",
-      "price": 1646.98,
-      "sma50": 2134.74,
-      "sma200": 2103.32,
-      "rsi14": 27.2
-    },
-    {
-      "symbol": "SOL",
-      "price": 70.66,
-      "sma50": 89.77,
-      "sma200": 87.65,
-      "rsi14": 32.8
-    },
-    {
-      "symbol": "XRP",
-      "price": 0.939751,
-      "sma50": 1.16,
-      "sma200": 1.22,
-      "rsi14": 34.0
-    },
-    {
-      "symbol": "BNB",
-      "price": 552.04,
-      "sma50": 670.47,
-      "sma200": 653.08,
-      "rsi14": 28.7
-    },
-    {
-      "symbol": "DOGE",
-      "price": 0.056794,
-      "sma50": 0.07,
-      "sma200": 0.08,
-      "rsi14": 34.5
-    },
-    {
-      "symbol": "ADA",
-      "price": 0.145846,
-      "sma50": 0.19,
-      "sma200": 0.2,
-      "rsi14": 32.5
-    }
+  "path": "cut",
+  "headline": "Majors sit below their 200-day lines",
+  "paragraphs": [
+    "The regime is fully broken. Bitcoin, Ethereum, Solana, XRP, BNB, Doge, and Cardano are all trading below their 200-day simple moving averages. Bitcoin sits 17.7% below its 200-day line at $58,947, down 0.7% on the day and 23.8% over the month. Ethereum is worse: 22.5% below its 200-day at $1,628.21, down 1.1% today and 26.8% on the month. The only cross-asset commonality is that every asset except XRP and Doge has posted a golden cross (50-day above 200-day), a signal that often arrives in the late stage of downtrends as the medium term turns up while price remains depressed. That structural configuration, golden cross with price still far below the 200-day, is not a buy signal; it is a warning that momentum is loosening but the downtrend persists.",
+    "Momentum indicators show a consistent pattern: every RSI-14 is in oversold territory (Bitcoin 25.3, Ethereum 26.3, Solana 31.9, XRP 32.2, BNB 27.7, Doge 33.6, Cardano 29.9), and all seven assets have MACD above signal line. The oversold RSI without a price rebound suggests exhaustion rather than reversal; the fact that MACD is positive while price remains depressed is the divergence worth naming. These indicators are losing conviction at the same time the tape shows real selling pressure (month-long declines across the board, with Ethereum and Solana down 26 to 27 percent). RSI this low combined with MACD still green can point to capitulation, but it can also point to exhaustion that has not yet found a floor.",
+    "On the leverage side, the market is tilted long and paying to hold the bias. Bitcoin perps on OKX show a long-to-short ratio of 3.17 with $1.85 billion in open interest; funding is positive at 0.77 basis points per eight hours (8.5% annualized), which means longs are paying shorts to hold the trade. Over the past hour, Bitcoin saw 100 liquidations with $3.56 million in long liquidations and zero short liquidations; Ethereum saw 100 liquidations with $1.37 million in long liquidations and $12,349 in short liquidations. This one-sided blow-off is a symptom of crowded longs; it does not predict the direction, but it does say where the fragility lies.",
+    "Whale and retail flows are split. Over the past 24 hours, $696.6 million in Bitcoin moved onto exchanges (Kraken received the two largest tranches at $415.5 million and $298 million; Coinbase received $54.3 million). Over the same window, spot ETF flows were negative: Bitcoin saw a $389 million outflow on 27 Nov, with eight straight days of outflows totaling $2.31 billion over the last five sessions. Ethereum saw a $69.4 million outflow on 27 Nov, with nine straight days totaling $384.2 million over five sessions. The contradiction is sharp: traditional finance (ETFs) is selling, but big holders are moving coins to exchange wallets (a posture associated with either accumulation at support or preparation to sell into rallies). Weekly whale flows show a different picture: the week ending 28 Nov saw $638 million move off exchanges, and the two prior weeks saw $1.55 billion and $1.62 billion move off exchanges. This suggests that the daily onto-exchange flow is concentrated in a few large transfers, not a persistent trend.",
+    "Sentiment is Extreme Fear with a value of 11, the lower bound of its 30-day range (10 to 50). Stablecoin supply has contracted 5.53% over the past 30 days to $280.76 billion, a sign that cash is deployed rather than sitting idle, though this measurement does not tell us whether that deployment is defensive or offensive. The gap between daily whale moves onto exchanges and weekly whale moves off exchanges, combined with persistent ETF outflows and oversold momentum readings, creates a tension: either the recent onto-exchange moves are a capitulation flush ahead of another leg lower, or they represent sophisticated positioning ahead of a reversal. The tape does not resolve that ambiguity; it only shows the two forces at work.",
+    "Watch for a reclaim above the 200-day line: Bitcoin would need to push above $71,600 to close above its 200-day simple moving average. Any of those would indicate the regime has shifted; until then, the tape shows longs paying to hold the bet while traditional finance exits and whales position within a range."
   ]
 }
