@@ -1,0 +1,114 @@
+{
+ "date_et": "2026-11-29",
+ "slot": "morning",
+ "published_utc": "2026-11-29T13:20:35Z",
+ "first_utc": "2026-11-29T13:20:35Z",
+ "direction": "down",
+ "direction_basis": "et_day",
+ "title": "Why is crypto down today? Sunday, November 29, 2026",
+ "h1": "Why is crypto down today? Sunday, November 29, 2026",
+ "stamp_label": "Morning Brief, 8:20 AM ET",
+ "composed_utc": "2026-11-29T13:20:40Z",
+ "board_stamp_et": "8:16 AM ET on Nov 29",
+ "answer": [
+  "On Sunday, November 29, Bitcoin was down 0.75% since midnight ET, to $58,869.",
+  "Over the last 24 hours it was down 0.52%.",
+  "Ether was down 0.83% over the same 24 hours.",
+  "Among the Top 100, PIEVERSE gained 3.26% and WLFI lost 17.06% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 58869,
+  "chg": -0.52,
+  "chg_day": -0.75
+ },
+ "eth": {
+  "price": 1632.86,
+  "chg": -0.83
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "chg": 3.26,
+   "slug": "pieverse"
+  },
+  {
+   "symbol": "LIT",
+   "name": "Lighter",
+   "chg": 3.03,
+   "slug": "lit"
+  },
+  {
+   "symbol": "NEXO",
+   "name": "NEXO",
+   "chg": 2.12,
+   "slug": "nexo"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "WLFI",
+   "name": "World Liberty Financial",
+   "chg": -17.06,
+   "slug": "wlfi"
+  },
+  {
+   "symbol": "SKY",
+   "name": "Sky",
+   "chg": -11.25,
+   "slug": "sky"
+  },
+  {
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "chg": -6.34,
+   "slug": "vvv"
+  }
+ ],
+ "reported": [],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -389.0,
+   "window": "one trading day, 27 Nov 2026",
+   "source": "Farside Investors",
+   "stamp": "8:16 AM ET on Nov 29",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 832496,
+   "shorts": 829783,
+   "window": "last 2 hours",
+   "source": "OKX",
+   "stamp": "8:16 AM ET on Nov 29",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0002,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "8:16 AM ET on Nov 29",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 11,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "8:16 AM ET on Nov 29",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Evening Brief, tonight at 6:08 PM ET",
+ "corrections": []
+}
