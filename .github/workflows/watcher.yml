@@ -63,3 +63,23 @@ jobs:
     permissions:
       contents: write
       issues: write
+
+  # C-CHECKIN (30 November 2026): THIS RUN ALSO STARTS THE DAY'S HEALTH GATE. GitHub delivers the gate's
+  # 7:03 AM cron hours late; the Worker dispatches this workflow on time. From 7 AM ET, when no gate of
+  # today's is queued, running or done, one is started (scripts/health_gate.py --start). Reads the gate's
+  # run list only, pushes nothing, never fails this run.
+  health-start:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      actions: write
+    steps:
+      - uses: actions/checkout@v7
+        with: { ref: main }
+      - name: Start the day's health gate when GitHub's own cron has not delivered it
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python3 scripts/health_gate.py --start || echo "::warning::health: the start check raised; the next run asks again"

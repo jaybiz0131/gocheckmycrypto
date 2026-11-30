@@ -1,0 +1,36 @@
+N-1 health gate
+  ok   Nov 22: the Brief of Nov 12 is a finding, named with its ET time
+  ok   a Brief from last evening is no finding
+  ok   a Brief 23 hours old is no finding; 25 hours is
+  ok   the Board 18 hours old at its build (a CoinGecko refusal) is a finding
+  ok   the Board 5 hours old at its build is no finding (six is the line)
+  ok   the Board's wall-clock age is not the rule: 19 hours after a fresh build is no finding
+  ok   a site that has not built for 25 hours is a finding, and an unreadable stamp is one
+  ok   one gate a day: 6:03 AM ET stands down, 7:03 runs, a second 7 AM run stands down, a dispatch runs
+  ok   in summer the 11:03 UTC tick is 7:03 AM EDT and runs
+  FAIL the 6:03 AM ET run that stood down is not today's gate: the 7:03 one still runs [AttributeError: module 'health_gate' has no attribute 'gates_today']
+  FAIL start: 6:40 PM ET and no gate today: starts the gate [AttributeError: module 'health_gate' has no attribute 'start_due']
+  FAIL start: before 7 AM ET: does not start the gate [AttributeError: module 'health_gate' has no attribute 'start_due']
+  FAIL start: GitHub's cron ran today: does not start the gate [AttributeError: module 'health_gate' has no attribute 'start_due']
+  FAIL start: a gate the desk started is still running: does not start the gate [AttributeError: module 'health_gate' has no attribute 'start_due']
+  FAIL start: only a hand dispatch today: starts the gate [AttributeError: module 'health_gate' has no attribute 'start_due']
+  FAIL start: the runs could not be read: does not start the gate [AttributeError: module 'health_gate' has no attribute 'start_due']
+  FAIL a gate the desk started keeps the day's rule: it runs when none ran, stands down when one did; a hand dispatch always runs [TypeError: should_run() takes 3 positional arguments but 4 were given]
+  FAIL today's gates: the cron's and the desk's own count, a hand dispatch and this run do not [AttributeError: module 'health_gate' has no attribute 'gates_today']
+C-CHECKIN: the gate as whole days (one mail when down, none when not, run by 8:16 AM ET)
+         [('11:03Z', 'schedule', 'down'), ('12:03Z', 'schedule', 'down')]
+  FAIL down, both crons on time and no starter needed: the 7:03 AM run is the day's gate and mails once
+         [('19:59Z', 'schedule', 1), ('21:23Z', 'schedule', 'down')]
+  FAIL down, GitHub delivers the crons at 2:59 and 4:23 PM: the 8:00 AM start mails once, the crons stand down
+         []
+  FAIL down, no cron at all: the desk's own start still mails once
+         [('19:59Z', 'schedule', 0), ('21:23Z', 'schedule', 'down')]
+  FAIL healthy (the read of November 29): no mail, whichever starts it
+         [('11:03Z', 'schedule', 'down'), ('12:03Z', 'schedule', 'down')]
+  FAIL healthy, both crons on time: no mail
+  FAIL after the day's gate, the watcher's later asks start nothing (one gate a day)
+  ok   Crypto keeps its own thresholds: a Brief 24 hours old and a Board six hours old at its build
+  ok   the Board's age is read from the prices' own time when the feed carries it
+
+N-1 health gate: FAIL (15 failure(s))
+status=1

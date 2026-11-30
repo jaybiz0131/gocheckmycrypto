@@ -8,13 +8,28 @@
 # Two crons, one per offset (7:03 AM EDT and 7:03 AM EST); the script keeps the first tick at or
 # after 7 AM ET and stands the other down. A GitHub cron, not the Worker: the gate must still mail
 # on the day the Worker or its token is what failed. It pushes nothing and holds no publish lock.
+#
+# C-CHECKIN (30 November 2026), the Sports shape of S-DONE: GitHub delivered this cron between 1:41 PM
+# and 4:59 PM ET on every day from November 25 to 29, never at 7. The crons stay, and the desk's
+# Worker-dispatched runs (the health-start job in watcher.yml, from 8:00 AM ET, and in morning-read.yml,
+# 8:15 AM) start the day's gate when none has run since 7 AM ET (scripts/health_gate.py --start,
+# by=start). Whichever arrives first is the day's gate; the other stands down, so a day sends one mail
+# at most. Only a run created at or after 7 AM ET is the day's gate: in standard time the 11:03 UTC line
+# is 6:03 AM, stands down, and no longer counts as the day's gate for the 12:03 line. A dispatch by
+# hand, with no input, always runs.
 name: Health gate (7 AM Eastern)
+run-name: Health gate (7 AM Eastern)${{ inputs.by && format(' ({0})', inputs.by) || '' }}
 
 on:
   schedule:
     - cron: "3 11 * * *"    # 7:03 AM EDT
     - cron: "3 12 * * *"    # 7:03 AM EST
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      by:
+        description: "Set by the desk's own runs (start). Leave empty."
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -31,4 +46,5 @@ jobs:
       - name: Read the stamps and the runs, fail only when the desk is down
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BY: ${{ inputs.by }}
         run: python3 scripts/health_gate.py

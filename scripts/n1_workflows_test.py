@@ -70,6 +70,21 @@ def unit():
             lambda: h and "scripts/health_gate.py" in h and set(active_crons(h)) == {"3 11 * * *", "3 12 * * *"})
     guarded(fails, "health.yml pushes nothing and holds no publish lock",
             lambda: h and "git push" not in h and "crypto-publish" not in h)
+    # C-CHECKIN (November 30, 2026): the Sports shape. A dispatch the desk's own runs make carries by=start, which
+    # the script reads as BY, and the run's title names it, which is how the next run knows it is today's gate.
+    guarded(fails, "health.yml takes the by input, hands it to the script as BY, and names it in the run's title",
+            lambda: h and re.search(r"workflow_dispatch:\s*\n\s+inputs:\s*\n\s+by:", h) and "BY: ${{ inputs.by }}" in h
+            and "run-name: Health gate (7 AM Eastern)${{ inputs.by && format(' ({0})', inputs.by) || '' }}" in h)
+    for name in ("watcher.yml", "morning-read.yml"):
+        t = read(name)
+        job = re.search(r"\n  health-start:\n.*?(?=\n  [a-z][\w-]*:\n|\Z)", t or "", re.S)
+        guarded(fails, f"{name}: a health-start job starts the day's gate, may dispatch it, and never fails the run",
+                lambda job=job: job and "python3 scripts/health_gate.py --start ||" in job.group(0)
+                and re.search(r"permissions:\s*\n\s+contents: read\s*\n\s+actions: write", job.group(0))
+                and "needs:" not in job.group(0))
+    guarded(fails, "the brief, which the watcher calls as a reusable workflow, carries no start job "
+                   "(a nested job asking for actions: write would fail every breaking run)",
+            lambda: "health_gate.py --start" not in read("crypto-news-brief.yml"))
     return fails
 
 
