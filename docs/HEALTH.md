@@ -17,7 +17,7 @@ the day's first gate decides, and every later gate that day stands down green.
 
 | Who starts it | When | What it does |
 |---|---|---|
-| GitHub's cron, two lines | 11:03 and 12:03 UTC (7:03 AM EDT, 7:03 AM EST) | GitHub delivers these hours late or not at all: on Crypto every day from November 25 to 29, between 1:41 PM and 4:59 PM ET. A run created before 7 AM ET stands down and is nobody's gate. |
+| GitHub's cron, two lines | 11:03 and 12:03 UTC (7:03 AM EDT, 7:03 AM EST) | GitHub delivers these hours late or not at all: on Crypto every day from November 25 to 29, between 1:41 PM and 4:35 PM ET. A run created before 7 AM ET stands down and is nobody's gate. |
 | The desk's own Worker-dispatched runs (`health_gate.py --start`, `by=start`) | the watcher, every 30 minutes from 8:00 AM ET; the morning read, 8:15 AM ET (both dispatched by the Worker; the job is `health-start`) | From 7 AM ET, when no gate of today's is queued, running or done, one is started. A run list that cannot be read starts nothing. |
 | Jack, by hand (Actions, Run workflow, no input) | any time | Always runs, and is not counted as the day's gate. |
 
