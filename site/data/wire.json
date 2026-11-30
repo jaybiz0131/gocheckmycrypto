@@ -1,165 +1,208 @@
 {
  "what": "the day's ranked clusters, in the desk's own one line, sources counted and linked (Jack, 5 October 2026)",
  "what_a_wire_line_is": "Each line is the desk's own one-line summary of a story it ranked, with its sources counted and linked. It is not a story the desk wrote or checked; only the item with a badge was checked.",
- "ranked_utc": "2026-11-29T23:13:19Z",
- "ranked_et": "6:13 PM ET on Nov 29",
- "refreshed_utc": "2026-11-30T13:18:33Z",
- "refreshed_et": "8:18 AM ET on Nov 30",
- "refreshes": 1,
- "snapshot_stamp_utc": "2026-11-29T23:13:00Z",
+ "ranked_utc": "2026-11-30T23:13:17Z",
+ "ranked_et": "6:13 PM ET on Nov 30",
+ "refreshed_utc": "2026-11-30T23:13:17Z",
+ "refreshed_et": "6:13 PM ET on Nov 30",
+ "refreshes": 0,
+ "snapshot_stamp_utc": "2026-11-30T23:12:58Z",
  "items": [
   {
-   "rank": 5,
-   "id": "c058",
-   "line": "A PancakeSwap pool on BNB Chain was drained of $5.72M USDT in two trades after an attacker used a privileged governance account to mint tokens.",
+   "rank": 1,
+   "id": "c011",
+   "line": "Bitcoin headed for worst November since 2022, down 25% as spot ETFs posted five weeks of consecutive outflows totaling $5.78 billion.",
    "titles": [
-    "Pots Money Pool Loses 5.72 Million USDT in Two Trades"
+    "Bitcoin on course to close worst month since June 2022",
+    "Coinbase CEO Says Bitcoin Has 'Probably' Bottomed as It Heads for Worst Month Since 2022",
+    "Bitcoin Price Trades Near $59,000 as November Closes With Worst Monthly Loss Since 2022",
+    "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+    "Bitcoin faces worst month since 2022 as sell-off deepens"
    ],
-   "board_reading": "Stablecoin supply",
+   "board_reading": "ETF flows",
+   "source_count": 4,
+   "primary": false,
+   "standing": "corroborated",
+   "links": [
+    {
+     "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
+     "outlet": "CoinDesk",
+     "primary": false
+    },
+    {
+     "url": "https://decrypt.co/384242/coinbase-ceo-says-bitcoin-has-probably-bottomed-as-it-heads-for-worst-month-since-2022",
+     "outlet": "Decrypt",
+     "primary": false
+    },
+    {
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-trades-november-closes",
+     "outlet": "Bitcoin Magazine",
+     "primary": false
+    },
+    {
+     "url": "https://cryptobriefing.com/bitcoin-worst-month-since-2022-sell-off/",
+     "outlet": "Crypto Briefing",
+     "primary": false
+    },
+    {
+     "url": "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
+     "outlet": "Decrypt",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-11-30T11:30:00Z",
+   "verdict": "VERIFIED",
+   "mark": "checked"
+  },
+  {
+   "rank": 2,
+   "id": "c004",
+   "line": "Galaxy Digital-led syndicate bought $103 million in SKY tokens to repay founder Rune Christensen's stUSDS pool debt and restore withdrawal access.",
+   "titles": [
+    "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool"
+   ],
+   "board_reading": "",
    "source_count": 3,
    "primary": false,
    "standing": "corroborated",
    "links": [
     {
-     "url": "https://thedefiant.io/news/hacks/pots-money-pool-loses-5-72-million-usdt-in-two-trades",
-     "outlet": "The Defiant",
+     "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
+     "outlet": "CoinDesk",
      "primary": false
     },
     {
-     "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain",
-     "outlet": "cointelegraph.com",
+     "url": "https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105",
+     "outlet": "theblock.co",
      "primary": false
     },
     {
-     "url": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "outlet": "Cointelegraph",
-     "primary": false
-    },
-    {
-     "url": "https://beincrypto.com/why-are-chinese-stocks-up/",
-     "outlet": "BeInCrypto",
+     "url": "https://thedefiant.io/news/defi/galaxy-led-sky-deal-closes-easing-stusds-squeeze",
+     "outlet": "thedefiant.io",
      "primary": false
     }
    ],
-   "reported_utc": "2026-11-29T05:11:27Z",
-   "verdict": "VERIFIED",
+   "reported_utc": "2026-11-30T16:47:12Z",
+   "verdict": "NEEDS-HUMAN-REVIEW",
    "mark": "wire"
   },
   {
-   "rank": 1,
-   "id": "c009",
-   "line": "Bitcoin spot ETFs posted record monthly outflows of $5.5B in November, the worst month since inception, after eight consecutive days of exits.",
+   "rank": 3,
+   "id": "c008",
+   "line": "Binance emptied its user-protection fund of 7,500 BTC nine months after buying 15,000, replacing them with $500M USDC below its stated $800M floor.",
    "titles": [
-    "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November"
+    "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC"
    ],
-   "board_reading": "ETF flows",
-   "source_count": 2,
+   "board_reading": "Stablecoin supply",
+   "source_count": 1,
    "primary": false,
    "standing": "single",
    "links": [
     {
-     "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
-     "outlet": "Decrypt",
-     "primary": false
-    },
-    {
-     "url": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "outlet": "Cointelegraph",
+     "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
+     "outlet": "CoinDesk",
      "primary": false
     }
    ],
-   "reported_utc": "2026-11-29T17:01:02Z",
-   "verdict": "VERIFIED",
+   "reported_utc": "2026-11-30T13:11:34Z",
+   "verdict": "NEEDS-HUMAN-REVIEW",
    "mark": "wire"
   },
   {
    "rank": 4,
-   "id": "c007",
-   "line": "Russian venture capitalist Vitaly Bezrodnykh disclosed as a multibillion-dollar stakeholder in Tether, the issuer of the world's largest stablecoin.",
+   "id": "c044",
+   "line": "Ukraine's parliament approved crypto regulation with 18% income tax and 5% military levy, effective July 2027, targeting $330 million annual revenue.",
    "titles": [
-    "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT"
+    "Ukraine\u2019s parliament approves bill to regulate and tax crypto assets"
    ],
-   "board_reading": "Stablecoin supply",
+   "board_reading": "",
+   "source_count": 1,
+   "primary": false,
+   "standing": "single",
+   "links": [
+    {
+     "url": "https://www.dlnews.com/articles/regulation/ukraines-parliament-approves-bill-to-regulate-and-tax-crypto-assets/",
+     "outlet": "DL News",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-11-30T20:34:14Z",
+   "verdict": "VERIFIED",
+   "mark": "wire"
+  },
+  {
+   "rank": 5,
+   "id": "c006",
+   "line": "Malaysia launched first Shariah-certified spot bitcoin ETF, expanding retail access to Muslim investors previously limited to sophisticated accounts.",
+   "titles": [
+    "Malaysia\u2019s first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in"
+   ],
+   "board_reading": "ETF flows",
    "source_count": 2,
    "primary": false,
    "standing": "corroborated",
    "links": [
     {
-     "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
-     "outlet": "The Block",
+     "url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
+     "outlet": "CoinDesk",
      "primary": false
     },
     {
-     "url": "https://thedefiant.io/converge/cefi/ft-reports-russian-investor-s-multibillion-dollar-tether-stake",
-     "outlet": "thedefiant.io",
+     "url": "https://bitcoinmagazine.com/news/malaysias-first-spot-bitcoin-etf-wednesday",
+     "outlet": "bitcoinmagazine.com",
      "primary": false
     }
    ],
-   "reported_utc": "2026-11-28T22:09:15Z",
+   "reported_utc": "2026-11-30T15:25:16Z",
    "verdict": "VERIFIED",
-   "mark": "checked"
-  },
-  {
-   "rank": 3,
-   "id": "c000",
-   "line": "Latvia's FIU says Russia's crypto evasion networks persist despite sanctions effectiveness, warning of EU task force strain as illicit networks adapt.",
-   "titles": [
-    "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says"
-   ],
-   "board_reading": "",
-   "source_count": 1,
-   "primary": false,
-   "standing": "single",
-   "links": [
-    {
-     "url": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
-     "outlet": "CoinDesk",
-     "primary": false
-    }
-   ],
-   "reported_utc": "2026-11-29T22:37:00Z",
-   "verdict": "NEEDS-HUMAN-REVIEW",
    "mark": "wire"
   },
   {
    "rank": 6,
-   "id": "c001",
-   "line": "One U.S. state succeeded in barring prediction market platform Kalshi from its borders; regulatory litigation against prediction markets is accelerating.",
+   "id": "c018",
+   "line": "Trump Media refinanced $883.5 million in convertible notes with $450 million bitcoin-backed loan.",
    "titles": [
-    "Prediction market court moves will take some time: State of Crypto"
+    "Trump Media clears $883.5 million debt with bitcoin-backed loan as WLFI and TRUMP tokens slide",
+    "Trump Media clears $883.5 million in debt with $450 million Bitcoin loan and eyes BTC sales"
    ],
-   "board_reading": "",
-   "source_count": 1,
+   "board_reading": "Bitcoin price",
+   "source_count": 2,
    "primary": false,
-   "standing": "single",
+   "standing": "corroborated",
    "links": [
     {
-     "url": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
-     "outlet": "CoinDesk",
+     "url": "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
+     "outlet": "The Block",
+     "primary": false
+    },
+    {
+     "url": "https://cryptobriefing.com/trump-media-450-million-bitcoin-loan-repayment/",
+     "outlet": "Crypto Briefing",
      "primary": false
     }
    ],
-   "reported_utc": "2026-11-29T22:22:44Z",
-   "verdict": "NEEDS-HUMAN-REVIEW",
+   "reported_utc": "2026-11-30T22:02:28Z",
+   "verdict": "VERIFIED",
    "mark": "wire"
   }
  ],
  "checked": {
-  "id": "c007",
-  "rank": 4,
-  "says": "The Block reports, citing Financial Times, that Russian venture capitalist Vitaly Bezrodnykh holds a multibillion-dollar stake in Tether acquired around 2017.",
-  "unconfirmed": "The exact size of Bezrodnykh's stake is not quantified in the readable excerpt; The Block and FT both declined on-the-record comment from Tether and Bezrodnykh.",
+  "id": "c011",
+  "rank": 1,
+  "says": "Bitcoin Magazine reports Bitcoin traded near $59,000 on Monday, down roughly 23% for November, putting the month on course to be the worst since June 2022.",
+  "unconfirmed": "The precise mechanism driving the decline (institutional outflows vs. macro uncertainty weighting) rests on analyst commentary not fully captured in excerpts; core price and magnitude verified across multiple sources.",
   "badge": "Verified",
   "standing": "corroborated",
-  "source": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607",
-  "outlet": "The Block"
+  "source": "https://bitcoinmagazine.com/markets/bitcoin-price-trades-november-closes",
+  "outlet": "Bitcoin Magazine"
  },
- "dropped": [
+ "dropped": [],
+ "source_cuts": [
   {
-   "rank": 2,
-   "id": "c002",
-   "why": "the wire line runs 174 characters, over 160"
+   "rank": 6,
+   "id": "c018",
+   "clause": "WLFI token crashed 71% in a week",
+   "why": "its sources do not carry the figure 71%"
   }
- ],
- "source_cuts": []
+ ]
 }
