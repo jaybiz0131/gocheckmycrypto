@@ -4291,6 +4291,63 @@
    "wf": "Crypto Cronkite daily brief",
    "wrap": "synthesis",
    "wrap_repairs": 3
+  },
+  {
+   "breaking": false,
+   "cap_usd": 1.5,
+   "chartmaster_calls": 2,
+   "chartmaster_published": true,
+   "chartmaster_tokens": 13968,
+   "chartmaster_usd": 0.0263,
+   "coingecko_429": 0,
+   "coingecko_calls": 2,
+   "cron": "",
+   "edition_published": true,
+   "ev": "workflow_dispatch",
+   "guard": "true",
+   "outcome": "ran",
+   "path": "wire",
+   "pinged": false,
+   "pushed": true,
+   "run": "46534170584",
+   "slot": "evening-brief",
+   "slot_day": "2026-11-30",
+   "stage_tokens": {
+    "editor": 52474,
+    "verifier": 10445
+   },
+   "stage_usd": {
+    "editor": 0.0609,
+    "verifier": 0.0173
+   },
+   "stages_absent": [
+    "3.5-researcher",
+    "4-writer",
+    "4.5-approver",
+    "5-digest"
+   ],
+   "t": "2026-11-30T23:20:31Z",
+   "tokens": 62919,
+   "twins_drops": 2,
+   "twins_log": [
+    {
+     "k": "wrong",
+     "s": "the Brief's bottom line",
+     "t": "Monday's modest bounce, Bitcoin up under 1% on the day, offers no relief from November's worst month since 2022, with major assets down 22-27% over the month and spot Bitcoin ETFs posting $5.78 billion in cumulative outflows over five consecutive weeks.",
+     "why": "BTC -27.00% on the month in our text against the snapshot series' -22.40%"
+    },
+    {
+     "k": "wrong",
+     "s": "the Brief's body paragraph 1",
+     "t": "The desk's boards show fear at an extreme: the Fear & Greed Index at 19, RSI readings in deep oversold territory across major assets, and funding rates either negative (Bitcoin at -0.0017 on the 8-hour) or muted, signaling neither panic leverage nor confidence bidding.",
+     "why": "'negative' about Bitcoin price in our text while the snapshot reads Bitcoin +0.92% 24h"
+    }
+   ],
+   "twins_unparsed": 0,
+   "usd": 0.0782,
+   "wf": "Crypto Cronkite daily brief",
+   "wrap": "synthesis",
+   "wrap_repairs": 2
   }
  ],
  "since": "2026-09-16T16:27Z"
