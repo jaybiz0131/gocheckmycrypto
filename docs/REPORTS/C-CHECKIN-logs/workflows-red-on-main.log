@@ -1,0 +1,25 @@
+== n1_workflows_test.py on main
+N-1 workflows
+  ok   crypto-news-brief.yml: the Worker dispatches it, so it has no GitHub cron and no schedule: key
+  ok   crypto-news-brief.yml: it still takes workflow_dispatch
+  ok   morning-read.yml: the Worker dispatches it, so it has no GitHub cron and no schedule: key
+  ok   morning-read.yml: it still takes workflow_dispatch
+  ok   watcher.yml: the Worker dispatches it, so it has no GitHub cron and no schedule: key
+  ok   watcher.yml: it still takes workflow_dispatch
+  ok   the edition-gap step warns and never sets the run failed
+  ok   the Edition stage failing still fails the run (the desk did not publish its Edition)
+  ok   coin-screen.yml: pushes to main, so it holds the crypto-publish group
+  ok   crypto-aging.yml: pushes to main, so it holds the crypto-publish group
+  ok   crypto-news-brief.yml: pushes to main, so it holds the crypto-publish group
+  ok   depth-backfill.yml: pushes to main, so it holds the crypto-publish group
+  ok   morning-read.yml: pushes to main, so it holds the crypto-publish group
+  ok   publicist.yml: pushes to main, so it holds the crypto-publish group
+  ok   health.yml exists, runs scripts/health_gate.py on a daily cron at 7 AM Eastern (11:03 and 12:03 UTC, one per offset; the script stands down before 7 AM ET and after the day's first gate)
+  ok   health.yml pushes nothing and holds no publish lock
+  FAIL health.yml takes the by input, hands it to the script as BY, and names it in the run's title
+  FAIL watcher.yml: a health-start job starts the day's gate, may dispatch it, and never fails the run
+  FAIL morning-read.yml: a health-start job starts the day's gate, may dispatch it, and never fails the run
+  ok   the brief, which the watcher calls as a reusable workflow, carries no start job (a nested job asking for actions: write would fail every breaking run)
+
+N-1 workflows: FAIL (3 failure(s))
+status=1

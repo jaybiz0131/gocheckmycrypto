@@ -1,0 +1,24 @@
+== plant: a start dispatch is a hand dispatch (always runs) -> status=1
+  FAIL a gate the desk started keeps the day's rule: it runs when none ran, stands down when one did; a hand dispatch always runs
+N-1 health gate: FAIL (1 failure(s))
+== plant: a 6:03 AM run counts as the day's gate -> status=1
+  FAIL the 6:03 AM ET run that stood down is not today's gate: the 7:03 one still runs
+  FAIL down, both crons on time and no starter needed: the 7:03 AM run is the day's gate and mails once
+  FAIL healthy, both crons on time: no mail
+== plant: the start never starts -> status=1
+  FAIL start: 6:40 PM ET and no gate today: starts the gate
+  FAIL start: only a hand dispatch today: starts the gate
+  FAIL down, GitHub delivers the crons at 2:59 and 4:23 PM: the 8:00 AM start mails once, the crons stand down
+== plant: a start already started is not seen -> status=1
+  FAIL start: a gate the desk started is still running: does not start the gate
+N-1 health gate: FAIL (1 failure(s))
+== plant: the Board read from the envelope -> status=1
+  FAIL the Board's age is read from the prices' own time when the feed carries it
+N-1 health gate: FAIL (1 failure(s))
+== plant: the Brief threshold moved to 48 hours -> status=1
+  FAIL a Brief 23 hours old is no finding; 25 hours is
+  FAIL a site that has not built for 25 hours is a finding, and an unreadable stamp is one
+  FAIL down, both crons on time and no starter needed: the 7:03 AM run is the day's gate and mails once
+== plant: the watcher's start can fail the run -> status=1
+  FAIL watcher.yml: a health-start job starts the day's gate, may dispatch it, and never fails the run
+N-1 workflows: FAIL (1 failure(s))
