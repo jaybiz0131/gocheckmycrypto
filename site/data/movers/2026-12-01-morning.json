@@ -1,0 +1,117 @@
+{
+ "what": "Big movers, checked: the gate on the Board's top 100 (AUDIT.md 3.1 and 3.2), and for each coin past it the evidence by 9.2's rules with the coin's own candidates. Measured by code.",
+ "window": {
+  "start_utc": "2026-11-30T13:17:24Z",
+  "end_utc": "2026-12-01T13:17:24Z",
+  "hours": 24
+ },
+ "made_utc": "2026-12-01T13:19:53Z",
+ "gate": {
+  "rule": {
+   "version": "2026-10-19",
+   "source": "AUDIT.md section 3.1, the row 'Any top-100 coin', and section 3.2",
+   "move_min_pct": 10.0,
+   "vol_multiple_min": 2.5,
+   "excess_min_pts": 6.0,
+   "history_days": 30,
+   "per_slot": 8,
+   "per_day": 10
+  },
+  "board_utc": "2026-12-01T13:17:24Z",
+  "before_day": "2026-11-30",
+  "btc_24h_pct": 2.44,
+  "passed": [],
+  "over_cap": [],
+  "failed": [
+   {
+    "sym": "SKY",
+    "name": "Sky",
+    "gecko_id": "sky",
+    "rank": 59,
+    "pos": 48,
+    "move_pct": 11.61,
+    "vol_pct": 5.03,
+    "multiple": 2.31,
+    "beta": 0.951,
+    "btc_pct": 2.44,
+    "predicted_pct": 2.32,
+    "excess_pts": 9.29,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-10-29",
+     "through": "2026-11-28"
+    }
+   },
+   {
+    "sym": "ZEC",
+    "name": "Zcash",
+    "gecko_id": "zcash",
+    "rank": 11,
+    "pos": 10,
+    "move_pct": 11.32,
+    "vol_pct": 5.92,
+    "multiple": 1.91,
+    "beta": 1.353,
+    "btc_pct": 2.44,
+    "predicted_pct": 3.3,
+    "excess_pts": 8.02,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-10-30",
+     "through": "2026-11-29"
+    }
+   }
+  ],
+  "left_out": [
+   {
+    "sym": "PUMP",
+    "name": "Pump.fun",
+    "gecko_id": "pump-fun",
+    "rank": 67,
+    "pos": 55,
+    "move_pct": 11.57,
+    "why": "the stored closes end 2026-11-25, more than two days before 2026-11-30"
+   },
+   {
+    "sym": "PIEVERSE",
+    "name": "Pieverse",
+    "gecko_id": "pieverse",
+    "rank": 73,
+    "pos": 59,
+    "move_pct": -18.25,
+    "why": "the stored closes end 2026-11-24, more than two days before 2026-11-30"
+   }
+  ],
+  "own_card": [],
+  "log": [
+   "movers: left out PUMP +11.57%: the stored closes end 2026-11-25, more than two days before 2026-11-30; never estimated",
+   "movers: left out PIEVERSE -18.25%: the stored closes end 2026-11-24, more than two days before 2026-11-30; never estimated",
+   "movers: 2 coin(s) passed one leg and failed another (the per-coin log ran through 2026-11-02)",
+   "movers: no top-100 coin passed the gate (9 measured, 2 left out for history)"
+  ],
+  "crash": {
+   "day": false,
+   "why": [],
+   "btc_pct": 2.44,
+   "market_pct": 2.27,
+   "past_move": 4,
+   "measured_past_move": 2,
+   "with_market": 0
+  },
+  "used_today": 0
+ },
+ "coins": {},
+ "shared": {},
+ "date_et": "2026-12-01",
+ "slot": "morning"
+}
