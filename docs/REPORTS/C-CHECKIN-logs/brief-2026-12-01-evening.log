@@ -1,0 +1,17 @@
+crypto-news-brief.yml run 46767189173 (#590), December 1, 2026, 23:10 UTC: the lines that decided the Evening Brief (from the job's log, read December 2, 02:08 UTC)
+738Z [run] Stages absent on the wire path: 3.5-researcher, 4-writer, 4.5-approver, 5-digest
+497Z ##[notice]wrapcheck: dropped item the checker itself withdrew (stands=false: 'one-sided unwind consistent with weak hands selling into the selloff. Ether show')
+635Z ##[notice]wrap: could not repair by cutting (could not locate the flagged claim: 'Bitcoin is drifting higher on quiet leverage and accumulatio')
+074Z ##[notice]wrap: could not repair by cutting (could not locate the flagged claim: 'a quiet session with no fresh news beyond a stablecoin rulem')
+744Z ##[error]wrap: trace check failed twice (absent: a quiet session with no fresh news beyond a stablecoin rulemaking timeline warning from a Fed governor [No input story, leverage board entry, market data, ETF flow, whale flow, or additional permitted input mentions any Fed governor statement or stablecoin rulemaking timeline warning dated on or before 2026-12-01.] (The edition provides no input story, board entry, or permitted additional input that documents a Fed governor's stablecoin rulemaking timeline warning on or before December 1, 2026. The narrative_line asserts this as a factual event ('no fresh news beyond'), but it is absent from all permitted inputs.)) and no digest could be built -> NOT published (stories unaffected)
+276Z ##[error]daily edition failed its gates (exit 1); stories publish normally and the final step will mark this run FAILED
+504Z edition cost: 2026-12-01 $0.0874 (72012 tokens, path wire, by stage editor $0.0714, verifier $0.0160, absent 3.5-researcher, 4-writer, 4.5-approver, 5-digest); before: 2026-11-28 $0.0600 (47283 tokens), 2026-11-29 $0.0574 (42447 tokens), 2026-11-30 $0.0782 (62919 tokens)
+392Z ##[error]Edition stage failed (evening 2026-12-01); stories were unaffected.
+
+run 46772006405 (#591), 23:40 UTC, the 7:40 PM dispatch: it stood down, and then closed the flag
+725Z ##[notice]Slot guard: run 46767189173 already started for evening-brief on 2026-12-01 and the ledger does not say it published nothing; one Edition per evening; standing down before any model call.
+992Z close_edition_flags: closed 1 edition flag issue(s) after the morning 2026-12-01 edition published (synthesis)
+
+run #592, 00:40 UTC, the 8:40 PM dispatch:
+655Z ##[notice]Slot guard: run 46767189173 already started for evening-brief on 2026-12-01 and the ledger does not say it published nothing; one Edition per evening; standing down before any model call.
+357Z close_edition_flags: closed 0 edition flag issue(s) after the morning 2026-12-02 edition published (synthesis)
