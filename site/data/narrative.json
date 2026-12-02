@@ -1,23 +1,31 @@
 {
- "line": "Bitcoin declines with significant ETF outflows and extreme fear readings, as regulators navigate stablecoin rule timing.",
+ "line": "Bitcoin drifting lower on extreme fear readings and persistent spot ETF outflows, while institutional flows splinter between self-custody moves and exchange exits.",
  "by": "edition",
- "written_utc": "2026-12-02T13:21:28Z",
- "written_et": "8:21 AM ET on Dec 2",
+ "written_utc": "2026-12-02T23:16:02Z",
+ "written_et": "6:16 PM ET on Dec 2",
  "readings": {
-  "stamp_utc": "2026-12-02T13:19:50Z",
-  "btc_24h_pct": -1.79,
+  "stamp_utc": "2026-12-02T23:12:59Z",
+  "btc_24h_pct": -1.16,
   "etf_net_usd_m": -314.4,
   "etf_date": "01 Dec 2026",
   "fear_greed": 12,
   "fear_greed_band": "Extreme fear",
-  "funding_8h_pct": 0.01,
-  "funding_band": "warm"
+  "funding_8h_pct": 0.0036,
+  "funding_band": "calm"
  },
- "small_line": "Written from Bitcoin -1.79% on the day, spot ETF net -314.4M USD (Dec 1, 2026), Fear & Greed 12 (extreme fear), funding +0.0100% per 8h (warm)",
+ "small_line": "Written from Bitcoin -1.16% on the day, spot ETF net -314.4M USD (Dec 1, 2026), Fear & Greed 12 (extreme fear), funding +0.0036% per 8h (calm)",
  "wire_top3": [
   {
-   "id": "c160",
-   "line": "Fed Governor Bowman warned stablecoin rulemaking may miss the GENIUS Act's Jan. 18 effective date, though other regulators said they're on schedule."
+   "id": "c004",
+   "line": "Binance CEO apologizes for October $6.3B North Korea hack; replaced stolen assets but SAFU safety fund remains below $1B target."
+  },
+  {
+   "id": "c009",
+   "line": "Alpaca wins FINRA approval to custody and clear tokenized stocks, holding $4B in backing shares; unlocks distribution to hundreds of brokerages."
+  },
+  {
+   "id": "c151",
+   "line": "Exploit drains 138M APE ($9.9M) from ApeCoin staking via LayerZero bridge; tokens moved through Ethereum contract."
   }
  ],
  "crossed": []

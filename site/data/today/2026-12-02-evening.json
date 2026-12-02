@@ -1,0 +1,183 @@
+{
+ "date_et": "2026-12-02",
+ "slot": "evening",
+ "published_utc": "2026-12-02T23:16:02Z",
+ "first_utc": "2026-12-02T23:16:02Z",
+ "direction": "down",
+ "direction_basis": "et_day",
+ "title": "Why is crypto down today? Wednesday, December 2, 2026",
+ "h1": "Why is crypto down today? Wednesday, December 2, 2026",
+ "stamp_label": "Evening Brief, 6:16 PM ET",
+ "composed_utc": "2026-12-02T23:17:41Z",
+ "board_stamp_et": "6:12 PM ET on Dec 2",
+ "answer": [
+  "On Wednesday, December 2, Bitcoin was down 1.13% since midnight ET, to $59,049.",
+  "Over the last 24 hours it was down 1.16%.",
+  "Ether was down 0.65% over the same 24 hours.",
+  "Among the Top 100, ETHFI gained 3.50% and NIGHT lost 8.08% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 59049,
+  "chg": -1.16,
+  "chg_day": -1.13
+ },
+ "eth": {
+  "price": 1651.36,
+  "chg": -0.65
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "ETHFI",
+   "name": "Ether.fi",
+   "chg": 3.5,
+   "slug": "ethfi"
+  },
+  {
+   "symbol": "\u5e01\u5b89\u4eba\u751f",
+   "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+   "chg": 2.4,
+   "slug": "story"
+  },
+  {
+   "symbol": "PI",
+   "name": "Pi Network",
+   "chg": 1.39,
+   "slug": "pi"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "NIGHT",
+   "name": "Midnight",
+   "chg": -8.08,
+   "slug": "night"
+  },
+  {
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "chg": -6.47,
+   "slug": "zec"
+  },
+  {
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "chg": -6.17,
+   "slug": "vvv"
+  }
+ ],
+ "reported": [
+  {
+   "line": "Binance CEO apologizes for October $6.3B North Korea hack; replaced stolen assets but SAFU safety fund remains below $1B target.",
+   "time": "11:54 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open"
+    }
+   ]
+  },
+  {
+   "line": "Alpaca wins FINRA approval to custody and clear tokenized stocks, holding $4B in backing shares; unlocks distribution to hundreds of brokerages.",
+   "time": "9:00 AM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/02/alpaca-s-finra-approval-could-bring-tokenized-stocks-to-hundreds-of-brokers-and-fintechs"
+    },
+    {
+     "outlet": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-02-alpaca-finra-approval-custody-clear-tokenized-stocks-449510"
+    }
+   ]
+  },
+  {
+   "line": "Exploit drains 138M APE ($9.9M) from ApeCoin staking via LayerZero bridge; tokens moved through Ethereum contract.",
+   "time": "2:07 PM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Defiant",
+     "url": "https://thedefiant.io/news/hacks/exploit-pulls-138-million-ape-from-apecoin-s-layerzero-bridge"
+    }
+   ]
+  },
+  {
+   "line": "South Korea passes bill delaying crypto tax implementation to 2029, maintaining 20% rate and enabling 3-year loss carryforwards.",
+   "time": "12:59 PM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Defiant",
+     "url": "https://thedefiant.io/news/regulation/south-korea-passes-bill-to-delay-crypto-tax-to-2029"
+    },
+    {
+     "outlet": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ]
+  },
+  {
+   "line": "Metaplanet-backed Superplanet (ticker SUPA) debuts on Nasdaq Dec. 5 holding 2,155 BTC as a publicly traded bitcoin treasury firm.",
+   "time": "8:45 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/metaplanet-launches-superplanet-nasdaq"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -314.4,
+   "window": "one trading day, 01 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:12 PM ET on Dec 2",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 850476,
+   "shorts": 35836,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "6:12 PM ET on Dec 2",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0036,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:12 PM ET on Dec 2",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 12,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:12 PM ET on Dec 2",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}
