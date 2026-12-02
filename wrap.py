@@ -833,6 +833,65 @@ def check(client, obj, stories, boards, extras=None, edition_date=None):
     return not v["problems"], reasons
 
 
+NARRATIVE_FLOOR = 0.6      # edition_repair.locate's own floor: the claim is this field's
+NARRATIVE_VERBATIM = 0.9   # near-verbatim: the line carries the claim wherever else it also is
+
+
+def narrative_claims(obj, claims):
+    """THE NARRATIVE LINE IS NOT THE BRIEF (the check-in of December 1, 2026).
+
+    The Evening Brief of December 1 was withheld whole (run 46767189173) over one item the trace check
+    listed in `narrative_line`: the side sentence this same call writes for the home from
+    `narrative_inputs`, which check() is never handed, so a line that names the wire's top item is
+    "absent" by construction. edition_repair reads body, dek, bottom_line and key_takeaway; it could
+    not locate the claim, refused the cut twice, and a Brief whose every checked word had passed was
+    lost with it. The part is not the whole: a claim flagged in the narrative line costs the line.
+    It is withdrawn here and narrative.edition_line then writes the clause table's, as it does
+    whenever the model's line does not hold.
+
+    Returns (obj, the claims still to be cut from the prose, 1 if the line was withdrawn else 0).
+    A claim is the line's when the line carries it near verbatim, or when no prose field carries it
+    and the line reaches the cutter's own floor. A claim in neither stays in the list, so the cutter
+    refuses it exactly as before."""
+    line = str((obj or {}).get("narrative_line") or "").strip()
+    if not line:
+        return obj, list(claims), 0
+    rest, withdrawn = [], 0
+    for c in claims:
+        c = str(c or "").strip()
+        if not c:
+            continue
+        score = edition_repair._coverage(c, line)
+        in_prose = bool(edition_repair.locate(c, obj))
+        if score >= NARRATIVE_VERBATIM or (not in_prose and score >= NARRATIVE_FLOOR):
+            withdrawn = 1
+            if in_prose:
+                rest.append(c)
+        else:
+            rest.append(c)
+    if not withdrawn:
+        return obj, rest, 0
+    new = dict(obj)
+    new["narrative_line"] = ""
+    return new, rest, 1
+
+
+def repair_by_cutting(cand, claims):
+    """The trace loop's one deterministic repair: (the repaired Edition, what was cut) or (None, why).
+
+    The narrative line first (narrative_claims), then the chassis cutter on whatever the checker
+    flagged in the prose. Nothing here calls a model and nothing is added: a sentence leaves, or the
+    side line does, and what the check passed publishes."""
+    cand2, rest, line = narrative_claims(cand, claims)
+    if line and not rest:
+        return cand2, "withdrawing the narrative line the trace check flagged (the clause table writes it)"
+    repaired, cut = edition_repair.excise_claims(cand2, rest)
+    if repaired is None:
+        return None, cut
+    return repaired, (f"cutting {cut} sentence(s) the trace check flagged"
+                      + (" and withdrawing the narrative line it flagged (the clause table writes it)" if line else ""))
+
+
 def build_item(edition, obj, stories, date, published_utc):
     ed = EDITIONS[edition]
     from site_build import destyle
@@ -1215,12 +1274,13 @@ def main():
             # cut first when the damage is small (a few sentences); a rescue rewrite
             # trades one error surface for another, which the kill streaks proved
             if attempt == 2 or len(claims) <= 3:
-                repaired, cut = edition_repair.excise_claims(cand, claims)
+                # the narrative line is a part too (December 1, 2026): repair_by_cutting
+                # withdraws it when the flagged claim is the line's, then cuts the prose
+                repaired, cut = repair_by_cutting(cand, claims)
                 if repaired is not None:
-                    common.gh("notice", f"wrap: repaired the edition by cutting {cut} "
-                                        f"sentence(s) the trace check flagged; the rest "
+                    common.gh("notice", f"wrap: repaired the edition by {cut}; the rest "
                                         f"publishes ({'; '.join(reasons)[:200]})")
-                    status["repairs"].append(f"trace: cut {cut} sentence(s) on attempt {attempt}")
+                    status["repairs"].append(f"trace: {cut} on attempt {attempt}")
                     obj = repaired
                     break
                 print(f"::notice::wrap: could not repair by cutting ({cut})")

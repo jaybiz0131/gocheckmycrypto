@@ -1,0 +1,25 @@
+scripts/checkin_test.py on main's wrap.py (b321b14), 2026-12-02T02:21:23Z
+The check-in: the narrative line is not the Brief
+  ok   the fixture is the December 1 run's: one flagged claim, verbatim in the narrative line and in no prose field
+  FAIL December 1: the Brief the check rejected is repaired, not refused [AttributeError: module 'wrap' has no attribute 'repair_by_cutting']
+  FAIL December 1: every word of the Brief stands as checked (title, dek, key takeaway, body, Bottom Line) [AttributeError: module 'wrap' has no attribute 'repair_by_cutting']
+  FAIL December 1: the narrative line is withdrawn, so the flagged words are in nothing that publishes [AttributeError: module 'wrap' has no attribute 'repair_by_cutting']
+  FAIL December 1: the repair is named for the run's log and its status file [AttributeError: module 'wrap' has no attribute 'repair_by_cutting']
+  FAIL a withdrawn line is written by the clause table (narrative.edition_line: by 'table'), never left empty [AttributeError: module 'wrap' has no attribute 'repair_by_cutting']
+  ok   the fixture's body carries the sentence the next cases flag
+  FAIL a claim in the body and a claim in the line: the sentence is cut, the line withdrawn, the rest publishes [AttributeError: module 'wrap' has no attribute 'repair_by_cutting']
+  FAIL a claim in the body alone: the sentence is cut and the narrative line stands as written [AttributeError: module 'wrap' has no attribute 'repair_by_cutting']
+  FAIL a claim the body repeats from the line leaves both: the sentence is cut and the line withdrawn, the words survive nowhere [AttributeError: module 'wrap' has no attribute 'repair_by_cutting']
+  FAIL a claim located nowhere still refuses the repair (the offending text might survive), with the line it could not find named [AttributeError: module 'wrap' has no attribute 'repair_by_cutting']
+  FAIL a claim located nowhere beside a claim in the line: still refused, nothing half repaired [AttributeError: module 'wrap' has no attribute 'repair_by_cutting']
+  FAIL a claim that is the title, and nowhere else, still refuses (the chassis cutter's own rule), and the line stands [AttributeError: module 'wrap' has no attribute 'repair_by_cutting']
+  FAIL an Edition with no narrative line is repaired as before (the sentence cut, no line invented) [AttributeError: module 'wrap' has no attribute 'repair_by_cutting']
+  FAIL a word or two shared with the line does not withdraw it: the claim must be the line's own (coverage 0.6, or 0.9 beside a prose match) [AttributeError: module 'wrap' has no attribute 'repair_by_cutting']
+  FAIL main()'s trace loop repairs through repair_by_cutting and calls excise_claims nowhere itself
+  FAIL repair_by_cutting still cuts prose with edition_repair.excise_claims (the chassis cutter, unchanged) [AttributeError: module 'wrap' has no attribute 'repair_by_cutting']
+
+The check-in: FAIL (15 failure(s))
+exit=1
+
+main's own cutter on the same fixture (what run 46767189173 printed as 'could not repair by cutting'):
+(None, "could not locate the flagged claim: 'a quiet session with no fresh news beyond a stablecoin rulem'")

@@ -4417,6 +4417,7 @@ def _layer1_canary_body():
     fails.extend(_consistency_gate_canary())
     fails.extend(_merge_state_canary())
     fails.extend(_edition_repair_canary())
+    fails.extend(_checkin_canary())
     fails.extend(_calendar_duty_canary())
 
     # full offline replay end-to-end over the fixture
@@ -5352,6 +5353,23 @@ def _calendar_duty_canary():
     if not fails:
         print("calendar-duty canary: mandate enforced (no silent decision, no fake "
               "cover, no empty pass), synthetic intake complete.")
+    return fails
+
+
+def _checkin_canary():
+    """The check-in after C-DONE (December 1, 2026): scripts/checkin_test.py. The Evening Brief of December 1 was
+    withheld whole over one claim in the narrative line, a field the sentence cutter never read; the fixture is that
+    run's own rejected Edition. The helper is taken out of sys.modules again (U-11)."""
+    import sys as _sys
+    _sd = os.path.join(os.path.dirname(os.path.abspath(__file__)), "scripts")
+    _sys.path.insert(0, _sd)
+    try:
+        import checkin_test as _c
+        fails = ["check-in: " + f for f in _c.unit()]
+    finally:
+        _sys.modules.pop("checkin_test", None)
+        if _sd in _sys.path:
+            _sys.path.remove(_sd)
     return fails
 
 
