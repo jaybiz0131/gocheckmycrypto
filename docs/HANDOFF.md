@@ -30,6 +30,13 @@ the new cases are `scripts/cdone_test.py`, in the canary; `python3 scripts/ops_l
 spend; the family newsroom's schedule is off (gcm-newsroom `b5c0806`). Merges that touch only code no page reads carry
 `[skip netlify]` and ride the next scheduled build.
 
+**Where it stood at the close, December 2, 2026:** seven of ten green (Fresh, Clean, Whole, Fast, Taught, Quiet, Found).
+Published is red for one day: the Evening Brief ran ten days, Nov 21 to Nov 30, and Dec 1 has none; the cause is fixed
+(`C-CHECKIN-REPORT.md`) and the Brief of Dec 2 is the first through the fix. Readable in five minutes is red until Jack
+rules what the phone home shows on a busy day (the report's "Jack's" item 8), and Beautiful enough is red for the hero
+photo and the section marks (item 5). The next session starts from the close table at the top of the report; it should
+not spend time fitting point 3 by pixels (three merges did, and the fit depends on the day's headline and movers).
+
 ## 0b. Sprint B of the Nov 7 2026 site audit (11 November 2026)
 
 No attribution trailers on any commit. Desk configuration, model assignments, publishing rules, the home page section order,

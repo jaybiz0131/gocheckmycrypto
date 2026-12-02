@@ -6,6 +6,31 @@ session on gocheckmycrypto with gcm-newsroom attached (push access). `docs/RULES
 Updated after every merge. A point is green only with its evidence named; "open" means not yet scored. Jack's word of
 November 25: continue with all fixes and items; the target is above 8 of 10, pushing toward 9.
 
+## The close, December 2, 2026 (the seven-day read)
+
+Read Dec 2, 8:45 AM ET, production stamp `f35ce4b` (the morning read's build, 13:23:14Z). Jack has not written in this
+session since Nov 25, so nothing was built on a ruling. The rows below hold the evidence; this is the count.
+
+| # | Point | State on Dec 2 | What turns it green |
+|---|---|---|---|
+| 1 | Fresh | green | Nothing. Today: /pulse "As of 8:22 AM ET on Dec 2, 2026.", nine tiles at one instant, no stale banner. A carried section printing its own older time has not happened on production; it is proven on a local build. |
+| 2 | Published | red for one day | The Evening Brief published ten days running, Nov 21 to Nov 30; **Dec 1 has none** (run 46767189173, the one failed run since Nov 27: the whole Brief withheld over one claim in the home's side sentence). The cause is fixed on main by the C-CHECKIN session (`b55b785`, `4f5a683`). Tonight's Brief (6:10 PM ET) is the first through the fix; it is read at 8:40 AM ET on Dec 3. Jack: nothing. |
+| 3 | Readable in five minutes | red until ruled | The four answers are in order on every build read. The next dated event's title ends at 798 px today against a fold of 755 at 375 by 812 (`C-DONE-logs/fold-production-f35ce4b-morning.txt`); 857, 885 and 887 on the three earlier reads. Jack: rule item 8 below, (a), (b) or (c). |
+| 4 | Clean | green | Crawl 3 (stamp `54d9d9d`) is the count of record. No merge since has changed a page, so there is no fourth crawl. Jack: say whether the separator dot is a defect (item 2). |
+| 5 | Whole | green | Nothing. |
+| 6 | Fast | green | Nothing. |
+| 7 | Taught | green | Nothing. |
+| 8 | Quiet | green | Runs since Nov 27 12:00 UTC: one failure, the Brief of Dec 1, real. Since Dec 2 02:00 UTC: 15 runs, 15 success. No alarm issue is open (the calendar-coverage flag #132 is advisory). The health gate now starts from the desk at 8:00 AM ET (Nov 30's C-CHECKIN merge; runs 20 and 23 on Dec 1 and Dec 2 both started then and concluded success). Spend, ET days Nov 25 to Dec 1: 16 runs, 914,789 tokens, $1.2986 (`C-DONE-logs/week-spend-2026-11-25-to-12-01.txt`). Builds a day: Nov 27 3, Nov 28 2, Nov 29 2, Nov 30 3, Dec 1 2, all inside five. |
+| 9 | Found | green | Nothing. |
+| 10 | Beautiful enough | green for what is built, red for two elements | The hero photo with its scrim and the section marks are not on the site. Jack: rule item 5. |
+
+**The count: seven of ten green (1, 4, 5, 6, 7, 8, 9).** Point 2 is red for one day with its cause fixed and its proof
+due tonight. Points 3 and 10 are red on rulings only Jack can make.
+
+Merges of this session: 0 (gcm-newsroom) and 1 to 22 in the table below, plus the one that carries this close (the newest
+commit on main titled "Merge c-done-docs-8"). The C-CHECKIN sessions' five merges are in `C-CHECKIN-REPORT.md`. The last
+gate output of this session: `docs/REPORTS/C-DONE-logs/docs-8-gate.log`.
+
 ## Scorecard
 
 | # | Point | State | Evidence or reason |
@@ -47,6 +72,8 @@ November 25: continue with all fixes and items; the target is above 8 of 10, pus
 | 19 | crypto | `834dc17` | `f9f47e7` | `356f7f5` | The scorecard for the evening of Nov 25 (documents only). | Canary exit 0 (`docs-5-gate.log`). `[skip netlify]`. |
 | 20 | crypto | `54d9d9d` | `67ebc26` | `3a30285` | Points 3 and 4: on a big day the home names the six biggest standouts and counts the rest, linked to the Big movers page. | Canary exit 0 (`standouts-gate.log`); the merged tree equals the gated tree. **Built**, stamp `54d9d9d`, 13:56:57Z, the first of Nov 26's three merge builds. IndexNow by hand for the home, response 200. |
 | 21 | crypto | `b3306fd` | `7c25317` | `54d9d9d` | The scorecard for the morning of Nov 26, crawl 3 (documents only). | Canary exit 0 (`docs-6-gate.log`). `[skip netlify]`. |
+| 22 | crypto | `0f00c00` | `9d8b12d` | `706277c` | The scorecard for Nov 27 (documents only). | Canary exit 0 (`docs-7-gate.log`). `[skip netlify]`. |
+| 23 | crypto | the newest "Merge c-done-docs-8" on main | | `f35ce4b` | The close of Dec 2 and the handoff row (documents only). | Canary exit 0 (`docs-8-gate.log`). `[skip netlify]`. |
 
 Every push verified by hash (U-8): local equals origin, 0 ahead, each time.
 
