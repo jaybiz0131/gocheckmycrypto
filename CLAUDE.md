@@ -87,6 +87,7 @@ way, and keep advisory checks (kill streaks, dupe audit, coverage gaps) at warni
 | Evening slot never self-healed on sports/news | Recovery window 23:48-24:00 contained no watcher tick | Window crosses midnight to 05:00; `missed_slot` checks the slot's own day |
 | Whole run discarded over a false contradiction | Consistency gate was all-or-nothing, last step before push | `consistency_gate._quarantine`: withhold the colliding surface, publish the rest |
 | Correct live stories missing from every listing page | An editor update declaration was obeyed with no check, and a chain retired its own first chapter | `site_build.supersede_ok` floor, `mark_continued` for lineages, dangling pointers fail open |
+| The Evening Brief withheld whole on a quiet day (2026-12-01, run 46767189173) | The trace check flagged one claim in `narrative_line`, the side sentence written from `narrative_inputs`, which the checker is never handed; the sentence cutter reads only the prose fields, so it refused twice, and one short story made no digest | `wrap.repair_by_cutting`: a claim flagged in the narrative line withdraws the line (the clause table writes it) and the Brief publishes as checked (`scripts/checkin_test.py`). Any field a checker reads must be a field a repair can cut |
 
 ---
 

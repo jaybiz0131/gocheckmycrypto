@@ -1,0 +1,47 @@
+Plants in wrap.py, each restored from a saved copy (never git checkout), 2026-12-02T02:20:19Z
+== PLANT: the line is never withdrawn (the state of main, inside the new function)
+  FAIL December 1: the Brief the check rejected is repaired, not refused
+  FAIL December 1: every word of the Brief stands as checked (title, dek, key takeaway, body, Bottom Line) [TypeError: 'NoneType' object is not subscriptable]
+  FAIL December 1: the narrative line is withdrawn, so the flagged words are in nothing that publishes [TypeError: 'NoneType' object is not subscriptable]
+  FAIL December 1: the repair is named for the run's log and its status file
+  FAIL a withdrawn line is written by the clause table (narrative.edition_line: by 'table'), never left empty [TypeError: 'NoneType' object is not subscriptable]
+  FAIL a claim in the body and a claim in the line: the sentence is cut, the line withdrawn, the rest publishes
+The check-in: FAIL (6 failure(s))
+exit=1
+== PLANT: main() calls the chassis cutter itself again
+  FAIL main()'s trace loop repairs through repair_by_cutting and calls excise_claims nowhere itself
+The check-in: FAIL (1 failure(s))
+exit=1
+== PLANT: the line is marked withdrawn and its words left in place
+  FAIL December 1: the narrative line is withdrawn, so the flagged words are in nothing that publishes
+  FAIL a withdrawn line is written by the clause table (narrative.edition_line: by 'table'), never left empty [AttributeError: 'NoneType' object has no attribute 'text']
+  FAIL a claim in the body and a claim in the line: the sentence is cut, the line withdrawn, the rest publishes
+The check-in: FAIL (3 failure(s))
+exit=1
+== PLANT: any flagged claim withdraws the line
+  FAIL a claim in the body alone: the sentence is cut and the narrative line stands as written
+  FAIL a claim located nowhere still refuses the repair (the offending text might survive), with the line it could not find named
+  FAIL a claim located nowhere beside a claim in the line: still refused, nothing half repaired
+  FAIL a claim that is the title, and nowhere else, still refuses (the chassis cutter's own rule), and the line stands
+  FAIL a word or two shared with the line does not withdraw it: the claim must be the line's own (coverage 0.6, or 0.9 beside a prose match)
+The check-in: FAIL (5 failure(s))
+exit=1
+== PLANT: a withdrawn line excuses a claim that was located nowhere
+  FAIL a claim in the body and a claim in the line: the sentence is cut, the line withdrawn, the rest publishes
+  FAIL a claim located nowhere beside a claim in the line: still refused, nothing half repaired
+The check-in: FAIL (2 failure(s))
+exit=1
+== PLANT: the floor lowered to 0.3: two shared words take the line
+  FAIL a word or two shared with the line does not withdraw it: the claim must be the line's own (coverage 0.6, or 0.9 beside a prose match)
+The check-in: FAIL (1 failure(s))
+exit=1
+== PLANT: a claim in both the line and the prose is dropped from the cut list (not caught at first: the case 'a claim the body repeats from the line' was added for it)
+  FAIL a claim the body repeats from the line leaves both: the sentence is cut and the line withdrawn, the words survive nowhere
+The check-in: FAIL (1 failure(s))
+exit=1
+== PLANT: a claim in both the line and the prose leaves the line standing
+  FAIL a claim the body repeats from the line leaves both: the sentence is cut and the line withdrawn, the words survive nowhere
+The check-in: FAIL (1 failure(s))
+exit=1
+== RESTORED from the saved copy
+The check-in: PASS (0 failure(s))
