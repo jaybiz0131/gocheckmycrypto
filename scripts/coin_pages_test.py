@@ -94,20 +94,25 @@ def unit():
     return fails
 
 
-def no_ledger_symbols():
-    """Lower-case symbols of the coins whose page carries no Ledger card under Sprint 9.5's rule, from the Board and the
-    Big movers record the build reads (site_build._past_mover_line's own rule, read here from the data)."""
+def no_ledger_symbols(pulse=None, rec=None):
+    """The page slugs of the coins whose page carries no Ledger card under Sprint 9.5's rule, from the Board and the
+    Big movers record the build reads (site_build._past_mover_line's own rule, read here from the data).
+
+    C-DONE (3 December 2026): KEYED ON THE SLUG THE BUILD WRITES, NOT THE SYMBOL. A page's file is
+    site_build._coin_slug(coin); for a coin whose symbol is not a URL (the Top 100's four Chinese characters) that is
+    not the symbol, so on the day that coin moved past the mover line this looked its page up by a name it never had,
+    asked for the card the build had rightly left off, and turned the gate red from stored data."""
     import site_build as sb
     import movers as mv
-    pulse = sb.load_pulse() or {}
-    rec = sb._movers_rec(None)
+    pulse = (sb.load_pulse() or {}) if pulse is None else pulse
+    rec = sb._movers_rec(None) if rec is None else rec
+    listed = mv.listed(rec, pulse.get("generated_utc") or "")
     out = set()
     for c in (pulse.get("movers") or {}).get("top100") or []:
         sym = str(c.get("symbol") or "")
         chg = c.get("chg_24h_pct")
-        if (isinstance(chg, (int, float)) and abs(chg) >= mv.GATE["move_min_pct"]) or sym in mv.listed(
-                rec, pulse.get("generated_utc") or ""):
-            out.add(sym.lower())
+        if (isinstance(chg, (int, float)) and abs(chg) >= mv.GATE["move_min_pct"]) or sym in listed:
+            out.add(sb._coin_slug(c))
     return out
 
 
