@@ -14,7 +14,7 @@ session since Nov 25, so nothing was built on a ruling. The rows below hold the 
 | # | Point | State on Dec 2 | What turns it green |
 |---|---|---|---|
 | 1 | Fresh | green | Nothing. Today: /pulse "As of 8:22 AM ET on Dec 2, 2026.", nine tiles at one instant, no stale banner. A carried section printing its own older time has not happened on production; it is proven on a local build. |
-| 2 | Published | red for one day | The Evening Brief published ten days running, Nov 21 to Nov 30; **Dec 1 has none** (run 46767189173, the one failed run since Nov 27: the whole Brief withheld over one claim in the home's side sentence). The cause is fixed on main by the C-CHECKIN session (`b55b785`, `4f5a683`). Tonight's Brief (6:10 PM ET) is the first through the fix; it is read at 8:40 AM ET on Dec 3. Jack: nothing. |
+| 2 | Published | green again from Dec 2; Dec 1 stays a day without a Brief | The Evening Brief published ten days running, Nov 21 to Nov 30; **Dec 1 has none** (run 46767189173: the whole Brief withheld over one claim in the home's side sentence), and it was not recovered. The cause was fixed on main by the C-CHECKIN session (`b55b785`, `4f5a683`). **The first Brief through the fix published: Dec 2, 6:16 PM ET, run 46992123650, 68,138 tokens, $0.0806, the wrap written with two repairs (`46adb5d`); read Dec 3, 8:41 AM ET, its page answers 200 on production.** Eleven of the twelve evenings from Nov 21 to Dec 2. Jack: nothing. |
 | 3 | Readable in five minutes | red until ruled | The four answers are in order on every build read. The next dated event's title ends at 798 px today against a fold of 755 at 375 by 812 (`C-DONE-logs/fold-production-f35ce4b-morning.txt`); 857, 885 and 887 on the three earlier reads. Jack: rule item 8 below, (a), (b) or (c). |
 | 4 | Clean | green | Crawl 3 (stamp `54d9d9d`) is the count of record. No merge since has changed a page, so there is no fourth crawl. Jack: say whether the separator dot is a defect (item 2). |
 | 5 | Whole | green | Nothing. |
@@ -24,12 +24,14 @@ session since Nov 25, so nothing was built on a ruling. The rows below hold the 
 | 9 | Found | green | Nothing. |
 | 10 | Beautiful enough | green for what is built, red for two elements | The hero photo with its scrim and the section marks are not on the site. Jack: rule item 5. |
 
-**The count: seven of ten green (1, 4, 5, 6, 7, 8, 9).** Point 2 is red for one day with its cause fixed and its proof
-due tonight. Points 3 and 10 are red on rulings only Jack can make.
+**The count, read again Dec 3, 8:41 AM ET: eight of ten green (1, 2, 4, 5, 6, 7, 8, 9).** Point 2's fix is proven by the
+Dec 2 Brief; Dec 1 remains the one evening without one. Points 3 and 10 are red on rulings only Jack can make. No run has
+failed since the Dec 1 Brief. Main's gate was red for one case on the morning of Dec 3 from the day's stored Board; no run
+was stopped by it and it is fixed at the cause (merge 24).
 
 Merges of this session: 0 (gcm-newsroom) and 1 to 22 in the table below, plus the one that carries this close (the newest
-commit on main titled "Merge c-done-docs-8"). The C-CHECKIN sessions' five merges are in `C-CHECKIN-REPORT.md`. The last
-gate output of this session: `docs/REPORTS/C-DONE-logs/docs-8-gate.log`.
+commit on main titled "Merge c-done-docs-9"). The C-CHECKIN sessions' five merges are in `C-CHECKIN-REPORT.md`. The last
+gate output of this session: `docs/REPORTS/C-DONE-logs/docs-9-gate.log`.
 
 ## Scorecard
 
@@ -73,7 +75,9 @@ gate output of this session: `docs/REPORTS/C-DONE-logs/docs-8-gate.log`.
 | 20 | crypto | `54d9d9d` | `67ebc26` | `3a30285` | Points 3 and 4: on a big day the home names the six biggest standouts and counts the rest, linked to the Big movers page. | Canary exit 0 (`standouts-gate.log`); the merged tree equals the gated tree. **Built**, stamp `54d9d9d`, 13:56:57Z, the first of Nov 26's three merge builds. IndexNow by hand for the home, response 200. |
 | 21 | crypto | `b3306fd` | `7c25317` | `54d9d9d` | The scorecard for the morning of Nov 26, crawl 3 (documents only). | Canary exit 0 (`docs-6-gate.log`). `[skip netlify]`. |
 | 22 | crypto | `0f00c00` | `9d8b12d` | `706277c` | The scorecard for Nov 27 (documents only). | Canary exit 0 (`docs-7-gate.log`). `[skip netlify]`. |
-| 23 | crypto | the newest "Merge c-done-docs-8" on main | | `f35ce4b` | The close of Dec 2 and the handoff row (documents only). | Canary exit 0 (`docs-8-gate.log`). `[skip netlify]`. |
+| 23 | crypto | `be0ad60` | `1ff1633` | `f35ce4b` | The close of Dec 2 and the handoff row (documents only). | Canary exit 0 (`docs-8-gate.log`). `[skip netlify]`. |
+| 24 | crypto | `1cc7003` | `5893e2d` | `b4ffc08` | The coin pages check keys on the page's slug: main's gate was red on Dec 3 from the morning's stored Board (a coin whose symbol is not a URL fell past the mover line; the build was right, the check looked its page up by symbol). Tests and scripts only. | Red on main first (`coin-slug-test-red-on-main-gate.log`, exit 1), 6 plants caught, canary exit 0 (`coin-slug-test-gate.log`). `[skip netlify]`. |
+| 25 | crypto | the newest "Merge c-done-docs-9" on main | | `1cc7003` | Point 2's proof read, the count at eight of ten (documents only). | Canary exit 0 (`docs-9-gate.log`). `[skip netlify]`. |
 
 Every push verified by hash (U-8): local equals origin, 0 ahead, each time.
 
@@ -304,6 +308,10 @@ for a withheld figure and stays.
 
 ## Jack's
 
+9. **One coin's address.** The Top 100's coin with a four-character Chinese symbol (BinanceLife, rank 100 on Dec 3) is at
+   `/coins/story`, because `site_build.slugify` answers "story" for a string with no Latin letters and the coin's name is
+   never tried. The page is right; its address is not. Moving it to `/coins/binancelife` changes a URL (the old one would
+   need a redirect in `netlify.toml`), so it was named and left. Say the word and it is one small item.
 8. **Point 3 on a busy day.** At 375 by 812 the four answers are in order on every build read, and all four clear the
    fold only on a light day (638 px before the morning read, 752 px in the morning state on a local build, 887 px
    tonight). Three ways to rule it: (a) the point is the order, and the next date may sit a short scroll down on a busy
