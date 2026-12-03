@@ -1,27 +1,27 @@
 {
   "example": false,
-  "generated": "2026-12-02",
-  "generated_utc": "2026-12-02T23:12:59Z",
+  "generated": "2026-12-03",
+  "generated_utc": "2026-12-03T13:17:12Z",
   "window_hours": 48,
-  "txn_count": 18,
+  "txn_count": 14,
   "volatile": {
-    "inflow_usd": 433538700,
-    "outflow_usd": 801066658,
-    "net_usd": 367527958,
+    "inflow_usd": 372388197,
+    "outflow_usd": 696190981,
+    "net_usd": 323802784,
     "direction": "off exchanges"
   },
   "stablecoins": {
     "inflow_usd": 600129000,
-    "outflow_usd": 100018550,
-    "net_buying_power_usd": 500110450,
-    "net_usd": -500110450
+    "outflow_usd": 0,
+    "net_buying_power_usd": 600129000,
+    "net_usd": -600129000
   },
   "by_asset": [
     {
       "symbol": "BTC",
-      "inflow_usd": 433538700,
-      "outflow_usd": 728678083,
-      "net_usd": 295139383
+      "inflow_usd": 372388197,
+      "outflow_usd": 623802406,
+      "net_usd": 251414209
     },
     {
       "symbol": "ETH",
@@ -34,20 +34,14 @@
     {
       "exchange": "Coinbase Institutional",
       "inflow_usd": 302049302,
-      "outflow_usd": 801066658,
-      "net_usd": 499017356
+      "outflow_usd": 696190981,
+      "net_usd": 394141679
     },
     {
       "exchange": "poloniex",
       "inflow_usd": 600129000,
       "outflow_usd": 0,
       "net_usd": -600129000
-    },
-    {
-      "exchange": "Binance",
-      "inflow_usd": 61150503,
-      "outflow_usd": 100018550,
-      "net_usd": 38868047
     },
     {
       "exchange": "Coinbase",
@@ -61,8 +55,8 @@
       "exchange": "Coinbase Institutional",
       "kind": "volatile",
       "inflow_usd": 302049302,
-      "outflow_usd": 801066658,
-      "net_usd": 499017356
+      "outflow_usd": 696190981,
+      "net_usd": 394141679
     },
     {
       "exchange": "poloniex",
@@ -72,25 +66,11 @@
       "net_usd": -600129000
     },
     {
-      "exchange": "Binance",
-      "kind": "stablecoins",
-      "inflow_usd": 0,
-      "outflow_usd": 100018550,
-      "net_usd": 100018550
-    },
-    {
       "exchange": "Coinbase",
       "kind": "volatile",
       "inflow_usd": 70338895,
       "outflow_usd": 0,
       "net_usd": -70338895
-    },
-    {
-      "exchange": "Binance",
-      "kind": "volatile",
-      "inflow_usd": 61150503,
-      "outflow_usd": 0,
-      "net_usd": -61150503
     }
   ],
   "top_inflows": [
@@ -165,18 +145,6 @@
       "url": "",
       "ts": 1796143551.0,
       "stable": false
-    },
-    {
-      "symbol": "BTC",
-      "amount": 999.0,
-      "usd": 61150503.0,
-      "to": "Binance",
-      "from": "Unknown wallet",
-      "blockchain": "bitcoin",
-      "hash": "4ae1d68102ff520380e97343231ebbc7732658a678abeb1270ccfdd72af57c16",
-      "url": "",
-      "ts": 1796118619.0,
-      "stable": false
     }
   ],
   "top_outflows": [
@@ -217,18 +185,6 @@
       "stable": false
     },
     {
-      "symbol": "USDC",
-      "amount": 100000000.0,
-      "usd": 100018550.0,
-      "to": "Unknown wallet",
-      "from": "Binance",
-      "blockchain": "solana",
-      "hash": "2YXyXdLr3tdhmYe4uW2ejFbA7Yx4kwK4AwwZSTauwvLHaMQWjyYgmC87uiedz32UFBCocnJkaWNg4W6vEEbdgLm6",
-      "url": "",
-      "ts": 1796101341.0,
-      "stable": true
-    },
-    {
       "symbol": "ETH",
       "amount": 42880.0,
       "usd": 72388575.0,
@@ -238,30 +194,6 @@
       "hash": "0xc1cdddf2078b3404b0002e3414729fbde0b56f0b709faad4b3674c1fc5b9f315",
       "url": "",
       "ts": 1796157191.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
-      "amount": 859.0,
-      "usd": 52458546.0,
-      "to": "Unknown wallet",
-      "from": "Coinbase Institutional",
-      "blockchain": "bitcoin",
-      "hash": "bf6e58eaa2dc2484c20cf7814aa71a75dc11c19d8bcc3d3046c65ee9ff9704f1",
-      "url": "",
-      "ts": 1796130937.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
-      "amount": 859.0,
-      "usd": 52417131.0,
-      "to": "Unknown wallet",
-      "from": "Coinbase Institutional",
-      "blockchain": "bitcoin",
-      "hash": "865db4e00aab49aa281659b707201a675cca4a13f209b37adfa400a7dc5c705c",
-      "url": "",
-      "ts": 1796130937.0,
       "stable": false
     },
     {

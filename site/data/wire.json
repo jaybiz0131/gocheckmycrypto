@@ -3,30 +3,98 @@
  "what_a_wire_line_is": "Each line is the desk's own one-line summary of a story it ranked, with its sources counted and linked. It is not a story the desk wrote or checked; only the item with a badge was checked.",
  "ranked_utc": "2026-12-02T23:14:18Z",
  "ranked_et": "6:14 PM ET on Dec 2",
- "refreshed_utc": "2026-12-02T23:14:18Z",
- "refreshed_et": "6:14 PM ET on Dec 2",
- "refreshes": 0,
+ "refreshed_utc": "2026-12-03T13:18:51Z",
+ "refreshed_et": "8:18 AM ET on Dec 3",
+ "refreshes": 1,
  "snapshot_stamp_utc": "2026-12-02T23:12:59Z",
  "items": [
   {
-   "rank": 1,
-   "id": "c004",
-   "line": "Binance CEO apologizes for October $6.3B North Korea hack; replaced stolen assets but SAFU safety fund remains below $1B target.",
+   "rank": 4,
+   "id": "c157",
+   "line": "South Korea passes bill delaying crypto tax implementation to 2029, maintaining 20% rate and enabling 3-year loss carryforwards.",
    "titles": [
-    "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open"
+    "South Korea Passes Bill to Delay Crypto Tax to 2029",
+    "South Korean parliament passes bill delaying crypto tax until 2029"
    ],
-   "board_reading": "Whale flows",
-   "source_count": 1,
+   "board_reading": "",
+   "source_count": 7,
+   "primary": false,
+   "standing": "corroborated",
+   "links": [
+    {
+     "url": "https://thedefiant.io/news/regulation/south-korea-passes-bill-to-delay-crypto-tax-to-2029",
+     "outlet": "The Defiant",
+     "primary": false
+    },
+    {
+     "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "outlet": "Cointelegraph",
+     "primary": false
+    },
+    {
+     "url": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time",
+     "outlet": "CoinDesk",
+     "primary": false
+    },
+    {
+     "url": "https://cryptobriefing.com/south-korea-delays-crypto-tax-2029/",
+     "outlet": "Crypto Briefing",
+     "primary": false
+    },
+    {
+     "url": "https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619",
+     "outlet": "The Block",
+     "primary": false
+    },
+    {
+     "url": "https://bitcoinmagazine.com/news/south-korea-bitcoin-transfers-personal",
+     "outlet": "Bitcoin Magazine",
+     "primary": false
+    },
+    {
+     "url": "https://cryptoslate.com/south-korea-makes-unregistered-cross-border-crypto-transfer-services-a-criminal-offense/",
+     "outlet": "CryptoSlate",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-12-02T17:59:17Z",
+   "verdict": "VERIFIED",
+   "mark": "checked"
+  },
+  {
+   "rank": 3,
+   "id": "c151",
+   "line": "Exploit drains 138M APE ($9.9M) from ApeCoin staking via LayerZero bridge; tokens moved through Ethereum contract.",
+   "titles": [
+    "Exploit Pulls 138 Million APE From ApeCoin\u2019s LayerZero Bridge"
+   ],
+   "board_reading": "Ether price",
+   "source_count": 3,
    "primary": false,
    "standing": "single",
    "links": [
     {
-     "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
-     "outlet": "CoinDesk",
+     "url": "https://thedefiant.io/news/hacks/exploit-pulls-138-million-ape-from-apecoin-s-layerzero-bridge",
+     "outlet": "The Defiant",
+     "primary": false
+    },
+    {
+     "url": "https://thedefiant.io/news/hacks/yuga-labs-pledges-138-million-ape-as-apechain-stays-halted",
+     "outlet": "The Defiant",
+     "primary": false
+    },
+    {
+     "url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "outlet": "Cointelegraph",
+     "primary": false
+    },
+    {
+     "url": "https://u.today/major-korean-crypto-exchange-issues-caution-on-apecoin-ape-following-30-price-crash",
+     "outlet": "U.Today",
      "primary": false
     }
    ],
-   "reported_utc": "2026-12-02T16:54:36Z",
+   "reported_utc": "2026-12-02T19:07:10Z",
    "verdict": "NEEDS-HUMAN-REVIEW",
    "mark": "wire"
   },
@@ -59,56 +127,6 @@
    "mark": "wire"
   },
   {
-   "rank": 3,
-   "id": "c151",
-   "line": "Exploit drains 138M APE ($9.9M) from ApeCoin staking via LayerZero bridge; tokens moved through Ethereum contract.",
-   "titles": [
-    "Exploit Pulls 138 Million APE From ApeCoin\u2019s LayerZero Bridge"
-   ],
-   "board_reading": "Ether price",
-   "source_count": 1,
-   "primary": false,
-   "standing": "single",
-   "links": [
-    {
-     "url": "https://thedefiant.io/news/hacks/exploit-pulls-138-million-ape-from-apecoin-s-layerzero-bridge",
-     "outlet": "The Defiant",
-     "primary": false
-    }
-   ],
-   "reported_utc": "2026-12-02T19:07:10Z",
-   "verdict": "NEEDS-HUMAN-REVIEW",
-   "mark": "wire"
-  },
-  {
-   "rank": 4,
-   "id": "c157",
-   "line": "South Korea passes bill delaying crypto tax implementation to 2029, maintaining 20% rate and enabling 3-year loss carryforwards.",
-   "titles": [
-    "South Korea Passes Bill to Delay Crypto Tax to 2029",
-    "South Korean parliament passes bill delaying crypto tax until 2029"
-   ],
-   "board_reading": "",
-   "source_count": 2,
-   "primary": false,
-   "standing": "corroborated",
-   "links": [
-    {
-     "url": "https://thedefiant.io/news/regulation/south-korea-passes-bill-to-delay-crypto-tax-to-2029",
-     "outlet": "The Defiant",
-     "primary": false
-    },
-    {
-     "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "outlet": "Cointelegraph",
-     "primary": false
-    }
-   ],
-   "reported_utc": "2026-12-02T17:59:17Z",
-   "verdict": "VERIFIED",
-   "mark": "checked"
-  },
-  {
    "rank": 5,
    "id": "c070",
    "line": "Metaplanet-backed Superplanet (ticker SUPA) debuts on Nasdaq Dec. 5 holding 2,155 BTC as a publicly traded bitcoin treasury firm.",
@@ -116,7 +134,7 @@
     "Metaplanet\u2019s Superplanet to Hit Nasdaq Thursday With 2,155 Bitcoin on Its Books"
    ],
    "board_reading": "Bitcoin price",
-   "source_count": 1,
+   "source_count": 2,
    "primary": false,
    "standing": "single",
    "links": [
@@ -124,10 +142,37 @@
      "url": "https://bitcoinmagazine.com/news/metaplanet-launches-superplanet-nasdaq",
      "outlet": "Bitcoin Magazine",
      "primary": false
+    },
+    {
+     "url": "https://u.today/metaplanet-concludes-2100-bitcoin-btc-investment-to-launch-superplanet-on-nasdaq",
+     "outlet": "U.Today",
+     "primary": false
     }
    ],
    "reported_utc": "2026-12-02T13:45:29Z",
    "verdict": "VERIFIED",
+   "mark": "wire"
+  },
+  {
+   "rank": 1,
+   "id": "c004",
+   "line": "Binance CEO apologizes for October $6.3B North Korea hack; replaced stolen assets but SAFU safety fund remains below $1B target.",
+   "titles": [
+    "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open"
+   ],
+   "board_reading": "Whale flows",
+   "source_count": 1,
+   "primary": false,
+   "standing": "single",
+   "links": [
+    {
+     "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+     "outlet": "CoinDesk",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-12-02T16:54:36Z",
+   "verdict": "NEEDS-HUMAN-REVIEW",
    "mark": "wire"
   },
   {

@@ -1,0 +1,114 @@
+{
+ "date_et": "2026-12-03",
+ "slot": "morning",
+ "published_utc": "2026-12-03T13:18:51Z",
+ "first_utc": "2026-12-03T13:18:51Z",
+ "direction": "down",
+ "direction_basis": "et_day",
+ "title": "Why is crypto down today? Thursday, December 3, 2026",
+ "h1": "Why is crypto down today? Thursday, December 3, 2026",
+ "stamp_label": "Morning Brief, 8:18 AM ET",
+ "composed_utc": "2026-12-03T13:18:53Z",
+ "board_stamp_et": "8:17 AM ET on Dec 3",
+ "answer": [
+  "On Thursday, December 3, Bitcoin was down 11.79% since midnight ET, to $52,265.",
+  "Over the last 24 hours it was down 12.99%.",
+  "Ether was down 9.24% over the same 24 hours.",
+  "Among the Top 100, ALGO gained 33.86% and ASTER lost 19.25% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 52265,
+  "chg": -12.99,
+  "chg_day": -11.79
+ },
+ "eth": {
+  "price": 1529.92,
+  "chg": -9.24
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "chg": 33.86,
+   "slug": "algo"
+  },
+  {
+   "symbol": "NEAR",
+   "name": "NEAR Protocol",
+   "chg": 4.59,
+   "slug": "near"
+  },
+  {
+   "symbol": "PAXG",
+   "name": "PAX Gold",
+   "chg": 3.46,
+   "slug": "paxg"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "ASTER",
+   "name": "Aster",
+   "chg": -19.25,
+   "slug": "aster"
+  },
+  {
+   "symbol": "LIT",
+   "name": "Lighter",
+   "chg": -18.45,
+   "slug": "lit"
+  },
+  {
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "chg": -16.33,
+   "slug": "vvv"
+  }
+ ],
+ "reported": [],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": 190.2,
+   "window": "one trading day, 02 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "8:17 AM ET on Dec 3",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 0,
+   "shorts": 764293,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "8:17 AM ET on Dec 3",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0016,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "8:17 AM ET on Dec 3",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 13,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "8:17 AM ET on Dec 3",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Evening Brief, tonight at 6:08 PM ET",
+ "corrections": []
+}
