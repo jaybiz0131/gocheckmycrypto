@@ -60,6 +60,10 @@
       "Top 100 beyond 5% either way" line listed 34 coins in rank order, eleven lines on a phone. The home names the
       six biggest by the size of the move, largest first, and says how many more there are with a link to the Big
       movers page, which lists every one. Six or fewer print as they did, largest first.
+  17. A coin's page is its slug, not its symbol (December 3, the gate red on main from the morning's stored Board).
+      The rank 100 coin's symbol is four Chinese characters, so its page is not named for its symbol; it fell 10.73%,
+      past the mover line, so the build drew no cold storage card; the coin pages check looked the page's file name up
+      in a set of symbols, did not find it, and asked for the card. The check keys on the slug the build writes.
 
 Stdlib only.
   python3 scripts/cdone_test.py      # exit 1 on any failure, every failing case named
@@ -957,6 +961,29 @@ def standouts_cases(fails):
     guarded(fails, "no standouts still reads 'none today'", lambda: none.strip() == "Top 100 beyond 5% either way: none today")
 
 
+def coin_slug_cases(fails):
+    print("17. the coin pages check keys on the page's slug, so a symbol that is not a URL cannot turn the gate red")
+    import coin_pages_test as cpt
+    import site_build as sb
+    odd = {"symbol": "\u5e01\u5b89\u4eba\u751f", "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)", "chg_24h_pct": -10.73, "rank": 100}
+    pulse = {"generated_utc": "2026-12-03T13:17:12Z",
+             "movers": {"top100": [odd, {"symbol": "ABC", "name": "Abc", "chg_24h_pct": 12.0, "rank": 40},
+                                   {"symbol": "DEF", "name": "Def", "chg_24h_pct": 1.0, "rank": 41}]}}
+    slug = sb._coin_slug(odd)
+    guarded(fails, "the fixture coin's page is not named for its symbol",
+            lambda: bool(slug) and slug != odd["symbol"].lower() and re.fullmatch(r"[a-z0-9-]+", slug) is not None)
+    guarded(fails, "the coins past the mover line are named by their pages' slugs: the odd one and ABC, not DEF",
+            lambda: cpt.no_ledger_symbols(pulse, {}) == {slug, "abc"})
+    bare = ('<script src="/assets/coinchart.js?v=1"></script>' + '<i role="tab"></i>' * 4 + '<div data-reading="coin-price"></div>')
+    guarded(fails, "its page with no cold storage card passes; the same page with the card is named",
+            lambda: cpt.page_fails(slug + ".html", bare, cpt.no_ledger_symbols(pulse, {})) == []
+            and any("carries the cold-storage card" in f for f in cpt.page_fails(slug + ".html", bare + '<div class="cn-cold"></div>',
+                                                                               cpt.no_ledger_symbols(pulse, {}))))
+    guarded(fails, "a coin under the line still must carry the card, and one over it must not",
+            lambda: any("lacks the cold-storage card" in f for f in cpt.page_fails("def.html", bare, cpt.no_ledger_symbols(pulse, {})))
+            and cpt.page_fails("abc.html", bare, cpt.no_ledger_symbols(pulse, {})) == [])
+
+
 def unit():
     fails = []
     print("C-DONE")
@@ -977,9 +1004,10 @@ def unit():
         morning_card_cases(fails)
         sources_cases(fails)
         standouts_cases(fails)
+        coin_slug_cases(fails)
     finally:
         for m in ("sprint95b_test", "sprint95b_fixture", "sprint95_test", "sprint94_test", "sprint93_test", "sprint92_test",
-                  "canary_gate", "ops_ledger", "health_gate", "deadlinks", "sprint97_test", "sprint96_test"):
+                  "canary_gate", "ops_ledger", "health_gate", "deadlinks", "sprint97_test", "sprint96_test", "coin_pages_test"):
             sys.modules.pop(m, None)
     return fails
 
