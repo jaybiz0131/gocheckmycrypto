@@ -1,0 +1,506 @@
+{
+ "what": "The verdict under 'Why it moved': the grade computed by code from the evidence record (why_evidence.py) on the page's window, the graded line built from phrases, and the model's two checked sentences when they passed every check.",
+ "date_et": "2026-12-03",
+ "slot": "evening",
+ "window": {
+  "start_utc": "2026-12-02T23:13:08Z",
+  "end_utc": "2026-12-03T23:13:08Z",
+  "hours": 24
+ },
+ "evidence_made_utc": "2026-12-03T23:16:35Z",
+ "made_utc": "2026-12-03T23:17:20Z",
+ "timing_rule": {
+  "version": "2026-10-20",
+  "source": "AUDIT.md section 3.1; strategist's rulings of October 19, 2026 and October 20, 2026 (J-8)",
+  "lead_min": 60,
+  "done_max_pct": 25.0,
+  "share_min_pct": 40.0
+ },
+ "day": {
+  "basis": "et_day",
+  "date": "2026-12-03",
+  "BTC": -9.69,
+  "ETH": -1.91
+ },
+ "coins": {
+  "BTC": {
+   "sym": "BTC",
+   "name": "Bitcoin",
+   "kind": "graded",
+   "grade": "Unclear",
+   "cand": {
+    "id": "wire-c019",
+    "kind": "wire",
+    "line": "Trump Media's bitcoin lenders Blockchain.com and Coinbase granted unrestricted right to sell or lend $200M in collateral without asking permission.",
+    "t_utc": "2026-12-03T05:14:43Z",
+    "timing": "share",
+    "stated": false,
+    "outlets": 1,
+    "primary": false,
+    "readings": "contradict",
+    "readings_hour": "after",
+    "patterns": [
+     "risk-off across assets"
+    ]
+   },
+   "refs": [
+    {
+     "id": "wire-c019",
+     "text": "the report by Trump Media's",
+     "key": [
+      "Trump Media's"
+     ]
+    }
+   ],
+   "dir": "down",
+   "reasons": [
+    "an event passes the timing test, but the market readings do not agree with it"
+   ],
+   "phrases": [
+    "A reported event lines up in time, but the market readings do not match it.",
+    "The event: the report by Trump Media's (reported 12:14 AM ET).",
+    "In the hour after it, the market readings show risk-off across assets."
+   ],
+   "phrases_sec": [
+    "A reported event lines up in time, but the market readings do not match it.",
+    "The event: the report by Trump Media's.",
+    "In the hour after it, the market readings show risk-off across assets."
+   ],
+   "line": [
+    "A reported event lines up in time, but the market readings do not match it.",
+    "The event: the report by Trump Media's (reported 12:14 AM ET)."
+   ],
+   "required": [
+    0,
+    1
+   ],
+   "readings": {
+    "hour": "after",
+    "start_utc": "2026-12-03T05:14:43Z",
+    "end_utc": "2026-12-03T06:14:43Z",
+    "rows": [
+     {
+      "key": "ETH",
+      "label": "Ether",
+      "value": -4.14,
+      "unit": "pct"
+     },
+     {
+      "key": "ES=F",
+      "label": "S&P 500 futures",
+      "value": -0.2,
+      "unit": "pct"
+     },
+     {
+      "key": "NQ=F",
+      "label": "Nasdaq 100 futures",
+      "value": -0.43,
+      "unit": "pct"
+     },
+     {
+      "key": "DX-Y.NYB",
+      "label": "Dollar index",
+      "value": -0.01,
+      "unit": "pct"
+     },
+     {
+      "key": "^TNX",
+      "label": "10-year Treasury yield",
+      "value": null,
+      "unit": "bp"
+     },
+     {
+      "key": "ZT=F",
+      "label": "2-year Treasury note futures",
+      "value": 0.02,
+      "unit": "pct"
+     },
+     {
+      "key": "GC=F",
+      "label": "Gold futures",
+      "value": -0.01,
+      "unit": "pct"
+     },
+     {
+      "key": "CL=F",
+      "label": "Oil futures (WTI)",
+      "value": -0.24,
+      "unit": "pct"
+     },
+     {
+      "key": "^VIX",
+      "label": "VIX",
+      "value": null,
+      "unit": "pct"
+     }
+    ],
+    "patterns": [
+     "risk-off across assets"
+    ],
+    "shut": false,
+    "onset_rows": [
+     [
+      "BTC",
+      -0.47
+     ],
+     [
+      "ETH",
+      -0.55
+     ],
+     [
+      "ES=F",
+      0.03
+     ],
+     [
+      "NQ=F",
+      -0.1
+     ],
+     [
+      "DX-Y.NYB",
+      0.04
+     ],
+     [
+      "^TNX",
+      null
+     ],
+     [
+      "ZT=F",
+      -0.0
+     ],
+     [
+      "GC=F",
+      0.06
+     ],
+     [
+      "CL=F",
+      -0.39
+     ],
+     [
+      "^VIX",
+      null
+     ],
+     [
+      "IBIT",
+      null
+     ],
+     [
+      "FBTC",
+      null
+     ],
+     [
+      "oi",
+      -0.18
+     ],
+     [
+      "liq",
+      null
+     ],
+     [
+      "taker",
+      null
+     ],
+     [
+      "liq-gate",
+      null
+     ],
+     [
+      "funding",
+      0.0009
+     ]
+    ],
+    "onset_patterns": [
+     "crypto only"
+    ],
+    "onset_shut": false
+   },
+   "basis": "et_day",
+   "window_words": "since midnight ET",
+   "move_pct": -9.69,
+   "text": [
+    "A reported event lines up in time, but the market readings do not match it.",
+    "The event: the report by Trump Media's (reported 12:14 AM ET)."
+   ],
+   "by": "model",
+   "fail_reason": null,
+   "corrections": [],
+   "url": "/why/2026-12-03-bitcoin",
+   "check": [
+    {
+     "sentence": 1,
+     "claim": "A reported event lines up in time",
+     "why": "Phrase 1 says exactly this: a reported event lines up in time. Nothing is added to the timing or the event.",
+     "stands": true
+    },
+    {
+     "sentence": 1,
+     "claim": "the market readings do not match it",
+     "why": "Phrase 1 states that the market readings do not match the event. Phrase 3 describes risk-off readings but does not contradict this. The sentence adds no cause, direction or figure.",
+     "stands": true
+    },
+    {
+     "sentence": 2,
+     "claim": "The event is the report by Trump Media's",
+     "why": "Phrase 2 names the event in these same words, as the report by Trump Media's. The sentence adds no detail beyond that.",
+     "stands": true
+    },
+    {
+     "sentence": 2,
+     "claim": "The report was made at 12:14 AM ET",
+     "why": "Phrase 2 gives the report time as 12:14 AM ET. The sentence matches it exactly, with no added time or figure.",
+     "stands": true
+    }
+   ]
+  },
+  "ETH": {
+   "sym": "ETH",
+   "name": "Ether",
+   "kind": "graded",
+   "grade": "Unclear",
+   "cand": {
+    "id": "wire-c019",
+    "kind": "wire",
+    "line": "Trump Media's bitcoin lenders Blockchain.com and Coinbase granted unrestricted right to sell or lend $200M in collateral without asking permission.",
+    "t_utc": "2026-12-03T05:14:43Z",
+    "timing": "share",
+    "stated": false,
+    "outlets": 1,
+    "primary": false,
+    "readings": "contradict",
+    "readings_hour": "after",
+    "patterns": [
+     "risk-off across assets"
+    ]
+   },
+   "refs": [
+    {
+     "id": "wire-c019",
+     "text": "the report by Trump Media's",
+     "key": [
+      "Trump Media's"
+     ]
+    }
+   ],
+   "dir": "down",
+   "reasons": [
+    "an event passes the timing test, but the market readings do not agree with it"
+   ],
+   "phrases": [
+    "A reported event lines up in time, but the market readings do not match it.",
+    "The event: the report by Trump Media's (reported 12:14 AM ET).",
+    "In the hour after it, the market readings show risk-off across assets."
+   ],
+   "phrases_sec": [
+    "A reported event lines up in time, but the market readings do not match it.",
+    "The event: the report by Trump Media's.",
+    "In the hour after it, the market readings show risk-off across assets."
+   ],
+   "line": [
+    "A reported event lines up in time, but the market readings do not match it.",
+    "The event: the report by Trump Media's (reported 12:14 AM ET)."
+   ],
+   "required": [
+    0,
+    1
+   ],
+   "readings": {
+    "hour": "after",
+    "start_utc": "2026-12-03T05:14:43Z",
+    "end_utc": "2026-12-03T06:14:43Z",
+    "rows": [
+     {
+      "key": "BTC",
+      "label": "Bitcoin",
+      "value": -3.85,
+      "unit": "pct"
+     },
+     {
+      "key": "ES=F",
+      "label": "S&P 500 futures",
+      "value": -0.2,
+      "unit": "pct"
+     },
+     {
+      "key": "NQ=F",
+      "label": "Nasdaq 100 futures",
+      "value": -0.43,
+      "unit": "pct"
+     },
+     {
+      "key": "DX-Y.NYB",
+      "label": "Dollar index",
+      "value": -0.01,
+      "unit": "pct"
+     },
+     {
+      "key": "^TNX",
+      "label": "10-year Treasury yield",
+      "value": null,
+      "unit": "bp"
+     },
+     {
+      "key": "ZT=F",
+      "label": "2-year Treasury note futures",
+      "value": 0.02,
+      "unit": "pct"
+     },
+     {
+      "key": "GC=F",
+      "label": "Gold futures",
+      "value": -0.01,
+      "unit": "pct"
+     },
+     {
+      "key": "CL=F",
+      "label": "Oil futures (WTI)",
+      "value": -0.24,
+      "unit": "pct"
+     },
+     {
+      "key": "^VIX",
+      "label": "VIX",
+      "value": null,
+      "unit": "pct"
+     }
+    ],
+    "patterns": [
+     "risk-off across assets"
+    ],
+    "shut": false,
+    "onset_rows": [
+     [
+      "ETH",
+      -0.55
+     ],
+     [
+      "BTC",
+      -0.47
+     ],
+     [
+      "ES=F",
+      0.03
+     ],
+     [
+      "NQ=F",
+      -0.1
+     ],
+     [
+      "DX-Y.NYB",
+      0.04
+     ],
+     [
+      "^TNX",
+      null
+     ],
+     [
+      "ZT=F",
+      -0.0
+     ],
+     [
+      "GC=F",
+      0.06
+     ],
+     [
+      "CL=F",
+      -0.39
+     ],
+     [
+      "^VIX",
+      null
+     ],
+     [
+      "IBIT",
+      null
+     ],
+     [
+      "FBTC",
+      null
+     ],
+     [
+      "oi",
+      0.51
+     ],
+     [
+      "liq",
+      null
+     ],
+     [
+      "taker",
+      null
+     ],
+     [
+      "liq-gate",
+      null
+     ],
+     [
+      "funding",
+      0.0004
+     ]
+    ],
+    "onset_patterns": [
+     "crypto only"
+    ],
+    "onset_shut": false
+   },
+   "basis": "et_day",
+   "window_words": "since midnight ET",
+   "move_pct": -1.91,
+   "text": [
+    "A reported event lines up in time, but the market readings do not match it.",
+    "The event: the report by Trump Media's (reported 12:14 AM ET)."
+   ],
+   "by": "model",
+   "fail_reason": null,
+   "corrections": [],
+   "url": "/why/2026-12-03-ether",
+   "check": [
+    {
+     "sentence": 1,
+     "claim": "A reported event lines up in time",
+     "why": "The first phrase says exactly this: a reported event lines up in time. Nothing is added to it.",
+     "stands": true
+    },
+    {
+     "sentence": 1,
+     "claim": "the market readings do not match it",
+     "why": "The first phrase says the market readings do not match the event, in the same words. No cause, figure or direction is added.",
+     "stands": true
+    },
+    {
+     "sentence": 2,
+     "claim": "The event is the report by Trump Media's",
+     "why": "The second phrase names the event as the report by Trump Media's, word for word. Nothing is added.",
+     "stands": true
+    },
+    {
+     "sentence": 2,
+     "claim": "The report was made at 12:14 AM ET",
+     "why": "The second phrase gives the time as reported 12:14 AM ET. The sentence repeats it exactly.",
+     "stands": true
+    }
+   ]
+  }
+ },
+ "spend": {
+  "kind": "run",
+  "date": "2026-12-03",
+  "slot": "evening",
+  "t": "2026-12-03T23:17:20Z",
+  "calls": 4,
+  "tokens": 3407,
+  "usd": 0.013451,
+  "by_stage": {
+   "verdict_draft": 0.000373,
+   "verdict_check": 0.013078
+  },
+  "models": {
+   "verdict_draft": "claude-haiku-5-5",
+   "verdict_check": "claude-sonnet-5-5"
+  },
+  "day_usd": 0.032757,
+  "cap_usd": 1.5,
+  "coins": {
+   "BTC": "Unclear (model)",
+   "ETH": "Unclear (model)"
+  }
+ }
+}

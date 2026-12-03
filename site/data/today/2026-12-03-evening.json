@@ -1,0 +1,183 @@
+{
+ "date_et": "2026-12-03",
+ "slot": "evening",
+ "published_utc": "2026-12-03T23:15:52Z",
+ "first_utc": "2026-12-03T23:15:52Z",
+ "direction": "down",
+ "direction_basis": "et_day",
+ "title": "Why is crypto down today? Thursday, December 3, 2026",
+ "h1": "Why is crypto down today? Thursday, December 3, 2026",
+ "stamp_label": "Evening Brief, 6:15 PM ET",
+ "composed_utc": "2026-12-03T23:16:35Z",
+ "board_stamp_et": "6:13 PM ET on Dec 3",
+ "answer": [
+  "On Thursday, December 3, Bitcoin was down 9.69% since midnight ET, to $53,507.",
+  "Over the last 24 hours it was down 9.39%.",
+  "Ether was down 1.48% over the same 24 hours.",
+  "Among the Top 100, ZEC gained 22.97% and ASTER lost 15.02% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 53507,
+  "chg": -9.39,
+  "chg_day": -9.69
+ },
+ "eth": {
+  "price": 1626.53,
+  "chg": -1.48
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "chg": 22.97,
+   "slug": "zec"
+  },
+  {
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "chg": 17.67,
+   "slug": "algo"
+  },
+  {
+   "symbol": "NEAR",
+   "name": "NEAR Protocol",
+   "chg": 9.63,
+   "slug": "near"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "ASTER",
+   "name": "Aster",
+   "chg": -15.02,
+   "slug": "aster"
+  },
+  {
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "chg": -11.57,
+   "slug": "pieverse"
+  },
+  {
+   "symbol": "LIT",
+   "name": "Lighter",
+   "chg": -11.29,
+   "slug": "lit"
+  }
+ ],
+ "reported": [
+  {
+   "line": "NSA warns AI discoveries threaten existing cryptography; U.S. and eight tech giants call for faster shift to quantum-resistant standards.",
+   "time": "2:28 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk"
+    }
+   ]
+  },
+  {
+   "line": "CFTC proposes retail-protection rules for prediction markets, targeting influencer marketing and gambling-like trading while supporting the asset class.",
+   "time": "8:57 AM ET",
+   "source_count": 2,
+   "primary": true,
+   "links": [
+    {
+     "outlet": "CFTC Press Releases",
+     "url": "https://www.cftc.gov/PressRoom/PressReleases/9333-26"
+    },
+    {
+     "outlet": "coindesk.com",
+     "url": "https://www.coindesk.com/policy/2026/12/03/cftc-proposes-new-protections-for-retail-investors-as-it-embraces-prediction-markets"
+    }
+   ]
+  },
+  {
+   "line": "Trump Media's bitcoin lenders Blockchain.com and Coinbase granted unrestricted right to sell or lend $200M in collateral without asking permission.",
+   "time": "12:14 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan"
+    }
+   ]
+  },
+  {
+   "line": "ApeChain exploit enabled attacker to mint 268M APE via balance-doubling bug; 138M tokens bridged out before network pause, APE hits record low.",
+   "time": "8:52 AM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "Decrypt",
+     "url": "https://decrypt.co/384472/apecoin-drops-to-record-low-after-apechain-exploit-conjures-268m-ape"
+    },
+    {
+     "outlet": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ]
+  },
+  {
+   "line": "South Korea delays 22% crypto income tax to 2029 for fourth time, adding three-year loss carryforward; investors get two more tax-free years.",
+   "time": "6:18 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": 190.2,
+   "window": "one trading day, 02 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:13 PM ET on Dec 3",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 749146,
+   "shorts": 0,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Dec 3",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0071,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Dec 3",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 13,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:13 PM ET on Dec 3",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}
