@@ -1,43 +1,6 @@
 [
  {
   "date": "2026-08-22",
-  "approved": 1,
-  "rejected": [
-   {
-    "id": "c028",
-    "headline": "Shinhan Bank runs proof-of-concept with Solana Foundation for Korean won tokenized fund",
-    "category": "accuracy",
-    "reasons": [
-     "No brief exists for this story. Per protocol, every fact must trace to the draft's own cited source (The Block URL provided) or be rejected as smuggled.",
-     "The draft names four partners: Shinhan Bank, Solana Foundation, Etherfuse, and Orca. No access to the actual Block article is available in this review context to verify these names are correct and attributed accurately.",
-     "The draft makes a substantive claim about the 'proof-of-concept' scope and parties involved, but without the source document in front of the approver, the claim cannot be verified as accurately reported from the source or partially invented during drafting.",
-     "Protocol violation: a draft without a brief must be reviewable against its source; the approver cannot access the source to verify."
-    ]
-   },
-   {
-    "id": "c033",
-    "headline": "Washington Moves on Crypto: Trump, SEC, and CFTC Signal Regulatory Action",
-    "category": "accuracy",
-    "reasons": [
-     "No brief exists for this story. Per protocol, every fact must trace to the draft's own cited source (Decrypt URL provided) or be rejected as smuggled.",
-     "The draft makes five distinct factual claims: (1) Trump urged tech executives to support a fair version of the Clarity Act in a private setting; (2) the CFTC warned it would write its own rulemaking if the bill stalls; (3) the SEC advanced its first crypto fundraising framework; (4) the Clarity Act has stalled in Congress; (5) Decrypt's reporting does not indicate coordination among the three developments.",
-     "Without access to the actual Decrypt article, the approver cannot verify that these claims are accurately paraphrased from the source or whether details have been added, subtracted, or reframed in ways that alter meaning.",
-     "Protocol violation: a draft without a brief must be reviewable against its source; the approver cannot access the source to verify. The draft also presents internal hedging ('does not specify', 'does not indicate') that suggests the writer may have inferred or narrated absence from the source, a category-accuracy violation if the source did not explicitly address these points."
-    ]
-   },
-   {
-    "id": "c090",
-    "headline": "Solana Activates 350-Millisecond Slots on Mainnet",
-    "category": "accuracy",
-    "reasons": [
-     "No research brief was provided for this story. Per protocol, every fact in the draft must trace to either a data_point in the brief OR be verified against the cited source. The desk cannot approve a draft where fact-checking relies on trusting that the writer consulted The Defiant correctly. The writer's hard rule is that facts come from research briefs; when no brief exists, the draft cannot be vetted against the intended protocol. The story may be accurate, but it cannot be approved under this system without a brief.",
-     "The draft contains multiple specific technical claims (slot time from 400ms to 350ms, 200ms target, epoch-by-epoch rollout) that have no brief to anchor them. Without a brief data_point to trace, these cannot be verified as having been reported by The Defiant or confirmed elsewhere."
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-08-22",
   "approved": 3,
   "rejected": [
    {
@@ -5085,6 +5048,20 @@
      "The draft states 'clearing a seven-week delay that began in October when the Hoodi fork was halted' but the brief's data point 4 says 'Security concerns halted the Hoodi fork in October' \u2014 no source confirms this was in October specifically. The brief itself does not establish an October date, only that there was a delay. The draft has smuggled a specific month into the timeline.",
      "The draft claims developers 'resolved the impasse by keeping those changes unchanged, despite concerns raised' but the bear_case explicitly notes 'The sources do not explain what changed in developer sentiment or technical analysis to override the prior safety concerns.' The draft presents resolution as fact when the brief documents this as unexplained and open.",
      "The phrasing 'Developers resolved the impasse by keeping those changes unchanged' presents a decision as already completed and deployed, but the event (Dec 15 testnet launch) is scheduled for the future. The resolution has been approved in principle, not yet tested. The draft's language reads as if the problem is solved; the brief and bottom_line both make clear the testnet will reveal whether it actually is."
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "approved": 3,
+  "rejected": [
+   {
+    "id": "c013",
+    "headline": "NSA and Tech Giants Warn of AI-Discovered Cryptographic Weaknesses",
+    "category": "accuracy",
+    "reasons": [
+     "The draft body contains only two sentences of substance, both of which are paraphrases of the brief's core_claim and bear_case. The brief identifies multiple open_questions that are critical to the story\u2014specifically which cryptographic algorithms are threatened, which eight tech giants are involved, the timeline for upgrades, and whether Bitcoin's ECDSA and SHA-256 are at risk\u2014but none of this appears in the draft. The brief is thin (thin=true, only 2 data_points), and a short tight story is acceptable, but this draft does not substantiate even the basic claim: it asserts 'U.S. agencies have reported' and 'eight major technology companies have called' without naming any agency, any company, any algorithm, or any specific finding. The draft reads as a skeleton that cannot stand without the information the brief itself acknowledges is missing. The story either needs those specifics from the source, or it should not run."
     ]
    }
   ]
