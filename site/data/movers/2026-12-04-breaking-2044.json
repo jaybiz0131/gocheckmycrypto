@@ -1,0 +1,412 @@
+{
+ "what": "Big movers, checked: the gate on the Board's top 100 (AUDIT.md 3.1 and 3.2), and for each coin past it the evidence by 9.2's rules with the coin's own candidates. Measured by code.",
+ "window": {
+  "start_utc": "2026-12-03T20:32:49Z",
+  "end_utc": "2026-12-04T20:32:49Z",
+  "hours": 24
+ },
+ "made_utc": "2026-12-04T20:44:28Z",
+ "gate": {
+  "rule": {
+   "version": "2026-10-19",
+   "source": "AUDIT.md section 3.1, the row 'Any top-100 coin', and section 3.2",
+   "move_min_pct": 10.0,
+   "vol_multiple_min": 2.5,
+   "excess_min_pts": 6.0,
+   "history_days": 30,
+   "per_slot": 8,
+   "per_day": 10
+  },
+  "board_utc": "2026-12-04T20:32:49Z",
+  "before_day": "2026-12-03",
+  "btc_24h_pct": -8.7,
+  "passed": [],
+  "over_cap": [],
+  "failed": [
+   {
+    "sym": "WLFI",
+    "name": "World Liberty Financial",
+    "gecko_id": "world-liberty-financial",
+    "rank": 126,
+    "pos": 94,
+    "move_pct": -18.1,
+    "vol_pct": 10.61,
+    "multiple": 1.71,
+    "beta": 0.268,
+    "btc_pct": -8.7,
+    "predicted_pct": -2.33,
+    "excess_pts": -15.77,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "SKY",
+    "name": "Sky",
+    "gecko_id": "sky",
+    "rank": 67,
+    "pos": 53,
+    "move_pct": -13.66,
+    "vol_pct": 5.13,
+    "multiple": 2.66,
+    "beta": 0.94,
+    "btc_pct": -8.7,
+    "predicted_pct": -8.18,
+    "excess_pts": -5.48,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "ZRO",
+    "name": "LayerZero",
+    "gecko_id": "layerzero",
+    "rank": 115,
+    "pos": 86,
+    "move_pct": -12.91,
+    "vol_pct": 5.55,
+    "multiple": 2.33,
+    "beta": 1.24,
+    "btc_pct": -8.7,
+    "predicted_pct": -10.79,
+    "excess_pts": -2.12,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "STRK",
+    "name": "Starknet",
+    "gecko_id": "starknet",
+    "rank": 125,
+    "pos": 93,
+    "move_pct": -12.86,
+    "vol_pct": 4.3,
+    "multiple": 2.99,
+    "beta": 0.955,
+    "btc_pct": -8.7,
+    "predicted_pct": -8.31,
+    "excess_pts": -4.55,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "ETHFI",
+    "name": "Ether.fi",
+    "gecko_id": "ether-fi",
+    "rank": 104,
+    "pos": 80,
+    "move_pct": -12.51,
+    "vol_pct": 5.48,
+    "multiple": 2.28,
+    "beta": 1.652,
+    "btc_pct": -8.7,
+    "predicted_pct": -14.37,
+    "excess_pts": 1.86,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "TIA",
+    "name": "Celestia",
+    "gecko_id": "celestia",
+    "rank": 120,
+    "pos": 90,
+    "move_pct": -11.54,
+    "vol_pct": 4.64,
+    "multiple": 2.48,
+    "beta": 1.369,
+    "btc_pct": -8.7,
+    "predicted_pct": -11.91,
+    "excess_pts": 0.37,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "XMR",
+    "name": "Monero",
+    "gecko_id": "monero",
+    "rank": 16,
+    "pos": 14,
+    "move_pct": -11.44,
+    "vol_pct": 4.99,
+    "multiple": 2.29,
+    "beta": 1.074,
+    "btc_pct": -8.7,
+    "predicted_pct": -9.34,
+    "excess_pts": -2.1,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "DOT",
+    "name": "Polkadot",
+    "gecko_id": "polkadot",
+    "rank": 64,
+    "pos": 51,
+    "move_pct": -11.23,
+    "vol_pct": 3.52,
+    "multiple": 3.19,
+    "beta": 1.089,
+    "btc_pct": -8.7,
+    "predicted_pct": -9.47,
+    "excess_pts": -1.76,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "STX",
+    "name": "Stacks",
+    "gecko_id": "blockstack",
+    "rank": 102,
+    "pos": 78,
+    "move_pct": -10.97,
+    "vol_pct": 4.04,
+    "multiple": 2.71,
+    "beta": 1.285,
+    "btc_pct": -8.7,
+    "predicted_pct": -11.18,
+    "excess_pts": 0.21,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "XRP",
+    "name": "XRP",
+    "gecko_id": "ripple",
+    "rank": 6,
+    "pos": 6,
+    "move_pct": -10.5,
+    "vol_pct": 3.16,
+    "multiple": 3.32,
+    "beta": 1.092,
+    "btc_pct": -8.7,
+    "predicted_pct": -9.5,
+    "excess_pts": -1.0,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "SOL",
+    "name": "Solana",
+    "gecko_id": "solana",
+    "rank": 7,
+    "pos": 7,
+    "move_pct": -9.86,
+    "vol_pct": 3.24,
+    "multiple": 3.05,
+    "beta": 1.193,
+    "btc_pct": -8.7,
+    "predicted_pct": -10.38,
+    "excess_pts": 0.52,
+    "legs": {
+     "move": false,
+     "multiple": true,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "M",
+    "name": "MemeCore",
+    "gecko_id": "memecore",
+    "rank": 52,
+    "pos": 41,
+    "move_pct": -9.57,
+    "vol_pct": 5.15,
+    "multiple": 1.86,
+    "beta": 0.178,
+    "btc_pct": -8.7,
+    "predicted_pct": -1.55,
+    "excess_pts": -8.02,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "BNB",
+    "name": "BNB",
+    "gecko_id": "binancecoin",
+    "rank": 5,
+    "pos": 5,
+    "move_pct": -7.55,
+    "vol_pct": 2.53,
+    "multiple": 2.99,
+    "beta": 1.009,
+    "btc_pct": -8.7,
+    "predicted_pct": -8.78,
+    "excess_pts": 1.23,
+    "legs": {
+     "move": false,
+     "multiple": true,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "VVV",
+    "name": "Venice Token",
+    "gecko_id": "venice-token",
+    "rank": 60,
+    "pos": 48,
+    "move_pct": 2.9,
+    "vol_pct": 7.84,
+    "multiple": 0.37,
+    "beta": 1.562,
+    "btc_pct": -8.7,
+    "predicted_pct": -13.59,
+    "excess_pts": 16.49,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "ZEC",
+    "name": "Zcash",
+    "gecko_id": "zcash",
+    "rank": 10,
+    "pos": 9,
+    "move_pct": 1.66,
+    "vol_pct": 6.4,
+    "multiple": 0.26,
+    "beta": 1.367,
+    "btc_pct": -8.7,
+    "predicted_pct": -11.89,
+    "excess_pts": 13.55,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   }
+  ],
+  "left_out": [],
+  "own_card": [],
+  "log": [
+   "movers: a crash day by the audit's numbers (Bitcoin -8.70%, the Top 100 -6.70%): 9 of the 10 measured coins past 10% moved with the market",
+   "movers: 15 coin(s) passed one leg and failed another (the per-coin log ran through 2026-11-02)",
+   "movers: no top-100 coin passed the gate (23 measured, 0 left out for history)"
+  ],
+  "crash": {
+   "day": true,
+   "why": [
+    "Bitcoin -8.70%",
+    "the Top 100 -6.70%"
+   ],
+   "btc_pct": -8.7,
+   "market_pct": -6.7,
+   "past_move": 10,
+   "measured_past_move": 10,
+   "with_market": 9
+  },
+  "used_today": 3
+ },
+ "coins": {},
+ "shared": {},
+ "date_et": "2026-12-04",
+ "slot": "breaking-2044"
+}

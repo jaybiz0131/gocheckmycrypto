@@ -4,21 +4,6 @@
   "approved": 1,
   "rejected": [
    {
-    "id": "c025",
-    "headline": "Three Regulatory Moves Shape Crypto Policy Debate: Trump Pushes Clarity Act, CFTC Warns of Independent Rules, SEC Advances Fundraising Framework",
-    "category": "accuracy",
-    "reasons": [
-     "The draft cites a single Decrypt URL but claims three separate developments (Trump's call, CFTC warning, SEC framework). The brief note states 'no brief exists for this story; every draft fact must then trace to the draft's own cited sources or be rejected.' The draft provides only one source URL but narrates three distinct regulatory moves. It is unclear from the provided source whether all three developments are actually reported in that single article, and the draft does not inline-attribute each claim to its specific reporting outlet within The Decrypt piece. This creates ambiguity about whether the writer is smuggling facts from outside the source or making unsupported connections between separate reports.",
-     "The draft states 'Decrypt reported that Trump's private appeal to tech executives was framed as a call to support a \"fair version\" of the bill' but then admits 'the reporting does not specify which provisions Trump considered fair or which executives attended the setting.' This is not a confidence-label issue; it is a structural problem: the draft presents a direct quote fragment ('fair version') as coming from Decrypt without establishing that Decrypt actually reported Trump used those exact words in that exact setting, or whether the outlet was paraphrasing a secondhand account."
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-08-22",
-  "approved": 1,
-  "rejected": [
-   {
     "id": "c066",
     "headline": "Bitcoin Gains 22.6% in Biggest Week Since 2024 as Trump Pushes CLARITY Act",
     "category": "accuracy",
@@ -5077,6 +5062,20 @@
     "reasons": [
      "Brief core_claim states target was 'accelerated to 2027' from '2028'. Draft opens with 'accelerated its XRP Ledger quantum-safety roadmap to a 2027 priority' but then states 'moving the target forward from a prior 2028 endpoint announced in April.' This correctly captures the brief. However, the brief's data_point #1 says 'Ripple's April roadmap targeted a full switch to post-quantum signatures by 2028,' and data_point #2 says Ripple 'has made quantum safety for XRP Ledger a 2027 priority (shifted from 2028 target).' The draft does not clarify whether 2027 is now the FULL SWITCH DATE or merely a PRIORITY YEAR with deployment still unspecified\u2014this is the crux of the story (gap between acceleration and execution), yet the draft leaves it ambiguous. The second paragraph correctly states 'Ripple has not yet released a mainnet deployment date,' but by then the lead has already created potential reader confusion about whether 2027 is the deployment date or merely a planning priority.",
      "Brief's open_questions explicitly ask 'What is the actual mainnet deployment date?' and the angle emphasizes 'without a specific mainnet date...XRP holders cannot prepare.' The draft should open on the gap, not on the acceleration, to avoid misleading readers into thinking 2027 is now the go-live year. Lead structure inverts the story's real liability."
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "approved": 5,
+  "rejected": [
+   {
+    "id": "c035",
+    "headline": "Bitcoin ETFs Shed $716 Million as Volume Spikes on Record Capitulation Day",
+    "category": "accuracy",
+    "reasons": [
+     "The draft states ETF outflows occurred on 'December 4, 2026' and refers to 'Thursday,' but the brief's data_points consistently label the outflow day as 'Thursday' with the $4B realized losses occurring on 'December 3' (stated as 'Thursday' in one data_point and 'Thursday' context in others). The brief data_point 'BTC holders realized $4B in losses on Thursday' is paired with Glassnode calling it 'Bitcoin's largest capitulation day ever,' which the draft then attributes to 'December 3' when it says 'BTC holders realized $4 billion in losses on December 3.' This creates an internal inconsistency: the draft says 'Bitcoin ETFs saw $715.6 million in net outflows on December 4, 2026' but then immediately states 'BTC holders realized $4 billion in losses on December 3,' implying the capitulation happened the day before the ETF outflows. The brief's data_points do not clearly separate which date the $4B losses occurred vs. which date the ETF outflows occurred, but the draft has injected a specific date ('December 3') for the losses that does not appear in the brief's data_points, which only reference 'Thursday' without an explicit date. Since today is December 4, 2026, and the draft refers to events as past ('on December 4' and 'on December 3'), this is factually reported as occurring; however, the assignment of the $4B loss event to 'December 3' is not in the brief."
     ]
    }
   ]
