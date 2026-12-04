@@ -4606,6 +4606,49 @@
    "wf": "Breaking-news watcher",
    "wrap": "synthesis",
    "wrap_repairs": 1
+  },
+  {
+   "breaking": false,
+   "cap_usd": 1.5,
+   "chartmaster_calls": 2,
+   "chartmaster_published": true,
+   "chartmaster_tokens": 13775,
+   "chartmaster_usd": 0.0255,
+   "coingecko_429": 0,
+   "coingecko_calls": 2,
+   "cron": "",
+   "edition_published": true,
+   "ev": "workflow_dispatch",
+   "guard": "true",
+   "outcome": "ran",
+   "path": "wire",
+   "pinged": false,
+   "pushed": true,
+   "run": "47444539788",
+   "slot": "evening-brief",
+   "slot_day": "2026-12-04",
+   "stage_tokens": {
+    "editor": 200057,
+    "verifier": 8112
+   },
+   "stage_usd": {
+    "editor": 0.4091,
+    "verifier": 0.0129
+   },
+   "stages_absent": [
+    "3.5-researcher",
+    "4-writer",
+    "4.5-approver",
+    "5-digest"
+   ],
+   "t": "2026-12-04T23:27:44Z",
+   "tokens": 208169,
+   "twins_drops": 0,
+   "twins_unparsed": 0,
+   "usd": 0.422,
+   "wf": "Crypto Cronkite daily brief",
+   "wrap": "synthesis",
+   "wrap_repairs": 1
   }
  ],
  "since": "2026-09-16T16:27Z"
