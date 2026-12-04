@@ -1,0 +1,4873 @@
+{
+ "what": "The evidence under 'What lined up with the move': the intraday series, the candidate events with their event and first-report times, the timing test and the onset hour's mechanics. Measured by code; no model call; no grade.",
+ "window": {
+  "start_utc": "2026-12-03T23:15:16Z",
+  "end_utc": "2026-12-04T23:15:16Z",
+  "hours": 24
+ },
+ "made_utc": "2026-12-04T23:19:34Z",
+ "candidates": [
+  {
+   "id": "bls-20261204-employment-situation",
+   "kind": "release",
+   "line": "Employment Situation, November 2026 (Bureau of Labor Statistics)",
+   "release_name": "Employment Situation",
+   "event_utc": "2026-12-04T13:30:00Z",
+   "event_basis": "BLS release schedule",
+   "scheduled": true,
+   "report_utc": "2026-12-04T13:32:32Z",
+   "source_count": 1,
+   "primary": true,
+   "links": [
+    {
+     "outlet": "BLS",
+     "url": "https://www.bls.gov/schedule/2026/12_sched.htm"
+    }
+   ],
+   "secondary": false,
+   "secondary_why": "",
+   "report_line": "The U.S. economy unexpectedly lost 6,000 jobs in November while the unemployment rate fell to 4%, with markets still pricing a Fed rate hike next week.",
+   "report_links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4"
+    }
+   ],
+   "report_wire_id": "c008"
+  },
+  {
+   "id": "ff-1796391000-average-hourly-earnings-m-m",
+   "kind": "release",
+   "line": "Average Hourly Earnings m/m (US, ForexFactory calendar)",
+   "release_name": "Average Hourly Earnings m/m",
+   "event_utc": "2026-12-04T13:30:00Z",
+   "event_basis": "ForexFactory calendar",
+   "scheduled": true,
+   "report_utc": null,
+   "source_count": 0,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "ForexFactory",
+     "url": "https://www.forexfactory.com/calendar"
+    }
+   ],
+   "secondary": false,
+   "secondary_why": ""
+  },
+  {
+   "id": "ff-1796391000-non-farm-employment-change",
+   "kind": "release",
+   "line": "Non-Farm Employment Change (US, ForexFactory calendar)",
+   "release_name": "Non-Farm Employment Change",
+   "event_utc": "2026-12-04T13:30:00Z",
+   "event_basis": "ForexFactory calendar",
+   "scheduled": true,
+   "report_utc": null,
+   "source_count": 0,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "ForexFactory",
+     "url": "https://www.forexfactory.com/calendar"
+    }
+   ],
+   "secondary": false,
+   "secondary_why": ""
+  },
+  {
+   "id": "ff-1796391000-unemployment-rate",
+   "kind": "release",
+   "line": "Unemployment Rate (US, ForexFactory calendar)",
+   "release_name": "Unemployment Rate",
+   "event_utc": "2026-12-04T13:30:00Z",
+   "event_basis": "ForexFactory calendar",
+   "scheduled": true,
+   "report_utc": null,
+   "source_count": 0,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "ForexFactory",
+     "url": "https://www.forexfactory.com/calendar"
+    }
+   ],
+   "secondary": false,
+   "secondary_why": ""
+  },
+  {
+   "id": "ff-1796396400-prelim-uom-consumer-sentiment",
+   "kind": "release",
+   "line": "Prelim UoM Consumer Sentiment (US, ForexFactory calendar)",
+   "release_name": "Prelim UoM Consumer Sentiment",
+   "event_utc": "2026-12-04T15:00:00Z",
+   "event_basis": "ForexFactory calendar",
+   "scheduled": true,
+   "report_utc": null,
+   "source_count": 0,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "ForexFactory",
+     "url": "https://www.forexfactory.com/calendar"
+    }
+   ],
+   "secondary": false,
+   "secondary_why": ""
+  },
+  {
+   "id": "ff-1796396400-prelim-uom-inflation-expectations",
+   "kind": "release",
+   "line": "Prelim UoM Inflation Expectations (US, ForexFactory calendar)",
+   "release_name": "Prelim UoM Inflation Expectations",
+   "event_utc": "2026-12-04T15:00:00Z",
+   "event_basis": "ForexFactory calendar",
+   "scheduled": true,
+   "report_utc": null,
+   "source_count": 0,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "ForexFactory",
+     "url": "https://www.forexfactory.com/calendar"
+    }
+   ],
+   "secondary": false,
+   "secondary_why": ""
+  },
+  {
+   "id": "wire-c006",
+   "kind": "wire",
+   "line": "Bitcoin fell under $46,000 Friday, its lowest in nearly three years, as quantum fears compounded an AI-stock selloff and risk-off trading.",
+   "titles": [
+    "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years"
+   ],
+   "event_utc": null,
+   "event_basis": null,
+   "scheduled": false,
+   "report_utc": "2026-12-04T16:40:07Z",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"
+    }
+   ],
+   "secondary": false,
+   "secondary_why": "",
+   "wire_id": "c006"
+  },
+  {
+   "id": "wire-c003",
+   "kind": "wire",
+   "line": "Kraken parent Payward cleared a key regulatory hurdle toward becoming a federally chartered U.S. crypto trust bank offering institutional custody.",
+   "titles": [
+    "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank"
+   ],
+   "event_utc": null,
+   "event_basis": null,
+   "scheduled": false,
+   "report_utc": "2026-12-04T23:08:22Z",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank"
+    }
+   ],
+   "secondary": false,
+   "secondary_why": "",
+   "wire_id": "c003"
+  },
+  {
+   "id": "wire-c026",
+   "kind": "wire",
+   "line": "Congressional Democrats urged Trump's top banking regulator to consider revoking World Liberty Financial's bank charter following recent crypto market turmoil.",
+   "titles": [
+    "Democrats push to block World Liberty Financial bank charter after crypto turmoil"
+   ],
+   "event_utc": null,
+   "event_basis": null,
+   "scheduled": false,
+   "report_utc": "2026-12-04T20:37:43Z",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714"
+    }
+   ],
+   "secondary": false,
+   "secondary_why": "",
+   "wire_id": "c026"
+  }
+ ],
+ "source_cuts": [
+  {
+   "wire_id": "c020",
+   "line": "Metaplanet said it may sell up to 6,600 BTC (about 15% of its holdings) worth roughly $400 million and dropped its 100,000 and 210,000 BTC targets.",
+   "clause": "Metaplanet said it may sell up to 6,600 BTC (about 15% of its holdings) worth roughly $400 million and dropped its 100,000 and 210,000 BTC targets",
+   "why": "its sources do not carry the figure 6600"
+  }
+ ],
+ "coins": {
+  "BTC": {
+   "series": {
+    "source": "CoinGecko 5-minute prices",
+    "url": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=1",
+    "bar_min": 5,
+    "points": [
+     [
+      1796340000,
+      53356.080654
+     ],
+     [
+      1796340300,
+      52994.315696
+     ],
+     [
+      1796340600,
+      52816.245175
+     ],
+     [
+      1796340900,
+      52887.601595
+     ],
+     [
+      1796341200,
+      52859.491972
+     ],
+     [
+      1796341500,
+      52959.948751
+     ],
+     [
+      1796341800,
+      53072.844499
+     ],
+     [
+      1796342100,
+      53062.380139
+     ],
+     [
+      1796342400,
+      52885.582878
+     ],
+     [
+      1796342700,
+      52847.791785
+     ],
+     [
+      1796343000,
+      52805.259187
+     ],
+     [
+      1796343300,
+      52582.023112
+     ],
+     [
+      1796343600,
+      52582.503555
+     ],
+     [
+      1796343900,
+      52938.108555
+     ],
+     [
+      1796344200,
+      53265.201623
+     ],
+     [
+      1796344500,
+      53128.935453
+     ],
+     [
+      1796344800,
+      52980.716653
+     ],
+     [
+      1796345100,
+      53071.237258
+     ],
+     [
+      1796345400,
+      52980.786374
+     ],
+     [
+      1796345700,
+      52929.865061
+     ],
+     [
+      1796346000,
+      52809.689828
+     ],
+     [
+      1796346300,
+      52972.068717
+     ],
+     [
+      1796346600,
+      53520.756695
+     ],
+     [
+      1796346900,
+      53248.890717
+     ],
+     [
+      1796347200,
+      52971.940206
+     ],
+     [
+      1796347500,
+      52931.742483
+     ],
+     [
+      1796347800,
+      53017.341436
+     ],
+     [
+      1796348100,
+      52366.879787
+     ],
+     [
+      1796348400,
+      52670.641391
+     ],
+     [
+      1796348700,
+      52814.261395
+     ],
+     [
+      1796349000,
+      52525.400101
+     ],
+     [
+      1796349300,
+      52629.346546
+     ],
+     [
+      1796349600,
+      52518.139344
+     ],
+     [
+      1796349900,
+      52459.536951
+     ],
+     [
+      1796350200,
+      52512.085046
+     ],
+     [
+      1796350500,
+      52299.240141
+     ],
+     [
+      1796350800,
+      52130.929657
+     ],
+     [
+      1796351100,
+      52133.934621
+     ],
+     [
+      1796351400,
+      52188.976741
+     ],
+     [
+      1796351700,
+      52036.479097
+     ],
+     [
+      1796352000,
+      51871.251363
+     ],
+     [
+      1796352300,
+      51790.290177
+     ],
+     [
+      1796352600,
+      51950.344557
+     ],
+     [
+      1796352900,
+      51795.916522
+     ],
+     [
+      1796353200,
+      51952.76556
+     ],
+     [
+      1796353500,
+      52153.926808
+     ],
+     [
+      1796353800,
+      52232.32589
+     ],
+     [
+      1796354100,
+      52260.640538
+     ],
+     [
+      1796354400,
+      52135.902764
+     ],
+     [
+      1796354700,
+      52362.452324
+     ],
+     [
+      1796355000,
+      52458.041199
+     ],
+     [
+      1796355300,
+      52515.423725
+     ],
+     [
+      1796355600,
+      52428.53103
+     ],
+     [
+      1796355900,
+      52393.101401
+     ],
+     [
+      1796356200,
+      52219.060377
+     ],
+     [
+      1796356500,
+      52100.898202
+     ],
+     [
+      1796356800,
+      51990.404494
+     ],
+     [
+      1796357100,
+      51925.111105
+     ],
+     [
+      1796357400,
+      51875.893721
+     ],
+     [
+      1796357700,
+      51798.963397
+     ],
+     [
+      1796358000,
+      51687.67043
+     ],
+     [
+      1796358300,
+      51810.913999
+     ],
+     [
+      1796358600,
+      52025.179313
+     ],
+     [
+      1796358900,
+      51930.924872
+     ],
+     [
+      1796359200,
+      51961.970493
+     ],
+     [
+      1796359500,
+      51841.874905
+     ],
+     [
+      1796359800,
+      51724.324747
+     ],
+     [
+      1796360100,
+      51681.678048
+     ],
+     [
+      1796360400,
+      51605.693559
+     ],
+     [
+      1796360700,
+      51618.715975
+     ],
+     [
+      1796361000,
+      51502.437983
+     ],
+     [
+      1796361300,
+      51398.949025
+     ],
+     [
+      1796361600,
+      51583.541596
+     ],
+     [
+      1796361900,
+      51633.373406
+     ],
+     [
+      1796362200,
+      51660.444719
+     ],
+     [
+      1796362500,
+      51555.092268
+     ],
+     [
+      1796362800,
+      51614.272181
+     ],
+     [
+      1796363100,
+      51741.44522
+     ],
+     [
+      1796363400,
+      51786.637329
+     ],
+     [
+      1796363700,
+      51620.974017
+     ],
+     [
+      1796364000,
+      51471.882247
+     ],
+     [
+      1796364300,
+      51661.794916
+     ],
+     [
+      1796364600,
+      51698.511042
+     ],
+     [
+      1796364900,
+      51914.224482
+     ],
+     [
+      1796365200,
+      51800.245042
+     ],
+     [
+      1796365500,
+      51795.030063
+     ],
+     [
+      1796365800,
+      51826.387737
+     ],
+     [
+      1796366100,
+      52069.922345
+     ],
+     [
+      1796366400,
+      52500.119508
+     ],
+     [
+      1796366700,
+      52462.184357
+     ],
+     [
+      1796367000,
+      51674.443141
+     ],
+     [
+      1796367300,
+      51415.874246
+     ],
+     [
+      1796367600,
+      51380.261207
+     ],
+     [
+      1796367900,
+      51307.584441
+     ],
+     [
+      1796368200,
+      51190.831267
+     ],
+     [
+      1796368500,
+      51017.879942
+     ],
+     [
+      1796368800,
+      51189.189725
+     ],
+     [
+      1796369100,
+      51106.717364
+     ],
+     [
+      1796369400,
+      51321.924069
+     ],
+     [
+      1796369700,
+      51402.721089
+     ],
+     [
+      1796370000,
+      51335.618001
+     ],
+     [
+      1796370300,
+      51110.862305
+     ],
+     [
+      1796370600,
+      50863.637165
+     ],
+     [
+      1796370900,
+      50275.018071
+     ],
+     [
+      1796371200,
+      50508.091719
+     ],
+     [
+      1796371500,
+      50359.56297
+     ],
+     [
+      1796371800,
+      50662.653902
+     ],
+     [
+      1796372100,
+      50512.424618
+     ],
+     [
+      1796372400,
+      50434.481774
+     ],
+     [
+      1796372700,
+      50325.309076
+     ],
+     [
+      1796373000,
+      50139.196117
+     ],
+     [
+      1796373300,
+      51342.534954
+     ],
+     [
+      1796373600,
+      50930.224841
+     ],
+     [
+      1796373900,
+      50705.805842
+     ],
+     [
+      1796374200,
+      50580.743411
+     ],
+     [
+      1796374500,
+      50726.202431
+     ],
+     [
+      1796374800,
+      51114.797399
+     ],
+     [
+      1796375100,
+      50981.986987
+     ],
+     [
+      1796375400,
+      50903.329518
+     ],
+     [
+      1796375700,
+      50878.877433
+     ],
+     [
+      1796376000,
+      50900.821326
+     ],
+     [
+      1796376300,
+      51072.13443
+     ],
+     [
+      1796376600,
+      50857.627133
+     ],
+     [
+      1796376900,
+      50826.025879
+     ],
+     [
+      1796377200,
+      50962.661038
+     ],
+     [
+      1796377500,
+      50765.386529
+     ],
+     [
+      1796377800,
+      50698.509363
+     ],
+     [
+      1796378100,
+      50573.230575
+     ],
+     [
+      1796378400,
+      50444.818596
+     ],
+     [
+      1796378700,
+      50550.099321
+     ],
+     [
+      1796379000,
+      50404.017939
+     ],
+     [
+      1796379300,
+      50358.503084
+     ],
+     [
+      1796379600,
+      50559.590031
+     ],
+     [
+      1796379900,
+      51275.878553
+     ],
+     [
+      1796380200,
+      51605.757476
+     ],
+     [
+      1796380500,
+      51515.225411
+     ],
+     [
+      1796380800,
+      51405.081582
+     ],
+     [
+      1796381100,
+      51543.39814
+     ],
+     [
+      1796381400,
+      51358.144173
+     ],
+     [
+      1796381700,
+      51126.404728
+     ],
+     [
+      1796382000,
+      51187.205025
+     ],
+     [
+      1796382300,
+      51127.040656
+     ],
+     [
+      1796382600,
+      51146.343066
+     ],
+     [
+      1796382900,
+      51205.990372
+     ],
+     [
+      1796383200,
+      51192.682504
+     ],
+     [
+      1796383500,
+      51236.838791
+     ],
+     [
+      1796383800,
+      50957.710913
+     ],
+     [
+      1796384100,
+      51017.641692
+     ],
+     [
+      1796384400,
+      51091.553108
+     ],
+     [
+      1796384700,
+      51175.344235
+     ],
+     [
+      1796385000,
+      50979.042625
+     ],
+     [
+      1796385300,
+      51129.951856
+     ],
+     [
+      1796385600,
+      51064.239076
+     ],
+     [
+      1796385900,
+      51064.124881
+     ],
+     [
+      1796386200,
+      51071.340322
+     ],
+     [
+      1796386500,
+      51236.255931
+     ],
+     [
+      1796386800,
+      51531.625422
+     ],
+     [
+      1796387100,
+      52068.925468
+     ],
+     [
+      1796387400,
+      52206.979446
+     ],
+     [
+      1796387700,
+      52032.767998
+     ],
+     [
+      1796388000,
+      52046.448537
+     ],
+     [
+      1796388300,
+      52355.923672
+     ],
+     [
+      1796388600,
+      52082.093629
+     ],
+     [
+      1796388900,
+      51979.872595
+     ],
+     [
+      1796389200,
+      51928.98762
+     ],
+     [
+      1796389500,
+      51795.729158
+     ],
+     [
+      1796389800,
+      51836.805068
+     ],
+     [
+      1796390100,
+      51830.952087
+     ],
+     [
+      1796390400,
+      51867.367911
+     ],
+     [
+      1796390700,
+      51838.402583
+     ],
+     [
+      1796391000,
+      52201.253214
+     ],
+     [
+      1796391300,
+      52209.968051
+     ],
+     [
+      1796391600,
+      52419.891241
+     ],
+     [
+      1796391900,
+      52477.498367
+     ],
+     [
+      1796392200,
+      52265.940308
+     ],
+     [
+      1796392500,
+      52342.452023
+     ],
+     [
+      1796392800,
+      51907.742128
+     ],
+     [
+      1796393100,
+      52081.645296
+     ],
+     [
+      1796393400,
+      52072.40397
+     ],
+     [
+      1796393700,
+      51911.215632
+     ],
+     [
+      1796394000,
+      51742.208316
+     ],
+     [
+      1796394300,
+      51893.145659
+     ],
+     [
+      1796394600,
+      51766.428903
+     ],
+     [
+      1796394900,
+      51734.741206
+     ],
+     [
+      1796395200,
+      51450.488469
+     ],
+     [
+      1796395500,
+      51288.600477
+     ],
+     [
+      1796395800,
+      51066.524631
+     ],
+     [
+      1796396100,
+      51411.721692
+     ],
+     [
+      1796396400,
+      51469.483648
+     ],
+     [
+      1796396700,
+      51295.291081
+     ],
+     [
+      1796397000,
+      51157.594886
+     ],
+     [
+      1796397300,
+      51145.288397
+     ],
+     [
+      1796397600,
+      51178.617571
+     ],
+     [
+      1796397900,
+      50917.286425
+     ],
+     [
+      1796398200,
+      50849.505223
+     ],
+     [
+      1796398500,
+      50849.592554
+     ],
+     [
+      1796398800,
+      50996.063468
+     ],
+     [
+      1796399100,
+      51107.994855
+     ],
+     [
+      1796399400,
+      51031.975718
+     ],
+     [
+      1796399700,
+      51237.824176
+     ],
+     [
+      1796400000,
+      51108.351297
+     ],
+     [
+      1796400300,
+      51114.065621
+     ],
+     [
+      1796400600,
+      51177.791678
+     ],
+     [
+      1796400900,
+      51322.093918
+     ],
+     [
+      1796401200,
+      51274.948651
+     ],
+     [
+      1796401500,
+      51018.355268
+     ],
+     [
+      1796401800,
+      51019.877207
+     ],
+     [
+      1796402100,
+      50685.468998
+     ],
+     [
+      1796402400,
+      50659.70928
+     ],
+     [
+      1796402700,
+      50602.511007
+     ],
+     [
+      1796403000,
+      50728.83617
+     ],
+     [
+      1796403300,
+      50722.298294
+     ],
+     [
+      1796403600,
+      50687.319739
+     ],
+     [
+      1796403900,
+      50534.021057
+     ],
+     [
+      1796404200,
+      50604.82211
+     ],
+     [
+      1796404500,
+      50687.050442
+     ],
+     [
+      1796404800,
+      50610.085443
+     ],
+     [
+      1796405100,
+      50539.307753
+     ],
+     [
+      1796405400,
+      50487.099376
+     ],
+     [
+      1796405700,
+      50509.058947
+     ],
+     [
+      1796406000,
+      50322.139235
+     ],
+     [
+      1796406300,
+      50298.785809
+     ],
+     [
+      1796406600,
+      50302.01693
+     ],
+     [
+      1796406900,
+      50227.375708
+     ],
+     [
+      1796407200,
+      50140.373285
+     ],
+     [
+      1796407500,
+      49615.967336
+     ],
+     [
+      1796407800,
+      49851.061959
+     ],
+     [
+      1796408100,
+      49705.985342
+     ],
+     [
+      1796408400,
+      49571.259256
+     ],
+     [
+      1796408700,
+      49847.254811
+     ],
+     [
+      1796409000,
+      49726.02945
+     ],
+     [
+      1796409300,
+      49623.139687
+     ],
+     [
+      1796409600,
+      49641.914546
+     ],
+     [
+      1796409900,
+      49600.770571
+     ],
+     [
+      1796410200,
+      49659.074796
+     ],
+     [
+      1796410500,
+      49337.996607
+     ],
+     [
+      1796410800,
+      48966.906687
+     ],
+     [
+      1796411100,
+      49215.97145
+     ],
+     [
+      1796411400,
+      49386.475568
+     ],
+     [
+      1796411700,
+      49529.648032
+     ],
+     [
+      1796412000,
+      49532.3062
+     ],
+     [
+      1796412300,
+      49304.738117
+     ],
+     [
+      1796412600,
+      49410.911504
+     ],
+     [
+      1796412900,
+      49357.471517
+     ],
+     [
+      1796413200,
+      49207.921914
+     ],
+     [
+      1796413500,
+      49122.59372
+     ],
+     [
+      1796413800,
+      48815.854643
+     ],
+     [
+      1796414100,
+      48880.847144
+     ],
+     [
+      1796414400,
+      48710.967712
+     ],
+     [
+      1796414700,
+      48539.729582
+     ],
+     [
+      1796415000,
+      48341.798649
+     ],
+     [
+      1796415300,
+      48398.441536
+     ],
+     [
+      1796415600,
+      48244.431212
+     ],
+     [
+      1796415900,
+      48138.500438
+     ],
+     [
+      1796416200,
+      47856.333398
+     ],
+     [
+      1796416500,
+      48425.525285
+     ],
+     [
+      1796416800,
+      48530.297497
+     ],
+     [
+      1796417100,
+      48072.299864
+     ],
+     [
+      1796417400,
+      48265.722896
+     ],
+     [
+      1796417700,
+      48298.505448
+     ],
+     [
+      1796418000,
+      48711.403256
+     ],
+     [
+      1796418300,
+      48546.742575
+     ],
+     [
+      1796418600,
+      48384.540517
+     ],
+     [
+      1796418900,
+      48325.336462
+     ],
+     [
+      1796419200,
+      48511.968726
+     ],
+     [
+      1796419500,
+      48217.252905
+     ],
+     [
+      1796419800,
+      47907.676931
+     ],
+     [
+      1796420100,
+      48256.331549
+     ],
+     [
+      1796420400,
+      48100.143552
+     ],
+     [
+      1796420700,
+      48125.542206
+     ],
+     [
+      1796421000,
+      48013.563509
+     ],
+     [
+      1796421300,
+      47946.30136
+     ],
+     [
+      1796421600,
+      48011.26784
+     ],
+     [
+      1796421900,
+      48387.613658
+     ],
+     [
+      1796422200,
+      48429.16166
+     ],
+     [
+      1796422500,
+      48321.890891
+     ],
+     [
+      1796422800,
+      48144.599844
+     ],
+     [
+      1796423100,
+      48012.051866
+     ],
+     [
+      1796423400,
+      48074.049069
+     ],
+     [
+      1796423700,
+      48129.999636
+     ],
+     [
+      1796424000,
+      47747.293114
+     ],
+     [
+      1796424300,
+      47291.215299
+     ],
+     [
+      1796424600,
+      45734.282632
+     ],
+     [
+      1796424900,
+      45798.893404
+     ],
+     [
+      1796425200,
+      45979.271232
+     ],
+     [
+      1796425500,
+      45478.316364
+     ],
+     [
+      1796425800,
+      43398.320606
+     ],
+     [
+      1796426100,
+      44042.261658
+     ]
+    ]
+   },
+   "second": {
+    "source": "Coinbase 5-minute candles",
+    "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=300&start=2026-12-03T23:15:16Z&end=2026-12-04T23:15:16Z",
+    "gap_pts": 0.17
+   },
+   "seconds": [
+    {
+     "source": "Coinbase 5-minute candles",
+     "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=300&start=2026-12-03T23:15:16Z&end=2026-12-04T23:15:16Z",
+     "gap_pts": 0.17
+    },
+    {
+     "source": "OKX 5-minute candles",
+     "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT&bar=5m&after=1796426116000&limit=300",
+     "gap_pts": 0.47
+    },
+    {
+     "source": "Binance 5-minute klines (data-api.binance.vision)",
+     "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=5m&startTime=1796339416000&endTime=1796426116000&limit=300",
+     "gap_pts": 0.41
+    },
+    {
+     "source": "Kraken 5-minute candles",
+     "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=5&since=1796339416",
+     "gap_pts": 0.01
+    }
+   ],
+   "run": {
+    "dir": "down",
+    "start_t": 1796346600,
+    "start_p": 53520.756695,
+    "end_t": 1796425800,
+    "end_p": 43398.320606,
+    "pct": -18.913
+   },
+   "tests": [
+    {
+     "id": "bls-20261204-employment-situation",
+     "t_utc": "2026-12-04T13:30:00Z",
+     "basis": "event",
+     "result": {
+      "lead_min": -740.0,
+      "before_onset": false,
+      "after_pct": -0.83,
+      "share_pct": 4.7,
+      "share_partial": false,
+      "in_window": true,
+      "done_pct": 13.0,
+      "moved_first": false
+     }
+    },
+    {
+     "id": "ff-1796391000-average-hourly-earnings-m-m",
+     "t_utc": "2026-12-04T13:30:00Z",
+     "basis": "event",
+     "result": {
+      "lead_min": -740.0,
+      "before_onset": false,
+      "after_pct": -0.83,
+      "share_pct": 4.7,
+      "share_partial": false,
+      "in_window": true,
+      "done_pct": 13.0,
+      "moved_first": false
+     }
+    },
+    {
+     "id": "ff-1796391000-non-farm-employment-change",
+     "t_utc": "2026-12-04T13:30:00Z",
+     "basis": "event",
+     "result": {
+      "lead_min": -740.0,
+      "before_onset": false,
+      "after_pct": -0.83,
+      "share_pct": 4.7,
+      "share_partial": false,
+      "in_window": true,
+      "done_pct": 13.0,
+      "moved_first": false
+     }
+    },
+    {
+     "id": "ff-1796391000-unemployment-rate",
+     "t_utc": "2026-12-04T13:30:00Z",
+     "basis": "event",
+     "result": {
+      "lead_min": -740.0,
+      "before_onset": false,
+      "after_pct": -0.83,
+      "share_pct": 4.7,
+      "share_partial": false,
+      "in_window": true,
+      "done_pct": 13.0,
+      "moved_first": false
+     }
+    },
+    {
+     "id": "ff-1796396400-prelim-uom-consumer-sentiment",
+     "t_utc": "2026-12-04T15:00:00Z",
+     "basis": "event",
+     "result": {
+      "lead_min": -830.0,
+      "before_onset": false,
+      "after_pct": -0.7,
+      "share_pct": 3.9,
+      "share_partial": false,
+      "in_window": true,
+      "done_pct": 20.3,
+      "moved_first": false
+     }
+    },
+    {
+     "id": "ff-1796396400-prelim-uom-inflation-expectations",
+     "t_utc": "2026-12-04T15:00:00Z",
+     "basis": "event",
+     "result": {
+      "lead_min": -830.0,
+      "before_onset": false,
+      "after_pct": -0.7,
+      "share_pct": 3.9,
+      "share_partial": false,
+      "in_window": true,
+      "done_pct": 20.3,
+      "moved_first": false
+     }
+    },
+    {
+     "id": "wire-c006",
+     "t_utc": "2026-12-04T16:40:07Z",
+     "basis": "first report",
+     "result": {
+      "lead_min": -930.1,
+      "before_onset": false,
+      "after_pct": -0.67,
+      "share_pct": 3.6,
+      "share_partial": false,
+      "in_window": true,
+      "done_pct": 28.3,
+      "moved_first": false
+     }
+    },
+    {
+     "id": "wire-c003",
+     "t_utc": "2026-12-04T23:08:22Z",
+     "basis": "first report",
+     "result": {
+      "lead_min": -1318.4,
+      "before_onset": false,
+      "after_pct": -3.16,
+      "share_pct": 15.4,
+      "share_partial": true,
+      "in_window": true,
+      "done_pct": 79.5,
+      "moved_first": true
+     }
+    },
+    {
+     "id": "wire-c026",
+     "t_utc": "2026-12-04T20:37:43Z",
+     "basis": "first report",
+     "result": {
+      "lead_min": -1167.7,
+      "before_onset": false,
+      "after_pct": -0.35,
+      "share_pct": 1.8,
+      "share_partial": false,
+      "in_window": true,
+      "done_pct": 50.3,
+      "moved_first": true
+     }
+    }
+   ],
+   "mechanics": {
+    "hour_start_utc": "2026-12-04T01:10:00Z",
+    "hour_end_utc": "2026-12-04T02:10:00Z",
+    "rows": [
+     {
+      "key": "BTC",
+      "label": "Bitcoin",
+      "value": -1.88,
+      "unit": "pct"
+     },
+     {
+      "key": "ETH",
+      "label": "Ether",
+      "value": -1.04,
+      "unit": "pct"
+     },
+     {
+      "key": "ES=F",
+      "label": "S&P 500 futures",
+      "value": -0.15,
+      "unit": "pct"
+     },
+     {
+      "key": "NQ=F",
+      "label": "Nasdaq 100 futures",
+      "value": -0.48,
+      "unit": "pct"
+     },
+     {
+      "key": "DX-Y.NYB",
+      "label": "Dollar index",
+      "value": -0.04,
+      "unit": "pct"
+     },
+     {
+      "key": "^TNX",
+      "label": "10-year Treasury yield",
+      "value": null,
+      "unit": "bp"
+     },
+     {
+      "key": "ZT=F",
+      "label": "2-year Treasury note futures",
+      "value": 0.01,
+      "unit": "pct"
+     },
+     {
+      "key": "GC=F",
+      "label": "Gold futures",
+      "value": -0.7,
+      "unit": "pct"
+     },
+     {
+      "key": "CL=F",
+      "label": "Oil futures (WTI)",
+      "value": -0.28,
+      "unit": "pct"
+     },
+     {
+      "key": "^VIX",
+      "label": "VIX",
+      "value": null,
+      "unit": "pct"
+     },
+     {
+      "key": "IBIT",
+      "label": "IBIT volume (iShares Bitcoin Trust)",
+      "value": null,
+      "unit": "shares"
+     },
+     {
+      "key": "FBTC",
+      "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+      "value": null,
+      "unit": "shares"
+     },
+     {
+      "key": "oi",
+      "label": "Open interest, OKX",
+      "value": -1.37,
+      "unit": "pct"
+     },
+     {
+      "key": "liq",
+      "label": "Liquidations, OKX",
+      "unread": true,
+      "why": "OKX keeps its latest 100 orders, back to Dec 4, 6:18 PM ET"
+     },
+     {
+      "key": "taker",
+      "label": "Taker flow, OKX BTC-USDT-SWAP (the hour from 8:00 PM ET, in USDT)",
+      "hour_utc": "2026-12-04T01:00:00Z",
+      "sell_usd": 320566403,
+      "buy_usd": 310962918
+     },
+     {
+      "key": "funding",
+      "label": "Funding, OKX (the 8-hour period that settled Fri 3:00 AM ET)",
+      "value": 0.0036,
+      "unit": "rate"
+     }
+    ],
+    "beta": null,
+    "excess_pts": null,
+    "patterns": [
+     {
+      "label": "risk-off across assets",
+      "rule": "crypto moved 0.3% or more and stock futures 0.2% or more the same way in the onset hour"
+     }
+    ]
+   },
+   "event_hours": {
+    "bls-20261204-employment-situation": {
+     "hour_start_utc": "2026-12-04T13:30:00Z",
+     "hour_end_utc": "2026-12-04T14:30:00Z",
+     "rows": [
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.83,
+       "unit": "pct"
+      },
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": 0.17,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.14,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.05,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": -0.16,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": -3.2,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": 0.1,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": 2.14,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": 0.39,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": null,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": null,
+       "unit": "shares"
+      }
+     ],
+     "patterns": []
+    },
+    "ff-1796391000-average-hourly-earnings-m-m": {
+     "hour_start_utc": "2026-12-04T13:30:00Z",
+     "hour_end_utc": "2026-12-04T14:30:00Z",
+     "rows": [
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.83,
+       "unit": "pct"
+      },
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": 0.17,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.14,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.05,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": -0.16,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": -3.2,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": 0.1,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": 2.14,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": 0.39,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": null,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": null,
+       "unit": "shares"
+      }
+     ],
+     "patterns": []
+    },
+    "ff-1796391000-non-farm-employment-change": {
+     "hour_start_utc": "2026-12-04T13:30:00Z",
+     "hour_end_utc": "2026-12-04T14:30:00Z",
+     "rows": [
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.83,
+       "unit": "pct"
+      },
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": 0.17,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.14,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.05,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": -0.16,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": -3.2,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": 0.1,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": 2.14,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": 0.39,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": null,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": null,
+       "unit": "shares"
+      }
+     ],
+     "patterns": []
+    },
+    "ff-1796391000-unemployment-rate": {
+     "hour_start_utc": "2026-12-04T13:30:00Z",
+     "hour_end_utc": "2026-12-04T14:30:00Z",
+     "rows": [
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.83,
+       "unit": "pct"
+      },
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": 0.17,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.14,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.05,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": -0.16,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": -3.2,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": 0.1,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": 2.14,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": 0.39,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": null,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": null,
+       "unit": "shares"
+      }
+     ],
+     "patterns": []
+    },
+    "ff-1796396400-prelim-uom-consumer-sentiment": {
+     "hour_start_utc": "2026-12-04T15:00:00Z",
+     "hour_end_utc": "2026-12-04T16:00:00Z",
+     "rows": [
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.7,
+       "unit": "pct"
+      },
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": -0.59,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.32,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.51,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": -0.04,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": -1.6,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": 0.03,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": 0.19,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": -0.27,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 2.58,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": 13085244,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": 1828927,
+       "unit": "shares"
+      }
+     ],
+     "patterns": [
+      {
+       "label": "risk-off across assets",
+       "rule": "crypto moved 0.3% or more and stock futures 0.2% or more the same way in the onset hour"
+      }
+     ]
+    },
+    "ff-1796396400-prelim-uom-inflation-expectations": {
+     "hour_start_utc": "2026-12-04T15:00:00Z",
+     "hour_end_utc": "2026-12-04T16:00:00Z",
+     "rows": [
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.7,
+       "unit": "pct"
+      },
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": -0.59,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.32,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.51,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": -0.04,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": -1.6,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": 0.03,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": 0.19,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": -0.27,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 2.58,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": 13085244,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": 1828927,
+       "unit": "shares"
+      }
+     ],
+     "patterns": [
+      {
+       "label": "risk-off across assets",
+       "rule": "crypto moved 0.3% or more and stock futures 0.2% or more the same way in the onset hour"
+      }
+     ]
+    },
+    "wire-c006": {
+     "hour_start_utc": "2026-12-04T16:40:07Z",
+     "hour_end_utc": "2026-12-04T17:40:07Z",
+     "rows": [
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.67,
+       "unit": "pct"
+      },
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": -0.41,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.37,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.53,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": 0.01,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": 0.2,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": -0.01,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": 0.26,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": -0.23,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 2.56,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": 11874162,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": 1258286,
+       "unit": "shares"
+      }
+     ],
+     "patterns": [
+      {
+       "label": "risk-off across assets",
+       "rule": "crypto moved 0.3% or more and stock futures 0.2% or more the same way in the onset hour"
+      }
+     ]
+    },
+    "wire-c003": {
+     "hour_start_utc": "2026-12-04T23:08:22Z",
+     "hour_end_utc": "2026-12-05T00:08:22Z",
+     "rows": [
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -3.16,
+       "unit": "pct"
+      },
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": -0.14,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": null,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": null,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": null,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": null,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": null,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": null,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": null,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": null,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": null,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": null,
+       "unit": "shares"
+      }
+     ],
+     "patterns": []
+    },
+    "wire-c026": {
+     "hour_start_utc": "2026-12-04T20:37:43Z",
+     "hour_end_utc": "2026-12-04T21:37:43Z",
+     "rows": [
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.35,
+       "unit": "pct"
+      },
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": -1.61,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": 0.1,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": 0.1,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": 0.04,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": null,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": -0.02,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": 0.16,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": -0.16,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": -1.14,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": 17341785,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": 1842816,
+       "unit": "shares"
+      }
+     ],
+     "patterns": [
+      {
+       "label": "crypto only",
+       "rule": "crypto moved 0.3% or more while stock futures traded and stayed within 0.1%"
+      }
+     ]
+    }
+   }
+  },
+  "ETH": {
+   "series": {
+    "source": "CoinGecko 5-minute prices",
+    "url": "https://api.coingecko.com/api/v3/coins/ethereum/market_chart?vs_currency=usd&days=1",
+    "bar_min": 5,
+    "points": [
+     [
+      1796340000,
+      1623.188656
+     ],
+     [
+      1796340300,
+      1620.395805
+     ],
+     [
+      1796340600,
+      1616.747573
+     ],
+     [
+      1796340900,
+      1618.609791
+     ],
+     [
+      1796341200,
+      1619.157736
+     ],
+     [
+      1796341500,
+      1618.715793
+     ],
+     [
+      1796341800,
+      1617.751003
+     ],
+     [
+      1796342100,
+      1617.372629
+     ],
+     [
+      1796342400,
+      1614.497814
+     ],
+     [
+      1796342700,
+      1612.417856
+     ],
+     [
+      1796343000,
+      1612.458538
+     ],
+     [
+      1796343300,
+      1607.975746
+     ],
+     [
+      1796343600,
+      1611.927209
+     ],
+     [
+      1796343900,
+      1617.997176
+     ],
+     [
+      1796344200,
+      1622.003549
+     ],
+     [
+      1796344500,
+      1619.566526
+     ],
+     [
+      1796344800,
+      1615.723394
+     ],
+     [
+      1796345100,
+      1617.111503
+     ],
+     [
+      1796345400,
+      1614.549769
+     ],
+     [
+      1796345700,
+      1612.512748
+     ],
+     [
+      1796346000,
+      1609.486605
+     ],
+     [
+      1796346300,
+      1610.934993
+     ],
+     [
+      1796346600,
+      1619.305617
+     ],
+     [
+      1796346900,
+      1614.194995
+     ],
+     [
+      1796347200,
+      1608.383352
+     ],
+     [
+      1796347500,
+      1607.469767
+     ],
+     [
+      1796347800,
+      1610.093414
+     ],
+     [
+      1796348100,
+      1598.611046
+     ],
+     [
+      1796348400,
+      1604.435738
+     ],
+     [
+      1796348700,
+      1606.80283
+     ],
+     [
+      1796349000,
+      1601.435499
+     ],
+     [
+      1796349300,
+      1603.6603
+     ],
+     [
+      1796349600,
+      1600.980699
+     ],
+     [
+      1796349900,
+      1599.75489
+     ],
+     [
+      1796350200,
+      1602.43156
+     ],
+     [
+      1796350500,
+      1599.130375
+     ],
+     [
+      1796350800,
+      1597.885411
+     ],
+     [
+      1796351100,
+      1600.010527
+     ],
+     [
+      1796351400,
+      1599.58139
+     ],
+     [
+      1796351700,
+      1597.327282
+     ],
+     [
+      1796352000,
+      1591.397635
+     ],
+     [
+      1796352300,
+      1588.37884
+     ],
+     [
+      1796352600,
+      1591.907568
+     ],
+     [
+      1796352900,
+      1586.526912
+     ],
+     [
+      1796353200,
+      1588.724907
+     ],
+     [
+      1796353500,
+      1591.480669
+     ],
+     [
+      1796353800,
+      1595.002221
+     ],
+     [
+      1796354100,
+      1595.124546
+     ],
+     [
+      1796354400,
+      1590.494223
+     ],
+     [
+      1796354700,
+      1593.799351
+     ],
+     [
+      1796355000,
+      1595.927839
+     ],
+     [
+      1796355300,
+      1599.706172
+     ],
+     [
+      1796355600,
+      1598.331691
+     ],
+     [
+      1796355900,
+      1596.788418
+     ],
+     [
+      1796356200,
+      1593.956885
+     ],
+     [
+      1796356500,
+      1590.307249
+     ],
+     [
+      1796356800,
+      1587.904682
+     ],
+     [
+      1796357100,
+      1586.351722
+     ],
+     [
+      1796357400,
+      1585.544557
+     ],
+     [
+      1796357700,
+      1582.770824
+     ],
+     [
+      1796358000,
+      1580.487295
+     ],
+     [
+      1796358300,
+      1582.11027
+     ],
+     [
+      1796358600,
+      1587.698035
+     ],
+     [
+      1796358900,
+      1583.892571
+     ],
+     [
+      1796359200,
+      1584.213338
+     ],
+     [
+      1796359500,
+      1580.414237
+     ],
+     [
+      1796359800,
+      1574.851578
+     ],
+     [
+      1796360100,
+      1574.951202
+     ],
+     [
+      1796360400,
+      1573.107576
+     ],
+     [
+      1796360700,
+      1572.350739
+     ],
+     [
+      1796361000,
+      1571.749504
+     ],
+     [
+      1796361300,
+      1570.825231
+     ],
+     [
+      1796361600,
+      1573.3644
+     ],
+     [
+      1796361900,
+      1572.456199
+     ],
+     [
+      1796362200,
+      1572.150871
+     ],
+     [
+      1796362500,
+      1567.516573
+     ],
+     [
+      1796362800,
+      1566.291541
+     ],
+     [
+      1796363100,
+      1567.144545
+     ],
+     [
+      1796363400,
+      1564.897405
+     ],
+     [
+      1796363700,
+      1556.874487
+     ],
+     [
+      1796364000,
+      1546.398362
+     ],
+     [
+      1796364300,
+      1551.686875
+     ],
+     [
+      1796364600,
+      1553.311607
+     ],
+     [
+      1796364900,
+      1556.033464
+     ],
+     [
+      1796365200,
+      1553.50793
+     ],
+     [
+      1796365500,
+      1553.663918
+     ],
+     [
+      1796365800,
+      1553.859055
+     ],
+     [
+      1796366100,
+      1561.278956
+     ],
+     [
+      1796366400,
+      1572.171191
+     ],
+     [
+      1796366700,
+      1570.23777
+     ],
+     [
+      1796367000,
+      1557.032777
+     ],
+     [
+      1796367300,
+      1551.065351
+     ],
+     [
+      1796367600,
+      1551.58122
+     ],
+     [
+      1796367900,
+      1549.776909
+     ],
+     [
+      1796368200,
+      1549.814254
+     ],
+     [
+      1796368500,
+      1549.005001
+     ],
+     [
+      1796368800,
+      1555.507899
+     ],
+     [
+      1796369100,
+      1552.867256
+     ],
+     [
+      1796369400,
+      1556.895101
+     ],
+     [
+      1796369700,
+      1558.432669
+     ],
+     [
+      1796370000,
+      1553.221996
+     ],
+     [
+      1796370300,
+      1548.018923
+     ],
+     [
+      1796370600,
+      1545.29261
+     ],
+     [
+      1796370900,
+      1536.444438
+     ],
+     [
+      1796371200,
+      1544.249999
+     ],
+     [
+      1796371500,
+      1540.973079
+     ],
+     [
+      1796371800,
+      1545.31352
+     ],
+     [
+      1796372100,
+      1542.995735
+     ],
+     [
+      1796372400,
+      1541.435268
+     ],
+     [
+      1796372700,
+      1540.506929
+     ],
+     [
+      1796373000,
+      1535.489481
+     ],
+     [
+      1796373300,
+      1557.592869
+     ],
+     [
+      1796373600,
+      1549.824104
+     ],
+     [
+      1796373900,
+      1543.051848
+     ],
+     [
+      1796374200,
+      1540.810797
+     ],
+     [
+      1796374500,
+      1543.193055
+     ],
+     [
+      1796374800,
+      1548.740573
+     ],
+     [
+      1796375100,
+      1548.175337
+     ],
+     [
+      1796375400,
+      1547.258643
+     ],
+     [
+      1796375700,
+      1544.057315
+     ],
+     [
+      1796376000,
+      1545.053973
+     ],
+     [
+      1796376300,
+      1549.007315
+     ],
+     [
+      1796376600,
+      1546.018507
+     ],
+     [
+      1796376900,
+      1547.546001
+     ],
+     [
+      1796377200,
+      1550.184571
+     ],
+     [
+      1796377500,
+      1547.586758
+     ],
+     [
+      1796377800,
+      1547.364794
+     ],
+     [
+      1796378100,
+      1546.04418
+     ],
+     [
+      1796378400,
+      1545.124002
+     ],
+     [
+      1796378700,
+      1546.283303
+     ],
+     [
+      1796379000,
+      1545.130664
+     ],
+     [
+      1796379300,
+      1546.580345
+     ],
+     [
+      1796379600,
+      1551.484761
+     ],
+     [
+      1796379900,
+      1571.114241
+     ],
+     [
+      1796380200,
+      1581.825228
+     ],
+     [
+      1796380500,
+      1578.278514
+     ],
+     [
+      1796380800,
+      1573.240083
+     ],
+     [
+      1796381100,
+      1573.964499
+     ],
+     [
+      1796381400,
+      1569.79185
+     ],
+     [
+      1796381700,
+      1565.084689
+     ],
+     [
+      1796382000,
+      1567.198566
+     ],
+     [
+      1796382300,
+      1563.960163
+     ],
+     [
+      1796382600,
+      1564.098511
+     ],
+     [
+      1796382900,
+      1567.213134
+     ],
+     [
+      1796383200,
+      1566.991886
+     ],
+     [
+      1796383500,
+      1567.404863
+     ],
+     [
+      1796383800,
+      1562.289986
+     ],
+     [
+      1796384100,
+      1564.485339
+     ],
+     [
+      1796384400,
+      1565.924448
+     ],
+     [
+      1796384700,
+      1568.433554
+     ],
+     [
+      1796385000,
+      1564.954292
+     ],
+     [
+      1796385300,
+      1567.683244
+     ],
+     [
+      1796385600,
+      1565.354373
+     ],
+     [
+      1796385900,
+      1564.148001
+     ],
+     [
+      1796386200,
+      1566.105573
+     ],
+     [
+      1796386500,
+      1569.685114
+     ],
+     [
+      1796386800,
+      1574.0962
+     ],
+     [
+      1796387100,
+      1586.616056
+     ],
+     [
+      1796387400,
+      1588.088713
+     ],
+     [
+      1796387700,
+      1583.109171
+     ],
+     [
+      1796388000,
+      1582.923178
+     ],
+     [
+      1796388300,
+      1586.057245
+     ],
+     [
+      1796388600,
+      1582.367021
+     ],
+     [
+      1796388900,
+      1580.134798
+     ],
+     [
+      1796389200,
+      1579.036294
+     ],
+     [
+      1796389500,
+      1574.5727
+     ],
+     [
+      1796389800,
+      1575.445181
+     ],
+     [
+      1796390100,
+      1573.776174
+     ],
+     [
+      1796390400,
+      1575.997505
+     ],
+     [
+      1796390700,
+      1574.732271
+     ],
+     [
+      1796391000,
+      1583.309847
+     ],
+     [
+      1796391300,
+      1587.180759
+     ],
+     [
+      1796391600,
+      1591.217789
+     ],
+     [
+      1796391900,
+      1590.149224
+     ],
+     [
+      1796392200,
+      1585.701429
+     ],
+     [
+      1796392500,
+      1589.055955
+     ],
+     [
+      1796392800,
+      1580.844106
+     ],
+     [
+      1796393100,
+      1584.363426
+     ],
+     [
+      1796393400,
+      1584.039859
+     ],
+     [
+      1796393700,
+      1580.509534
+     ],
+     [
+      1796394000,
+      1581.242096
+     ],
+     [
+      1796394300,
+      1585.610957
+     ],
+     [
+      1796394600,
+      1585.934993
+     ],
+     [
+      1796394900,
+      1585.091775
+     ],
+     [
+      1796395200,
+      1570.945097
+     ],
+     [
+      1796395500,
+      1566.508443
+     ],
+     [
+      1796395800,
+      1557.326444
+     ],
+     [
+      1796396100,
+      1567.093747
+     ],
+     [
+      1796396400,
+      1566.396793
+     ],
+     [
+      1796396700,
+      1560.037058
+     ],
+     [
+      1796397000,
+      1558.464107
+     ],
+     [
+      1796397300,
+      1560.552677
+     ],
+     [
+      1796397600,
+      1562.258664
+     ],
+     [
+      1796397900,
+      1555.90585
+     ],
+     [
+      1796398200,
+      1554.287257
+     ],
+     [
+      1796398500,
+      1552.552009
+     ],
+     [
+      1796398800,
+      1557.767499
+     ],
+     [
+      1796399100,
+      1559.870822
+     ],
+     [
+      1796399400,
+      1555.83614
+     ],
+     [
+      1796399700,
+      1559.42803
+     ],
+     [
+      1796400000,
+      1557.18761
+     ],
+     [
+      1796400300,
+      1555.420324
+     ],
+     [
+      1796400600,
+      1560.105214
+     ],
+     [
+      1796400900,
+      1562.348267
+     ],
+     [
+      1796401200,
+      1563.77307
+     ],
+     [
+      1796401500,
+      1559.926084
+     ],
+     [
+      1796401800,
+      1559.420243
+     ],
+     [
+      1796402100,
+      1553.365523
+     ],
+     [
+      1796402400,
+      1554.064508
+     ],
+     [
+      1796402700,
+      1550.473106
+     ],
+     [
+      1796403000,
+      1555.851759
+     ],
+     [
+      1796403300,
+      1555.064706
+     ],
+     [
+      1796403600,
+      1555.486909
+     ],
+     [
+      1796403900,
+      1551.96209
+     ],
+     [
+      1796404200,
+      1548.526808
+     ],
+     [
+      1796404500,
+      1552.489286
+     ],
+     [
+      1796404800,
+      1552.373677
+     ],
+     [
+      1796405100,
+      1551.746398
+     ],
+     [
+      1796405400,
+      1550.975995
+     ],
+     [
+      1796405700,
+      1553.180307
+     ],
+     [
+      1796406000,
+      1547.631866
+     ],
+     [
+      1796406300,
+      1548.804776
+     ],
+     [
+      1796406600,
+      1550.798512
+     ],
+     [
+      1796406900,
+      1551.86627
+     ],
+     [
+      1796407200,
+      1551.501003
+     ],
+     [
+      1796407500,
+      1539.670437
+     ],
+     [
+      1796407800,
+      1545.191283
+     ],
+     [
+      1796408100,
+      1543.869435
+     ],
+     [
+      1796408400,
+      1544.405251
+     ],
+     [
+      1796408700,
+      1552.064389
+     ],
+     [
+      1796409000,
+      1550.991933
+     ],
+     [
+      1796409300,
+      1549.351887
+     ],
+     [
+      1796409600,
+      1549.519622
+     ],
+     [
+      1796409900,
+      1546.905724
+     ],
+     [
+      1796410200,
+      1547.482166
+     ],
+     [
+      1796410500,
+      1543.097918
+     ],
+     [
+      1796410800,
+      1539.777414
+     ],
+     [
+      1796411100,
+      1547.536544
+     ],
+     [
+      1796411400,
+      1554.515158
+     ],
+     [
+      1796411700,
+      1559.058474
+     ],
+     [
+      1796412000,
+      1557.802898
+     ],
+     [
+      1796412300,
+      1552.919786
+     ],
+     [
+      1796412600,
+      1553.574549
+     ],
+     [
+      1796412900,
+      1552.677407
+     ],
+     [
+      1796413200,
+      1550.752683
+     ],
+     [
+      1796413500,
+      1549.422716
+     ],
+     [
+      1796413800,
+      1545.949073
+     ],
+     [
+      1796414100,
+      1549.166966
+     ],
+     [
+      1796414400,
+      1546.590978
+     ],
+     [
+      1796414700,
+      1536.521629
+     ],
+     [
+      1796415000,
+      1535.887295
+     ],
+     [
+      1796415300,
+      1536.332899
+     ],
+     [
+      1796415600,
+      1534.549617
+     ],
+     [
+      1796415900,
+      1524.644103
+     ],
+     [
+      1796416200,
+      1517.387169
+     ],
+     [
+      1796416500,
+      1535.348156
+     ],
+     [
+      1796416800,
+      1533.087706
+     ],
+     [
+      1796417100,
+      1526.439315
+     ],
+     [
+      1796417400,
+      1531.232912
+     ],
+     [
+      1796417700,
+      1528.877069
+     ],
+     [
+      1796418000,
+      1535.214527
+     ],
+     [
+      1796418300,
+      1529.965451
+     ],
+     [
+      1796418600,
+      1524.383877
+     ],
+     [
+      1796418900,
+      1521.280525
+     ],
+     [
+      1796419200,
+      1523.263233
+     ],
+     [
+      1796419500,
+      1513.214422
+     ],
+     [
+      1796419800,
+      1506.576364
+     ],
+     [
+      1796420100,
+      1510.698255
+     ],
+     [
+      1796420400,
+      1504.926293
+     ],
+     [
+      1796420700,
+      1507.411356
+     ],
+     [
+      1796421000,
+      1503.195917
+     ],
+     [
+      1796421300,
+      1500.838117
+     ],
+     [
+      1796421600,
+      1500.372916
+     ],
+     [
+      1796421900,
+      1507.297169
+     ],
+     [
+      1796422200,
+      1506.259917
+     ],
+     [
+      1796422500,
+      1505.148874
+     ],
+     [
+      1796422800,
+      1500.23689
+     ],
+     [
+      1796423100,
+      1497.307304
+     ],
+     [
+      1796423400,
+      1497.651611
+     ],
+     [
+      1796423700,
+      1500.929584
+     ],
+     [
+      1796424000,
+      1495.25426
+     ],
+     [
+      1796424300,
+      1471.343072
+     ],
+     [
+      1796424600,
+      1397.629376
+     ],
+     [
+      1796424900,
+      1405.291637
+     ],
+     [
+      1796425200,
+      1406.26361
+     ],
+     [
+      1796425500,
+      1389.490846
+     ],
+     [
+      1796425800,
+      1360.603643
+     ],
+     [
+      1796426100,
+      1387.498884
+     ]
+    ]
+   },
+   "second": {
+    "source": "Coinbase 5-minute candles",
+    "url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=300&start=2026-12-03T23:15:16Z&end=2026-12-04T23:15:16Z",
+    "gap_pts": 0.3
+   },
+   "seconds": [
+    {
+     "source": "Coinbase 5-minute candles",
+     "url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=300&start=2026-12-03T23:15:16Z&end=2026-12-04T23:15:16Z",
+     "gap_pts": 0.3
+    },
+    {
+     "source": "OKX 5-minute candles",
+     "url": "https://www.okx.com/api/v5/market/history-candles?instId=ETH-USDT&bar=5m&after=1796426116000&limit=300",
+     "gap_pts": 0.44
+    },
+    {
+     "source": "Binance 5-minute klines (data-api.binance.vision)",
+     "url": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&interval=5m&startTime=1796339416000&endTime=1796426116000&limit=300",
+     "gap_pts": 0.44
+    },
+    {
+     "source": "Kraken 5-minute candles",
+     "url": "https://api.kraken.com/0/public/OHLC?pair=ETHUSD&interval=5&since=1796339416",
+     "gap_pts": 0.4
+    }
+   ],
+   "run": {
+    "dir": "down",
+    "start_t": 1796340000,
+    "start_p": 1623.188656,
+    "end_t": 1796425800,
+    "end_p": 1360.603643,
+    "pct": -16.177
+   },
+   "tests": [
+    {
+     "id": "bls-20261204-employment-situation",
+     "t_utc": "2026-12-04T13:30:00Z",
+     "basis": "event",
+     "result": {
+      "lead_min": -850.0,
+      "before_onset": false,
+      "after_pct": 0.17,
+      "share_pct": -1.1,
+      "share_partial": false,
+      "in_window": true,
+      "done_pct": 15.2,
+      "moved_first": false
+     }
+    },
+    {
+     "id": "ff-1796391000-average-hourly-earnings-m-m",
+     "t_utc": "2026-12-04T13:30:00Z",
+     "basis": "event",
+     "result": {
+      "lead_min": -850.0,
+      "before_onset": false,
+      "after_pct": 0.17,
+      "share_pct": -1.1,
+      "share_partial": false,
+      "in_window": true,
+      "done_pct": 15.2,
+      "moved_first": false
+     }
+    },
+    {
+     "id": "ff-1796391000-non-farm-employment-change",
+     "t_utc": "2026-12-04T13:30:00Z",
+     "basis": "event",
+     "result": {
+      "lead_min": -850.0,
+      "before_onset": false,
+      "after_pct": 0.17,
+      "share_pct": -1.1,
+      "share_partial": false,
+      "in_window": true,
+      "done_pct": 15.2,
+      "moved_first": false
+     }
+    },
+    {
+     "id": "ff-1796391000-unemployment-rate",
+     "t_utc": "2026-12-04T13:30:00Z",
+     "basis": "event",
+     "result": {
+      "lead_min": -850.0,
+      "before_onset": false,
+      "after_pct": 0.17,
+      "share_pct": -1.1,
+      "share_partial": false,
+      "in_window": true,
+      "done_pct": 15.2,
+      "moved_first": false
+     }
+    },
+    {
+     "id": "ff-1796396400-prelim-uom-consumer-sentiment",
+     "t_utc": "2026-12-04T15:00:00Z",
+     "basis": "event",
+     "result": {
+      "lead_min": -940.0,
+      "before_onset": false,
+      "after_pct": -0.59,
+      "share_pct": 3.9,
+      "share_partial": false,
+      "in_window": true,
+      "done_pct": 21.6,
+      "moved_first": false
+     }
+    },
+    {
+     "id": "ff-1796396400-prelim-uom-inflation-expectations",
+     "t_utc": "2026-12-04T15:00:00Z",
+     "basis": "event",
+     "result": {
+      "lead_min": -940.0,
+      "before_onset": false,
+      "after_pct": -0.59,
+      "share_pct": 3.9,
+      "share_partial": false,
+      "in_window": true,
+      "done_pct": 21.6,
+      "moved_first": false
+     }
+    },
+    {
+     "id": "wire-c006",
+     "t_utc": "2026-12-04T16:40:07Z",
+     "basis": "first report",
+     "result": {
+      "lead_min": -1040.1,
+      "before_onset": false,
+      "after_pct": -0.41,
+      "share_pct": 2.7,
+      "share_partial": false,
+      "in_window": true,
+      "done_pct": 26.3,
+      "moved_first": false
+     }
+    },
+    {
+     "id": "wire-c003",
+     "t_utc": "2026-12-04T23:08:22Z",
+     "basis": "first report",
+     "result": {
+      "lead_min": -1428.4,
+      "before_onset": false,
+      "after_pct": -0.14,
+      "share_pct": 0.8,
+      "share_partial": true,
+      "in_window": true,
+      "done_pct": 89.0,
+      "moved_first": true
+     }
+    },
+    {
+     "id": "wire-c026",
+     "t_utc": "2026-12-04T20:37:43Z",
+     "basis": "first report",
+     "result": {
+      "lead_min": -1277.7,
+      "before_onset": false,
+      "after_pct": -1.61,
+      "share_pct": 10.5,
+      "share_partial": false,
+      "in_window": true,
+      "done_pct": 33.5,
+      "moved_first": false
+     }
+    }
+   ],
+   "mechanics": {
+    "hour_start_utc": "2026-12-03T23:20:00Z",
+    "hour_end_utc": "2026-12-04T00:20:00Z",
+    "rows": [
+     {
+      "key": "ETH",
+      "label": "Ether",
+      "value": -0.69,
+      "unit": "pct"
+     },
+     {
+      "key": "BTC",
+      "label": "Bitcoin",
+      "value": -1.45,
+      "unit": "pct"
+     },
+     {
+      "key": "ES=F",
+      "label": "S&P 500 futures",
+      "value": -0.15,
+      "unit": "pct"
+     },
+     {
+      "key": "NQ=F",
+      "label": "Nasdaq 100 futures",
+      "value": -0.13,
+      "unit": "pct"
+     },
+     {
+      "key": "DX-Y.NYB",
+      "label": "Dollar index",
+      "value": null,
+      "unit": "pct"
+     },
+     {
+      "key": "^TNX",
+      "label": "10-year Treasury yield",
+      "value": null,
+      "unit": "bp"
+     },
+     {
+      "key": "ZT=F",
+      "label": "2-year Treasury note futures",
+      "value": 0.0,
+      "unit": "pct"
+     },
+     {
+      "key": "GC=F",
+      "label": "Gold futures",
+      "value": 0.22,
+      "unit": "pct"
+     },
+     {
+      "key": "CL=F",
+      "label": "Oil futures (WTI)",
+      "value": 0.02,
+      "unit": "pct"
+     },
+     {
+      "key": "^VIX",
+      "label": "VIX",
+      "value": null,
+      "unit": "pct"
+     },
+     {
+      "key": "IBIT",
+      "label": "IBIT volume (iShares Bitcoin Trust)",
+      "value": null,
+      "unit": "shares"
+     },
+     {
+      "key": "FBTC",
+      "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+      "value": null,
+      "unit": "shares"
+     },
+     {
+      "key": "oi",
+      "label": "Open interest, OKX",
+      "value": 0.53,
+      "unit": "pct"
+     },
+     {
+      "key": "liq",
+      "label": "Liquidations, OKX",
+      "unread": true,
+      "why": "OKX keeps its latest 100 orders, back to Dec 4, 6:18 PM ET"
+     },
+     {
+      "key": "taker",
+      "label": "Taker flow, OKX ETH-USDT-SWAP (the hour from 6:00 PM ET, in USDT)",
+      "hour_utc": "2026-12-03T23:00:00Z",
+      "sell_usd": 116863614,
+      "buy_usd": 93472124
+     },
+     {
+      "key": "liq-gate",
+      "label": "Liquidations, Gate",
+      "longs_usd": 139843,
+      "shorts_usd": 3486,
+      "orders": 52,
+      "capped": false
+     },
+     {
+      "key": "funding",
+      "label": "Funding, OKX (the 8-hour period that settled 7:00 PM ET)",
+      "value": 0.0082,
+      "unit": "rate"
+     }
+    ],
+    "beta": 1.33,
+    "excess_pts": 1.24,
+    "patterns": [
+     {
+      "label": "coin-specific",
+      "rule": "Ether moved 1.0 point or more beyond what its 30-day Bitcoin beta (1.33) gives, and that is over half its move"
+     }
+    ]
+   },
+   "event_hours": {
+    "bls-20261204-employment-situation": {
+     "hour_start_utc": "2026-12-04T13:30:00Z",
+     "hour_end_utc": "2026-12-04T14:30:00Z",
+     "rows": [
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": 0.17,
+       "unit": "pct"
+      },
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.83,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.14,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.05,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": -0.16,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": -3.2,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": 0.1,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": 2.14,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": 0.39,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": null,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": null,
+       "unit": "shares"
+      }
+     ],
+     "patterns": [
+      {
+       "label": "coin-specific",
+       "rule": "Ether moved 1.0 point or more beyond what its 30-day Bitcoin beta (1.33) gives, and that is over half its move"
+      }
+     ]
+    },
+    "ff-1796391000-average-hourly-earnings-m-m": {
+     "hour_start_utc": "2026-12-04T13:30:00Z",
+     "hour_end_utc": "2026-12-04T14:30:00Z",
+     "rows": [
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": 0.17,
+       "unit": "pct"
+      },
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.83,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.14,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.05,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": -0.16,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": -3.2,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": 0.1,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": 2.14,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": 0.39,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": null,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": null,
+       "unit": "shares"
+      }
+     ],
+     "patterns": [
+      {
+       "label": "coin-specific",
+       "rule": "Ether moved 1.0 point or more beyond what its 30-day Bitcoin beta (1.33) gives, and that is over half its move"
+      }
+     ]
+    },
+    "ff-1796391000-non-farm-employment-change": {
+     "hour_start_utc": "2026-12-04T13:30:00Z",
+     "hour_end_utc": "2026-12-04T14:30:00Z",
+     "rows": [
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": 0.17,
+       "unit": "pct"
+      },
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.83,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.14,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.05,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": -0.16,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": -3.2,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": 0.1,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": 2.14,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": 0.39,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": null,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": null,
+       "unit": "shares"
+      }
+     ],
+     "patterns": [
+      {
+       "label": "coin-specific",
+       "rule": "Ether moved 1.0 point or more beyond what its 30-day Bitcoin beta (1.33) gives, and that is over half its move"
+      }
+     ]
+    },
+    "ff-1796391000-unemployment-rate": {
+     "hour_start_utc": "2026-12-04T13:30:00Z",
+     "hour_end_utc": "2026-12-04T14:30:00Z",
+     "rows": [
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": 0.17,
+       "unit": "pct"
+      },
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.83,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.14,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.05,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": -0.16,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": -3.2,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": 0.1,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": 2.14,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": 0.39,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": null,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": null,
+       "unit": "shares"
+      }
+     ],
+     "patterns": [
+      {
+       "label": "coin-specific",
+       "rule": "Ether moved 1.0 point or more beyond what its 30-day Bitcoin beta (1.33) gives, and that is over half its move"
+      }
+     ]
+    },
+    "ff-1796396400-prelim-uom-consumer-sentiment": {
+     "hour_start_utc": "2026-12-04T15:00:00Z",
+     "hour_end_utc": "2026-12-04T16:00:00Z",
+     "rows": [
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": -0.59,
+       "unit": "pct"
+      },
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.7,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.32,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.51,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": -0.04,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": -1.6,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": 0.03,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": 0.19,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": -0.27,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 2.58,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": 13085244,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": 1828927,
+       "unit": "shares"
+      }
+     ],
+     "patterns": [
+      {
+       "label": "risk-off across assets",
+       "rule": "crypto moved 0.3% or more and stock futures 0.2% or more the same way in the onset hour"
+      }
+     ]
+    },
+    "ff-1796396400-prelim-uom-inflation-expectations": {
+     "hour_start_utc": "2026-12-04T15:00:00Z",
+     "hour_end_utc": "2026-12-04T16:00:00Z",
+     "rows": [
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": -0.59,
+       "unit": "pct"
+      },
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.7,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.32,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.51,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": -0.04,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": -1.6,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": 0.03,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": 0.19,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": -0.27,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 2.58,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": 13085244,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": 1828927,
+       "unit": "shares"
+      }
+     ],
+     "patterns": [
+      {
+       "label": "risk-off across assets",
+       "rule": "crypto moved 0.3% or more and stock futures 0.2% or more the same way in the onset hour"
+      }
+     ]
+    },
+    "wire-c006": {
+     "hour_start_utc": "2026-12-04T16:40:07Z",
+     "hour_end_utc": "2026-12-04T17:40:07Z",
+     "rows": [
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": -0.41,
+       "unit": "pct"
+      },
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.67,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.37,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.53,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": 0.01,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": 0.2,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": -0.01,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": 0.26,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": -0.23,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 2.56,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": 11874162,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": 1258286,
+       "unit": "shares"
+      }
+     ],
+     "patterns": [
+      {
+       "label": "risk-off across assets",
+       "rule": "crypto moved 0.3% or more and stock futures 0.2% or more the same way in the onset hour"
+      }
+     ]
+    },
+    "wire-c003": {
+     "hour_start_utc": "2026-12-04T23:08:22Z",
+     "hour_end_utc": "2026-12-05T00:08:22Z",
+     "rows": [
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": -0.14,
+       "unit": "pct"
+      },
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -3.16,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": null,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": null,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": null,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": null,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": null,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": null,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": null,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": null,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": null,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": null,
+       "unit": "shares"
+      }
+     ],
+     "patterns": [
+      {
+       "label": "coin-specific",
+       "rule": "Ether moved 1.0 point or more beyond what its 30-day Bitcoin beta (1.33) gives, and that is over half its move"
+      }
+     ]
+    },
+    "wire-c026": {
+     "hour_start_utc": "2026-12-04T20:37:43Z",
+     "hour_end_utc": "2026-12-04T21:37:43Z",
+     "rows": [
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": -1.61,
+       "unit": "pct"
+      },
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.35,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": 0.1,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": 0.1,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": 0.04,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": null,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": -0.02,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": 0.16,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": -0.16,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": -1.14,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": 17341785,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": 1842816,
+       "unit": "shares"
+      }
+     ],
+     "patterns": [
+      {
+       "label": "crypto only",
+       "rule": "crypto moved 0.3% or more while stock futures traded and stayed within 0.1%"
+      },
+      {
+       "label": "coin-specific",
+       "rule": "Ether moved 1.0 point or more beyond what its 30-day Bitcoin beta (1.33) gives, and that is over half its move"
+      }
+     ]
+    }
+   }
+  }
+ },
+ "day": {
+  "stablecoins": {
+   "window": "daily",
+   "change_usd": -890584887,
+   "total_usd": 279398335771
+  },
+  "etf_btc": {
+   "date": "04 Dec 2026",
+   "net_usd_m": 3.5,
+   "source": "Farside Investors (Markets)"
+  }
+ },
+ "read": [
+  {
+   "name": "Bitcoin prices: CoinGecko 5-minute prices",
+   "url": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=1",
+   "note": ""
+  },
+  {
+   "name": "Bitcoin prices: Coinbase 5-minute candles",
+   "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=300&start=2026-12-03T23:15:16Z&end=2026-12-04T23:15:16Z",
+   "note": ""
+  },
+  {
+   "name": "Bitcoin prices: OKX 5-minute candles",
+   "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT&bar=5m&after=1796426116000&limit=300",
+   "note": ""
+  },
+  {
+   "name": "Bitcoin prices: Binance 5-minute klines (data-api.binance.vision)",
+   "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=5m&startTime=1796339416000&endTime=1796426116000&limit=300",
+   "note": ""
+  },
+  {
+   "name": "Bitcoin prices: Kraken 5-minute candles",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=5&since=1796339416",
+   "note": ""
+  },
+  {
+   "name": "Ether prices: CoinGecko 5-minute prices",
+   "url": "https://api.coingecko.com/api/v3/coins/ethereum/market_chart?vs_currency=usd&days=1",
+   "note": ""
+  },
+  {
+   "name": "Ether prices: Coinbase 5-minute candles",
+   "url": "https://api.exchange.coinbase.com/products/ETH-USD/candles?granularity=300&start=2026-12-03T23:15:16Z&end=2026-12-04T23:15:16Z",
+   "note": ""
+  },
+  {
+   "name": "Ether prices: OKX 5-minute candles",
+   "url": "https://www.okx.com/api/v5/market/history-candles?instId=ETH-USDT&bar=5m&after=1796426116000&limit=300",
+   "note": ""
+  },
+  {
+   "name": "Ether prices: Binance 5-minute klines (data-api.binance.vision)",
+   "url": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&interval=5m&startTime=1796339416000&endTime=1796426116000&limit=300",
+   "note": ""
+  },
+  {
+   "name": "Ether prices: Kraken 5-minute candles",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=ETHUSD&interval=5&since=1796339416",
+   "note": ""
+  },
+  {
+   "name": "BLS release schedule, 2026-12",
+   "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+   "note": ""
+  },
+  {
+   "name": "BEA release dates",
+   "url": "https://apps.bea.gov/API/signup/release_dates.json",
+   "note": ""
+  },
+  {
+   "name": "FOMC calendar 2026 (stored copy of the Fed's page, read 2026-10-06)",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+   "note": ""
+  },
+  {
+   "name": "Federal Reserve press releases",
+   "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+   "note": ""
+  },
+  {
+   "name": "SEC press releases",
+   "url": "https://www.sec.gov/news/pressreleases.rss",
+   "note": ""
+  },
+  {
+   "name": "CFTC press releases",
+   "url": "https://www.cftc.gov/RSS/RSSGP/rssgp.xml",
+   "note": ""
+  },
+  {
+   "name": "DefiLlama hacks",
+   "url": "https://api.llama.fi/hacks",
+   "note": ""
+  },
+  {
+   "name": "Federal Register",
+   "url": "https://www.federalregister.gov/api/v1/documents.json?per_page=20&conditions%5Bterm%5D=crypto+OR+bitcoin+OR+%22digital+asset%22&conditions%5Bpublication_date%5D%5Bgte%5D=2026-12-03&conditions%5Bpublication_date%5D%5Blte%5D=2026-12-04",
+   "note": ""
+  },
+  {
+   "name": "ForexFactory calendar",
+   "url": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
+   "note": ""
+  },
+  {
+   "name": "The wire (site/data/wire.json)",
+   "url": "/data/wire.json",
+   "note": "5 item(s) in the window"
+  },
+  {
+   "name": "Wire sources (the linked reports, for 9.1's source check)",
+   "url": "",
+   "note": "0 report(s) read"
+  },
+  {
+   "name": "Yahoo 5-minute bars, S&P 500 futures",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?interval=5m&period1=1796339716&period2=1796426116",
+   "note": ""
+  },
+  {
+   "name": "Yahoo 5-minute bars, Nasdaq 100 futures",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=5m&period1=1796339716&period2=1796426116",
+   "note": ""
+  },
+  {
+   "name": "Yahoo 5-minute bars, Dollar index",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&period1=1796339716&period2=1796426116",
+   "note": ""
+  },
+  {
+   "name": "Yahoo 5-minute bars, 10-year Treasury yield",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=5m&period1=1796339716&period2=1796426116",
+   "note": ""
+  },
+  {
+   "name": "Yahoo 5-minute bars, 2-year Treasury note futures",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZT=F?interval=5m&period1=1796339716&period2=1796426116",
+   "note": ""
+  },
+  {
+   "name": "Yahoo 5-minute bars, Gold futures",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?interval=5m&period1=1796339716&period2=1796426116",
+   "note": ""
+  },
+  {
+   "name": "Yahoo 5-minute bars, Oil futures (WTI)",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL=F?interval=5m&period1=1796339716&period2=1796426116",
+   "note": ""
+  },
+  {
+   "name": "Yahoo 5-minute bars, VIX",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=5m&period1=1796339716&period2=1796426116",
+   "note": ""
+  },
+  {
+   "name": "Yahoo 5-minute bars, IBIT volume (iShares Bitcoin Trust)",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/IBIT?interval=5m&period1=1796339716&period2=1796426116",
+   "note": ""
+  },
+  {
+   "name": "Yahoo 5-minute bars, FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/FBTC?interval=5m&period1=1796339716&period2=1796426116",
+   "note": ""
+  },
+  {
+   "name": "DefiLlama stablecoin supply (daily)",
+   "url": "https://stablecoins.llama.fi/stablecoincharts/all",
+   "note": ""
+  },
+  {
+   "name": "Farside spot ETF flows (the daily read on Markets)",
+   "url": "https://farside.co.uk/btc/",
+   "note": ""
+  },
+  {
+   "name": "Kalshi Fed markets (KXFED)",
+   "url": "https://api.elections.kalshi.com/trade-api/v2/events?series_ticker=KXFED",
+   "note": "the 4 strikes nearest the money read; none was priced between 5% and 95% at the onset"
+  },
+  {
+   "name": "OKX open interest, Bitcoin (5-minute)",
+   "url": "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-volume?ccy=BTC&period=5m",
+   "note": ""
+  },
+  {
+   "name": "OKX liquidations, Bitcoin",
+   "url": "https://www.okx.com/api/v5/public/liquidation-orders?instType=SWAP&state=filled&uly=BTC-USDT&limit=100",
+   "note": ""
+  },
+  {
+   "name": "OKX funding, Bitcoin",
+   "url": "https://www.okx.com/api/v5/public/funding-rate-history?instId=BTC-USDT-SWAP&limit=100",
+   "note": ""
+  },
+  {
+   "name": "OKX taker flow, Bitcoin (hourly)",
+   "url": "https://www.okx.com/api/v5/rubik/stat/taker-volume-contract?instId=BTC-USDT-SWAP&period=1H&unit=2&begin=1796342400000&end=1796349600000",
+   "note": ""
+  },
+  {
+   "name": "OKX open interest, Ether (5-minute)",
+   "url": "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-volume?ccy=ETH&period=5m",
+   "note": ""
+  },
+  {
+   "name": "OKX liquidations, Ether",
+   "url": "https://www.okx.com/api/v5/public/liquidation-orders?instType=SWAP&state=filled&uly=ETH-USDT&limit=100",
+   "note": ""
+  },
+  {
+   "name": "OKX funding, Ether",
+   "url": "https://www.okx.com/api/v5/public/funding-rate-history?instId=ETH-USDT-SWAP&limit=100",
+   "note": ""
+  },
+  {
+   "name": "OKX taker flow, Ether (hourly)",
+   "url": "https://www.okx.com/api/v5/rubik/stat/taker-volume-contract?instId=ETH-USDT-SWAP&period=1H&unit=2&begin=1796335200000&end=1796342400000",
+   "note": ""
+  },
+  {
+   "name": "Gate liquidations, Ether",
+   "url": "https://api.gateio.ws/api/v4/futures/usdt/liq_orders?contract=ETH_USDT&from=1796340000&to=1796343600&limit=1000",
+   "note": ""
+  }
+ ],
+ "unread": [
+  {
+   "name": "Nasdaq economic calendar",
+   "why": "left out: read 18 October, its dates come back a day late (its answer for October 15 lists CPI, which BLS schedules for October 14, and its October 16 answer lists PPI, scheduled for October 15) and its time column is headed GMT while reading as Eastern, so no event can be stamped from it without guessing",
+   "url": ""
+  },
+  {
+   "name": "Wire sources, some linked reports",
+   "why": "not read: CoinDesk (HTTP 429); CoinDesk (HTTP 429); The Block (HTTP 403); CoinDesk (HTTP 429); The Block (HTTP 403); CoinDesk (HTTP 429)",
+   "url": ""
+  },
+  {
+   "name": "Hyperliquid liquidations",
+   "why": "not read: its public info API publishes no market-wide liquidation history; a liquidation shows only in the liquidated account's own fills",
+   "url": ""
+  },
+  {
+   "name": "Exchange listing notices",
+   "why": "not read for Bitcoin and Ether: a listing notice names a coin being added or removed, and the desk reads them for the Big movers",
+   "url": ""
+  },
+  {
+   "name": "EDGAR 8-K filings",
+   "why": "not read: the search gives the day, not the time",
+   "url": ""
+  },
+  {
+   "name": "Gate liquidations, Bitcoin",
+   "why": "HTTP 504",
+   "url": "https://api.gateio.ws/api/v4/futures/usdt/liq_orders?contract=BTC_USDT&from=1796346600&to=1796350200&limit=1000"
+  }
+ ],
+ "date_et": "2026-12-04",
+ "slot": "evening",
+ "today_composed_utc": "2026-12-04T23:19:34Z"
+}

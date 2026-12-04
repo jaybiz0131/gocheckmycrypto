@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-04T20:44:01Z",
+ "checked_utc": "2026-12-04T23:19:25Z",
  "sources": [
   {
    "name": "SEC Press Releases",
@@ -52,7 +52,7 @@
    "tier": "major",
    "state": "OK",
    "detail": "HTTP 200",
-   "items": 37,
+   "items": 38,
    "newest_age_h": null,
    "lane_state": "OK"
   },
@@ -160,11 +160,11 @@
    "kind": "rss",
    "url": "https://www.justice.gov/news/rss?type=press_release&m=1",
    "tier": "primary",
-   "state": "CHALLENGED",
-   "detail": "HTTP 403",
-   "items": 0,
+   "state": "OK",
+   "detail": "HTTP 200",
+   "items": 25,
    "newest_age_h": null,
-   "lane_state": "CHALLENGED"
+   "lane_state": "OK"
   },
   {
    "name": "MarketWatch",

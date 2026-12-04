@@ -1,0 +1,163 @@
+{
+ "date_et": "2026-12-04",
+ "slot": "evening",
+ "published_utc": "2026-12-04T23:18:48Z",
+ "first_utc": "2026-12-04T23:18:48Z",
+ "direction": "down",
+ "direction_basis": "et_day",
+ "title": "Why is crypto down today? Friday, December 4, 2026",
+ "h1": "Why is crypto down today? Friday, December 4, 2026",
+ "stamp_label": "Evening Brief, 6:18 PM ET",
+ "composed_utc": "2026-12-04T23:19:34Z",
+ "board_stamp_et": "6:15 PM ET on Dec 4",
+ "answer": [
+  "On Friday, December 4, Bitcoin was down 14.77% since midnight ET, to $44,280.",
+  "Over the last 24 hours it was down 17.48%.",
+  "Ether was down 14.55% over the same 24 hours.",
+  "Among the Top 100, PIEVERSE gained 6.87% and MNT lost 32.46% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 44280,
+  "chg": -17.48,
+  "chg_day": -14.77
+ },
+ "eth": {
+  "price": 1395.58,
+  "chg": -14.55
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "chg": 6.87,
+   "slug": "pieverse"
+  },
+  {
+   "symbol": "XAUT",
+   "name": "Tether Gold",
+   "chg": 0.76,
+   "slug": "xaut"
+  },
+  {
+   "symbol": "PAXG",
+   "name": "PAX Gold",
+   "chg": 0.45,
+   "slug": "paxg"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "MNT",
+   "name": "Mantle",
+   "chg": -32.46,
+   "slug": "mnt"
+  },
+  {
+   "symbol": "DOT",
+   "name": "Polkadot",
+   "chg": -24.1,
+   "slug": "dot"
+  },
+  {
+   "symbol": "WLD",
+   "name": "Worldcoin",
+   "chg": -23.36,
+   "slug": "wld"
+  }
+ ],
+ "reported": [
+  {
+   "line": "Bitcoin fell under $46,000 Friday, its lowest in nearly three years, as quantum fears compounded an AI-stock selloff and risk-off trading.",
+   "time": "11:40 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years"
+    }
+   ]
+  },
+  {
+   "line": "Kraken parent Payward cleared a key regulatory hurdle toward becoming a federally chartered U.S. crypto trust bank offering institutional custody.",
+   "time": "6:08 PM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank"
+    }
+   ]
+  },
+  {
+   "line": "Congressional Democrats urged Trump's top banking regulator to consider revoking World Liberty Financial's bank charter following recent crypto market turmoil.",
+   "time": "3:37 PM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714"
+    }
+   ]
+  },
+  {
+   "line": "The U.S. economy unexpectedly lost 6,000 jobs in November while the unemployment rate fell to 4%, with markets still pricing a Fed rate hike next week.",
+   "time": "8:32 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": 3.5,
+   "window": "one trading day, 04 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:15 PM ET on Dec 4",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 433392,
+   "shorts": 271225,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "6:15 PM ET on Dec 4",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0036,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:15 PM ET on Dec 4",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 6,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:15 PM ET on Dec 4",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}

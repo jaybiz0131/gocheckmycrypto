@@ -1,0 +1,428 @@
+{
+ "what": "The verdict under 'Why it moved': the grade computed by code from the evidence record (why_evidence.py) on the page's window, the graded line built from phrases, and the model's two checked sentences when they passed every check.",
+ "date_et": "2026-12-04",
+ "slot": "evening",
+ "window": {
+  "start_utc": "2026-12-03T23:15:16Z",
+  "end_utc": "2026-12-04T23:15:16Z",
+  "hours": 24
+ },
+ "evidence_made_utc": "2026-12-04T23:19:34Z",
+ "made_utc": "2026-12-04T23:20:37Z",
+ "timing_rule": {
+  "version": "2026-10-20",
+  "source": "AUDIT.md section 3.1; strategist's rulings of October 19, 2026 and October 20, 2026 (J-8)",
+  "lead_min": 60,
+  "done_max_pct": 25.0,
+  "share_min_pct": 40.0
+ },
+ "day": {
+  "basis": "et_day",
+  "date": "2026-12-04",
+  "BTC": -14.77,
+  "ETH": -12.16
+ },
+ "coins": {
+  "BTC": {
+   "sym": "BTC",
+   "name": "Bitcoin",
+   "kind": "graded",
+   "grade": "Unclear",
+   "cand": null,
+   "refs": [],
+   "dir": "down",
+   "reasons": [
+    "no candidate passes the timing test"
+   ],
+   "phrases": [
+    "No reported event lines up with this move.",
+    "In the hour the run began, the market readings show risk-off across assets."
+   ],
+   "phrases_sec": [
+    "No reported event lines up with this move.",
+    ""
+   ],
+   "line": [
+    "No reported event lines up with this move.",
+    "In the hour the run began, the market readings show risk-off across assets."
+   ],
+   "required": [
+    0
+   ],
+   "readings": {
+    "hour": "onset",
+    "start_utc": "2026-12-04T01:10:00Z",
+    "end_utc": "2026-12-04T02:10:00Z",
+    "rows": [
+     {
+      "key": "ETH",
+      "label": "Ether",
+      "value": -1.04,
+      "unit": "pct"
+     },
+     {
+      "key": "ES=F",
+      "label": "S&P 500 futures",
+      "value": -0.15,
+      "unit": "pct"
+     },
+     {
+      "key": "NQ=F",
+      "label": "Nasdaq 100 futures",
+      "value": -0.48,
+      "unit": "pct"
+     },
+     {
+      "key": "DX-Y.NYB",
+      "label": "Dollar index",
+      "value": -0.04,
+      "unit": "pct"
+     },
+     {
+      "key": "^TNX",
+      "label": "10-year Treasury yield",
+      "value": null,
+      "unit": "bp"
+     },
+     {
+      "key": "ZT=F",
+      "label": "2-year Treasury note futures",
+      "value": 0.01,
+      "unit": "pct"
+     },
+     {
+      "key": "GC=F",
+      "label": "Gold futures",
+      "value": -0.7,
+      "unit": "pct"
+     },
+     {
+      "key": "CL=F",
+      "label": "Oil futures (WTI)",
+      "value": -0.28,
+      "unit": "pct"
+     },
+     {
+      "key": "^VIX",
+      "label": "VIX",
+      "value": null,
+      "unit": "pct"
+     }
+    ],
+    "patterns": [
+     "risk-off across assets"
+    ],
+    "shut": false,
+    "onset_rows": [
+     [
+      "BTC",
+      -1.88
+     ],
+     [
+      "ETH",
+      -1.04
+     ],
+     [
+      "ES=F",
+      -0.15
+     ],
+     [
+      "NQ=F",
+      -0.48
+     ],
+     [
+      "DX-Y.NYB",
+      -0.04
+     ],
+     [
+      "^TNX",
+      null
+     ],
+     [
+      "ZT=F",
+      0.01
+     ],
+     [
+      "GC=F",
+      -0.7
+     ],
+     [
+      "CL=F",
+      -0.28
+     ],
+     [
+      "^VIX",
+      null
+     ],
+     [
+      "IBIT",
+      null
+     ],
+     [
+      "FBTC",
+      null
+     ],
+     [
+      "oi",
+      -1.37
+     ],
+     [
+      "liq",
+      null
+     ],
+     [
+      "taker",
+      null
+     ],
+     [
+      "funding",
+      0.0036
+     ]
+    ],
+    "onset_patterns": [
+     "risk-off across assets"
+    ],
+    "onset_shut": false
+   },
+   "basis": "et_day",
+   "window_words": "since midnight ET",
+   "move_pct": -14.77,
+   "text": [
+    "No reported event lines up with this move.",
+    "In the hour the run began, the market readings show risk-off across assets."
+   ],
+   "by": "model",
+   "fail_reason": null,
+   "corrections": [],
+   "url": "/why/2026-12-04-bitcoin",
+   "check": [
+    {
+     "sentence": 1,
+     "claim": "No reported event lines up with this move.",
+     "why": "The sentence repeats the first phrase word for word. It adds no cause, time, figure, direction or prediction beyond what the phrase carries.",
+     "stands": true
+    },
+    {
+     "sentence": 2,
+     "claim": "In the hour the run began, the market readings show risk-off across assets.",
+     "why": "The sentence repeats the second phrase word for word. It keeps the same time (the hour the run began) and the same direction (risk-off across assets), and adds nothing.",
+     "stands": true
+    }
+   ]
+  },
+  "ETH": {
+   "sym": "ETH",
+   "name": "Ether",
+   "kind": "graded",
+   "grade": "Unclear",
+   "cand": null,
+   "refs": [],
+   "dir": "down",
+   "reasons": [
+    "no candidate passes the timing test"
+   ],
+   "phrases": [
+    "No reported event lines up with this move.",
+    "In the hour the run began, the market readings show coin-specific."
+   ],
+   "phrases_sec": [
+    "No reported event lines up with this move.",
+    ""
+   ],
+   "line": [
+    "No reported event lines up with this move.",
+    "In the hour the run began, the market readings show coin-specific."
+   ],
+   "required": [
+    0
+   ],
+   "readings": {
+    "hour": "onset",
+    "start_utc": "2026-12-03T23:20:00Z",
+    "end_utc": "2026-12-04T00:20:00Z",
+    "rows": [
+     {
+      "key": "BTC",
+      "label": "Bitcoin",
+      "value": -1.45,
+      "unit": "pct"
+     },
+     {
+      "key": "ES=F",
+      "label": "S&P 500 futures",
+      "value": -0.15,
+      "unit": "pct"
+     },
+     {
+      "key": "NQ=F",
+      "label": "Nasdaq 100 futures",
+      "value": -0.13,
+      "unit": "pct"
+     },
+     {
+      "key": "DX-Y.NYB",
+      "label": "Dollar index",
+      "value": null,
+      "unit": "pct"
+     },
+     {
+      "key": "^TNX",
+      "label": "10-year Treasury yield",
+      "value": null,
+      "unit": "bp"
+     },
+     {
+      "key": "ZT=F",
+      "label": "2-year Treasury note futures",
+      "value": 0.0,
+      "unit": "pct"
+     },
+     {
+      "key": "GC=F",
+      "label": "Gold futures",
+      "value": 0.22,
+      "unit": "pct"
+     },
+     {
+      "key": "CL=F",
+      "label": "Oil futures (WTI)",
+      "value": 0.02,
+      "unit": "pct"
+     },
+     {
+      "key": "^VIX",
+      "label": "VIX",
+      "value": null,
+      "unit": "pct"
+     }
+    ],
+    "patterns": [
+     "coin-specific"
+    ],
+    "shut": false,
+    "onset_rows": [
+     [
+      "ETH",
+      -0.69
+     ],
+     [
+      "BTC",
+      -1.45
+     ],
+     [
+      "ES=F",
+      -0.15
+     ],
+     [
+      "NQ=F",
+      -0.13
+     ],
+     [
+      "DX-Y.NYB",
+      null
+     ],
+     [
+      "^TNX",
+      null
+     ],
+     [
+      "ZT=F",
+      0.0
+     ],
+     [
+      "GC=F",
+      0.22
+     ],
+     [
+      "CL=F",
+      0.02
+     ],
+     [
+      "^VIX",
+      null
+     ],
+     [
+      "IBIT",
+      null
+     ],
+     [
+      "FBTC",
+      null
+     ],
+     [
+      "oi",
+      0.53
+     ],
+     [
+      "liq",
+      null
+     ],
+     [
+      "taker",
+      null
+     ],
+     [
+      "liq-gate",
+      null
+     ],
+     [
+      "funding",
+      0.0082
+     ]
+    ],
+    "onset_patterns": [
+     "coin-specific"
+    ],
+    "onset_shut": false
+   },
+   "basis": "et_day",
+   "window_words": "since midnight ET",
+   "move_pct": -12.16,
+   "text": [
+    "No reported event lines up with this move.",
+    "In the hour the run began, the market readings show coin-specific."
+   ],
+   "by": "model",
+   "fail_reason": null,
+   "corrections": [],
+   "url": "/why/2026-12-04-ether",
+   "check": [
+    {
+     "sentence": 1,
+     "claim": "No reported event lines up with this move.",
+     "why": "The first phrase is identical to this sentence. It states that no reported event lines up with the move, and nothing is added or changed.",
+     "stands": true
+    },
+    {
+     "sentence": 2,
+     "claim": "In the hour the run began, the market readings show coin-specific.",
+     "why": "The second phrase is identical to this sentence. It carries the same hour (when the run began) and the same coin-specific reading, with nothing added.",
+     "stands": true
+    }
+   ]
+  }
+ },
+ "spend": {
+  "kind": "run",
+  "date": "2026-12-04",
+  "slot": "evening",
+  "t": "2026-12-04T23:20:37Z",
+  "calls": 4,
+  "tokens": 2425,
+  "usd": 0.005342,
+  "by_stage": {
+   "verdict_draft": 0.000388,
+   "verdict_check": 0.004954
+  },
+  "models": {
+   "verdict_draft": "claude-haiku-5-5",
+   "verdict_check": "claude-sonnet-5-5"
+  },
+  "day_usd": 0.016016,
+  "cap_usd": 1.5,
+  "coins": {
+   "BTC": "Unclear (model)",
+   "ETH": "Unclear (model)"
+  }
+ }
+}
