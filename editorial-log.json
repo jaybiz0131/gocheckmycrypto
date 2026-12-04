@@ -1,23 +1,6 @@
 [
  {
   "date": "2026-08-22",
-  "approved": 3,
-  "rejected": [
-   {
-    "id": "c028",
-    "headline": "Shinhan Bank Partners With Solana Ecosystem for Tokenized Fund Proof of Concept",
-    "category": "accuracy",
-    "reasons": [
-     "No brief exists for this story. Per protocol, every fact must trace to the draft's cited sources or be rejected.",
-     "The draft cites a single source (The Block URL) but does not exist in the input for verification.",
-     "Without a brief to validate against, and without access to the cited URL's actual content, the approval workflow cannot verify: (1) that Shinhan Bank announced this partnership, (2) that the participants are the Solana Foundation, Etherfuse, and Orca, (3) that it is a proof-of-concept for a Korean won-denominated tokenized fund, or (4) that The Block reported these facts.",
-     "The draft asserts specific institutional partnerships and blockchain mechanics that cannot be confirmed against research materials provided to the approval stage."
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-08-22",
   "approved": 1,
   "rejected": [
    {
@@ -5062,6 +5045,38 @@
     "category": "accuracy",
     "reasons": [
      "The draft body contains only two sentences of substance, both of which are paraphrases of the brief's core_claim and bear_case. The brief identifies multiple open_questions that are critical to the story\u2014specifically which cryptographic algorithms are threatened, which eight tech giants are involved, the timeline for upgrades, and whether Bitcoin's ECDSA and SHA-256 are at risk\u2014but none of this appears in the draft. The brief is thin (thin=true, only 2 data_points), and a short tight story is acceptable, but this draft does not substantiate even the basic claim: it asserts 'U.S. agencies have reported' and 'eight major technology companies have called' without naming any agency, any company, any algorithm, or any specific finding. The draft reads as a skeleton that cannot stand without the information the brief itself acknowledges is missing. The story either needs those specifics from the source, or it should not run."
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "approved": 2,
+  "rejected": [
+   {
+    "id": "c068",
+    "headline": "Nine Bitcoin Developers Target January 2027 for Post-Quantum Signature Proposals",
+    "category": "accuracy",
+    "reasons": [
+     "The draft states 'The bitcoin price fell about 15% on the fears' in the developers' statement section. This claim does not appear in the brief's data_points and is not attributed to any named source in the draft body. It is a smuggled fact\u2014introduced without briefing and without inline attribution. This is a factual claim about market price movement that must trace to research or be removed.",
+     "The draft also contains 'Nine developers signed the statement: Antoine Poinsot, Cory Fields, Greg Sanders, Jonas Nick, Matt Corallo, Michael Ford, Murch, Pieter Wuille and Tim Ruffing' and later 'The developers plan to draft proposals for transacting safely on Bitcoin without relying solely on elliptic curve cryptography by January 31, 2027'\u2014both are traced and correct. However, the price movement claim violates the hard rule that facts exist only in the brief."
+    ]
+   },
+   {
+    "id": "c002",
+    "headline": "CFTC Finalizes Rule Establishing Framework for Event Contract Review",
+    "category": "accuracy",
+    "reasons": [
+     "The draft body contains no mention of a '125,000-contract threshold,' but the brief's bear_case explicitly flags this: 'The rule does not specify a contract threshold or volume metric (the story headline mentions 125,000 contracts, but this figure does not appear in the official CFTC source text, limiting sourcing for that claim).' This signals the brief author discovered a headline claim that lacks source support in the CFTC press release itself. The draft does not carry this claim, so the draft itself is clean\u2014but the brief explicitly warns that any attempt to include '125,000' would violate sourcing. The title does not appear in the input draft body, so this particular draft does not smuggle the unverified figure. However, the brief is thin (thin=true, source_chars=1543), and the bear_case raises a critical unresolved question about whether the threshold exists in the rule text. The draft's bottom_line states 'the press release does not detail the factors or timeline the Commission will apply when reviewing individual contracts,' which is correct and traces to the brief's bear_case item 2. All claims in the draft body trace to data_points. The draft is accurate."
+    ]
+   },
+   {
+    "id": "c016",
+    "headline": "Ripple Accelerates XRP Ledger Quantum-Safe Roadmap to 2027, Lacks Deployment Date",
+    "category": "accuracy",
+    "reasons": [
+     "Brief core_claim states target was 'accelerated to 2027' from '2028'. Draft opens with 'accelerated its XRP Ledger quantum-safety roadmap to a 2027 priority' but then states 'moving the target forward from a prior 2028 endpoint announced in April.' This correctly captures the brief. However, the brief's data_point #1 says 'Ripple's April roadmap targeted a full switch to post-quantum signatures by 2028,' and data_point #2 says Ripple 'has made quantum safety for XRP Ledger a 2027 priority (shifted from 2028 target).' The draft does not clarify whether 2027 is now the FULL SWITCH DATE or merely a PRIORITY YEAR with deployment still unspecified\u2014this is the crux of the story (gap between acceleration and execution), yet the draft leaves it ambiguous. The second paragraph correctly states 'Ripple has not yet released a mainnet deployment date,' but by then the lead has already created potential reader confusion about whether 2027 is the deployment date or merely a planning priority.",
+     "Brief's open_questions explicitly ask 'What is the actual mainnet deployment date?' and the angle emphasizes 'without a specific mainnet date...XRP holders cannot prepare.' The draft should open on the gap, not on the acceleration, to avoid misleading readers into thinking 2027 is now the go-live year. Lead structure inverts the story's real liability."
     ]
    }
   ]
