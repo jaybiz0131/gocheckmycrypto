@@ -1,0 +1,2148 @@
+{
+ "what": "Big movers, checked: the gate on the Board's top 100 (AUDIT.md 3.1 and 3.2), and for each coin past it the evidence by 9.2's rules with the coin's own candidates. Measured by code.",
+ "window": {
+  "start_utc": "2026-12-03T13:16:33Z",
+  "end_utc": "2026-12-04T13:16:33Z",
+  "hours": 24
+ },
+ "made_utc": "2026-12-04T13:18:54Z",
+ "gate": {
+  "rule": {
+   "version": "2026-10-19",
+   "source": "AUDIT.md section 3.1, the row 'Any top-100 coin', and section 3.2",
+   "move_min_pct": 10.0,
+   "vol_multiple_min": 2.5,
+   "excess_min_pts": 6.0,
+   "history_days": 30,
+   "per_slot": 8,
+   "per_day": 10
+  },
+  "board_utc": "2026-12-04T13:16:33Z",
+  "before_day": "2026-12-03",
+  "btc_24h_pct": -0.85,
+  "passed": [
+   {
+    "sym": "ZEC",
+    "name": "Zcash",
+    "gecko_id": "zcash",
+    "rank": 10,
+    "pos": 9,
+    "move_pct": 28.14,
+    "vol_pct": 6.4,
+    "multiple": 4.4,
+    "beta": 1.367,
+    "btc_pct": -0.85,
+    "predicted_pct": -1.16,
+    "excess_pts": 29.3,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": true
+    },
+    "pass": true,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   }
+  ],
+  "over_cap": [],
+  "failed": [
+   {
+    "sym": "WLFI",
+    "name": "World Liberty Financial",
+    "gecko_id": "world-liberty-financial",
+    "rank": 123,
+    "pos": 93,
+    "move_pct": -12.75,
+    "vol_pct": 10.61,
+    "multiple": 1.2,
+    "beta": 0.268,
+    "btc_pct": -0.85,
+    "predicted_pct": -0.23,
+    "excess_pts": -12.52,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "M",
+    "name": "MemeCore",
+    "gecko_id": "memecore",
+    "rank": 49,
+    "pos": 40,
+    "move_pct": -11.38,
+    "vol_pct": 5.15,
+    "multiple": 2.21,
+    "beta": 0.178,
+    "btc_pct": -0.85,
+    "predicted_pct": -0.15,
+    "excess_pts": -11.23,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "ZRO",
+    "name": "LayerZero",
+    "gecko_id": "layerzero",
+    "rank": 112,
+    "pos": 87,
+    "move_pct": -8.9,
+    "vol_pct": 5.55,
+    "multiple": 1.6,
+    "beta": 1.24,
+    "btc_pct": -0.85,
+    "predicted_pct": -1.05,
+    "excess_pts": -7.85,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "VVV",
+    "name": "Venice Token",
+    "gecko_id": "venice-token",
+    "rank": 62,
+    "pos": 49,
+    "move_pct": 7.01,
+    "vol_pct": 7.84,
+    "multiple": 0.89,
+    "beta": 1.562,
+    "btc_pct": -0.85,
+    "predicted_pct": -1.33,
+    "excess_pts": 8.34,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   }
+  ],
+  "left_out": [
+   {
+    "sym": "STABLE",
+    "name": "\u200b\u200bStable",
+    "gecko_id": "stable-2",
+    "rank": 97,
+    "pos": 75,
+    "move_pct": 17.42,
+    "why": "the desk holds no stored daily closes for it"
+   }
+  ],
+  "own_card": [],
+  "log": [
+   "movers: gate PASS ZEC +28.14%, 4.40x its 30-day daily volatility of 6.40%, +29.30 points beyond its Bitcoin beta of 1.367 (Bitcoin -0.85%)",
+   "movers: left out STABLE +17.42%: the desk holds no stored daily closes for it; never estimated",
+   "movers: 4 coin(s) passed one leg and failed another (the per-coin log ran through 2026-11-02)"
+  ],
+  "crash": {
+   "day": false,
+   "why": [],
+   "btc_pct": -0.85,
+   "market_pct": -0.03,
+   "past_move": 4,
+   "measured_past_move": 3,
+   "with_market": 0
+  },
+  "used_today": 0
+ },
+ "coins": {
+  "ZEC": {
+   "gate": {
+    "sym": "ZEC",
+    "name": "Zcash",
+    "gecko_id": "zcash",
+    "rank": 10,
+    "pos": 9,
+    "move_pct": 28.14,
+    "vol_pct": 6.4,
+    "multiple": 4.4,
+    "beta": 1.367,
+    "btc_pct": -0.85,
+    "predicted_pct": -1.16,
+    "excess_pts": 29.3,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": true
+    },
+    "pass": true,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   "gecko_id": "zcash",
+   "name": "Zcash",
+   "rank": 10,
+   "pos": 9,
+   "slug": "zcash",
+   "volume_vs_7d": {
+    "ratio": 3.76,
+    "avg_usd": 716497473
+   },
+   "evidence": {
+    "what": "The evidence for a Big mover, by 9.2's rules (why_evidence.py): the coin's series, its own candidates (the wire items, listing and delisting notices, unlocks and hacks that name it), the timing test and the onset hour's readings. Measured by code; no model call; no grade.",
+    "window": {
+     "start_utc": "2026-12-03T13:16:33Z",
+     "end_utc": "2026-12-04T13:16:33Z",
+     "hours": 24
+    },
+    "made_utc": "2026-12-04T13:18:54Z",
+    "candidates": [],
+    "source_cuts": [],
+    "coins": {
+     "ZEC": {
+      "series": {
+       "source": "Coinbase 5-minute candles",
+       "url": "https://api.exchange.coinbase.com/products/ZEC-USD/candles?granularity=300&start=2026-12-03T13:16:33Z&end=2026-12-04T13:16:33Z",
+       "bar_min": 5,
+       "points": [
+        [
+         1796304300,
+         723.17
+        ],
+        [
+         1796304600,
+         728.46
+        ],
+        [
+         1796304900,
+         737.28
+        ],
+        [
+         1796305200,
+         737.29
+        ],
+        [
+         1796305500,
+         753.52
+        ],
+        [
+         1796305800,
+         758.5
+        ],
+        [
+         1796306100,
+         755.29
+        ],
+        [
+         1796306400,
+         764.17
+        ],
+        [
+         1796306700,
+         787.03
+        ],
+        [
+         1796307000,
+         818.89
+        ],
+        [
+         1796307300,
+         801.44
+        ],
+        [
+         1796307600,
+         808.66
+        ],
+        [
+         1796307900,
+         808.63
+        ],
+        [
+         1796308200,
+         823.71
+        ],
+        [
+         1796308500,
+         854.0
+        ],
+        [
+         1796308800,
+         884.77
+        ],
+        [
+         1796309100,
+         857.35
+        ],
+        [
+         1796309400,
+         840.08
+        ],
+        [
+         1796309700,
+         867.76
+        ],
+        [
+         1796310000,
+         855.87
+        ],
+        [
+         1796310300,
+         859.45
+        ],
+        [
+         1796310600,
+         855.1
+        ],
+        [
+         1796310900,
+         861.9
+        ],
+        [
+         1796311200,
+         874.67
+        ],
+        [
+         1796311500,
+         867.02
+        ],
+        [
+         1796311800,
+         891.39
+        ],
+        [
+         1796312100,
+         897.05
+        ],
+        [
+         1796312400,
+         881.42
+        ],
+        [
+         1796312700,
+         891.66
+        ],
+        [
+         1796313000,
+         885.24
+        ],
+        [
+         1796313300,
+         889.76
+        ],
+        [
+         1796313600,
+         885.75
+        ],
+        [
+         1796313900,
+         910.54
+        ],
+        [
+         1796314200,
+         900.21
+        ],
+        [
+         1796314500,
+         896.75
+        ],
+        [
+         1796314800,
+         892.86
+        ],
+        [
+         1796315100,
+         897.28
+        ],
+        [
+         1796315400,
+         903.2
+        ],
+        [
+         1796315700,
+         905.42
+        ],
+        [
+         1796316000,
+         901.08
+        ],
+        [
+         1796316300,
+         899.78
+        ],
+        [
+         1796316600,
+         892.94
+        ],
+        [
+         1796316900,
+         894.2
+        ],
+        [
+         1796317200,
+         889.18
+        ],
+        [
+         1796317500,
+         879.39
+        ],
+        [
+         1796317800,
+         876.55
+        ],
+        [
+         1796318100,
+         875.2
+        ],
+        [
+         1796318400,
+         879.07
+        ],
+        [
+         1796318700,
+         875.83
+        ],
+        [
+         1796319000,
+         878.7
+        ],
+        [
+         1796319300,
+         885.85
+        ],
+        [
+         1796319600,
+         886.26
+        ],
+        [
+         1796319900,
+         893.53
+        ],
+        [
+         1796320200,
+         887.85
+        ],
+        [
+         1796320500,
+         881.55
+        ],
+        [
+         1796320800,
+         877.08
+        ],
+        [
+         1796321100,
+         878.58
+        ],
+        [
+         1796321400,
+         877.0
+        ],
+        [
+         1796321700,
+         864.93
+        ],
+        [
+         1796322000,
+         865.62
+        ],
+        [
+         1796322300,
+         870.7
+        ],
+        [
+         1796322600,
+         874.45
+        ],
+        [
+         1796322900,
+         887.55
+        ],
+        [
+         1796323200,
+         913.6
+        ],
+        [
+         1796323500,
+         920.22
+        ],
+        [
+         1796323800,
+         919.4
+        ],
+        [
+         1796324100,
+         925.0
+        ],
+        [
+         1796324400,
+         921.12
+        ],
+        [
+         1796324700,
+         932.86
+        ],
+        [
+         1796325000,
+         934.34
+        ],
+        [
+         1796325300,
+         932.82
+        ],
+        [
+         1796325600,
+         928.22
+        ],
+        [
+         1796325900,
+         925.6
+        ],
+        [
+         1796326200,
+         905.42
+        ],
+        [
+         1796326500,
+         906.93
+        ],
+        [
+         1796326800,
+         898.31
+        ],
+        [
+         1796327100,
+         915.19
+        ],
+        [
+         1796327400,
+         911.41
+        ],
+        [
+         1796327700,
+         910.28
+        ],
+        [
+         1796328000,
+         902.11
+        ],
+        [
+         1796328300,
+         898.65
+        ],
+        [
+         1796328600,
+         907.69
+        ],
+        [
+         1796328900,
+         932.0
+        ],
+        [
+         1796329200,
+         913.36
+        ],
+        [
+         1796329500,
+         906.86
+        ],
+        [
+         1796329800,
+         908.69
+        ],
+        [
+         1796330100,
+         913.33
+        ],
+        [
+         1796330400,
+         919.71
+        ],
+        [
+         1796330700,
+         910.56
+        ],
+        [
+         1796331000,
+         921.27
+        ],
+        [
+         1796331300,
+         929.77
+        ],
+        [
+         1796331600,
+         928.51
+        ],
+        [
+         1796331900,
+         929.07
+        ],
+        [
+         1796332200,
+         928.45
+        ],
+        [
+         1796332500,
+         932.95
+        ],
+        [
+         1796332800,
+         957.09
+        ],
+        [
+         1796333100,
+         953.2
+        ],
+        [
+         1796333400,
+         949.77
+        ],
+        [
+         1796333700,
+         943.68
+        ],
+        [
+         1796334000,
+         932.3
+        ],
+        [
+         1796334300,
+         933.98
+        ],
+        [
+         1796334600,
+         934.0
+        ],
+        [
+         1796334900,
+         930.73
+        ],
+        [
+         1796335200,
+         933.39
+        ],
+        [
+         1796335500,
+         942.93
+        ],
+        [
+         1796335800,
+         945.04
+        ],
+        [
+         1796336100,
+         956.08
+        ],
+        [
+         1796336400,
+         953.56
+        ],
+        [
+         1796336700,
+         953.19
+        ],
+        [
+         1796337000,
+         973.08
+        ],
+        [
+         1796337300,
+         967.17
+        ],
+        [
+         1796337600,
+         967.81
+        ],
+        [
+         1796337900,
+         969.09
+        ],
+        [
+         1796338200,
+         962.0
+        ],
+        [
+         1796338500,
+         952.06
+        ],
+        [
+         1796338800,
+         960.05
+        ],
+        [
+         1796339100,
+         957.2
+        ],
+        [
+         1796339400,
+         952.8
+        ],
+        [
+         1796339700,
+         950.33
+        ],
+        [
+         1796340000,
+         945.82
+        ],
+        [
+         1796340300,
+         938.37
+        ],
+        [
+         1796340600,
+         938.02
+        ],
+        [
+         1796340900,
+         938.54
+        ],
+        [
+         1796341200,
+         942.95
+        ],
+        [
+         1796341500,
+         946.28
+        ],
+        [
+         1796341800,
+         949.44
+        ],
+        [
+         1796342100,
+         946.8
+        ],
+        [
+         1796342400,
+         942.65
+        ],
+        [
+         1796342700,
+         940.52
+        ],
+        [
+         1796343000,
+         938.91
+        ],
+        [
+         1796343300,
+         936.34
+        ],
+        [
+         1796343600,
+         933.47
+        ],
+        [
+         1796343900,
+         942.42
+        ],
+        [
+         1796344200,
+         949.02
+        ],
+        [
+         1796344500,
+         955.48
+        ],
+        [
+         1796344800,
+         953.22
+        ],
+        [
+         1796345100,
+         958.71
+        ],
+        [
+         1796345400,
+         951.12
+        ],
+        [
+         1796345700,
+         952.1
+        ],
+        [
+         1796346000,
+         945.85
+        ],
+        [
+         1796346300,
+         946.28
+        ],
+        [
+         1796346600,
+         963.54
+        ],
+        [
+         1796346900,
+         963.41
+        ],
+        [
+         1796347200,
+         955.41
+        ],
+        [
+         1796347500,
+         955.44
+        ],
+        [
+         1796347800,
+         954.76
+        ],
+        [
+         1796348100,
+         948.91
+        ],
+        [
+         1796348400,
+         957.18
+        ],
+        [
+         1796348700,
+         962.77
+        ],
+        [
+         1796349000,
+         956.89
+        ],
+        [
+         1796349300,
+         961.97
+        ],
+        [
+         1796349600,
+         949.69
+        ],
+        [
+         1796349900,
+         946.84
+        ],
+        [
+         1796350200,
+         948.32
+        ],
+        [
+         1796350500,
+         937.45
+        ],
+        [
+         1796350800,
+         931.95
+        ],
+        [
+         1796351100,
+         939.31
+        ],
+        [
+         1796351400,
+         942.17
+        ],
+        [
+         1796351700,
+         945.95
+        ],
+        [
+         1796352000,
+         935.71
+        ],
+        [
+         1796352300,
+         932.85
+        ],
+        [
+         1796352600,
+         934.64
+        ],
+        [
+         1796352900,
+         927.18
+        ],
+        [
+         1796353200,
+         930.47
+        ],
+        [
+         1796353500,
+         926.69
+        ],
+        [
+         1796353800,
+         918.89
+        ],
+        [
+         1796354100,
+         919.98
+        ],
+        [
+         1796354400,
+         916.51
+        ],
+        [
+         1796354700,
+         921.91
+        ],
+        [
+         1796355000,
+         921.96
+        ],
+        [
+         1796355300,
+         920.52
+        ],
+        [
+         1796355600,
+         914.02
+        ],
+        [
+         1796355900,
+         916.54
+        ],
+        [
+         1796356200,
+         912.82
+        ],
+        [
+         1796356500,
+         913.67
+        ],
+        [
+         1796356800,
+         911.15
+        ],
+        [
+         1796357100,
+         915.12
+        ],
+        [
+         1796357400,
+         912.82
+        ],
+        [
+         1796357700,
+         911.73
+        ],
+        [
+         1796358000,
+         906.43
+        ],
+        [
+         1796358300,
+         908.83
+        ],
+        [
+         1796358600,
+         911.43
+        ],
+        [
+         1796358900,
+         913.98
+        ],
+        [
+         1796359200,
+         913.06
+        ],
+        [
+         1796359500,
+         915.43
+        ],
+        [
+         1796359800,
+         913.17
+        ],
+        [
+         1796360100,
+         912.92
+        ],
+        [
+         1796360400,
+         908.83
+        ],
+        [
+         1796360700,
+         906.13
+        ],
+        [
+         1796361000,
+         899.45
+        ],
+        [
+         1796361300,
+         901.92
+        ],
+        [
+         1796361600,
+         905.35
+        ],
+        [
+         1796361900,
+         902.05
+        ],
+        [
+         1796362200,
+         899.32
+        ],
+        [
+         1796362500,
+         890.95
+        ],
+        [
+         1796362800,
+         894.33
+        ],
+        [
+         1796363100,
+         895.7
+        ],
+        [
+         1796363400,
+         896.75
+        ],
+        [
+         1796363700,
+         893.01
+        ],
+        [
+         1796364000,
+         892.43
+        ],
+        [
+         1796364300,
+         905.92
+        ],
+        [
+         1796364600,
+         901.89
+        ],
+        [
+         1796364900,
+         903.48
+        ],
+        [
+         1796365200,
+         905.36
+        ],
+        [
+         1796365500,
+         901.81
+        ],
+        [
+         1796365800,
+         899.03
+        ],
+        [
+         1796366100,
+         900.76
+        ],
+        [
+         1796366400,
+         916.09
+        ],
+        [
+         1796366700,
+         920.46
+        ],
+        [
+         1796367000,
+         910.67
+        ],
+        [
+         1796367300,
+         903.35
+        ],
+        [
+         1796367600,
+         906.76
+        ],
+        [
+         1796367900,
+         905.96
+        ],
+        [
+         1796368200,
+         908.88
+        ],
+        [
+         1796368500,
+         904.27
+        ],
+        [
+         1796368800,
+         905.4
+        ],
+        [
+         1796369100,
+         901.08
+        ],
+        [
+         1796369400,
+         906.46
+        ],
+        [
+         1796369700,
+         905.5
+        ],
+        [
+         1796370000,
+         902.44
+        ],
+        [
+         1796370300,
+         901.02
+        ],
+        [
+         1796370600,
+         899.07
+        ],
+        [
+         1796370900,
+         901.26
+        ],
+        [
+         1796371200,
+         905.42
+        ],
+        [
+         1796371500,
+         902.51
+        ],
+        [
+         1796371800,
+         896.74
+        ],
+        [
+         1796372100,
+         889.53
+        ],
+        [
+         1796372400,
+         877.54
+        ],
+        [
+         1796372700,
+         876.48
+        ],
+        [
+         1796373000,
+         867.96
+        ],
+        [
+         1796373300,
+         897.28
+        ],
+        [
+         1796373600,
+         880.79
+        ],
+        [
+         1796373900,
+         875.1
+        ],
+        [
+         1796374200,
+         872.52
+        ],
+        [
+         1796374500,
+         878.89
+        ],
+        [
+         1796374800,
+         886.51
+        ],
+        [
+         1796375100,
+         885.48
+        ],
+        [
+         1796375400,
+         885.49
+        ],
+        [
+         1796375700,
+         884.25
+        ],
+        [
+         1796376000,
+         898.45
+        ],
+        [
+         1796376300,
+         902.05
+        ],
+        [
+         1796376600,
+         897.74
+        ],
+        [
+         1796376900,
+         907.65
+        ],
+        [
+         1796377200,
+         913.8
+        ],
+        [
+         1796377500,
+         905.94
+        ],
+        [
+         1796377800,
+         906.63
+        ],
+        [
+         1796378100,
+         904.3
+        ],
+        [
+         1796378400,
+         906.12
+        ],
+        [
+         1796378700,
+         912.05
+        ],
+        [
+         1796379000,
+         907.76
+        ],
+        [
+         1796379300,
+         903.55
+        ],
+        [
+         1796379600,
+         909.49
+        ],
+        [
+         1796379900,
+         949.41
+        ],
+        [
+         1796380200,
+         938.44
+        ],
+        [
+         1796380500,
+         939.32
+        ],
+        [
+         1796380800,
+         930.57
+        ],
+        [
+         1796381100,
+         929.68
+        ],
+        [
+         1796381400,
+         921.98
+        ],
+        [
+         1796381700,
+         915.81
+        ],
+        [
+         1796382000,
+         916.87
+        ],
+        [
+         1796382300,
+         907.55
+        ],
+        [
+         1796382600,
+         907.9
+        ],
+        [
+         1796382900,
+         915.0
+        ],
+        [
+         1796383200,
+         915.72
+        ],
+        [
+         1796383500,
+         916.81
+        ],
+        [
+         1796383800,
+         910.81
+        ],
+        [
+         1796384100,
+         915.96
+        ],
+        [
+         1796384400,
+         915.0
+        ],
+        [
+         1796384700,
+         914.35
+        ],
+        [
+         1796385000,
+         908.15
+        ],
+        [
+         1796385300,
+         914.31
+        ],
+        [
+         1796385600,
+         913.7
+        ],
+        [
+         1796385900,
+         915.11
+        ],
+        [
+         1796386200,
+         919.14
+        ],
+        [
+         1796386500,
+         927.76
+        ],
+        [
+         1796386800,
+         931.59
+        ],
+        [
+         1796387100,
+         937.08
+        ],
+        [
+         1796387400,
+         943.03
+        ],
+        [
+         1796387700,
+         938.03
+        ],
+        [
+         1796388000,
+         932.13
+        ],
+        [
+         1796388300,
+         933.51
+        ],
+        [
+         1796388600,
+         932.24
+        ],
+        [
+         1796388900,
+         926.72
+        ],
+        [
+         1796389200,
+         921.69
+        ],
+        [
+         1796389500,
+         922.01
+        ],
+        [
+         1796389800,
+         921.44
+        ],
+        [
+         1796390100,
+         923.34
+        ]
+       ]
+      },
+      "second": {
+       "source": "OKX 5-minute candles",
+       "url": "https://www.okx.com/api/v5/market/history-candles?instId=ZEC-USDT&bar=5m&after=1796390193000&limit=300",
+       "gap_pts": 0.5
+      },
+      "seconds": [
+       {
+        "source": "OKX 5-minute candles",
+        "url": "https://www.okx.com/api/v5/market/history-candles?instId=ZEC-USDT&bar=5m&after=1796390193000&limit=300",
+        "gap_pts": 0.5
+       },
+       {
+        "source": "Binance 5-minute klines (data-api.binance.vision)",
+        "url": "https://data-api.binance.vision/api/v3/klines?symbol=ZECUSDT&interval=5m&startTime=1796303493000&endTime=1796390193000&limit=300",
+        "gap_pts": 0.5
+       },
+       {
+        "source": "Kraken 5-minute candles",
+        "url": "https://api.kraken.com/0/public/OHLC?pair=ZECUSD&interval=5&since=1796303493",
+        "gap_pts": 1.04
+       }
+      ],
+      "run": {
+       "dir": "up",
+       "start_t": 1796304300,
+       "start_p": 723.17,
+       "end_t": 1796337000,
+       "end_p": 973.08,
+       "pct": 34.558
+      },
+      "tests": [],
+      "mechanics": {
+       "hour_start_utc": "2026-12-03T13:25:00Z",
+       "hour_end_utc": "2026-12-03T14:25:00Z",
+       "rows": [
+        {
+         "key": "ZEC",
+         "label": "Zcash",
+         "value": 11.82,
+         "unit": "pct"
+        },
+        {
+         "key": "BTC",
+         "label": "Bitcoin",
+         "value": 1.57,
+         "unit": "pct"
+        },
+        {
+         "key": "ES=F",
+         "label": "S&P 500 futures",
+         "value": 0.27,
+         "unit": "pct"
+        },
+        {
+         "key": "NQ=F",
+         "label": "Nasdaq 100 futures",
+         "value": 0.5,
+         "unit": "pct"
+        },
+        {
+         "key": "DX-Y.NYB",
+         "label": "Dollar index",
+         "value": 0.07,
+         "unit": "pct"
+        },
+        {
+         "key": "^TNX",
+         "label": "10-year Treasury yield",
+         "value": 2.8,
+         "unit": "bp"
+        },
+        {
+         "key": "ZT=F",
+         "label": "2-year Treasury note futures",
+         "value": -0.05,
+         "unit": "pct"
+        },
+        {
+         "key": "GC=F",
+         "label": "Gold futures",
+         "value": -0.75,
+         "unit": "pct"
+        },
+        {
+         "key": "CL=F",
+         "label": "Oil futures (WTI)",
+         "value": 0.16,
+         "unit": "pct"
+        },
+        {
+         "key": "^VIX",
+         "label": "VIX",
+         "value": -3.86,
+         "unit": "pct"
+        },
+        {
+         "key": "IBIT",
+         "label": "IBIT volume (iShares Bitcoin Trust)",
+         "value": null,
+         "unit": "shares"
+        },
+        {
+         "key": "FBTC",
+         "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+         "value": null,
+         "unit": "shares"
+        },
+        {
+         "key": "oi",
+         "label": "Open interest, OKX",
+         "value": 11.56,
+         "unit": "pct"
+        },
+        {
+         "key": "liq",
+         "label": "Liquidations, OKX",
+         "unread": true,
+         "why": "OKX keeps its latest 100 orders, back to Dec 4, 7:22 AM ET"
+        },
+        {
+         "key": "taker",
+         "label": "Taker flow, OKX ZEC-USDT-SWAP (the hour from 8:00 AM ET, in USDT)",
+         "hour_utc": "2026-12-03T13:00:00Z",
+         "sell_usd": 92763077,
+         "buy_usd": 120305162
+        },
+        {
+         "key": "liq-gate",
+         "label": "Liquidations, Gate",
+         "longs_usd": 31463,
+         "shorts_usd": 429420,
+         "orders": 134,
+         "capped": false
+        },
+        {
+         "key": "funding",
+         "label": "Funding, OKX (the 8-hour period that settled 11:00 AM ET)",
+         "value": -0.0131,
+         "unit": "rate"
+        }
+       ],
+       "beta": 1.367,
+       "excess_pts": 9.67,
+       "patterns": [
+        {
+         "label": "risk-on across assets",
+         "rule": "crypto moved 0.3% or more and stock futures 0.2% or more the same way in the onset hour"
+        },
+        {
+         "label": "coin-specific",
+         "rule": "Zcash moved 1.0 point or more beyond what its 30-day Bitcoin beta (1.367) gives, and that is over half its move"
+        }
+       ]
+      },
+      "event_hours": {}
+     }
+    },
+    "subject": {
+     "sym": "ZEC",
+     "name": "Zcash",
+     "gecko_id": "zcash"
+    },
+    "day": {
+     "stablecoins": null,
+     "etf_btc": null
+    },
+    "read": [
+     {
+      "name": "Bitcoin prices: Coinbase 5-minute candles",
+      "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=300&start=2026-12-03T13:16:33Z&end=2026-12-04T13:16:33Z",
+      "note": ""
+     },
+     {
+      "name": "Bitcoin prices: OKX 5-minute candles",
+      "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT&bar=5m&after=1796390193000&limit=300",
+      "note": ""
+     },
+     {
+      "name": "Bitcoin prices: Binance 5-minute klines (data-api.binance.vision)",
+      "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=5m&startTime=1796303493000&endTime=1796390193000&limit=300",
+      "note": ""
+     },
+     {
+      "name": "Bitcoin prices: Kraken 5-minute candles",
+      "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=5&since=1796303493",
+      "note": ""
+     },
+     {
+      "name": "Binance new listings",
+      "url": "https://www.binance.com/bapi/composite/v1/public/cms/article/list/query?type=1&catalogId=48&pageNo=1&pageSize=20",
+      "note": "20 notice(s) in its answer"
+     },
+     {
+      "name": "Binance delistings",
+      "url": "https://www.binance.com/bapi/composite/v1/public/cms/article/list/query?type=1&catalogId=161&pageNo=1&pageSize=20",
+      "note": "20 notice(s) in its answer"
+     },
+     {
+      "name": "OKX new listings",
+      "url": "https://www.okx.com/api/v5/support/announcements?annType=announcements-new-listings",
+      "note": "20 notice(s) in its answer"
+     },
+     {
+      "name": "OKX delistings",
+      "url": "https://www.okx.com/api/v5/support/announcements?annType=announcements-delistings",
+      "note": "19 notice(s) in its answer"
+     },
+     {
+      "name": "KuCoin new listings",
+      "url": "https://api.kucoin.com/api/v3/announcements?annType=new-listings&pageSize=50",
+      "note": "17 notice(s) in its answer"
+     },
+     {
+      "name": "KuCoin delistings",
+      "url": "https://api.kucoin.com/api/v3/announcements?annType=delistings&pageSize=50",
+      "note": "7 notice(s) in its answer"
+     },
+     {
+      "name": "Bitget listings",
+      "url": "https://api.bitget.com/api/v2/public/annoucements?language=en_US&annType=coin_listings",
+      "note": "10 notice(s) in its answer"
+     },
+     {
+      "name": "Kraken blog (listings)",
+      "url": "https://blog.kraken.com/feed",
+      "note": "6 notice(s) in its answer"
+     },
+     {
+      "name": "Coinbase status notices",
+      "url": "https://status.exchange.coinbase.com/history.rss",
+      "note": "11 notice(s) in its answer"
+     },
+     {
+      "name": "DefiLlama hacks",
+      "url": "https://api.llama.fi/hacks",
+      "note": ""
+     },
+     {
+      "name": "Yahoo 5-minute bars, S&P 500 futures",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?interval=5m&period1=1796303793&period2=1796390193",
+      "note": ""
+     },
+     {
+      "name": "Yahoo 5-minute bars, Nasdaq 100 futures",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=5m&period1=1796303793&period2=1796390193",
+      "note": ""
+     },
+     {
+      "name": "Yahoo 5-minute bars, Dollar index",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&period1=1796303793&period2=1796390193",
+      "note": ""
+     },
+     {
+      "name": "Yahoo 5-minute bars, 10-year Treasury yield",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=5m&period1=1796303793&period2=1796390193",
+      "note": ""
+     },
+     {
+      "name": "Yahoo 5-minute bars, 2-year Treasury note futures",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZT=F?interval=5m&period1=1796303793&period2=1796390193",
+      "note": ""
+     },
+     {
+      "name": "Yahoo 5-minute bars, Gold futures",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?interval=5m&period1=1796303793&period2=1796390193",
+      "note": ""
+     },
+     {
+      "name": "Yahoo 5-minute bars, Oil futures (WTI)",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL=F?interval=5m&period1=1796303793&period2=1796390193",
+      "note": ""
+     },
+     {
+      "name": "Yahoo 5-minute bars, VIX",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=5m&period1=1796303793&period2=1796390193",
+      "note": ""
+     },
+     {
+      "name": "Yahoo 5-minute bars, IBIT volume (iShares Bitcoin Trust)",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IBIT?interval=5m&period1=1796303793&period2=1796390193",
+      "note": ""
+     },
+     {
+      "name": "Yahoo 5-minute bars, FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/FBTC?interval=5m&period1=1796303793&period2=1796390193",
+      "note": ""
+     },
+     {
+      "name": "Zcash prices: Coinbase 5-minute candles",
+      "url": "https://api.exchange.coinbase.com/products/ZEC-USD/candles?granularity=300&start=2026-12-03T13:16:33Z&end=2026-12-04T13:16:33Z",
+      "note": ""
+     },
+     {
+      "name": "Zcash prices: OKX 5-minute candles",
+      "url": "https://www.okx.com/api/v5/market/history-candles?instId=ZEC-USDT&bar=5m&after=1796390193000&limit=300",
+      "note": ""
+     },
+     {
+      "name": "Zcash prices: Binance 5-minute klines (data-api.binance.vision)",
+      "url": "https://data-api.binance.vision/api/v3/klines?symbol=ZECUSDT&interval=5m&startTime=1796303493000&endTime=1796390193000&limit=300",
+      "note": ""
+     },
+     {
+      "name": "Zcash prices: Kraken 5-minute candles",
+      "url": "https://api.kraken.com/0/public/OHLC?pair=ZECUSD&interval=5&since=1796303493",
+      "note": ""
+     },
+     {
+      "name": "CoinMarketCap token unlocks, Zcash",
+      "url": "https://api.coinmarketcap.com/data-api/v3/token-unlock/event?cryptoId=1437&type=past",
+      "note": ""
+     },
+     {
+      "name": "OKX open interest, Zcash (5-minute)",
+      "url": "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-volume?ccy=ZEC&period=5m",
+      "note": ""
+     },
+     {
+      "name": "OKX liquidations, Zcash",
+      "url": "https://www.okx.com/api/v5/public/liquidation-orders?instType=SWAP&state=filled&uly=ZEC-USDT&limit=100",
+      "note": ""
+     },
+     {
+      "name": "OKX funding, Zcash",
+      "url": "https://www.okx.com/api/v5/public/funding-rate-history?instId=ZEC-USDT-SWAP&limit=100",
+      "note": ""
+     },
+     {
+      "name": "OKX taker flow, Zcash (hourly)",
+      "url": "https://www.okx.com/api/v5/rubik/stat/taker-volume-contract?instId=ZEC-USDT-SWAP&period=1H&unit=2&begin=1796299200000&end=1796306400000",
+      "note": ""
+     },
+     {
+      "name": "Gate liquidations, Zcash",
+      "url": "https://api.gateio.ws/api/v4/futures/usdt/liq_orders?contract=ZEC_USDT&from=1796304300&to=1796307900&limit=1000",
+      "note": ""
+     },
+     {
+      "name": "CoinGecko daily volumes",
+      "url": "https://api.coingecko.com/api/v3/coins/zcash/market_chart?vs_currency=usd&days=8&interval=daily",
+      "note": ""
+     }
+    ],
+    "unread": [
+     {
+      "name": "Bitcoin prices: CoinGecko 5-minute prices",
+      "why": "HTTP 429",
+      "url": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=1"
+     },
+     {
+      "name": "Upbit listing notices",
+      "why": "not read: its announcements API answered 403 to the desk on October 19, 2026",
+      "url": ""
+     },
+     {
+      "name": "Bybit listing notices",
+      "why": "not read: its announcements API answered 403 (blocked by country) to the desk on October 19, 2026",
+      "url": ""
+     },
+     {
+      "name": "Protocol upgrades and governance votes",
+      "why": "not read: not wired in this step; Snapshot's public hub (hub.snapshot.org) answered the desk on October 19, 2026 with off-chain votes and is not read yet, and the desk has found no free feed for on-chain votes; a wire item that names the coin is read",
+      "url": ""
+     },
+     {
+      "name": "Zcash prices: CoinGecko 5-minute prices",
+      "why": "HTTP 429",
+      "url": "https://api.coingecko.com/api/v3/coins/zcash/market_chart?vs_currency=usd&days=1"
+     }
+    ]
+   },
+   "verdict": {
+    "what": "The verdict under 'Why it moved': the grade computed by code from the evidence record (why_evidence.py) on the page's window, the graded line built from phrases, and the model's two checked sentences when they passed every check.",
+    "date_et": "2026-12-04",
+    "slot": "morning",
+    "window": {
+     "start_utc": "2026-12-03T13:16:33Z",
+     "end_utc": "2026-12-04T13:16:33Z",
+     "hours": 24
+    },
+    "evidence_made_utc": "2026-12-04T13:18:54Z",
+    "made_utc": "2026-12-04T13:18:54Z",
+    "timing_rule": {
+     "version": "2026-10-20",
+     "source": "AUDIT.md section 3.1; strategist's rulings of October 19, 2026 and October 20, 2026 (J-8)",
+     "lead_min": 60,
+     "done_max_pct": 25.0,
+     "share_min_pct": 40.0
+    },
+    "day": {
+     "basis": "rolling_24h",
+     "BTC": -0.85,
+     "ZEC": 28.14
+    },
+    "coins": {
+     "ZEC": {
+      "sym": "ZEC",
+      "name": "Zcash",
+      "kind": "graded",
+      "grade": "Unclear",
+      "cand": null,
+      "refs": [],
+      "dir": "up",
+      "reasons": [
+       "no candidate passes the timing test"
+      ],
+      "phrases": [
+       "No reported event lines up with this move.",
+       "In the hour the run began, the market readings show risk-on across assets and coin-specific."
+      ],
+      "phrases_sec": [
+       "No reported event lines up with this move.",
+       ""
+      ],
+      "line": [
+       "No reported event lines up with this move.",
+       "In the hour the run began, the market readings show risk-on across assets and coin-specific."
+      ],
+      "required": [
+       0
+      ],
+      "readings": {
+       "hour": "onset",
+       "start_utc": "2026-12-03T13:25:00Z",
+       "end_utc": "2026-12-03T14:25:00Z",
+       "rows": [
+        {
+         "key": "BTC",
+         "label": "Bitcoin",
+         "value": 1.57,
+         "unit": "pct"
+        },
+        {
+         "key": "ES=F",
+         "label": "S&P 500 futures",
+         "value": 0.27,
+         "unit": "pct"
+        },
+        {
+         "key": "NQ=F",
+         "label": "Nasdaq 100 futures",
+         "value": 0.5,
+         "unit": "pct"
+        },
+        {
+         "key": "DX-Y.NYB",
+         "label": "Dollar index",
+         "value": 0.07,
+         "unit": "pct"
+        },
+        {
+         "key": "^TNX",
+         "label": "10-year Treasury yield",
+         "value": 2.8,
+         "unit": "bp"
+        },
+        {
+         "key": "ZT=F",
+         "label": "2-year Treasury note futures",
+         "value": -0.05,
+         "unit": "pct"
+        },
+        {
+         "key": "GC=F",
+         "label": "Gold futures",
+         "value": -0.75,
+         "unit": "pct"
+        },
+        {
+         "key": "CL=F",
+         "label": "Oil futures (WTI)",
+         "value": 0.16,
+         "unit": "pct"
+        },
+        {
+         "key": "^VIX",
+         "label": "VIX",
+         "value": -3.86,
+         "unit": "pct"
+        }
+       ],
+       "patterns": [
+        "risk-on across assets",
+        "coin-specific"
+       ],
+       "shut": false,
+       "onset_rows": [
+        [
+         "ZEC",
+         11.82
+        ],
+        [
+         "BTC",
+         1.57
+        ],
+        [
+         "ES=F",
+         0.27
+        ],
+        [
+         "NQ=F",
+         0.5
+        ],
+        [
+         "DX-Y.NYB",
+         0.07
+        ],
+        [
+         "^TNX",
+         2.8
+        ],
+        [
+         "ZT=F",
+         -0.05
+        ],
+        [
+         "GC=F",
+         -0.75
+        ],
+        [
+         "CL=F",
+         0.16
+        ],
+        [
+         "^VIX",
+         -3.86
+        ],
+        [
+         "IBIT",
+         null
+        ],
+        [
+         "FBTC",
+         null
+        ],
+        [
+         "oi",
+         11.56
+        ],
+        [
+         "liq",
+         null
+        ],
+        [
+         "taker",
+         null
+        ],
+        [
+         "liq-gate",
+         null
+        ],
+        [
+         "funding",
+         -0.0131
+        ]
+       ],
+       "onset_patterns": [
+        "risk-on across assets",
+        "coin-specific"
+       ],
+       "onset_shut": false
+      },
+      "basis": "rolling_24h",
+      "window_words": "over the last 24 hours",
+      "move_pct": 28.14,
+      "text": [
+       "No reported event lines up with this move.",
+       "In the hour the run began, the market readings show risk-on across assets and coin-specific."
+      ],
+      "by": "model",
+      "fail_reason": null,
+      "corrections": [],
+      "url": "/why/2026-12-04-zcash",
+      "check": [
+       {
+        "sentence": 1,
+        "claim": "No reported event lines up with this move.",
+        "why": "The sentence repeats the first phrase word for word. It adds no cause, time, figure, direction or prediction beyond what the phrase carries.",
+        "stands": true
+       },
+       {
+        "sentence": 2,
+        "claim": "In the hour the run began, the market readings show risk-on",
+        "why": "The second phrase gives the same time frame (the hour the run began) and says the market readings show risk-on. The sentence matches it exactly and adds nothing.",
+        "stands": true
+       },
+       {
+        "sentence": 2,
+        "claim": "the risk-on readings are across assets and coin-specific",
+        "why": "The phrase says risk-on across assets and coin-specific, and the sentence reproduces this wording. It adds no cause, figure or direction beyond what the phrase carries.",
+        "stands": true
+       }
+      ]
+     }
+    },
+    "spend": {
+     "kind": "run",
+     "date": "2026-12-04",
+     "slot": "morning",
+     "t": "2026-12-04T13:18:54Z",
+     "calls": 2,
+     "tokens": 1227,
+     "usd": 0.003718,
+     "by_stage": {
+      "verdict_draft": 0.000138,
+      "verdict_check": 0.00358
+     },
+     "models": {
+      "verdict_draft": "claude-haiku-5-5",
+      "verdict_check": "claude-sonnet-5-5"
+     },
+     "day_usd": 0.003718,
+     "cap_usd": 1.5,
+     "coins": {
+      "ZEC": "Unclear (model)"
+     }
+    }
+   }
+  }
+ },
+ "shared": {
+  "read": [
+   {
+    "name": "Bitcoin prices: Coinbase 5-minute candles",
+    "url": "https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=300&start=2026-12-03T13:16:33Z&end=2026-12-04T13:16:33Z",
+    "note": ""
+   },
+   {
+    "name": "Bitcoin prices: OKX 5-minute candles",
+    "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT&bar=5m&after=1796390193000&limit=300",
+    "note": ""
+   },
+   {
+    "name": "Bitcoin prices: Binance 5-minute klines (data-api.binance.vision)",
+    "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=5m&startTime=1796303493000&endTime=1796390193000&limit=300",
+    "note": ""
+   },
+   {
+    "name": "Bitcoin prices: Kraken 5-minute candles",
+    "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=5&since=1796303493",
+    "note": ""
+   },
+   {
+    "name": "Binance new listings",
+    "url": "https://www.binance.com/bapi/composite/v1/public/cms/article/list/query?type=1&catalogId=48&pageNo=1&pageSize=20",
+    "note": "20 notice(s) in its answer"
+   },
+   {
+    "name": "Binance delistings",
+    "url": "https://www.binance.com/bapi/composite/v1/public/cms/article/list/query?type=1&catalogId=161&pageNo=1&pageSize=20",
+    "note": "20 notice(s) in its answer"
+   },
+   {
+    "name": "OKX new listings",
+    "url": "https://www.okx.com/api/v5/support/announcements?annType=announcements-new-listings",
+    "note": "20 notice(s) in its answer"
+   },
+   {
+    "name": "OKX delistings",
+    "url": "https://www.okx.com/api/v5/support/announcements?annType=announcements-delistings",
+    "note": "19 notice(s) in its answer"
+   },
+   {
+    "name": "KuCoin new listings",
+    "url": "https://api.kucoin.com/api/v3/announcements?annType=new-listings&pageSize=50",
+    "note": "17 notice(s) in its answer"
+   },
+   {
+    "name": "KuCoin delistings",
+    "url": "https://api.kucoin.com/api/v3/announcements?annType=delistings&pageSize=50",
+    "note": "7 notice(s) in its answer"
+   },
+   {
+    "name": "Bitget listings",
+    "url": "https://api.bitget.com/api/v2/public/annoucements?language=en_US&annType=coin_listings",
+    "note": "10 notice(s) in its answer"
+   },
+   {
+    "name": "Kraken blog (listings)",
+    "url": "https://blog.kraken.com/feed",
+    "note": "6 notice(s) in its answer"
+   },
+   {
+    "name": "Coinbase status notices",
+    "url": "https://status.exchange.coinbase.com/history.rss",
+    "note": "11 notice(s) in its answer"
+   },
+   {
+    "name": "DefiLlama hacks",
+    "url": "https://api.llama.fi/hacks",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, S&P 500 futures",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?interval=5m&period1=1796303793&period2=1796390193",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, Nasdaq 100 futures",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=5m&period1=1796303793&period2=1796390193",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, Dollar index",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&period1=1796303793&period2=1796390193",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, 10-year Treasury yield",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=5m&period1=1796303793&period2=1796390193",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, 2-year Treasury note futures",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZT=F?interval=5m&period1=1796303793&period2=1796390193",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, Gold futures",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?interval=5m&period1=1796303793&period2=1796390193",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, Oil futures (WTI)",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL=F?interval=5m&period1=1796303793&period2=1796390193",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, VIX",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=5m&period1=1796303793&period2=1796390193",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, IBIT volume (iShares Bitcoin Trust)",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/IBIT?interval=5m&period1=1796303793&period2=1796390193",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/FBTC?interval=5m&period1=1796303793&period2=1796390193",
+    "note": ""
+   }
+  ],
+  "unread": [
+   {
+    "name": "Bitcoin prices: CoinGecko 5-minute prices",
+    "why": "HTTP 429",
+    "url": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=1"
+   },
+   {
+    "name": "Upbit listing notices",
+    "why": "not read: its announcements API answered 403 to the desk on October 19, 2026",
+    "url": ""
+   },
+   {
+    "name": "Bybit listing notices",
+    "why": "not read: its announcements API answered 403 (blocked by country) to the desk on October 19, 2026",
+    "url": ""
+   },
+   {
+    "name": "Protocol upgrades and governance votes",
+    "why": "not read: not wired in this step; Snapshot's public hub (hub.snapshot.org) answered the desk on October 19, 2026 with off-chain votes and is not read yet, and the desk has found no free feed for on-chain votes; a wire item that names the coin is read",
+    "url": ""
+   }
+  ],
+  "notices": 3,
+  "hacks": 0
+ },
+ "date_et": "2026-12-04",
+ "slot": "morning"
+}

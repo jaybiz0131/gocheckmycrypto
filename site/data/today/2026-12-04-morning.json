@@ -1,0 +1,114 @@
+{
+ "date_et": "2026-12-04",
+ "slot": "morning",
+ "published_utc": "2026-12-04T13:18:14Z",
+ "first_utc": "2026-12-04T13:18:14Z",
+ "direction": "flat",
+ "direction_basis": "et_day",
+ "title": "Crypto today: flat. Friday, December 4, 2026",
+ "h1": "Crypto today: flat. Friday, December 4, 2026",
+ "stamp_label": "Morning Brief, 8:18 AM ET",
+ "composed_utc": "2026-12-04T13:18:16Z",
+ "board_stamp_et": "8:16 AM ET on Dec 4",
+ "answer": [
+  "On Friday, December 4, Bitcoin was flat since midnight ET, at $51,831, a change of -0.23%.",
+  "Over the last 24 hours it was down 0.85%.",
+  "Ether was up 2.82% over the same 24 hours.",
+  "Among the Top 100, ZEC gained 28.14% and M lost 11.38% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 51831,
+  "chg": -0.85,
+  "chg_day": -0.23
+ },
+ "eth": {
+  "price": 1573.79,
+  "chg": 2.82
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "chg": 28.14,
+   "slug": "zec"
+  },
+  {
+   "symbol": "STABLE",
+   "name": "\u200b\u200bStable",
+   "chg": 17.42,
+   "slug": "stable"
+  },
+  {
+   "symbol": "HYPE",
+   "name": "Hyperliquid",
+   "chg": 8.31,
+   "slug": "hype"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "M",
+   "name": "MemeCore",
+   "chg": -11.38,
+   "slug": "m"
+  },
+  {
+   "symbol": "XRP",
+   "name": "XRP",
+   "chg": -5.02,
+   "slug": "xrp"
+  },
+  {
+   "symbol": "POL",
+   "name": "POL (ex-MATIC)",
+   "chg": -4.81,
+   "slug": "pol"
+  }
+ ],
+ "reported": [],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -715.6,
+   "window": "one trading day, 03 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "8:16 AM ET on Dec 4",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 411383,
+   "shorts": 9787,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "8:16 AM ET on Dec 4",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.007,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "8:16 AM ET on Dec 4",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 6,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "8:16 AM ET on Dec 4",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Evening Brief, tonight at 6:08 PM ET",
+ "corrections": []
+}
