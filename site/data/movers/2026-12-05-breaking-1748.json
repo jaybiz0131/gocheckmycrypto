@@ -1,0 +1,997 @@
+{
+ "what": "Big movers, checked: the gate on the Board's top 100 (AUDIT.md 3.1 and 3.2), and for each coin past it the evidence by 9.2's rules with the coin's own candidates. Measured by code.",
+ "window": {
+  "start_utc": "2026-12-04T17:36:58Z",
+  "end_utc": "2026-12-05T17:36:58Z",
+  "hours": 24
+ },
+ "made_utc": "2026-12-05T17:48:53Z",
+ "gate": {
+  "rule": {
+   "version": "2026-10-19",
+   "source": "AUDIT.md section 3.1, the row 'Any top-100 coin', and section 3.2",
+   "move_min_pct": 10.0,
+   "vol_multiple_min": 2.5,
+   "excess_min_pts": 6.0,
+   "history_days": 30,
+   "per_slot": 8,
+   "per_day": 10
+  },
+  "board_utc": "2026-12-05T17:36:58Z",
+  "before_day": "2026-12-04",
+  "btc_24h_pct": -12.41,
+  "passed": [],
+  "over_cap": [
+   {
+    "sym": "STRK",
+    "name": "Starknet",
+    "gecko_id": "starknet",
+    "rank": 100,
+    "pos": 77,
+    "move_pct": 42.83,
+    "vol_pct": 4.3,
+    "multiple": 9.97,
+    "beta": 0.955,
+    "btc_pct": -12.41,
+    "predicted_pct": -11.85,
+    "excess_pts": 54.68,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": true
+    },
+    "pass": true,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "ALGO",
+    "name": "Algorand",
+    "gecko_id": "algorand",
+    "rank": 56,
+    "pos": 45,
+    "move_pct": 33.35,
+    "vol_pct": 3.68,
+    "multiple": 9.06,
+    "beta": 1.247,
+    "btc_pct": -12.41,
+    "predicted_pct": -15.48,
+    "excess_pts": 48.83,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": true
+    },
+    "pass": true,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "BCH",
+    "name": "Bitcoin Cash",
+    "gecko_id": "bitcoin-cash",
+    "rank": 23,
+    "pos": 20,
+    "move_pct": -19.19,
+    "vol_pct": 3.01,
+    "multiple": 6.37,
+    "beta": 0.679,
+    "btc_pct": -12.41,
+    "predicted_pct": -8.43,
+    "excess_pts": -10.76,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": true
+    },
+    "pass": true,
+    "history": {
+     "from": "2026-11-03",
+     "through": "2026-12-03"
+    }
+   },
+   {
+    "sym": "MNT",
+    "name": "Mantle",
+    "gecko_id": "mantle",
+    "rank": 67,
+    "pos": 53,
+    "move_pct": -24.02,
+    "vol_pct": 4.09,
+    "multiple": 5.87,
+    "beta": 0.914,
+    "btc_pct": -12.41,
+    "predicted_pct": -11.34,
+    "excess_pts": -12.68,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": true
+    },
+    "pass": true,
+    "history": {
+     "from": "2026-11-03",
+     "through": "2026-12-03"
+    }
+   },
+   {
+    "sym": "DOGE",
+    "name": "Dogecoin",
+    "gecko_id": "dogecoin",
+    "rank": 13,
+    "pos": 12,
+    "move_pct": -18.55,
+    "vol_pct": 3.34,
+    "multiple": 5.56,
+    "beta": 0.836,
+    "btc_pct": -12.41,
+    "predicted_pct": -10.37,
+    "excess_pts": -8.18,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": true
+    },
+    "pass": true,
+    "history": {
+     "from": "2026-11-03",
+     "through": "2026-12-03"
+    }
+   },
+   {
+    "sym": "STABLE",
+    "name": "\u200b\u200bStable",
+    "gecko_id": "stable-2",
+    "rank": 115,
+    "pos": 85,
+    "move_pct": -22.81,
+    "vol_pct": 4.61,
+    "multiple": 4.95,
+    "beta": 0.383,
+    "btc_pct": -12.41,
+    "predicted_pct": -4.75,
+    "excess_pts": -18.06,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": true
+    },
+    "pass": true,
+    "history": {
+     "from": "2026-11-03",
+     "through": "2026-12-03"
+    }
+   },
+   {
+    "sym": "MORPHO",
+    "name": "Morpho",
+    "gecko_id": "morpho",
+    "rank": 65,
+    "pos": 51,
+    "move_pct": -16.51,
+    "vol_pct": 3.52,
+    "multiple": 4.68,
+    "beta": 0.529,
+    "btc_pct": -12.41,
+    "predicted_pct": -6.56,
+    "excess_pts": -9.95,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": true
+    },
+    "pass": true,
+    "history": {
+     "from": "2026-11-03",
+     "through": "2026-12-03"
+    }
+   },
+   {
+    "sym": "M",
+    "name": "MemeCore",
+    "gecko_id": "memecore",
+    "rank": 60,
+    "pos": 48,
+    "move_pct": -23.41,
+    "vol_pct": 5.15,
+    "multiple": 4.55,
+    "beta": 0.178,
+    "btc_pct": -12.41,
+    "predicted_pct": -2.21,
+    "excess_pts": -21.2,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": true
+    },
+    "pass": true,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "XMR",
+    "name": "Monero",
+    "gecko_id": "monero",
+    "rank": 17,
+    "pos": 14,
+    "move_pct": -21.11,
+    "vol_pct": 4.99,
+    "multiple": 4.23,
+    "beta": 1.074,
+    "btc_pct": -12.41,
+    "predicted_pct": -13.33,
+    "excess_pts": -7.78,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": true
+    },
+    "pass": true,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "ARB",
+    "name": "Arbitrum",
+    "gecko_id": "arbitrum",
+    "rank": 75,
+    "pos": 60,
+    "move_pct": -17.21,
+    "vol_pct": 4.14,
+    "multiple": 4.15,
+    "beta": 0.624,
+    "btc_pct": -12.41,
+    "predicted_pct": -7.74,
+    "excess_pts": -9.47,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": true
+    },
+    "pass": true,
+    "history": {
+     "from": "2026-11-03",
+     "through": "2026-12-03"
+    }
+   },
+   {
+    "sym": "INJ",
+    "name": "Injective",
+    "gecko_id": "injective-protocol",
+    "rank": 93,
+    "pos": 72,
+    "move_pct": -20.71,
+    "vol_pct": 5.34,
+    "multiple": 3.88,
+    "beta": 0.47,
+    "btc_pct": -12.41,
+    "predicted_pct": -5.83,
+    "excess_pts": -14.88,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": true
+    },
+    "pass": true,
+    "history": {
+     "from": "2026-11-03",
+     "through": "2026-12-03"
+    }
+   },
+   {
+    "sym": "JUP",
+    "name": "Jupiter",
+    "gecko_id": "jupiter-exchange-solana",
+    "rank": 80,
+    "pos": 64,
+    "move_pct": -15.67,
+    "vol_pct": 5.33,
+    "multiple": 2.94,
+    "beta": 0.642,
+    "btc_pct": -12.41,
+    "predicted_pct": -7.97,
+    "excess_pts": -7.7,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": true
+    },
+    "pass": true,
+    "history": {
+     "from": "2026-11-03",
+     "through": "2026-12-03"
+    }
+   }
+  ],
+  "failed": [
+   {
+    "sym": "TIA",
+    "name": "Celestia",
+    "gecko_id": "celestia",
+    "rank": 128,
+    "pos": 94,
+    "move_pct": -17.57,
+    "vol_pct": 4.7,
+    "multiple": 3.74,
+    "beta": 1.087,
+    "btc_pct": -12.41,
+    "predicted_pct": -13.49,
+    "excess_pts": -4.08,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-03",
+     "through": "2026-12-03"
+    }
+   },
+   {
+    "sym": "ZRO",
+    "name": "LayerZero",
+    "gecko_id": "layerzero",
+    "rank": 119,
+    "pos": 89,
+    "move_pct": -15.89,
+    "vol_pct": 5.55,
+    "multiple": 2.86,
+    "beta": 1.24,
+    "btc_pct": -12.41,
+    "predicted_pct": -15.39,
+    "excess_pts": -0.5,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "LTC",
+    "name": "Litecoin",
+    "gecko_id": "litecoin",
+    "rank": 28,
+    "pos": 24,
+    "move_pct": -14.85,
+    "vol_pct": 3.38,
+    "multiple": 4.4,
+    "beta": 0.782,
+    "btc_pct": -12.41,
+    "predicted_pct": -9.7,
+    "excess_pts": -5.15,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-03",
+     "through": "2026-12-03"
+    }
+   },
+   {
+    "sym": "DOT",
+    "name": "Polkadot",
+    "gecko_id": "polkadot",
+    "rank": 68,
+    "pos": 54,
+    "move_pct": -14.53,
+    "vol_pct": 3.52,
+    "multiple": 4.12,
+    "beta": 0.78,
+    "btc_pct": -12.41,
+    "predicted_pct": -9.68,
+    "excess_pts": -4.85,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-03",
+     "through": "2026-12-03"
+    }
+   },
+   {
+    "sym": "ETC",
+    "name": "Ethereum Classic",
+    "gecko_id": "ethereum-classic",
+    "rank": 77,
+    "pos": 62,
+    "move_pct": -14.36,
+    "vol_pct": 3.35,
+    "multiple": 4.29,
+    "beta": 0.843,
+    "btc_pct": -12.41,
+    "predicted_pct": -10.46,
+    "excess_pts": -3.9,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-03",
+     "through": "2026-12-03"
+    }
+   },
+   {
+    "sym": "STX",
+    "name": "Stacks",
+    "gecko_id": "blockstack",
+    "rank": 102,
+    "pos": 79,
+    "move_pct": -14.3,
+    "vol_pct": 4.15,
+    "multiple": 3.45,
+    "beta": 1.041,
+    "btc_pct": -12.41,
+    "predicted_pct": -12.92,
+    "excess_pts": -1.38,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-03",
+     "through": "2026-12-03"
+    }
+   },
+   {
+    "sym": "NEAR",
+    "name": "NEAR Protocol",
+    "gecko_id": "near",
+    "rank": 22,
+    "pos": 19,
+    "move_pct": -14.1,
+    "vol_pct": 4.59,
+    "multiple": 3.07,
+    "beta": 1.55,
+    "btc_pct": -12.41,
+    "predicted_pct": -19.24,
+    "excess_pts": 5.14,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "APT",
+    "name": "Aptos",
+    "gecko_id": "aptos",
+    "rank": 118,
+    "pos": 88,
+    "move_pct": -13.68,
+    "vol_pct": 4.48,
+    "multiple": 3.05,
+    "beta": 0.974,
+    "btc_pct": -12.41,
+    "predicted_pct": -12.09,
+    "excess_pts": -1.59,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-03",
+     "through": "2026-12-03"
+    }
+   },
+   {
+    "sym": "FET",
+    "name": "Artificial Superintelligence Alliance",
+    "gecko_id": "fetch-ai",
+    "rank": 133,
+    "pos": 97,
+    "move_pct": -13.63,
+    "vol_pct": 4.86,
+    "multiple": 2.81,
+    "beta": 0.912,
+    "btc_pct": -12.41,
+    "predicted_pct": -11.32,
+    "excess_pts": -2.31,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-03",
+     "through": "2026-12-03"
+    }
+   },
+   {
+    "sym": "FLR",
+    "name": "Flare",
+    "gecko_id": "flare-networks",
+    "rank": 107,
+    "pos": 82,
+    "move_pct": -13.38,
+    "vol_pct": 3.07,
+    "multiple": 4.36,
+    "beta": 0.834,
+    "btc_pct": -12.41,
+    "predicted_pct": -10.35,
+    "excess_pts": -3.03,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-03",
+     "through": "2026-12-03"
+    }
+   },
+   {
+    "sym": "FIL",
+    "name": "Filecoin",
+    "gecko_id": "filecoin",
+    "rank": 105,
+    "pos": 81,
+    "move_pct": -13.3,
+    "vol_pct": 3.97,
+    "multiple": 3.35,
+    "beta": 0.847,
+    "btc_pct": -12.41,
+    "predicted_pct": -10.51,
+    "excess_pts": -2.79,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-03",
+     "through": "2026-12-03"
+    }
+   },
+   {
+    "sym": "BNB",
+    "name": "BNB",
+    "gecko_id": "binancecoin",
+    "rank": 5,
+    "pos": 5,
+    "move_pct": -12.88,
+    "vol_pct": 2.77,
+    "multiple": 4.65,
+    "beta": 0.902,
+    "btc_pct": -12.41,
+    "predicted_pct": -11.19,
+    "excess_pts": -1.69,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-03",
+     "through": "2026-12-03"
+    }
+   },
+   {
+    "sym": "SOL",
+    "name": "Solana",
+    "gecko_id": "solana",
+    "rank": 7,
+    "pos": 7,
+    "move_pct": -12.09,
+    "vol_pct": 3.23,
+    "multiple": 3.75,
+    "beta": 0.837,
+    "btc_pct": -12.41,
+    "predicted_pct": -10.39,
+    "excess_pts": -1.7,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-03",
+     "through": "2026-12-03"
+    }
+   },
+   {
+    "sym": "DASH",
+    "name": "Dash",
+    "gecko_id": "dash",
+    "rank": 103,
+    "pos": 80,
+    "move_pct": -11.47,
+    "vol_pct": 4.67,
+    "multiple": 2.46,
+    "beta": 1.645,
+    "btc_pct": -12.41,
+    "predicted_pct": -20.41,
+    "excess_pts": 8.94,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "ICP",
+    "name": "Internet Computer",
+    "gecko_id": "internet-computer",
+    "rank": 69,
+    "pos": 55,
+    "move_pct": -11.27,
+    "vol_pct": 4.92,
+    "multiple": 2.29,
+    "beta": 0.888,
+    "btc_pct": -12.41,
+    "predicted_pct": -11.02,
+    "excess_pts": -0.25,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-03",
+     "through": "2026-12-03"
+    }
+   },
+   {
+    "sym": "LIT",
+    "name": "Lighter",
+    "gecko_id": "lighter",
+    "rank": 90,
+    "pos": 69,
+    "move_pct": -10.97,
+    "vol_pct": 5.84,
+    "multiple": 1.88,
+    "beta": 0.931,
+    "btc_pct": -12.41,
+    "predicted_pct": -11.55,
+    "excess_pts": 0.58,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   },
+   {
+    "sym": "ADA",
+    "name": "Cardano",
+    "gecko_id": "cardano",
+    "rank": 19,
+    "pos": 16,
+    "move_pct": -10.2,
+    "vol_pct": 3.52,
+    "multiple": 2.9,
+    "beta": 0.86,
+    "btc_pct": -12.41,
+    "predicted_pct": -10.67,
+    "excess_pts": 0.47,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-03",
+     "through": "2026-12-03"
+    }
+   },
+   {
+    "sym": "VVV",
+    "name": "Venice Token",
+    "gecko_id": "venice-token",
+    "rank": 54,
+    "pos": 43,
+    "move_pct": 9.38,
+    "vol_pct": 7.84,
+    "multiple": 1.2,
+    "beta": 1.562,
+    "btc_pct": -12.41,
+    "predicted_pct": -19.38,
+    "excess_pts": 28.76,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-02",
+     "through": "2026-12-02"
+    }
+   }
+  ],
+  "left_out": [
+   {
+    "sym": "LINK",
+    "name": "Chainlink",
+    "gecko_id": "chainlink",
+    "rank": 15,
+    "pos": 13,
+    "move_pct": -11.59,
+    "why": "the desk holds no stored daily closes for it"
+   },
+   {
+    "sym": "SHIB",
+    "name": "Shiba Inu",
+    "gecko_id": "shiba-inu",
+    "rank": 40,
+    "pos": 33,
+    "move_pct": -11.13,
+    "why": "the desk holds no stored daily closes for it"
+   },
+   {
+    "sym": "TAO",
+    "name": "Bittensor",
+    "gecko_id": "bittensor",
+    "rank": 41,
+    "pos": 34,
+    "move_pct": -11.99,
+    "why": "the desk holds no stored daily closes for it"
+   },
+   {
+    "sym": "QNT",
+    "name": "Quant",
+    "gecko_id": "quant-network",
+    "rank": 43,
+    "pos": 36,
+    "move_pct": -11.45,
+    "why": "the stored closes end 2026-11-22, more than two days before 2026-12-04"
+   },
+   {
+    "sym": "CRO",
+    "name": "Cronos",
+    "gecko_id": "crypto-com-chain",
+    "rank": 45,
+    "pos": 37,
+    "move_pct": -11.28,
+    "why": "the desk holds no stored daily closes for it"
+   },
+   {
+    "sym": "OKB",
+    "name": "OKB",
+    "gecko_id": "okb",
+    "rank": 47,
+    "pos": 39,
+    "move_pct": -10.76,
+    "why": "the desk holds no stored daily closes for it"
+   },
+   {
+    "sym": "AAVE",
+    "name": "Aave",
+    "gecko_id": "aave",
+    "rank": 55,
+    "pos": 44,
+    "move_pct": -11.94,
+    "why": "the desk holds no stored daily closes for it"
+   },
+   {
+    "sym": "ONDO",
+    "name": "Ondo",
+    "gecko_id": "ondo-finance",
+    "rank": 59,
+    "pos": 47,
+    "move_pct": -11.55,
+    "why": "the desk holds no stored daily closes for it"
+   },
+   {
+    "sym": "PUMP",
+    "name": "Pump.fun",
+    "gecko_id": "pump-fun",
+    "rank": 70,
+    "pos": 56,
+    "move_pct": -13.29,
+    "why": "the stored closes end 2026-11-25, more than two days before 2026-12-04"
+   },
+   {
+    "sym": "WLD",
+    "name": "Worldcoin",
+    "gecko_id": "worldcoin-wld",
+    "rank": 74,
+    "pos": 59,
+    "move_pct": -11.83,
+    "why": "the stored closes end 2026-10-19, more than two days before 2026-12-04"
+   },
+   {
+    "sym": "POL",
+    "name": "POL (ex-MATIC)",
+    "gecko_id": "polygon-ecosystem-token",
+    "rank": 79,
+    "pos": 63,
+    "move_pct": -10.47,
+    "why": "the desk holds no stored daily closes for it"
+   },
+   {
+    "sym": "KAS",
+    "name": "Kaspa",
+    "gecko_id": "kaspa",
+    "rank": 83,
+    "pos": 65,
+    "move_pct": -10.09,
+    "why": "the stored closes end 2026-11-22, more than two days before 2026-12-04"
+   },
+   {
+    "sym": "RENDER",
+    "name": "Render",
+    "gecko_id": "render-token",
+    "rank": 84,
+    "pos": 66,
+    "move_pct": -12.37,
+    "why": "the desk holds no stored daily closes for it"
+   },
+   {
+    "sym": "\u5e01\u5b89\u4eba\u751f",
+    "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+    "gecko_id": "bianrensheng",
+    "rank": 94,
+    "pos": 73,
+    "move_pct": 13.22,
+    "why": "the desk holds no stored daily closes for it"
+   },
+   {
+    "sym": "NEXO",
+    "name": "NEXO",
+    "gecko_id": "nexo",
+    "rank": 95,
+    "pos": 74,
+    "move_pct": -12.79,
+    "why": "the desk holds no stored daily closes for it"
+   },
+   {
+    "sym": "VET",
+    "name": "VeChain",
+    "gecko_id": "vechain",
+    "rank": 109,
+    "pos": 83,
+    "move_pct": -10.03,
+    "why": "the desk holds no stored daily closes for it"
+   },
+   {
+    "sym": "RAY",
+    "name": "Raydium",
+    "gecko_id": "raydium",
+    "rank": 117,
+    "pos": 87,
+    "move_pct": -13.12,
+    "why": "the desk holds no stored daily closes for it"
+   },
+   {
+    "sym": "AERO",
+    "name": "Aero",
+    "gecko_id": "aero",
+    "rank": 127,
+    "pos": 93,
+    "move_pct": -13.11,
+    "why": "the desk holds no stored daily closes for it"
+   },
+   {
+    "sym": "PENGU",
+    "name": "Pudgy Penguins",
+    "gecko_id": "pudgy-penguins",
+    "rank": 137,
+    "pos": 99,
+    "move_pct": -10.16,
+    "why": "the desk holds no stored daily closes for it"
+   },
+   {
+    "sym": "SPX",
+    "name": "SPX6900",
+    "gecko_id": "spx6900",
+    "rank": 138,
+    "pos": 100,
+    "move_pct": -13.6,
+    "why": "the desk holds no stored daily closes for it"
+   }
+  ],
+  "own_card": [
+   {
+    "sym": "BTC",
+    "move_pct": -12.41
+   },
+   {
+    "sym": "ETH",
+    "move_pct": -12.82
+   }
+  ],
+  "log": [
+   "movers: gate PASS, over the cap (8 a slot, 10 a day, 10 read earlier today): STRK +42.83%, 9.97x",
+   "movers: gate PASS, over the cap (8 a slot, 10 a day, 10 read earlier today): ALGO +33.35%, 9.06x",
+   "movers: gate PASS, over the cap (8 a slot, 10 a day, 10 read earlier today): BCH -19.19%, 6.37x",
+   "movers: gate PASS, over the cap (8 a slot, 10 a day, 10 read earlier today): MNT -24.02%, 5.87x",
+   "movers: gate PASS, over the cap (8 a slot, 10 a day, 10 read earlier today): DOGE -18.55%, 5.56x",
+   "movers: gate PASS, over the cap (8 a slot, 10 a day, 10 read earlier today): STABLE -22.81%, 4.95x",
+   "movers: gate PASS, over the cap (8 a slot, 10 a day, 10 read earlier today): MORPHO -16.51%, 4.68x",
+   "movers: gate PASS, over the cap (8 a slot, 10 a day, 10 read earlier today): M -23.41%, 4.55x",
+   "movers: gate PASS, over the cap (8 a slot, 10 a day, 10 read earlier today): XMR -21.11%, 4.23x",
+   "movers: gate PASS, over the cap (8 a slot, 10 a day, 10 read earlier today): ARB -17.21%, 4.15x",
+   "movers: gate PASS, over the cap (8 a slot, 10 a day, 10 read earlier today): INJ -20.71%, 3.88x",
+   "movers: gate PASS, over the cap (8 a slot, 10 a day, 10 read earlier today): JUP -15.67%, 2.94x",
+   "movers: a crash day by the audit's numbers (Bitcoin -12.41%, the Top 100 -10.16%, 49 top-100 coins past 10%): 16 of the 29 measured coins past 10% moved with the market",
+   "movers: BTC -12.41% is graded by its own card, not here",
+   "movers: ETH -12.82% is graded by its own card, not here",
+   "movers: left out LINK -11.59%: the desk holds no stored daily closes for it; never estimated",
+   "movers: left out SHIB -11.13%: the desk holds no stored daily closes for it; never estimated",
+   "movers: left out TAO -11.99%: the desk holds no stored daily closes for it; never estimated",
+   "movers: left out QNT -11.45%: the stored closes end 2026-11-22, more than two days before 2026-12-04; never estimated",
+   "movers: left out CRO -11.28%: the desk holds no stored daily closes for it; never estimated",
+   "movers: left out OKB -10.76%: the desk holds no stored daily closes for it; never estimated",
+   "movers: left out AAVE -11.94%: the desk holds no stored daily closes for it; never estimated",
+   "movers: left out ONDO -11.55%: the desk holds no stored daily closes for it; never estimated",
+   "movers: left out PUMP -13.29%: the stored closes end 2026-11-25, more than two days before 2026-12-04; never estimated",
+   "movers: left out WLD -11.83%: the stored closes end 2026-10-19, more than two days before 2026-12-04; never estimated",
+   "movers: left out POL -10.47%: the desk holds no stored daily closes for it; never estimated",
+   "movers: left out KAS -10.09%: the stored closes end 2026-11-22, more than two days before 2026-12-04; never estimated",
+   "movers: left out RENDER -12.37%: the desk holds no stored daily closes for it; never estimated",
+   "movers: left out \u5e01\u5b89\u4eba\u751f +13.22%: the desk holds no stored daily closes for it; never estimated",
+   "movers: left out NEXO -12.79%: the desk holds no stored daily closes for it; never estimated",
+   "movers: left out VET -10.03%: the desk holds no stored daily closes for it; never estimated",
+   "movers: left out RAY -13.12%: the desk holds no stored daily closes for it; never estimated",
+   "movers: left out AERO -13.11%: the desk holds no stored daily closes for it; never estimated",
+   "movers: left out PENGU -10.16%: the desk holds no stored daily closes for it; never estimated",
+   "movers: left out SPX -13.60%: the desk holds no stored daily closes for it; never estimated",
+   "movers: 18 coin(s) passed one leg and failed another (the per-coin log ran through 2026-11-02)"
+  ],
+  "crash": {
+   "day": true,
+   "why": [
+    "Bitcoin -12.41%",
+    "the Top 100 -10.16%",
+    "49 top-100 coins past 10%"
+   ],
+   "btc_pct": -12.41,
+   "market_pct": -10.16,
+   "past_move": 49,
+   "measured_past_move": 29,
+   "with_market": 16
+  },
+  "used_today": 10
+ },
+ "coins": {},
+ "shared": {},
+ "date_et": "2026-12-05",
+ "slot": "breaking-1748"
+}

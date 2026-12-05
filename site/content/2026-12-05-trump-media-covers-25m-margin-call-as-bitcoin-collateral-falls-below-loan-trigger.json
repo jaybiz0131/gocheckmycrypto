@@ -1,0 +1,73 @@
+{
+  "id": "c010",
+  "slug": "trump-media-covers-25m-margin-call-as-bitcoin-collateral-falls-below-loan-trigger",
+  "kind": "brief",
+  "title": "Trump Media covers $25M margin call as bitcoin collateral falls below loan trigger",
+  "dek": "Trump Media transferred $25 million Friday to Blockchain.com to cover a margin call on its $200 million bitcoin-backed loan. The transfer came after bitcoin fell below the loan's liquidation threshold, exposing the mechanics of how price moves force action on collateralized borrowers.",
+  "date": "2026-12-05",
+  "published_utc": "2026-12-05T17:37:38Z",
+  "category": "news",
+  "verdict": "VERIFIED",
+  "rank": 2,
+  "author": "GoCheckMyCrypto",
+  "key_fact": "Trump Media sent $25 million to Blockchain.com Friday to cover a margin call on its $200 million bitcoin-backed loan as collateral value dropped below the lender's trigger threshold.",
+  "bottom_line": "If bitcoin falls further, Trump Media may face another margin call or see Blockchain.com exercise its right to sell collateral at the 87% loan-to-value threshold without prior notice. The resolution hinges on whether the $25 million transfer and any further action by Trump Media can keep the ratio above Blockchain.com's trigger level as the selloff continues.",
+  "human_take": "",
+  "body": [
+    "Trump Media transferred $25 million on December 5 to cover a margin call on its $200 million bitcoin-backed loan from Blockchain.com, according to Bitcoin Magazine. The transfer came after bitcoin fell below the loan's liquidation threshold, forcing the company to restore its collateral buffer or face automatic asset sales by the lender.",
+    "The mechanism works like this: when Trump Media borrowed $200 million from Blockchain.com on November 30, it posted bitcoin as collateral at a 74% loan-to-value ratio, meaning it borrowed $0.74 for every dollar of bitcoin pledged. The loan agreement, filed with the Securities and Exchange Commission, allows Blockchain.com to issue a margin call if the ratio hits a redacted threshold. Trump Media then has 12 hours to add collateral or pay down part of the loan to bring the ratio back to 74%. If the ratio reaches 87%, Blockchain.com can sell some or all of the bitcoin without issuing a margin call first.",
+    "Trump Media raised the full $200 million through two separate loans: the $200 million from Blockchain.com and $250 million from a Coinbase subsidiary. The company used that $450 million, combined with roughly $433.5 million in cash reserves, to pay off $883.5 million in zero-interest convertible notes that holders could force it to repurchase, according to Bitcoin Magazine's reporting.",
+    "com used to value the collateral at the loan's start. CNBC estimated on December 5 that the liquidation level could fall at a bitcoin price of roughly $49,200 to $51,500. Bitcoin fell below $50,000 for the first time since 2024 on December 5, then dropped sharply toward $42,000 in the evening before bouncing back near $44,000. The $25 million transfer would push the liquidation line lower than CNBC's earlier estimate.",
+    "Blockchain.com declined to comment to Reuters, and Trump Media had not publicly confirmed the margin call or filed any regulatory disclosure about it as of Friday evening, according to Bitcoin Magazine. The loan carries an 8.15% annual interest rate, and Trump Media handed over ownership of the bitcoin to the lender rather than simply pledging it, meaning Blockchain.com controls the collateral directly. It is unclear when the margin call was issued or whether Blockchain.com sold any collateral before accepting the $25 million payment.",
+    "The Coinbase loan was structured differently: it opened at a lower 70% loan-to-value ratio and included a hedge against falling bitcoin prices, while the Blockchain.com loan carried no such hedge when funded, according to Bitcoin Magazine. A Coinbase spokesperson said the company offers financing on commercial terms and had about $2 billion in loans outstanding at the end of the third quarter, all fully collateralized. The spokesperson did not comment on Trump Media's loan specifically."
+  ],
+  "sources": [
+    {
+      "title": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan",
+      "url": "https://bitcoinmagazine.com/news/trump-media-margin-call-bitcoin-loan"
+    },
+    {
+      "title": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan",
+      "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-s-plunge-raises-liquidation-risk-for-trump-media-s-usd200-million-loan"
+    },
+    {
+      "title": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report",
+      "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report"
+    }
+  ],
+  "board_snapshot": {
+    "as_of": "2026-12-05T17:36:57Z",
+    "assets": [
+      {
+        "symbol": "BTC",
+        "price": 44216,
+        "chg_24h_pct": -12.41
+      },
+      {
+        "symbol": "ETH",
+        "price": 1353.45,
+        "chg_24h_pct": -12.82
+      }
+    ],
+    "fng": {
+      "value": 9,
+      "label": "Extreme Fear"
+    },
+    "leverage": {
+      "funding_annual_pct": 3.7,
+      "open_interest_usd": 1407014758
+    },
+    "flows": {
+      "window_hours": 48,
+      "net_usd": -477087234,
+      "direction": "onto exchanges"
+    }
+  },
+  "also_reported_by": [
+    "Bitcoin Magazine",
+    "Cointelegraph",
+    "BeInCrypto"
+  ],
+  "developing": false,
+  "breaking": true
+}

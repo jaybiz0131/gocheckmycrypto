@@ -5,11 +5,6 @@
   "rejected": []
  },
  {
-  "date": "2026-08-23",
-  "approved": 1,
-  "rejected": []
- },
- {
   "date": "2026-08-24",
   "approved": 0,
   "rejected": [
@@ -5069,5 +5064,31 @@
   "date": "2026-12-05",
   "approved": 5,
   "rejected": []
+ },
+ {
+  "date": "2026-12-05",
+  "approved": 3,
+  "rejected": [
+   {
+    "id": "c004",
+    "headline": "FinCEN delays enforcement on MEXC to January 9, 2027",
+    "category": "accuracy",
+    "reasons": [
+     "The draft states 'FinCEN postponed its order restricting transfers involving MEXC until January 9, 2027' but the brief's core_claim and all data_points say the postponement is 'until Jan. 9, 2027'\u2014both are identical. However, the draft then claims 'The postponement signals either regulatory openness to negotiation or further review of the original enforcement rationale' without any sourced basis. The brief contains no data_point supporting either interpretation. This is a speculative inference not carried in the brief.",
+     "The draft's second paragraph states 'The order's terms remain unchanged from the original enforcement action' which appears in the brief as a data_point ('The order's terms are unchanged'). However, the draft then claims in the final paragraph 'The postponement signals either regulatory openness to negotiation or further review of the original enforcement rationale'\u2014this is narrative speculation about FinCEN's intent that is not in any brief data_point. The brief explicitly notes in open_questions that specifics about underlying concerns and terms are unknown ('No details about the underlying money-laundering concerns or the specific terms of the transfer restrictions have been disclosed'), yet the draft narrates a signal about FinCEN's reasoning without source."
+    ]
+   },
+   {
+    "id": "c014",
+    "headline": "Ethereum shelves anti-censorship upgrade feature to accelerate quantum-resistant signature work",
+    "category": "accuracy",
+    "reasons": [
+     "The draft states 'the network is now targeting a smaller upgrade by March rather than the full-featured Hegoeta release originally planned.' The brief data_point says 'The network is now targeting a smaller upgrade as early as March.' The draft upgrades 'as early as March' to a definite 'by March'\u2014a subtle but material shift in certainty about timing. 'As early as' signals possibility; 'by' signals commitment.",
+     "The draft introduces 'Ethereum' and 'Ethereium' (apparent typo in one instance: 'Ethereium's move') but more critically, the draft does not distinguish between Ethereum protocol developers and Ethereum Foundation as the named agent. The brief says 'Ethereum developers' (plural, unspecified collective); the draft reports agreement but does not clarify whether this is a formal decision by The Ethereum Foundation, a consensus-layer proposal, or a developer working group conclusion. This matters for liability: 'Ethereum has decided' vs. 'developers have discussed' are different claims.",
+     "The claim 'Binance co-CEO Teng has stated that quantum computers are not a threat to Bitcoin and Ethereum, per Crypto Briefing, offering a dissenting view' attributes the statement to Crypto Briefing. The brief data_point correctly attributes it to Crypto Briefing as source. However, the draft then uses this single quote to narrativize a 'dissenting view' that contradicts the entire 2027 migration urgency. A single named executive's view, even on-record, does not constitute a 'dissenting view' the brief carries as bear_case framing unless the brief establishes that dissenting view as a competing credible position. The brief lists it as bear_case, so the framing is correct\u2014but this is on the edge of balance and should be flagged for precision.",
+     "The draft states 'Italy has separately urged firms to map encryption systems amid AI and quantum threats' but the brief data_point is 'Italy urges firms to map encryption systems amid AI, quantum threats.' The draft implies Italy's position is a separate regulatory pressure beyond crypto-specific urgency. The brief does not carry sufficient detail to know whether Italy's statement is crypto-specific, general infrastructure, or sector-agnostic. The word 'separately' reads as adding analysis not in the brief."
+    ]
+   }
+  ]
  }
 ]
