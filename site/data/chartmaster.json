@@ -2,14 +2,59 @@
   "date": "2026-12-05",
   "generated_by": "chartmaster.py (auto, from the live boards)",
   "mode": "live",
-  "path": "cut",
-  "headline": "Every major below its 200-day line, RSI at panic levels, and spot ETF redemptions accelerate while whales dump Bitcoin onto exchanges",
-  "paragraphs": [
-    "The regime is uniform and severe. All seven majors trade below their 200-day moving averages, with no golden crosses anywhere on the board. Bitcoin sits 37.6% below its 200-day line at 44,216, down 12.4% on the day and 24.2% over the week. Ethereum is 35% below its 200-day at 1,353, off 12.8% in 24 hours and 15% weekly. Solana, XRP, BNB, Doge, and Cardano paint the same picture: every asset below trend, every RSI in the single digits to low twenties (Bitcoin at 12.0, Ethereum at 16.2, Solana at 20.1), and MACD below signal line across the board. When the structure is this uniform, the market has one regime, not seven. That regime is down. Bitcoin is 64.6% from its 12-month high of 124,740; Doge is 83.3% from peak. The 30-day volatility spikes to 86.4% in Doge and 82.8% in Solana, confirming that price discovery is violent and momentum is exhausted, not gathering.",
-    "Momentum has nowhere left to go. RSI readings at or below 23 across the board mean oversold conditions by any standard measure, yet price keeps falling, which signals that selling is mechanical rather than speculative. MACD has not crossed back above signal anywhere, so there is no sign yet of deceleration in the downtrend itself. The contradiction worth naming is this: when RSI gets this low and stays this low while price grinds lower, momentum divergence is typically very close. If price stabilizes or bounces modestly while RSI climbs even a few points, that becomes the first tell that pressure is easing. For now, the tape shows momentum and trend fully aligned in one direction, which is rare in this phase and means the move has mechanical force behind it, not just crowd capitulation.",
-    "Derivatives positioning reveals two different stories. Bitcoin funding on OKX sits at an annualized 3.7%, a moderate positive rate that attracts long carry but not desperation. The long-to-short ratio of 2.42 is elevated but not extreme. The long-to-short ratio balloons to 3.95, an asymmetry that happens when leverage traders are betting hard in one direction and the other side is thin. Liquidations over the past hour heavily favored shorts (222 million USD wiped versus 56 million on the long side), which suggests the short thesis is testing its limits. When shorts are underwater in a falling market, covering can accelerate the bounce. This is the tension: extreme shorts in altcoins meeting continued price weakness, a setup that is structurally unstable.",
-    "Spot Bitcoin ETF flows are the most direct signal of institutional bid weakness. On December 4th alone, 535.7 million USD flowed out. Over the last five sessions, outflows totaled 1,799 million USD, and the same-direction count is only 2 days, meaning four of the last five sessions saw inflows (smaller inflows than the outflows on the heaviest days, but inflows nonetheless). Ethereum ETF flows are more uniform: 70 million USD out on December 4th, 364.7 million USD out over five sessions, and a same-direction count of 10 days, confirming sustained redemption pressure. This is traditional-finance capital moving the wrong way.",
-    "Whale flows over the past 48 hours show net value moving onto exchanges of 477 million USD, almost entirely Bitcoin: 589 million USD flowed in, 112 million USD flowed out, leaving 477 million USD net accumulation on venue books. The biggest transfers were Bitcoin deposits to Kraken (300 million USD) and Coinbase Institutional (165 million USD), classic exit ramps. Stablecoins moved in the opposite direction: 282 million USD net flowed off exchanges. This combination, whales depositing Bitcoin while stablecoins leave, is the tape for supply pressure and reduced buying interest. Weekly net flows tell a story of regime change: the week ending November 28 saw 638 million USD move off exchanges (coins to cold storage), but the week ending December 5 reversed to 322 million USD onto exchanges. This is not a single day; the weekly flip confirms that the character of whale behavior has changed in the last seven days.",
-    "Sentiment reads as extreme fear at a gauge value of 9, with the 30-day range from 6 to 32, so fear is at the low end of a fear band that has only rarely dipped lower. Stablecoin supply sits at 278.9 billion USD, down 4.5% over the month, which means dry powder is being deployed or sitting idle; the modest decline suggests neither panic liquidation nor accumulation into cash equivalents. The tape and the gauge agree on direction (severe selling pressure, low bid appetite), but the whale flows show precision selling, not panic dumping, which is a distinction with difference. The movers board shows Strk and Algo up 42% and 33% respectively (small positions, likely dead-cat bounces or short covering), while Monero, M, and Mint are down 21 to 24% (specialists in a generalist down move). Bitcoin dominance stands at 53.4%, stable and not collapsing, which means Bitcoin is not losing share to alts in this drawdown. Watch for a floor: if the weekly Bitcoin flow reverses back to outflow from exchanges while the daily ETF outflows stop and reverse, that is the first real condition for a regime pivot. Until then, read the tape as extended selling pressure meeting the structural limits of leverage (crowded shorts), which is the setup for a bounce, not a forecast that it arrives."
+  "path": "data-only",
+  "headline": "Chart data card: levels, 50-day and 200-day lines, RSI",
+  "paragraphs": [],
+  "data_only": true,
+  "levels": [
+    {
+      "symbol": "BTC",
+      "price": 43042,
+      "sma50": 69854.49,
+      "sma200": 70867.83,
+      "rsi14": 11.5
+    },
+    {
+      "symbol": "ETH",
+      "price": 1328.72,
+      "sma50": 2009.11,
+      "sma200": 2081.66,
+      "rsi14": 15.6
+    },
+    {
+      "symbol": "SOL",
+      "price": 56.33,
+      "sma50": 84.2,
+      "sma200": 86.93,
+      "rsi14": 19.9
+    },
+    {
+      "symbol": "XRP",
+      "price": 0.732566,
+      "sma50": 1.09,
+      "sma200": 1.2,
+      "rsi14": 17.6
+    },
+    {
+      "symbol": "BNB",
+      "price": 424.38,
+      "sma50": 639.46,
+      "sma200": 648.06,
+      "rsi14": 15.4
+    },
+    {
+      "symbol": "DOGE",
+      "price": 0.04432299,
+      "sma50": 0.07,
+      "sma200": 0.08,
+      "rsi14": 21.2
+    },
+    {
+      "symbol": "ADA",
+      "price": 0.121282,
+      "sma50": 0.17,
+      "sma200": 0.19,
+      "rsi14": 21.9
+    }
   ]
 }

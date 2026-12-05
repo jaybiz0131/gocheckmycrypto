@@ -1,0 +1,131 @@
+{
+ "date_et": "2026-12-05",
+ "slot": "evening",
+ "published_utc": "2026-12-05T23:18:04Z",
+ "first_utc": "2026-12-05T23:18:04Z",
+ "direction": "down",
+ "direction_basis": "et_day",
+ "title": "Why is crypto down today? Saturday, December 5, 2026",
+ "h1": "Why is crypto down today? Saturday, December 5, 2026",
+ "stamp_label": "Evening Brief, 6:18 PM ET",
+ "composed_utc": "2026-12-05T23:18:49Z",
+ "board_stamp_et": "6:15 PM ET on Dec 5",
+ "answer": [
+  "On Saturday, December 5, Bitcoin was down 2.06% since midnight ET, to $43,042.",
+  "Over the last 24 hours it was down 2.27%.",
+  "Ether was down 4.24% over the same 24 hours.",
+  "Among the Top 100, STRK gained 95.48% and M lost 14.51% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 43042,
+  "chg": -2.27,
+  "chg_day": -2.06
+ },
+ "eth": {
+  "price": 1328.72,
+  "chg": -4.24
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "STRK",
+   "name": "Starknet",
+   "chg": 95.48,
+   "slug": "strk"
+  },
+  {
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "chg": 40.23,
+   "slug": "algo"
+  },
+  {
+   "symbol": "HBAR",
+   "name": "Hedera",
+   "chg": 25.05,
+   "slug": "hbar"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "M",
+   "name": "MemeCore",
+   "chg": -14.51,
+   "slug": "m"
+  },
+  {
+   "symbol": "XMR",
+   "name": "Monero",
+   "chg": -11.81,
+   "slug": "xmr"
+  },
+  {
+   "symbol": "MORPHO",
+   "name": "Morpho",
+   "chg": -10.56,
+   "slug": "morpho"
+  }
+ ],
+ "reported": [
+  {
+   "line": "Iran banned online rial withdrawals at eight crypto exchanges as annual inflation reached 80% and the rial weakened past 3 million per dollar.",
+   "time": "11:10 AM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar"
+    },
+    {
+     "outlet": "The Defiant",
+     "url": "https://thedefiant.io/news/regulation/iran-orders-halt-to-online-rial-withdrawals-at-8-crypto-exchanges"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -535.7,
+   "window": "one trading day, 04 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:15 PM ET on Dec 5",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 616581,
+   "shorts": 243534,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "6:15 PM ET on Dec 5",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0004,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:15 PM ET on Dec 5",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 9,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:15 PM ET on Dec 5",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}
