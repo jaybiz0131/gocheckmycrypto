@@ -1,0 +1,114 @@
+{
+ "date_et": "2026-12-05",
+ "slot": "morning",
+ "published_utc": "2026-12-05T13:20:27Z",
+ "first_utc": "2026-12-05T13:20:27Z",
+ "direction": "down",
+ "direction_basis": "et_day",
+ "title": "Why is crypto down today? Saturday, December 5, 2026",
+ "h1": "Why is crypto down today? Saturday, December 5, 2026",
+ "stamp_label": "Morning Brief, 8:20 AM ET",
+ "composed_utc": "2026-12-05T13:20:30Z",
+ "board_stamp_et": "8:18 AM ET on Dec 5",
+ "answer": [
+  "On Saturday, December 5, Bitcoin was down 5.06% since midnight ET, to $41,723.",
+  "Over the last 24 hours it was down 19.74%.",
+  "Ether was down 19.06% over the same 24 hours.",
+  "Among the Top 100, \u5e01\u5b89\u4eba\u751f gained 6.64% and MNT lost 27.91% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 41723,
+  "chg": -19.74,
+  "chg_day": -5.06
+ },
+ "eth": {
+  "price": 1277.76,
+  "chg": -19.06
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "\u5e01\u5b89\u4eba\u751f",
+   "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+   "chg": 6.64,
+   "slug": "story"
+  },
+  {
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "chg": 4.11,
+   "slug": "pieverse"
+  },
+  {
+   "symbol": "PAXG",
+   "name": "PAX Gold",
+   "chg": 3.56,
+   "slug": "paxg"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "MNT",
+   "name": "Mantle",
+   "chg": -27.91,
+   "slug": "mnt"
+  },
+  {
+   "symbol": "XMR",
+   "name": "Monero",
+   "chg": -27.76,
+   "slug": "xmr"
+  },
+  {
+   "symbol": "INJ",
+   "name": "Injective",
+   "chg": -27.41,
+   "slug": "inj"
+  }
+ ],
+ "reported": [],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -535.7,
+   "window": "one trading day, 04 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "8:18 AM ET on Dec 5",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 169387,
+   "shorts": 910459,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "8:18 AM ET on Dec 5",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0011,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "8:18 AM ET on Dec 5",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 9,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "8:18 AM ET on Dec 5",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Evening Brief, tonight at 6:08 PM ET",
+ "corrections": []
+}

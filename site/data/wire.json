@@ -3,33 +3,11 @@
  "what_a_wire_line_is": "Each line is the desk's own one-line summary of a story it ranked, with its sources counted and linked. It is not a story the desk wrote or checked; only the item with a badge was checked.",
  "ranked_utc": "2026-12-04T23:15:35Z",
  "ranked_et": "6:15 PM ET on Dec 4",
- "refreshed_utc": "2026-12-04T23:15:35Z",
- "refreshed_et": "6:15 PM ET on Dec 4",
- "refreshes": 0,
+ "refreshed_utc": "2026-12-05T13:20:27Z",
+ "refreshed_et": "8:20 AM ET on Dec 5",
+ "refreshes": 1,
  "snapshot_stamp_utc": "2026-12-04T23:15:16Z",
  "items": [
-  {
-   "rank": 1,
-   "id": "c006",
-   "line": "Bitcoin fell under $46,000 Friday, its lowest in nearly three years, as quantum fears compounded an AI-stock selloff and risk-off trading.",
-   "titles": [
-    "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years"
-   ],
-   "board_reading": "Bitcoin price",
-   "source_count": 1,
-   "primary": false,
-   "standing": "single",
-   "links": [
-    {
-     "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
-     "outlet": "CoinDesk",
-     "primary": false
-    }
-   ],
-   "reported_utc": "2026-12-04T16:40:07Z",
-   "verdict": "NEEDS-HUMAN-REVIEW",
-   "mark": "wire"
-  },
   {
    "rank": 3,
    "id": "c020",
@@ -41,7 +19,7 @@
     "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings"
    ],
    "board_reading": "Bitcoin price",
-   "source_count": 4,
+   "source_count": 5,
    "primary": false,
    "standing": "corroborated",
    "links": [
@@ -64,11 +42,65 @@
      "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "outlet": "Cointelegraph",
      "primary": false
+    },
+    {
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/metaplanet-sets-15-guideline-for-possible-bitcoin-sales",
+     "outlet": "The Defiant",
+     "primary": false
     }
    ],
    "reported_utc": "2026-12-04T04:16:22Z",
    "verdict": "VERIFIED",
    "mark": "checked"
+  },
+  {
+   "rank": 6,
+   "id": "c008",
+   "line": "The U.S. economy unexpectedly lost 6,000 jobs in November while the unemployment rate fell to 4%, with markets still pricing a Fed rate hike next week.",
+   "titles": [
+    "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%"
+   ],
+   "board_reading": "Fear & Greed",
+   "source_count": 2,
+   "primary": false,
+   "standing": "single",
+   "links": [
+    {
+     "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
+     "outlet": "CoinDesk",
+     "primary": false
+    },
+    {
+     "url": "https://cointelegraph.com/news/us-economy-loses-6000-jobs-november-fed-rate-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "outlet": "Cointelegraph",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-12-04T13:32:32Z",
+   "verdict": "VERIFIED",
+   "mark": "wire"
+  },
+  {
+   "rank": 1,
+   "id": "c006",
+   "line": "Bitcoin fell under $46,000 Friday, its lowest in nearly three years, as quantum fears compounded an AI-stock selloff and risk-off trading.",
+   "titles": [
+    "Bitcoin adds to plunge, falling under $46,000 for first time in nearly three years"
+   ],
+   "board_reading": "Bitcoin price",
+   "source_count": 1,
+   "primary": false,
+   "standing": "single",
+   "links": [
+    {
+     "url": "https://www.coindesk.com/markets/2026/12/04/bitcoin-adds-to-plunge-falling-under-usd50-000-for-first-time-in-nearly-three-years",
+     "outlet": "CoinDesk",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-12-04T16:40:07Z",
+   "verdict": "NEEDS-HUMAN-REVIEW",
+   "mark": "wire"
   },
   {
    "rank": 4,
@@ -112,28 +144,6 @@
    ],
    "reported_utc": "2026-12-04T20:37:43Z",
    "verdict": "NEEDS-HUMAN-REVIEW",
-   "mark": "wire"
-  },
-  {
-   "rank": 6,
-   "id": "c008",
-   "line": "The U.S. economy unexpectedly lost 6,000 jobs in November while the unemployment rate fell to 4%, with markets still pricing a Fed rate hike next week.",
-   "titles": [
-    "U.S. unexpectedly lost 6,000 jobs in November even as unemployment rate dropped to 4%"
-   ],
-   "board_reading": "Fear & Greed",
-   "source_count": 1,
-   "primary": false,
-   "standing": "single",
-   "links": [
-    {
-     "url": "https://www.coindesk.com/markets/2026/12/04/u-s-lost-6-000-jobs-in-november-even-as-unemployment-rate-dropped-to-4",
-     "outlet": "CoinDesk",
-     "primary": false
-    }
-   ],
-   "reported_utc": "2026-12-04T13:32:32Z",
-   "verdict": "VERIFIED",
    "mark": "wire"
   }
  ],
