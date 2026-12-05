@@ -4690,6 +4690,47 @@
    "wf": "Breaking-news watcher",
    "wrap": "synthesis",
    "wrap_repairs": 1
+  },
+  {
+   "breaking": true,
+   "cap_usd": 1.5,
+   "chartmaster_calls": 2,
+   "chartmaster_published": true,
+   "chartmaster_tokens": 14236,
+   "chartmaster_usd": 0.0269,
+   "coingecko_429": 0,
+   "coingecko_calls": 2,
+   "cron": "",
+   "ev": "workflow_dispatch",
+   "guard": "true",
+   "outcome": "ran",
+   "path": "story",
+   "pinged": false,
+   "pushed": true,
+   "run": "47548233527",
+   "stage_tokens": {
+    "approver": 20463,
+    "editor": 52599,
+    "researcher": 24131,
+    "verifier": 11681,
+    "writer": 48606
+   },
+   "stage_usd": {
+    "approver": 0.0272,
+    "editor": 0.0606,
+    "researcher": 0.0705,
+    "verifier": 0.0184,
+    "writer": 0.0819
+   },
+   "stages_absent": [],
+   "t": "2026-12-05T17:53:30Z",
+   "tokens": 157480,
+   "twins_drops": 0,
+   "twins_unparsed": 0,
+   "usd": 0.2585,
+   "wf": "Breaking-news watcher",
+   "wrap": "synthesis",
+   "wrap_repairs": 2
   }
  ],
  "since": "2026-09-16T16:27Z"
