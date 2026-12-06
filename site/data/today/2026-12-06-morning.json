@@ -1,0 +1,108 @@
+{
+ "date_et": "2026-12-06",
+ "slot": "morning",
+ "published_utc": "2026-12-06T13:20:35Z",
+ "first_utc": "2026-12-06T13:20:35Z",
+ "direction": "up",
+ "direction_basis": "et_day",
+ "title": "Why is crypto up today? Sunday, December 6, 2026",
+ "h1": "Why is crypto up today? Sunday, December 6, 2026",
+ "stamp_label": "Morning Brief, 8:20 AM ET",
+ "composed_utc": "2026-12-06T13:20:37Z",
+ "board_stamp_et": "8:18 AM ET on Dec 6",
+ "answer": [
+  "On Sunday, December 6, Bitcoin was up 6.69% since midnight ET, to $46,612.",
+  "Over the last 24 hours it was up 12.19%.",
+  "Ether was up 12.27% over the same 24 hours.",
+  "Among the Top 100, STRK gained 76.19% and MORPHO lost 0.51% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 46612,
+  "chg": 12.19,
+  "chg_day": 6.69
+ },
+ "eth": {
+  "price": 1430.64,
+  "chg": 12.27
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "STRK",
+   "name": "Starknet",
+   "chg": 76.19,
+   "slug": "strk"
+  },
+  {
+   "symbol": "ARB",
+   "name": "Arbitrum",
+   "chg": 27.85,
+   "slug": "arb"
+  },
+  {
+   "symbol": "PEPE",
+   "name": "Pepe",
+   "chg": 27.4,
+   "slug": "pepe"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "MORPHO",
+   "name": "Morpho",
+   "chg": -0.51,
+   "slug": "morpho"
+  },
+  {
+   "symbol": "\u5e01\u5b89\u4eba\u751f",
+   "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+   "chg": -0.23,
+   "slug": "story"
+  }
+ ],
+ "reported": [],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -535.7,
+   "window": "one trading day, 04 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "8:18 AM ET on Dec 6",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 31217,
+   "shorts": 920754,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "8:18 AM ET on Dec 6",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": -0.009,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "8:18 AM ET on Dec 6",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 8,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "8:18 AM ET on Dec 6",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Evening Brief, tonight at 6:08 PM ET",
+ "corrections": []
+}

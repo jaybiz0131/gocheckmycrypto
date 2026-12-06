@@ -4223,5 +4223,398 @@
    "BTC": "Unclear (model)",
    "ETH": "with_btc"
   }
+ },
+ {
+  "kind": "call",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:21:15Z",
+  "stage": "verdict_draft",
+  "model": "claude-haiku-5-5",
+  "est_usd": 0.001534,
+  "usd": 0.000126,
+  "tokens": 550,
+  "status": "settled"
+ },
+ {
+  "kind": "call",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:21:16Z",
+  "stage": "verdict_check",
+  "model": "claude-sonnet-5-5",
+  "est_usd": 0.060707,
+  "usd": 0.002572,
+  "tokens": 550,
+  "status": "settled"
+ },
+ {
+  "kind": "call",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:21:18Z",
+  "stage": "verdict_draft",
+  "model": "claude-haiku-5-5",
+  "est_usd": 0.001534,
+  "usd": 0.000127,
+  "tokens": 550,
+  "status": "settled"
+ },
+ {
+  "kind": "call",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:21:19Z",
+  "stage": "verdict_check",
+  "model": "claude-sonnet-5-5",
+  "est_usd": 0.060707,
+  "usd": 0.002362,
+  "tokens": 529,
+  "status": "settled"
+ },
+ {
+  "kind": "run",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:21:15Z",
+  "calls": 4,
+  "tokens": 2179,
+  "usd": 0.005187,
+  "by_stage": {
+   "verdict_draft": 0.000253,
+   "verdict_check": 0.004934
+  },
+  "models": {
+   "verdict_draft": "claude-haiku-5-5",
+   "verdict_check": "claude-sonnet-5-5"
+  },
+  "day_usd": 0.005187,
+  "cap_usd": 1.5,
+  "coins": {
+   "BTC": "Unclear (model)",
+   "ETH": "Unclear (model)"
+  }
+ },
+ {
+  "kind": "call",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:24:20Z",
+  "stage": "verdict_draft",
+  "model": "claude-haiku-5-5",
+  "est_usd": 0.001533,
+  "usd": 0.000134,
+  "tokens": 560,
+  "status": "settled"
+ },
+ {
+  "kind": "call",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:24:21Z",
+  "stage": "verdict_check",
+  "model": "claude-sonnet-5-5",
+  "est_usd": 0.060671,
+  "usd": 0.002538,
+  "tokens": 537,
+  "status": "settled"
+ },
+ {
+  "kind": "run",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:21:22Z",
+  "calls": 2,
+  "tokens": 1097,
+  "usd": 0.002672,
+  "by_stage": {
+   "verdict_draft": 0.000134,
+   "verdict_check": 0.002538
+  },
+  "models": {
+   "verdict_draft": "claude-haiku-5-5",
+   "verdict_check": "claude-sonnet-5-5"
+  },
+  "day_usd": 0.007859,
+  "cap_usd": 1.5,
+  "coins": {
+   "ARB": "Unclear (model)"
+  }
+ },
+ {
+  "kind": "call",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:24:25Z",
+  "stage": "verdict_draft",
+  "model": "claude-haiku-5-5",
+  "est_usd": 0.001534,
+  "usd": 0.000116,
+  "tokens": 529,
+  "status": "settled"
+ },
+ {
+  "kind": "call",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:24:26Z",
+  "stage": "verdict_check",
+  "model": "claude-sonnet-5-5",
+  "est_usd": 0.060707,
+  "usd": 0.002552,
+  "tokens": 548,
+  "status": "settled"
+ },
+ {
+  "kind": "run",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:21:22Z",
+  "calls": 2,
+  "tokens": 1077,
+  "usd": 0.002668,
+  "by_stage": {
+   "verdict_draft": 0.000116,
+   "verdict_check": 0.002552
+  },
+  "models": {
+   "verdict_draft": "claude-haiku-5-5",
+   "verdict_check": "claude-sonnet-5-5"
+  },
+  "day_usd": 0.010527,
+  "cap_usd": 1.5,
+  "coins": {
+   "HBAR": "Unclear (model)"
+  }
+ },
+ {
+  "kind": "call",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:24:28Z",
+  "stage": "verdict_draft",
+  "model": "claude-haiku-5-5",
+  "est_usd": 0.001534,
+  "usd": 0.000131,
+  "tokens": 558,
+  "status": "settled"
+ },
+ {
+  "kind": "call",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:24:30Z",
+  "stage": "verdict_check",
+  "model": "claude-sonnet-5-5",
+  "est_usd": 0.060707,
+  "usd": 0.002362,
+  "tokens": 529,
+  "status": "settled"
+ },
+ {
+  "kind": "run",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:21:22Z",
+  "calls": 2,
+  "tokens": 1087,
+  "usd": 0.002493,
+  "by_stage": {
+   "verdict_draft": 0.000131,
+   "verdict_check": 0.002362
+  },
+  "models": {
+   "verdict_draft": "claude-haiku-5-5",
+   "verdict_check": "claude-sonnet-5-5"
+  },
+  "day_usd": 0.01302,
+  "cap_usd": 1.5,
+  "coins": {
+   "XLM": "Unclear (model)"
+  }
+ },
+ {
+  "kind": "call",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:24:33Z",
+  "stage": "verdict_draft",
+  "model": "claude-haiku-5-5",
+  "est_usd": 0.001534,
+  "usd": 0.000166,
+  "tokens": 628,
+  "status": "settled"
+ },
+ {
+  "kind": "call",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:24:34Z",
+  "stage": "verdict_check",
+  "model": "claude-sonnet-5-5",
+  "est_usd": 0.060707,
+  "usd": 0.002452,
+  "tokens": 538,
+  "status": "settled"
+ },
+ {
+  "kind": "run",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:21:22Z",
+  "calls": 2,
+  "tokens": 1166,
+  "usd": 0.002618,
+  "by_stage": {
+   "verdict_draft": 0.000166,
+   "verdict_check": 0.002452
+  },
+  "models": {
+   "verdict_draft": "claude-haiku-5-5",
+   "verdict_check": "claude-sonnet-5-5"
+  },
+  "day_usd": 0.015638,
+  "cap_usd": 1.5,
+  "coins": {
+   "APT": "Unclear (model)"
+  }
+ },
+ {
+  "kind": "call",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:24:37Z",
+  "stage": "verdict_draft",
+  "model": "claude-haiku-5-5",
+  "est_usd": 0.001534,
+  "usd": 0.000131,
+  "tokens": 558,
+  "status": "settled"
+ },
+ {
+  "kind": "call",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:24:38Z",
+  "stage": "verdict_check",
+  "model": "claude-sonnet-5-5",
+  "est_usd": 0.060707,
+  "usd": 0.002922,
+  "tokens": 585,
+  "status": "settled"
+ },
+ {
+  "kind": "run",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:21:22Z",
+  "calls": 2,
+  "tokens": 1143,
+  "usd": 0.003053,
+  "by_stage": {
+   "verdict_draft": 0.000131,
+   "verdict_check": 0.002922
+  },
+  "models": {
+   "verdict_draft": "claude-haiku-5-5",
+   "verdict_check": "claude-sonnet-5-5"
+  },
+  "day_usd": 0.018691,
+  "cap_usd": 1.5,
+  "coins": {
+   "CC": "Unclear (model)"
+  }
+ },
+ {
+  "kind": "call",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:24:41Z",
+  "stage": "verdict_draft",
+  "model": "claude-haiku-5-5",
+  "est_usd": 0.001534,
+  "usd": 0.000139,
+  "tokens": 575,
+  "status": "settled"
+ },
+ {
+  "kind": "call",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:24:42Z",
+  "stage": "verdict_check",
+  "model": "claude-sonnet-5-5",
+  "est_usd": 0.060707,
+  "usd": 0.002682,
+  "tokens": 561,
+  "status": "settled"
+ },
+ {
+  "kind": "run",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:21:22Z",
+  "calls": 2,
+  "tokens": 1136,
+  "usd": 0.002821,
+  "by_stage": {
+   "verdict_draft": 0.000139,
+   "verdict_check": 0.002682
+  },
+  "models": {
+   "verdict_draft": "claude-haiku-5-5",
+   "verdict_check": "claude-sonnet-5-5"
+  },
+  "day_usd": 0.021512,
+  "cap_usd": 1.5,
+  "coins": {
+   "JUP": "Unclear (model)"
+  }
+ },
+ {
+  "kind": "call",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:24:45Z",
+  "stage": "verdict_draft",
+  "model": "claude-haiku-5-5",
+  "est_usd": 0.001533,
+  "usd": 0.000272,
+  "tokens": 834,
+  "status": "settled"
+ },
+ {
+  "kind": "call",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:24:47Z",
+  "stage": "verdict_check",
+  "model": "claude-sonnet-5-5",
+  "est_usd": 0.060671,
+  "usd": 0.002598,
+  "tokens": 543,
+  "status": "settled"
+ },
+ {
+  "kind": "run",
+  "date": "2026-12-06",
+  "slot": "morning",
+  "t": "2026-12-06T13:21:22Z",
+  "calls": 2,
+  "tokens": 1377,
+  "usd": 0.00287,
+  "by_stage": {
+   "verdict_draft": 0.000272,
+   "verdict_check": 0.002598
+  },
+  "models": {
+   "verdict_draft": "claude-haiku-5-5",
+   "verdict_check": "claude-sonnet-5-5"
+  },
+  "day_usd": 0.024382,
+  "cap_usd": 1.5,
+  "coins": {
+   "INJ": "Unclear (model)"
+  }
  }
 ]
