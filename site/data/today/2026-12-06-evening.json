@@ -1,0 +1,147 @@
+{
+ "date_et": "2026-12-06",
+ "slot": "evening",
+ "published_utc": "2026-12-06T23:18:54Z",
+ "first_utc": "2026-12-06T23:18:54Z",
+ "direction": "up",
+ "direction_basis": "et_day",
+ "title": "Why is crypto up today? Sunday, December 6, 2026",
+ "h1": "Why is crypto up today? Sunday, December 6, 2026",
+ "stamp_label": "Evening Brief, 6:18 PM ET",
+ "composed_utc": "2026-12-06T23:19:40Z",
+ "board_stamp_et": "6:16 PM ET on Dec 6",
+ "answer": [
+  "On Sunday, December 6, Bitcoin was up 5.77% since midnight ET, to $46,210.",
+  "Over the last 24 hours it was up 7.77%.",
+  "Ether was up 8.48% over the same 24 hours.",
+  "Among the Top 100, XMR gained 19.96% and \u5e01\u5b89\u4eba\u751f lost 4.41% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 46210,
+  "chg": 7.77,
+  "chg_day": 5.77
+ },
+ "eth": {
+  "price": 1435.86,
+  "chg": 8.48
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "XMR",
+   "name": "Monero",
+   "chg": 19.96,
+   "slug": "xmr"
+  },
+  {
+   "symbol": "PEPE",
+   "name": "Pepe",
+   "chg": 17.71,
+   "slug": "pepe"
+  },
+  {
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "chg": 17.11,
+   "slug": "pieverse"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "\u5e01\u5b89\u4eba\u751f",
+   "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+   "chg": -4.41,
+   "slug": "story"
+  },
+  {
+   "symbol": "HBAR",
+   "name": "Hedera",
+   "chg": -3.39,
+   "slug": "hbar"
+  },
+  {
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "chg": -0.77,
+   "slug": "zec"
+  }
+ ],
+ "reported": [
+  {
+   "line": "Kraken parent Payward won conditional OCC approval for a national trust company, offering institutional fund managers a second US custody option.",
+   "time": "9:08 AM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank"
+    },
+    {
+     "outlet": "cryptoslate.com",
+     "url": "https://cryptoslate.com/kraken-clears-a-federal-hurdle-to-offer-fund-managers-a-second-us-custody-option/"
+    },
+    {
+     "outlet": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ]
+  },
+  {
+   "line": "Bebop trading platform suffered a Dec. 5 exploit freezing $5.24M in market-maker assets; user wallets and approvals unaffected.",
+   "time": "4:29 PM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Defiant",
+     "url": "https://thedefiant.io/news/hacks/bebop-says-5-24-million-frozen-after-dec-5-exploit"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -535.7,
+   "window": "one trading day, 04 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:16 PM ET on Dec 6",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 0,
+   "shorts": 314298,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "6:16 PM ET on Dec 6",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0025,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:16 PM ET on Dec 6",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 8,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:16 PM ET on Dec 6",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}
