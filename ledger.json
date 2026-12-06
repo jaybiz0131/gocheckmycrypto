@@ -4774,6 +4774,57 @@
    "wf": "Crypto Cronkite daily brief",
    "wrap": "synthesis",
    "wrap_repairs": 2
+  },
+  {
+   "breaking": false,
+   "cap_usd": 1.5,
+   "chartmaster_calls": 2,
+   "chartmaster_published": true,
+   "chartmaster_tokens": 13968,
+   "chartmaster_usd": 0.0257,
+   "coingecko_429": 0,
+   "coingecko_calls": 2,
+   "cron": "",
+   "edition_published": true,
+   "ev": "workflow_dispatch",
+   "guard": "true",
+   "outcome": "ran",
+   "path": "wire",
+   "pinged": false,
+   "pushed": true,
+   "run": "47714582091",
+   "slot": "evening-brief",
+   "slot_day": "2026-12-06",
+   "stage_tokens": {
+    "editor": 39968,
+    "verifier": 13383
+   },
+   "stage_usd": {
+    "editor": 0.0481,
+    "verifier": 0.0229
+   },
+   "stages_absent": [
+    "3.5-researcher",
+    "4-writer",
+    "4.5-approver",
+    "5-digest"
+   ],
+   "t": "2026-12-06T23:25:08Z",
+   "tokens": 53351,
+   "twins_drops": 1,
+   "twins_log": [
+    {
+     "k": "wrong",
+     "s": "the Brief's body paragraph 3",
+     "t": "Per OKX data on the desk's boards, bitcoin liquidations in the past hour totaled $314,298 in shorts, while long-short ratios remain skewed long (2.32 on bitcoin, 2.6 on ether, 2.91 on Solana), suggesting retail positioning remains unbalanced into falling prices.",
+     "why": "'falling' about Bitcoin price in our text while the snapshot reads Bitcoin +7.77% 24h"
+    }
+   ],
+   "twins_unparsed": 0,
+   "usd": 0.071,
+   "wf": "Crypto Cronkite daily brief",
+   "wrap": "synthesis",
+   "wrap_repairs": 2
   }
  ],
  "since": "2026-09-16T16:27Z"
