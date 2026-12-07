@@ -1,6 +1,6 @@
 {
- "checked": 82,
- "cmc_fetched_utc": "2026-11-30T20:09:30Z",
+ "checked": 75,
+ "cmc_fetched_utc": "2026-12-07T20:34:57Z",
  "cmc_symbols": [
   "AAVE",
   "ADA",
@@ -13,8 +13,6 @@
   "ASTER",
   "ATOM",
   "AVAX",
-  "AXS",
-  "BAT",
   "BCH",
   "BEAM",
   "BGB",
@@ -47,7 +45,6 @@
   "FIL",
   "FLOKI",
   "FLR",
-  "FLUID",
   "GNO",
   "GOMINING",
   "GRAM",
@@ -61,7 +58,6 @@
   "IOTA",
   "JASMY",
   "JST",
-  "JTO",
   "JUP",
   "KAIA",
   "KAS",
@@ -81,9 +77,11 @@
   "MORPHO",
   "MX",
   "NEAR",
+  "NEO",
   "NEXO",
   "NFT",
   "NIGHT",
+  "O",
   "OKB",
   "ONDO",
   "OP",
@@ -142,6 +140,7 @@
   "XAUT",
   "XCN",
   "XDC",
+  "XEC",
   "XLM",
   "XMR",
   "XPL",
@@ -150,6 +149,7 @@
   "ZAMA",
   "ZBCN",
   "ZEC",
+  "ZETA",
   "ZRO",
   "\u5e01\u5b89\u4eba\u751f"
  ],
@@ -160,12 +160,12 @@
    "detail": {
     "top": "Binance",
     "top_share": 1.0,
-    "total_usd": 1263585.94,
+    "total_usd": 5693813.14,
     "venues": 1
    },
-   "market_cap": 1318052068,
+   "market_cap": 1319431548,
    "name": "BFUSD",
-   "rank": 57,
+   "rank": 54,
    "reason": "captive",
    "symbol": "BFUSD",
    "why": "one venue accounts for nearly all reported volume"
@@ -177,26 +177,26 @@
     "total_usd": 0.0,
     "venues": 0
    },
-   "market_cap": 1547947688,
+   "market_cap": 1660842547,
    "name": "BlackRock USD Institutional Digital Liquidity Fund",
-   "rank": 50,
+   "rank": 44,
    "reason": "untraded",
    "symbol": "BUIDL",
    "why": "no meaningful reported trading"
   },
   "btse-token": {
    "detail": {
-    "top": "BTSE",
-    "top_share": 0.9961339334162285,
-    "total_usd": 402990.99,
-    "venues": 2
+    "chain_supply": 150000000.0,
+    "contract": "0x666d875c600aa06ac1cf15641361dec3b00432ef",
+    "listed_supply": 162061501.0,
+    "ratio": 1.08
    },
-   "market_cap": 185379331,
+   "market_cap": 196548016,
    "name": "BTSE Token",
-   "rank": 157,
-   "reason": "captive",
+   "rank": 148,
+   "reason": "onchain",
    "symbol": "BTSE",
-   "why": "one venue accounts for nearly all reported volume"
+   "why": "market cap computed on more supply than exists on chain"
   },
   "eutbl": {
    "detail": {
@@ -205,9 +205,9 @@
     "total_usd": 0.0,
     "venues": 0
    },
-   "market_cap": 478126265,
+   "market_cap": 484557469,
    "name": "Spiko EU T-Bills Money Market Fund",
-   "rank": 97,
+   "rank": 95,
    "reason": "untraded",
    "symbol": "EUTBL",
    "why": "no meaningful reported trading"
@@ -215,13 +215,13 @@
   "falcon-finance": {
    "detail": {
     "top": "MEXC",
-    "top_share": 0.9633389938436373,
-    "total_usd": 723851.11,
+    "top_share": 0.9154292099515003,
+    "total_usd": 1296016.1060000001,
     "venues": 6
    },
-   "market_cap": 1711884715,
+   "market_cap": 1464271691,
    "name": "Falcon USD",
-   "rank": 46,
+   "rank": 51,
    "reason": "captive",
    "symbol": "USDF",
    "why": "one venue accounts for nearly all reported volume"
@@ -230,10 +230,10 @@
    "detail": {
     "top": "Figure Markets",
     "top_share": 1.0,
-    "total_usd": 15527669,
+    "total_usd": 39190722,
     "venues": 1
    },
-   "market_cap": 29249648510,
+   "market_cap": 28276147379,
    "name": "Figure Heloc",
    "rank": 8,
    "reason": "captive",
@@ -243,30 +243,30 @@
   "hash-2": {
    "detail": {
     "top": "Figure Markets",
-    "top_share": 0.779519664585517,
-    "total_usd": 877.72,
+    "top_share": 0.9910135055843975,
+    "total_usd": 79446.99757009,
     "venues": 2
    },
-   "market_cap": 389434665,
+   "market_cap": 336260922,
    "name": "Provenance Blockchain",
    "rank": 109,
-   "reason": "untraded",
+   "reason": "captive",
    "symbol": "HASH",
-   "why": "no meaningful reported trading"
+   "why": "one venue accounts for nearly all reported volume"
   },
   "hashnote-usyc": {
    "detail": {
     "top": "Deribit Spot",
     "top_share": 1.0,
-    "total_usd": 117255,
+    "total_usd": 17361.46,
     "venues": 1
    },
-   "market_cap": 2183603334,
+   "market_cap": 2233589397,
    "name": "Circle USYC",
-   "rank": 37,
-   "reason": "captive",
+   "rank": 35,
+   "reason": "untraded",
    "symbol": "USYC",
-   "why": "one venue accounts for nearly all reported volume"
+   "why": "no meaningful reported trading"
   },
   "janus-henderson-anemoy-aaa-clo-fund": {
    "detail": {
@@ -275,9 +275,9 @@
     "total_usd": 0.0,
     "venues": 0
    },
-   "market_cap": 612570559,
+   "market_cap": 613469270,
    "name": "Janus Henderson Anemoy AAA CLO Fund",
-   "rank": 87,
+   "rank": 83,
    "reason": "untraded",
    "symbol": "JAAA",
    "why": "no meaningful reported trading"
@@ -286,26 +286,40 @@
    "detail": {
     "top": "Kinesis Money",
     "top_share": 1.0,
-    "total_usd": 366165.13,
+    "total_usd": 85862.7,
     "venues": 1
    },
-   "market_cap": 316319320,
+   "market_cap": 327267377,
    "name": "Kinesis Gold",
-   "rank": 118,
+   "rank": 110,
    "reason": "captive",
    "symbol": "KAU",
+   "why": "one venue accounts for nearly all reported volume"
+  },
+  "kinesis-silver": {
+   "detail": {
+    "top": "Kinesis Money",
+    "top_share": 1.0,
+    "total_usd": 253452.24000000002,
+    "venues": 1
+   },
+   "market_cap": 164050307,
+   "name": "Kinesis Silver",
+   "rank": 159,
+   "reason": "captive",
+   "symbol": "KAG",
    "why": "one venue accounts for nearly all reported volume"
   },
   "kucoin-shares": {
    "detail": {
     "top": "KuCoin",
-    "top_share": 0.9872014254070803,
-    "total_usd": 7910498.1,
-    "venues": 7
+    "top_share": 0.970960253708964,
+    "total_usd": 3966368.33,
+    "venues": 8
    },
-   "market_cap": 815032152,
+   "market_cap": 664569299,
    "name": "KuCoin",
-   "rank": 74,
+   "rank": 81,
    "reason": "captive",
    "symbol": "KCS",
    "why": "one venue accounts for nearly all reported volume"
@@ -319,24 +333,10 @@
    },
    "market_cap": 242260320,
    "name": "Midas Fasanara Global Open",
-   "rank": 139,
+   "rank": 128,
    "reason": "untraded",
    "symbol": "MGLO",
    "why": "no meaningful reported trading"
-  },
-  "open-usd": {
-   "detail": {
-    "top": "Uniswap V4 (Base)",
-    "top_share": 0.9594016497905579,
-    "total_usd": 775323.87,
-    "venues": 6
-   },
-   "market_cap": 1004123531,
-   "name": "Open USD",
-   "rank": 68,
-   "reason": "captive",
-   "symbol": "OUSD",
-   "why": "one venue accounts for nearly all reported volume"
   },
   "ousg": {
    "detail": {
@@ -345,12 +345,26 @@
     "total_usd": 0.0,
     "venues": 0
    },
-   "market_cap": 316069160,
+   "market_cap": 308405135,
    "name": "Ondo Short-Term U.S. Government Bond Fund",
-   "rank": 119,
+   "rank": 116,
    "reason": "untraded",
    "symbol": "OUSG",
    "why": "no meaningful reported trading"
+  },
+  "re-protocol-reusd": {
+   "detail": {
+    "top": "Fluid (Ethereum)",
+    "top_share": 0.9386349183432354,
+    "total_usd": 5921337.35,
+    "venues": 6
+   },
+   "market_cap": 309096145,
+   "name": "Re Protocol reUSD",
+   "rank": 115,
+   "reason": "captive",
+   "symbol": "REUSD",
+   "why": "one venue accounts for nearly all reported volume"
   },
   "safo": {
    "detail": {
@@ -359,9 +373,9 @@
     "total_usd": 0.0,
     "venues": 0
    },
-   "market_cap": 264270229,
+   "market_cap": 267470559,
    "name": "Spiko Amundi Overnight Swap Fund",
-   "rank": 130,
+   "rank": 121,
    "reason": "untraded",
    "symbol": "SAFO",
    "why": "no meaningful reported trading"
@@ -373,11 +387,25 @@
     "total_usd": 0.0,
     "venues": 0
    },
-   "market_cap": 2098366106,
+   "market_cap": 2209647897,
    "name": "Spiko Amundi Overnight Swap Fund (EUR)",
-   "rank": 39,
+   "rank": 37,
    "reason": "untraded",
    "symbol": "EURSAFO",
+   "why": "no meaningful reported trading"
+  },
+  "spiko-us-t-bills-money-market-fund": {
+   "detail": {
+    "top": null,
+    "top_share": null,
+    "total_usd": 0.0,
+    "venues": 0
+   },
+   "market_cap": 181077304,
+   "name": "Spiko US T-Bills Money Market Fund",
+   "rank": 153,
+   "reason": "untraded",
+   "symbol": "USTBL",
    "why": "no meaningful reported trading"
   },
   "superstate-short-duration-us-government-securities-fund-ustb": {
@@ -387,9 +415,9 @@
     "total_usd": 0.0,
     "venues": 0
    },
-   "market_cap": 674700240,
+   "market_cap": 792083235,
    "name": "Invesco Short Duration US Government Securities Fund",
-   "rank": 84,
+   "rank": 72,
    "reason": "untraded",
    "symbol": "USTB",
    "why": "no meaningful reported trading"
@@ -403,7 +431,7 @@
    },
    "market_cap": 227500000,
    "name": "Tradable NA Rent Financing Platform SSTN",
-   "rank": 141,
+   "rank": 131,
    "reason": "untraded",
    "symbol": "PC0000031",
    "why": "no meaningful reported trading"
@@ -411,13 +439,13 @@
   "usdgo": {
    "detail": {
     "top": "Bitget",
-    "top_share": 0.9186207737581629,
-    "total_usd": 15305372.360000001,
+    "top_share": 0.9512645964261012,
+    "total_usd": 15006734.25,
     "venues": 4
    },
-   "market_cap": 931717047,
+   "market_cap": 963962564,
    "name": "USDGO",
-   "rank": 69,
+   "rank": 65,
    "reason": "captive",
    "symbol": "USDGO",
    "why": "one venue accounts for nearly all reported volume"
@@ -425,59 +453,31 @@
   "usual-usd": {
    "detail": {
     "top": "Uniswap V3 (Ethereum)",
-    "top_share": 0.9737882943301267,
-    "total_usd": 162493.05,
+    "top_share": 0.910253791071732,
+    "total_usd": 11649.74,
     "venues": 3
    },
-   "market_cap": 536704506,
+   "market_cap": 535163710,
    "name": "Usual USD",
-   "rank": 91,
-   "reason": "captive",
+   "rank": 90,
+   "reason": "untraded",
    "symbol": "USD0",
-   "why": "one venue accounts for nearly all reported volume"
+   "why": "no meaningful reported trading"
   },
   "usx": {
    "detail": {
     "top": "Orca",
-    "top_share": 0.9738560605933768,
-    "total_usd": 591309.51,
-    "venues": 3
+    "top_share": 0.9738445301385512,
+    "total_usd": 119593.34000000001,
+    "venues": 4
    },
-   "market_cap": 200648173,
+   "market_cap": 187509735,
    "name": "USX",
-   "rank": 152,
+   "rank": 150,
    "reason": "captive",
    "symbol": "USX",
    "why": "one venue accounts for nearly all reported volume"
-  },
-  "whitebit": {
-   "detail": {
-    "top": "WhiteBIT",
-    "top_share": 0.9981708043298959,
-    "total_usd": 135575654.4,
-    "venues": 5
-   },
-   "market_cap": 6964184931,
-   "name": "WhiteBIT Coin",
-   "rank": 15,
-   "reason": "captive",
-   "symbol": "WBT",
-   "why": "one venue accounts for nearly all reported volume"
-  },
-  "ylds": {
-   "detail": {
-    "top": "Figure Markets",
-    "top_share": 1.0,
-    "total_usd": 11780600,
-    "venues": 1
-   },
-   "market_cap": 354623878,
-   "name": "YLDS",
-   "rank": 111,
-   "reason": "captive",
-   "symbol": "YLDS",
-   "why": "one venue accounts for nearly all reported volume"
   }
  },
- "generated_utc": "2026-11-30T19:41:17Z"
+ "generated_utc": "2026-12-07T20:09:21Z"
 }
