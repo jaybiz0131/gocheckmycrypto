@@ -1,0 +1,176 @@
+{
+ "date_et": "2026-12-07",
+ "slot": "evening",
+ "published_utc": "2026-12-07T23:18:59Z",
+ "first_utc": "2026-12-07T23:18:59Z",
+ "direction": "up",
+ "direction_basis": "et_day",
+ "title": "Why is crypto up today? Monday, December 7, 2026",
+ "h1": "Why is crypto up today? Monday, December 7, 2026",
+ "stamp_label": "Evening Brief, 6:18 PM ET",
+ "composed_utc": "2026-12-07T23:21:05Z",
+ "board_stamp_et": "6:15 PM ET on Dec 7",
+ "answer": [
+  "Bitcoin traded at $47,787 Monday, up 3.35% over 24 hours but down 22.61% over seven days and down 38.76% over thirty days, with the desk's Fear & Greed reading at 6, Extreme Fear, holding within its recent 6-to-32 range.",
+  "The desk's Whale Watch board shows $15,728,384,970 in bitcoin moving off exchanges over 48 hours even as ether and stablecoins moved the other way onto exchanges, a split the reporting does not explain further.",
+  "Spot Bitcoin ETFs logged net outflows of $535.7M on the day, December 4, and $1,799.0M over the week through December 4, continuing a negative stretch.",
+  "No new desk stories published today, so the picture rests on the boards: assets broadly below their 200-day averages, RSI readings in oversold territory, and regulatory threads in the US, EU, and Japan still open with no new checkpoints reached today.",
+  "The coming days will test whether the exchange outflows and the day's bounce mark a shift or simply another swing inside a month that remains deeply negative."
+ ],
+ "answer_by": "evening",
+ "fallback": false,
+ "btc": {
+  "price": 47787,
+  "chg": 3.35,
+  "chg_day": 1.23
+ },
+ "eth": {
+  "price": 1455.68,
+  "chg": 1.3
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "M",
+   "name": "MemeCore",
+   "chg": 24.85,
+   "slug": "m"
+  },
+  {
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "chg": 15.63,
+   "slug": "pieverse"
+  },
+  {
+   "symbol": "XMR",
+   "name": "Monero",
+   "chg": 8.81,
+   "slug": "xmr"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "chg": -13.02,
+   "slug": "algo"
+  },
+  {
+   "symbol": "STRK",
+   "name": "Starknet",
+   "chg": -11.47,
+   "slug": "strk"
+  },
+  {
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "chg": -9.38,
+   "slug": "zec"
+  }
+ ],
+ "reported": [
+  {
+   "line": "Bitcoin selloff sparked $5.6 billion in futures liquidations over two days, with 12.5 million BTC now held at a loss, the largest liquidation event since 2021.",
+   "time": "11:47 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/07/bitcoin-selloff-triggers-biggest-liquidations-since-2021-as-losses-hit-records"
+    }
+   ]
+  },
+  {
+   "line": "Intercontinental Exchange filed to accept Circle's USDC as collateral for select crypto futures contracts as US exchanges extend trading hours.",
+   "time": "12:02 PM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/07/nyse-owner-ice-turns-to-circle-s-usdc-for-futures-collateral-as-wall-street-embraces-longer-hours"
+    },
+    {
+     "outlet": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ]
+  },
+  {
+   "line": "DTCC and Broadridge will enable onchain proxy voting for tokenized stocks, using Broadridge's existing voting platform with blockchain verification of holdings.",
+   "time": "9:03 AM ET",
+   "source_count": 3,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Defiant",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/dtcc-and-broadridge-plan-proxy-voting-for-tokenized-stocks"
+    },
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/07/dtcc-s-tokenized-stocks-are-getting-shareholder-voting-with-broadridge-s-help"
+    },
+    {
+     "outlet": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118"
+    }
+   ]
+  },
+  {
+   "line": "Lloyds Bank, the UK's third-largest lender, joined the FCA's crypto asset register on December 4, becoming a regulated crypto service provider.",
+   "time": "12:15 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/07/u-k-highstreet-lender-lloyds-bank-joins-the-fca-s-crypto-asset-register"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -535.7,
+   "window": "one trading day, 04 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:15 PM ET on Dec 7",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 117803,
+   "shorts": 321160,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "6:15 PM ET on Dec 7",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0021,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:15 PM ET on Dec 7",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 6,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:15 PM ET on Dec 7",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}
