@@ -1,0 +1,155 @@
+{
+ "what": "Big movers, checked: the gate on the Board's top 100 (AUDIT.md 3.1 and 3.2), and for each coin past it the evidence by 9.2's rules with the coin's own candidates. Measured by code.",
+ "window": {
+  "start_utc": "2026-12-07T13:17:58Z",
+  "end_utc": "2026-12-08T13:17:58Z",
+  "hours": 24
+ },
+ "made_utc": "2026-12-08T13:23:15Z",
+ "gate": {
+  "rule": {
+   "version": "2026-10-19",
+   "source": "AUDIT.md section 3.1, the row 'Any top-100 coin', and section 3.2",
+   "move_min_pct": 10.0,
+   "vol_multiple_min": 2.5,
+   "excess_min_pts": 6.0,
+   "history_days": 30,
+   "per_slot": 8,
+   "per_day": 10
+  },
+  "board_utc": "2026-12-08T13:17:58Z",
+  "before_day": "2026-12-07",
+  "btc_24h_pct": 2.11,
+  "passed": [],
+  "over_cap": [],
+  "failed": [
+   {
+    "sym": "AAVE",
+    "name": "Aave",
+    "gecko_id": "aave",
+    "rank": 51,
+    "pos": 41,
+    "move_pct": 11.13,
+    "vol_pct": 4.75,
+    "multiple": 2.34,
+    "beta": 0.978,
+    "btc_pct": 2.11,
+    "predicted_pct": 2.06,
+    "excess_pts": 9.07,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-05",
+     "through": "2026-12-05"
+    }
+   },
+   {
+    "sym": "PIEVERSE",
+    "name": "Pieverse",
+    "gecko_id": "pieverse",
+    "rank": 60,
+    "pos": 47,
+    "move_pct": -9.66,
+    "vol_pct": 17.12,
+    "multiple": 0.56,
+    "beta": 0.324,
+    "btc_pct": 2.11,
+    "predicted_pct": 0.68,
+    "excess_pts": -10.34,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-06",
+     "through": "2026-12-06"
+    }
+   },
+   {
+    "sym": "ALGO",
+    "name": "Algorand",
+    "gecko_id": "algorand",
+    "rank": 65,
+    "pos": 51,
+    "move_pct": -8.01,
+    "vol_pct": 6.85,
+    "multiple": 1.17,
+    "beta": -0.731,
+    "btc_pct": 2.11,
+    "predicted_pct": -1.54,
+    "excess_pts": -6.47,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-06",
+     "through": "2026-12-06"
+    }
+   },
+   {
+    "sym": "AERO",
+    "name": "Aero",
+    "gecko_id": "aero",
+    "rank": 128,
+    "pos": 95,
+    "move_pct": -4.87,
+    "vol_pct": 4.5,
+    "multiple": 1.08,
+    "beta": 0.908,
+    "btc_pct": 2.11,
+    "predicted_pct": 1.92,
+    "excess_pts": -6.79,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-05",
+     "through": "2026-12-05"
+    }
+   }
+  ],
+  "left_out": [
+   {
+    "sym": "MORPHO",
+    "name": "Morpho",
+    "gecko_id": "morpho",
+    "rank": 66,
+    "pos": 52,
+    "move_pct": 11.94,
+    "why": "the stored closes end 2026-12-04, more than two days before 2026-12-07"
+   }
+  ],
+  "own_card": [],
+  "log": [
+   "movers: left out MORPHO +11.94%: the stored closes end 2026-12-04, more than two days before 2026-12-07; never estimated",
+   "movers: 4 coin(s) passed one leg and failed another (the per-coin log ran through 2026-11-02)",
+   "movers: no top-100 coin passed the gate (17 measured, 1 left out for history)"
+  ],
+  "crash": {
+   "day": false,
+   "why": [],
+   "btc_pct": 2.11,
+   "market_pct": 1.11,
+   "past_move": 2,
+   "measured_past_move": 1,
+   "with_market": 0
+  },
+  "used_today": 0
+ },
+ "coins": {},
+ "shared": {},
+ "date_et": "2026-12-08",
+ "slot": "morning"
+}

@@ -1,13 +1,13 @@
 {
   "example": false,
-  "generated": "2026-12-07",
-  "generated_utc": "2026-12-07T23:15:08Z",
+  "generated": "2026-12-08",
+  "generated_utc": "2026-12-08T13:17:58Z",
   "window_hours": 48,
-  "txn_count": 12,
+  "txn_count": 11,
   "volatile": {
     "inflow_usd": 195279216,
-    "outflow_usd": 15796876173,
-    "net_usd": 15601596957,
+    "outflow_usd": 15728384970,
+    "net_usd": 15533105754,
     "direction": "off exchanges"
   },
   "stablecoins": {
@@ -26,8 +26,8 @@
     {
       "symbol": "ETH",
       "inflow_usd": 195279216,
-      "outflow_usd": 68491203,
-      "net_usd": -126788013
+      "outflow_usd": 0,
+      "net_usd": -195279216
     }
   ],
   "by_exchange": [
@@ -48,12 +48,6 @@
       "inflow_usd": 0,
       "outflow_usd": 200223000,
       "net_usd": 200223000
-    },
-    {
-      "exchange": "Bitfinex",
-      "inflow_usd": 0,
-      "outflow_usd": 68491203,
-      "net_usd": 68491203
     }
   ],
   "by_exchange_kind": [
@@ -77,13 +71,6 @@
       "inflow_usd": 0,
       "outflow_usd": 200223000,
       "net_usd": 200223000
-    },
-    {
-      "exchange": "Bitfinex",
-      "kind": "volatile",
-      "inflow_usd": 0,
-      "outflow_usd": 68491203,
-      "net_usd": 68491203
     }
   ],
   "top_inflows": [
@@ -220,18 +207,6 @@
       "url": "",
       "ts": 1796564508.0,
       "stable": true
-    },
-    {
-      "symbol": "ETH",
-      "amount": 51377.0,
-      "usd": 68491203.0,
-      "to": "Unknown wallet",
-      "from": "Bitfinex",
-      "blockchain": "ethereum",
-      "hash": "0xdd8ad0d517041268e879913f41f82e7ba611196a8008cf6ad215d5aade8f0d38",
-      "url": "",
-      "ts": 1796519255.0,
-      "stable": false
     }
   ],
   "note": "Data: Whale Alert public alert archive; exchanges identified by name, and only the very large transfers Whale Alert posts (roughly $50M+) appear. For volatile assets, coins moving onto exchanges can precede selling and coins moving off suggests accumulation or self-custody. Stablecoins are the opposite: onto an exchange is money staged to buy, so they are scored separately. Market data, not news, not advice.",
