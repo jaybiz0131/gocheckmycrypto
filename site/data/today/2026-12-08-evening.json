@@ -1,0 +1,179 @@
+{
+ "date_et": "2026-12-08",
+ "slot": "evening",
+ "published_utc": "2026-12-08T23:17:37Z",
+ "first_utc": "2026-12-08T23:17:37Z",
+ "direction": "up",
+ "direction_basis": "et_day",
+ "title": "Why is crypto up today? Tuesday, December 8, 2026",
+ "h1": "Why is crypto up today? Tuesday, December 8, 2026",
+ "stamp_label": "Evening Brief, 6:17 PM ET",
+ "composed_utc": "2026-12-08T23:18:34Z",
+ "board_stamp_et": "6:15 PM ET on Dec 8",
+ "answer": [
+  "On Tuesday, December 8, Bitcoin was up 1.49% since midnight ET, to $47,510.",
+  "Over the last 24 hours it was down 0.60%.",
+  "Ether was down 1.55% over the same 24 hours.",
+  "Among the Top 100, ENA gained 23.47% and ALGO lost 11.90% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 47510,
+  "chg": -0.6,
+  "chg_day": 1.49
+ },
+ "eth": {
+  "price": 1433.36,
+  "chg": -1.55
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "ENA",
+   "name": "Ethena",
+   "chg": 23.47,
+   "slug": "ena"
+  },
+  {
+   "symbol": "XMR",
+   "name": "Monero",
+   "chg": 9.48,
+   "slug": "xmr"
+  },
+  {
+   "symbol": "AAVE",
+   "name": "Aave",
+   "chg": 4.04,
+   "slug": "aave"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "chg": -11.9,
+   "slug": "algo"
+  },
+  {
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "chg": -4.69,
+   "slug": "vvv"
+  },
+  {
+   "symbol": "GRAM",
+   "name": "Gram (prev. Toncoin)",
+   "chg": -4.39,
+   "slug": "gram"
+  }
+ ],
+ "reported": [
+  {
+   "line": "SEC proposes rules letting broker-dealers custody bitcoin and tokenized securities under unified capital standards with 20% haircut test.",
+   "time": "10:49 AM ET",
+   "source_count": 6,
+   "primary": true,
+   "links": [
+    {
+     "outlet": "sec.gov",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets"
+    },
+    {
+     "outlet": "The Defiant",
+     "url": "https://thedefiant.io/converge/regulation/sec-proposes-crypto-custody-rules-for-broker-dealers"
+    },
+    {
+     "outlet": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551"
+    },
+    {
+     "outlet": "BeInCrypto",
+     "url": "https://beincrypto.com/sec-broker-dealer-crypto-custody-rules/"
+    }
+   ]
+  },
+  {
+   "line": "Labor Department finalizes rule giving 401(k) plan fiduciaries legal protection to add crypto, private equity, and alternatives to retirement menus.",
+   "time": "12:07 PM ET",
+   "source_count": 3,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/08/u-s-finalizes-401-k-rule-allowing-crypto-in-retirement-plans-even-as-market-slides"
+    },
+    {
+     "outlet": "theblock.co",
+     "url": "https://www.theblock.co/news/regulation/2026-12-08-department-of-labor-clears-regulatory-path-for-crypto-in-401ks-despite-volatility-concerns-451607"
+    },
+    {
+     "outlet": "bitcoinmagazine.com",
+     "url": "https://bitcoinmagazine.com/news/labor-department-finalizes-rule-crypto"
+    }
+   ]
+  },
+  {
+   "line": "EU proposes KuCoin ban for Russia sanctions evasion as Austria's regulator halts exchange's EU operations.",
+   "time": "8:15 AM ET",
+   "source_count": 3,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/08/eu-policy-makers-propose-ban-on-crypto-exchange-kucoin-in-latest-russia-sanctions"
+    },
+    {
+     "outlet": "decrypt.co",
+     "url": "https://decrypt.co/384809/eu-proposes-ban-on-kucoin-in-new-russia-sanctions-package-report"
+    },
+    {
+     "outlet": "protos.com",
+     "url": "https://protos.com/eu-proposes-kucoin-transaction-ban-amid-russia-sanctions-report/"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": 214.0,
+   "window": "one trading day, 07 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:15 PM ET on Dec 8",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 354254,
+   "shorts": 126806,
+   "window": "last 4 hours",
+   "source": "OKX",
+   "stamp": "6:15 PM ET on Dec 8",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": -0.0006,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:15 PM ET on Dec 8",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 7,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:15 PM ET on Dec 8",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}
