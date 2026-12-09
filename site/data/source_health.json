@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-09T15:13:02Z",
+ "checked_utc": "2026-12-09T23:17:59Z",
  "sources": [
   {
    "name": "SEC Press Releases",
@@ -52,7 +52,7 @@
    "tier": "major",
    "state": "OK",
    "detail": "HTTP 200",
-   "items": 38,
+   "items": 37,
    "newest_age_h": null,
    "lane_state": "OK"
   },
@@ -138,11 +138,11 @@
    "kind": "rss",
    "url": "https://www.banking.senate.gov/rss/feeds/?type=press",
    "tier": "primary",
-   "state": "OK",
-   "detail": "HTTP 200",
-   "items": 15,
+   "state": "DEAD",
+   "detail": "HTTP 404",
+   "items": 0,
    "newest_age_h": null,
-   "lane_state": "OK"
+   "lane_state": "DEAD"
   },
   {
    "name": "Ethereum Foundation",
@@ -151,7 +151,7 @@
    "tier": "primary",
    "state": "OK",
    "detail": "HTTP 200",
-   "items": 652,
+   "items": 653,
    "newest_age_h": null,
    "lane_state": "OK"
   },

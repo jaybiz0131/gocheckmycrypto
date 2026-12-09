@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-09T15:13:03Z",
- "stamp_et": "10:13 AM ET on Dec 9",
+ "generated_utc": "2026-12-09T23:17:59Z",
+ "stamp_et": "6:17 PM ET on Dec 9",
  "window": {
   "from": "2026-12-09",
   "to": "2027-04-08"
@@ -86,7 +86,7 @@
     "name": "FRED release dates",
     "url": "https://fred.stlouisfed.org/releases/calendar?rid=10"
    },
-   "read_utc": "2026-12-09T15:13:03Z",
+   "read_utc": "2026-12-09T23:17:59Z",
    "computed": false,
    "computed_from": null,
    "release_id": 10,
@@ -94,14 +94,14 @@
   },
   {
    "date": "2026-12-11",
-   "time_et": "10:26 PM ET",
-   "title": "Bitcoin difficulty adjustment, estimated -6.13%, 339 blocks to go",
+   "time_et": "11:22 PM ET",
+   "title": "Bitcoin difficulty adjustment, estimated -6.38%, 298 blocks to go",
    "kind": "difficulty",
    "source": {
     "name": "mempool.space",
     "url": "https://mempool.space/api/v1/difficulty-adjustment"
    },
-   "read_utc": "2026-12-09T15:13:07Z",
+   "read_utc": "2026-12-09T23:18:03Z",
    "computed": true,
    "computed_from": "mempool.space's estimate (estimatedRetargetDate, difficultyChange, remainingBlocks)",
    "next_retarget_height": 979776
@@ -115,7 +115,7 @@
     "name": "FRED release dates",
     "url": "https://fred.stlouisfed.org/releases/calendar?rid=9"
    },
-   "read_utc": "2026-12-09T15:13:04Z",
+   "read_utc": "2026-12-09T23:18:01Z",
    "computed": false,
    "computed_from": null,
    "release_id": 9,
@@ -130,7 +130,7 @@
     "name": "FRED release dates",
     "url": "https://fred.stlouisfed.org/releases/calendar?rid=54"
    },
-   "read_utc": "2026-12-09T15:13:03Z",
+   "read_utc": "2026-12-09T23:18:00Z",
    "computed": false,
    "computed_from": null,
    "release_id": 54,
@@ -145,7 +145,7 @@
     "name": "FRED release dates",
     "url": "https://fred.stlouisfed.org/releases/calendar?rid=53"
    },
-   "read_utc": "2026-12-09T15:13:04Z",
+   "read_utc": "2026-12-09T23:18:01Z",
    "computed": false,
    "computed_from": null,
    "release_id": 53,
@@ -180,64 +180,64 @@
   {
    "date": "2026-12-25",
    "time_et": "3:00 AM ET",
-   "title": "Deribit Bitcoin monthly options expiry, open interest 203,242 BTC",
+   "title": "Deribit Bitcoin monthly options expiry, open interest 204,457 BTC",
    "kind": "expiry",
    "source": {
     "name": "Deribit public API",
     "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=BTC&kind=option"
    },
-   "read_utc": "2026-12-09T15:13:04Z",
+   "read_utc": "2026-12-09T23:18:01Z",
    "computed": false,
    "computed_from": null,
-   "open_interest": 203242.4,
+   "open_interest": 204456.7,
    "unit": "BTC",
    "fields_read": "get_instruments: instrument_name, expiration_timestamp; get_book_summary_by_currency: instrument_name, open_interest"
   },
   {
    "date": "2026-12-25",
    "time_et": "3:00 AM ET",
-   "title": "Deribit Bitcoin quarterly options expiry, open interest 203,242 BTC",
+   "title": "Deribit Bitcoin quarterly options expiry, open interest 204,457 BTC",
    "kind": "expiry",
    "source": {
     "name": "Deribit public API",
     "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=BTC&kind=option"
    },
-   "read_utc": "2026-12-09T15:13:04Z",
+   "read_utc": "2026-12-09T23:18:01Z",
    "computed": false,
    "computed_from": null,
-   "open_interest": 203242.4,
+   "open_interest": 204456.7,
    "unit": "BTC",
    "fields_read": "get_instruments: instrument_name, expiration_timestamp; get_book_summary_by_currency: instrument_name, open_interest"
   },
   {
    "date": "2026-12-25",
    "time_et": "3:00 AM ET",
-   "title": "Deribit Ether monthly options expiry, open interest 781,896 ETH",
+   "title": "Deribit Ether monthly options expiry, open interest 784,425 ETH",
    "kind": "expiry",
    "source": {
     "name": "Deribit public API",
     "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=ETH&kind=option"
    },
-   "read_utc": "2026-12-09T15:13:05Z",
+   "read_utc": "2026-12-09T23:18:02Z",
    "computed": false,
    "computed_from": null,
-   "open_interest": 781896.0,
+   "open_interest": 784425.0,
    "unit": "ETH",
    "fields_read": "get_instruments: instrument_name, expiration_timestamp; get_book_summary_by_currency: instrument_name, open_interest"
   },
   {
    "date": "2026-12-25",
    "time_et": "3:00 AM ET",
-   "title": "Deribit Ether quarterly options expiry, open interest 781,896 ETH",
+   "title": "Deribit Ether quarterly options expiry, open interest 784,425 ETH",
    "kind": "expiry",
    "source": {
     "name": "Deribit public API",
     "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=ETH&kind=option"
    },
-   "read_utc": "2026-12-09T15:13:05Z",
+   "read_utc": "2026-12-09T23:18:02Z",
    "computed": false,
    "computed_from": null,
-   "open_interest": 781896.0,
+   "open_interest": 784425.0,
    "unit": "ETH",
    "fields_read": "get_instruments: instrument_name, expiration_timestamp; get_book_summary_by_currency: instrument_name, open_interest"
   },

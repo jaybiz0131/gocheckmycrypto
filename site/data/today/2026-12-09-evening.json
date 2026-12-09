@@ -1,0 +1,191 @@
+{
+ "date_et": "2026-12-09",
+ "slot": "evening",
+ "published_utc": "2026-12-09T23:17:27Z",
+ "first_utc": "2026-12-09T23:17:27Z",
+ "direction": "up",
+ "direction_basis": "et_day",
+ "title": "Why is crypto up today? Wednesday, December 9, 2026",
+ "h1": "Why is crypto up today? Wednesday, December 9, 2026",
+ "stamp_label": "Evening Brief, 6:17 PM ET",
+ "composed_utc": "2026-12-09T23:18:03Z",
+ "board_stamp_et": "6:15 PM ET on Dec 9",
+ "answer": [
+  "On Wednesday, December 9, Bitcoin was up 6.74% since midnight ET, to $50,202.",
+  "Over the last 24 hours it was up 5.70%.",
+  "Ether was up 4.98% over the same 24 hours.",
+  "Among the Top 100, ZRO gained 7.51% and M lost 12.73% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 50202,
+  "chg": 5.7,
+  "chg_day": 6.74
+ },
+ "eth": {
+  "price": 1505.14,
+  "chg": 4.98
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "ZRO",
+   "name": "LayerZero",
+   "chg": 7.51,
+   "slug": "zro"
+  },
+  {
+   "symbol": "HYPE",
+   "name": "Hyperliquid",
+   "chg": 6.8,
+   "slug": "hype"
+  },
+  {
+   "symbol": "NEXO",
+   "name": "NEXO",
+   "chg": 6.52,
+   "slug": "nexo"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "M",
+   "name": "MemeCore",
+   "chg": -12.73,
+   "slug": "m"
+  },
+  {
+   "symbol": "ENA",
+   "name": "Ethena",
+   "chg": -9.54,
+   "slug": "ena"
+  },
+  {
+   "symbol": "XDC",
+   "name": "XDC Network",
+   "chg": -6.58,
+   "slug": "xdc"
+  }
+ ],
+ "reported": [
+  {
+   "line": "Ethereum Foundation declared 'war mode' on quantum threats, targeting wallet and validator protection by March 2027 following AI encryption warnings.",
+   "time": "2:22 AM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/09/ethereum-foundation-enters-war-mode-to-protect-network-against-quantum-and-ai-attacks"
+    },
+    {
+     "outlet": "Decrypt",
+     "url": "https://decrypt.co/384923/ethereum-foundation-war-mode-quantum-threat-2027-upgrade"
+    }
+   ]
+  },
+  {
+   "line": "Blockchain Association released joint letter from 83 crypto firms committing to post-quantum security upgrades across the ecosystem.",
+   "time": "2:27 PM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-09-coinbase-ripple-81-crypto-firms-commit-post-quantum-security-joint-letter-452800"
+    },
+    {
+     "outlet": "Decrypt",
+     "url": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps"
+    }
+   ]
+  },
+  {
+   "line": "French lawmakers proposed criminal penalties of up to five years for privacy coin use and mandatory declaration of self-custody wallets above \u20ac50,000.",
+   "time": "10:56 AM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "Decrypt",
+     "url": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers"
+    },
+    {
+     "outlet": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/french-lawmakers-propose-5-year-prison"
+    }
+   ]
+  },
+  {
+   "line": "U.S. OCC and Treasury will finalize stablecoin illicit-finance rules under the GENIUS Act before the January 18 deadline.",
+   "time": "12:01 PM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/09/u-s-occ-treasury-finishing-genius-act-stablecoin-rules-on-illicit-finance-controls"
+    }
+   ]
+  },
+  {
+   "line": "U.S. spot Bitcoin ETFs attracted $418 million on December 9, their largest inflow since October, as buyers returned following quantum-fear selloff.",
+   "time": "4:16 AM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566"
+    },
+    {
+     "outlet": "bitcoinmagazine.com",
+     "url": "https://bitcoinmagazine.com/news/bitcoin-etfs-pull-in-418-million"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": 418.2,
+   "window": "one trading day, 08 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:15 PM ET on Dec 9",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 254,
+   "shorts": 525096,
+   "window": "last 2 hours",
+   "source": "OKX",
+   "stamp": "6:15 PM ET on Dec 9",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": -0.0027,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:15 PM ET on Dec 9",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 5,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:15 PM ET on Dec 9",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}
