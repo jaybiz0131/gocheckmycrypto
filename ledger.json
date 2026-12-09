@@ -4952,6 +4952,57 @@
    "wf": "Breaking-news watcher",
    "wrap": "synthesis",
    "wrap_repairs": 2
+  },
+  {
+   "breaking": false,
+   "cap_usd": 1.5,
+   "chartmaster_calls": 2,
+   "chartmaster_published": true,
+   "chartmaster_tokens": 14268,
+   "chartmaster_usd": 0.0265,
+   "coingecko_429": 0,
+   "coingecko_calls": 2,
+   "cron": "",
+   "edition_published": true,
+   "ev": "workflow_dispatch",
+   "guard": "true",
+   "outcome": "ran",
+   "path": "wire",
+   "pinged": false,
+   "pushed": true,
+   "run": "48427832885",
+   "slot": "evening-brief",
+   "slot_day": "2026-12-09",
+   "stage_tokens": {
+    "editor": 60290,
+    "verifier": 10673
+   },
+   "stage_usd": {
+    "editor": 0.0683,
+    "verifier": 0.0184
+   },
+   "stages_absent": [
+    "3.5-researcher",
+    "4-writer",
+    "4.5-approver",
+    "5-digest"
+   ],
+   "t": "2026-12-09T23:22:23Z",
+   "tokens": 70963,
+   "twins_drops": 1,
+   "twins_log": [
+    {
+     "k": "wrong",
+     "s": "the Brief's body paragraph 4",
+     "t": "Leverage funding rates remain deeply negative: Bitcoin at negative 2.9% annualized on OKX, Ether at negative 3.4%, and Solana at negative 7.1%, all indicating shorts are paying longs and positioning remains bearish despite Wednesday's day-session gains.",
+     "why": "'negative' about Bitcoin price in our text while the snapshot reads Bitcoin +5.70% 24h"
+    }
+   ],
+   "twins_unparsed": 0,
+   "usd": 0.0866,
+   "wf": "Crypto Cronkite daily brief",
+   "wrap": "synthesis",
+   "wrap_repairs": 1
   }
  ],
  "since": "2026-09-16T16:27Z"
