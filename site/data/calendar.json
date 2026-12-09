@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-08T23:18:30Z",
- "stamp_et": "6:18 PM ET on Dec 8",
+ "generated_utc": "2026-12-09T15:13:03Z",
+ "stamp_et": "10:13 AM ET on Dec 9",
  "window": {
-  "from": "2026-12-08",
-  "to": "2027-04-07"
+  "from": "2026-12-09",
+  "to": "2027-04-08"
  },
  "sources": [
   {
@@ -45,12 +45,12 @@
  "placeholders": [],
  "dropped_without_source": 0,
  "today": {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "entries": [
    {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "time_et": null,
-    "title": "FOMC meeting begins (December 8-9)",
+    "title": "FOMC meeting concludes, with a Summary of Economic Projections",
     "kind": "fomc",
     "source": {
      "name": "Federal Reserve Board, Meeting calendars and information",
@@ -64,19 +64,6 @@
   "line": ""
  },
  "entries": [
-  {
-   "date": "2026-12-08",
-   "time_et": null,
-   "title": "FOMC meeting begins (December 8-9)",
-   "kind": "fomc",
-   "source": {
-    "name": "Federal Reserve Board, Meeting calendars and information",
-    "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
-   },
-   "read_utc": "2026-10-06",
-   "computed": false,
-   "computed_from": null
-  },
   {
    "date": "2026-12-09",
    "time_et": null,
@@ -99,7 +86,7 @@
     "name": "FRED release dates",
     "url": "https://fred.stlouisfed.org/releases/calendar?rid=10"
    },
-   "read_utc": "2026-12-08T23:18:30Z",
+   "read_utc": "2026-12-09T15:13:03Z",
    "computed": false,
    "computed_from": null,
    "release_id": 10,
@@ -107,14 +94,14 @@
   },
   {
    "date": "2026-12-11",
-   "time_et": "10:19 PM ET",
-   "title": "Bitcoin difficulty adjustment, estimated -6.09%, 428 blocks to go",
+   "time_et": "10:26 PM ET",
+   "title": "Bitcoin difficulty adjustment, estimated -6.13%, 339 blocks to go",
    "kind": "difficulty",
    "source": {
     "name": "mempool.space",
     "url": "https://mempool.space/api/v1/difficulty-adjustment"
    },
-   "read_utc": "2026-12-08T23:18:34Z",
+   "read_utc": "2026-12-09T15:13:07Z",
    "computed": true,
    "computed_from": "mempool.space's estimate (estimatedRetargetDate, difficultyChange, remainingBlocks)",
    "next_retarget_height": 979776
@@ -128,7 +115,7 @@
     "name": "FRED release dates",
     "url": "https://fred.stlouisfed.org/releases/calendar?rid=9"
    },
-   "read_utc": "2026-12-08T23:18:32Z",
+   "read_utc": "2026-12-09T15:13:04Z",
    "computed": false,
    "computed_from": null,
    "release_id": 9,
@@ -143,7 +130,7 @@
     "name": "FRED release dates",
     "url": "https://fred.stlouisfed.org/releases/calendar?rid=54"
    },
-   "read_utc": "2026-12-08T23:18:30Z",
+   "read_utc": "2026-12-09T15:13:03Z",
    "computed": false,
    "computed_from": null,
    "release_id": 54,
@@ -158,7 +145,7 @@
     "name": "FRED release dates",
     "url": "https://fred.stlouisfed.org/releases/calendar?rid=53"
    },
-   "read_utc": "2026-12-08T23:18:31Z",
+   "read_utc": "2026-12-09T15:13:04Z",
    "computed": false,
    "computed_from": null,
    "release_id": 53,
@@ -193,64 +180,64 @@
   {
    "date": "2026-12-25",
    "time_et": "3:00 AM ET",
-   "title": "Deribit Bitcoin monthly options expiry, open interest 202,529 BTC",
+   "title": "Deribit Bitcoin monthly options expiry, open interest 203,242 BTC",
    "kind": "expiry",
    "source": {
     "name": "Deribit public API",
     "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=BTC&kind=option"
    },
-   "read_utc": "2026-12-08T23:18:32Z",
+   "read_utc": "2026-12-09T15:13:04Z",
    "computed": false,
    "computed_from": null,
-   "open_interest": 202529.1,
+   "open_interest": 203242.4,
    "unit": "BTC",
    "fields_read": "get_instruments: instrument_name, expiration_timestamp; get_book_summary_by_currency: instrument_name, open_interest"
   },
   {
    "date": "2026-12-25",
    "time_et": "3:00 AM ET",
-   "title": "Deribit Bitcoin quarterly options expiry, open interest 202,529 BTC",
+   "title": "Deribit Bitcoin quarterly options expiry, open interest 203,242 BTC",
    "kind": "expiry",
    "source": {
     "name": "Deribit public API",
     "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=BTC&kind=option"
    },
-   "read_utc": "2026-12-08T23:18:32Z",
+   "read_utc": "2026-12-09T15:13:04Z",
    "computed": false,
    "computed_from": null,
-   "open_interest": 202529.1,
+   "open_interest": 203242.4,
    "unit": "BTC",
    "fields_read": "get_instruments: instrument_name, expiration_timestamp; get_book_summary_by_currency: instrument_name, open_interest"
   },
   {
    "date": "2026-12-25",
    "time_et": "3:00 AM ET",
-   "title": "Deribit Ether monthly options expiry, open interest 778,534 ETH",
+   "title": "Deribit Ether monthly options expiry, open interest 781,896 ETH",
    "kind": "expiry",
    "source": {
     "name": "Deribit public API",
     "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=ETH&kind=option"
    },
-   "read_utc": "2026-12-08T23:18:32Z",
+   "read_utc": "2026-12-09T15:13:05Z",
    "computed": false,
    "computed_from": null,
-   "open_interest": 778534.0,
+   "open_interest": 781896.0,
    "unit": "ETH",
    "fields_read": "get_instruments: instrument_name, expiration_timestamp; get_book_summary_by_currency: instrument_name, open_interest"
   },
   {
    "date": "2026-12-25",
    "time_et": "3:00 AM ET",
-   "title": "Deribit Ether quarterly options expiry, open interest 778,534 ETH",
+   "title": "Deribit Ether quarterly options expiry, open interest 781,896 ETH",
    "kind": "expiry",
    "source": {
     "name": "Deribit public API",
     "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=ETH&kind=option"
    },
-   "read_utc": "2026-12-08T23:18:32Z",
+   "read_utc": "2026-12-09T15:13:05Z",
    "computed": false,
    "computed_from": null,
-   "open_interest": 778534.0,
+   "open_interest": 781896.0,
    "unit": "ETH",
    "fields_read": "get_instruments: instrument_name, expiration_timestamp; get_book_summary_by_currency: instrument_name, open_interest"
   },

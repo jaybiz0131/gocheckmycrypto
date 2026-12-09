@@ -1,129 +1,48 @@
 {
   "example": false,
   "generated": "2026-12-09",
-  "generated_utc": "2026-12-09T13:18:08Z",
+  "generated_utc": "2026-12-09T15:05:33Z",
   "window_hours": 72,
-  "txn_count": 11,
+  "txn_count": 2,
   "volatile": {
-    "inflow_usd": 195279216,
-    "outflow_usd": 15728384970,
-    "net_usd": 15533105754,
+    "inflow_usd": 0,
+    "outflow_usd": 3125191478,
+    "net_usd": 3125191478,
     "direction": "off exchanges"
   },
   "stablecoins": {
-    "inflow_usd": 350436683,
-    "outflow_usd": 200223000,
-    "net_buying_power_usd": 150213683,
-    "net_usd": -150213683
+    "inflow_usd": 0,
+    "outflow_usd": 0,
+    "net_buying_power_usd": 0,
+    "net_usd": 0
   },
   "by_asset": [
     {
       "symbol": "BTC",
       "inflow_usd": 0,
-      "outflow_usd": 15728384970,
-      "net_usd": 15728384970
-    },
-    {
-      "symbol": "ETH",
-      "inflow_usd": 195279216,
-      "outflow_usd": 0,
-      "net_usd": -195279216
+      "outflow_usd": 3125191478,
+      "net_usd": 3125191478
     }
   ],
   "by_exchange": [
     {
       "exchange": "Binance",
-      "inflow_usd": 195279216,
-      "outflow_usd": 15728384970,
-      "net_usd": 15533105754
-    },
-    {
-      "exchange": "poloniex",
-      "inflow_usd": 350436683,
-      "outflow_usd": 0,
-      "net_usd": -350436683
-    },
-    {
-      "exchange": "OKX",
       "inflow_usd": 0,
-      "outflow_usd": 200223000,
-      "net_usd": 200223000
+      "outflow_usd": 3125191478,
+      "net_usd": 3125191478
     }
   ],
   "by_exchange_kind": [
     {
       "exchange": "Binance",
       "kind": "volatile",
-      "inflow_usd": 195279216,
-      "outflow_usd": 15728384970,
-      "net_usd": 15533105754
-    },
-    {
-      "exchange": "poloniex",
-      "kind": "stablecoins",
-      "inflow_usd": 350436683,
-      "outflow_usd": 0,
-      "net_usd": -350436683
-    },
-    {
-      "exchange": "OKX",
-      "kind": "stablecoins",
       "inflow_usd": 0,
-      "outflow_usd": 200223000,
-      "net_usd": 200223000
+      "outflow_usd": 3125191478,
+      "net_usd": 3125191478
     }
   ],
-  "top_inflows": [
-    {
-      "symbol": "USDC",
-      "amount": 350000000.0,
-      "usd": 350436683.0,
-      "to": "poloniex",
-      "from": "aave",
-      "blockchain": "ethereum",
-      "hash": "0x64dd8796cdbd42c0ba97dc0780d743fc51b06d58a9284db0b1720eabbf20f302",
-      "url": "",
-      "ts": 1796565887.0,
-      "stable": true
-    },
-    {
-      "symbol": "ETH",
-      "amount": 136000.0,
-      "usd": 195279216.0,
-      "to": "Binance",
-      "from": "Unknown wallet",
-      "blockchain": "ethereum",
-      "hash": "0xef763ecc67d738b4f7bb4e0a237b0cdad18972974c29e9a95561d8a54aa894af",
-      "url": "",
-      "ts": 1796568275.0,
-      "stable": false
-    }
-  ],
+  "top_inflows": [],
   "top_outflows": [
-    {
-      "symbol": "BTC",
-      "amount": 65999.0,
-      "usd": 3057142217.0,
-      "to": "Unknown wallet",
-      "from": "Binance",
-      "blockchain": "bitcoin",
-      "hash": "6d40173f2afdd9c4589b98056d03b0d745383a88e93dea34f949ed76316d102b",
-      "url": "",
-      "ts": 1796567562.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
-      "amount": 47581.0,
-      "usd": 2189812055.0,
-      "to": "Unknown wallet",
-      "from": "Binance",
-      "blockchain": "bitcoin",
-      "hash": "0744b6fd35f09ce9f5c883522de5a531ec35f5d1bcadf64559c5896b19cd8003",
-      "url": "",
-      "ts": 1796566772.0,
-      "stable": false
-    },
     {
       "symbol": "BTC",
       "amount": 43999.0,
@@ -138,54 +57,6 @@
     },
     {
       "symbol": "BTC",
-      "amount": 43999.0,
-      "usd": 2024966360.0,
-      "to": "Unknown wallet",
-      "from": "Binance",
-      "blockchain": "bitcoin",
-      "hash": "8de34e2737484f51ea4fbf1ecb6fd32b9688d06adb3c998e106f2c4583cbb664",
-      "url": "",
-      "ts": 1796566772.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
-      "amount": 39999.0,
-      "usd": 1837355782.0,
-      "to": "Unknown wallet",
-      "from": "Binance",
-      "blockchain": "bitcoin",
-      "hash": "a6f8475266f798d0ed7bcf8d8c2045c2a9e53c47c35ac03a188a05f0cc8bb70c",
-      "url": "",
-      "ts": 1796567337.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
-      "amount": 37999.0,
-      "usd": 1748834583.0,
-      "to": "Unknown wallet",
-      "from": "Binance",
-      "blockchain": "bitcoin",
-      "hash": "d08aad8d7aec8d6d5535fdd79e3c5f7dc77f95635b23a0e63abd6b217be8dda2",
-      "url": "",
-      "ts": 1796566772.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
-      "amount": 37926.0,
-      "usd": 1745082495.0,
-      "to": "Unknown wallet",
-      "from": "Binance",
-      "blockchain": "bitcoin",
-      "hash": "e63aefb195240d0581143181f3c54ec7f580b96c7b77985b88ca640fa7515132",
-      "url": "",
-      "ts": 1796564733.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
       "amount": 23016.0,
       "usd": 1072961402.0,
       "to": "Unknown wallet",
@@ -195,18 +66,6 @@
       "url": "",
       "ts": 1796578230.0,
       "stable": false
-    },
-    {
-      "symbol": "USDT",
-      "amount": 200000000.0,
-      "usd": 200223000.0,
-      "to": "Unknown wallet",
-      "from": "OKX",
-      "blockchain": "tron",
-      "hash": "cb134d0de858fc616c11321523f50b23af8f7302f3fb61e771f78ea6380101e0",
-      "url": "",
-      "ts": 1796564508.0,
-      "stable": true
     }
   ],
   "note": "Data: Whale Alert public alert archive; exchanges identified by name, and only the very large transfers Whale Alert posts (roughly $50M+) appear. For volatile assets, coins moving onto exchanges can precede selling and coins moving off suggests accumulation or self-custody. Stablecoins are the opposite: onto an exchange is money staged to buy, so they are scored separately. Market data, not news, not advice.",

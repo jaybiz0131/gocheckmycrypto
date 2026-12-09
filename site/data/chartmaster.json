@@ -1,15 +1,60 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "generated_by": "chartmaster.py (auto, from the live boards)",
   "mode": "live",
-  "path": "cut",
-  "headline": "Extreme fear and all majors below the 200-day line, but whales are pulling Bitcoin off exchanges while leverage shorts are drowning in liquidations.",
-  "paragraphs": [
-    "The regime is broken across the board. Bitcoin, Ethereum, Solana, XRP, BNB, Doge, and Cardano are all trading below their 200-day simple moving averages, with no golden crosses anywhere in the data. Bitcoin is 32.5 percent below its 200-day line, Ethereum 30.8 percent, and Doge the worst at 39.0 percent below. None of these assets have MACD above signal except Cardano, which is a solo voice in a choir of downtrends. The Fear & Greed index sits at 7 (Extreme Fear), near the bottom of its recent 30-day range of 6 to 32. The major assets are deep into oversold territory: Bitcoin's RSI-14 reads 25.9, Ethereum 28.6, BNB 26.0. These are the readings you see when selling has been relentless and indiscriminate.",
-    "The distance from twelve-month highs tells the story of the drawdown's scale. Bitcoin is 61.9 percent off its peak at 124,740; Ethereum sits 69.4 percent lower; Doge has fallen 81.7 percent from 0.2668; Cardano, the worst performer, is 85.3 percent underwater from 0.8744. Over the last thirty days, the sell-off is consistent: Bitcoin down 37.4 percent, Ethereum down 35.5 percent, Solana down 34.0 percent. Over seven days, Bitcoin has shed 20.4 percent and Solana 18.4 percent. Only Solana has managed a small gain on the day, rising 1.0 percent, while Bitcoin and Ethereum fell 0.6 and 1.6 percent respectively. This creates a small contradiction in Solana's tape: it is up on the day but down sharply over the week and month, a sign that intraday volatility is high but the trend direction remains firmly negative.",
-    "Bitcoin's 8-hour funding on OKX stands at negative 0.06 percent (annual rate negative 0.6 percent), meaning longs are paying shorts to hold. But the long-to-short ratios tell you who controls the positions: Bitcoin long-short stands at 1.99 (nearly 2 longs for every 1 short), Ethereum at 3.1, Solana at 3.03. These are crowded long books. Over the last 4 to 5 hours, liquidations have hammered long positions in every major: Bitcoin saw 354 million dollars of longs wiped versus 127 million shorts; Ethereum lost 263 million longs but 406 million shorts; Solana saw 63 million longs liquidated versus 239 million shorts. The shorts are under pressure, but the longs are the primary source of pain.",
-    "Whale behavior and stablecoin positioning paint a picture of institutional confidence amid retail panic. Over the last 72 hours, 15.6 billion dollars in net value has moved off exchanges, with Bitcoin accounting for nearly all of it at 15.7 billion off. The three largest single Bitcoin outflows (3.06, 2.19, and 2.05 billion dollars) all came from Binance. Meanwhile, stablecoins have moved onto exchanges to the tune of 150 million net dollars, and 350 million in USDC landed on Poloniex while 195 million in Ethereum moved onto Binance. Weekly data shows the picture is not uniform: the week ending November 21 saw 1.6 billion off exchanges, the week ending November 28 saw 638 million off, but the week ending December 5 saw a swing and 427 million moved onto exchanges. The most recent week ending December 12 reversed sharply with 15.5 billion moving off again. This suggests that after a brief flush, large holders are restocking their cold storage. Stablecoin supply has contracted 3.74 percent over thirty days to 279.4 billion dollars, a signal that dry powder has diminished as holders either bought the dip or withdrew capital.",
-    "On the spot side, the traditional finance bid remains mixed. Bitcoin ETF flows turned positive on December 7 with an inflow of 214 million dollars, but the last five sessions show a net outflow of 1,161.5 million. The cumulative Bitcoin ETF position sits at 49.7 billion dollars and Ethereum at 10.6 billion, both substantial, but the recent pattern suggests TradFi participation is drying up into the selloff.",
-    "Watch for a reversal in whale flows: if Bitcoin stops moving into cold storage and begins returning to exchanges in size, that would signal institutional conviction is wavering. Monitor Bitcoin's break below 47,500 and any test of the 43,000 low from the recent 90-day range. The Fear & Greed index has held near 6 to 7 for the last several days, so any bounce back toward 20 or 25 would indicate sentiment is stabilizing. Bitcoin dominance at 54.3 percent is elevated; watch whether Ethereum or the alts can hold their weight or slip further."
+  "path": "data-only",
+  "headline": "Chart data card: levels, 50-day and 200-day lines, RSI",
+  "paragraphs": [],
+  "data_only": true,
+  "levels": [
+    {
+      "symbol": "BTC",
+      "price": 50463,
+      "sma50": 67121.25,
+      "sma200": 70289.84,
+      "rsi14": 34.7
+    },
+    {
+      "symbol": "ETH",
+      "price": 1523.99,
+      "sma50": 1932.44,
+      "sma200": 2068.59,
+      "rsi14": 38.2
+    },
+    {
+      "symbol": "SOL",
+      "price": 62.8,
+      "sma50": 80.69,
+      "sma200": 86.42,
+      "rsi14": 37.3
+    },
+    {
+      "symbol": "XRP",
+      "price": 0.828697,
+      "sma50": 1.05,
+      "sma200": 1.19,
+      "rsi14": 36.9
+    },
+    {
+      "symbol": "BNB",
+      "price": 463.13,
+      "sma50": 617.58,
+      "sma200": 644.09,
+      "rsi14": 31.5
+    },
+    {
+      "symbol": "DOGE",
+      "price": 0.050692,
+      "sma50": 0.06,
+      "sma200": 0.08,
+      "rsi14": 38.2
+    },
+    {
+      "symbol": "ADA",
+      "price": 0.132694,
+      "sma50": 0.17,
+      "sma200": 0.19,
+      "rsi14": 36.9
+    }
   ]
 }
