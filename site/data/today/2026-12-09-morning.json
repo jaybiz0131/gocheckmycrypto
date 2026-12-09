@@ -1,0 +1,114 @@
+{
+ "date_et": "2026-12-09",
+ "slot": "morning",
+ "published_utc": "2026-12-09T13:20:47Z",
+ "first_utc": "2026-12-09T13:20:47Z",
+ "direction": "up",
+ "direction_basis": "et_day",
+ "title": "Why is crypto up today? Wednesday, December 9, 2026",
+ "h1": "Why is crypto up today? Wednesday, December 9, 2026",
+ "stamp_label": "Morning Brief, 8:20 AM ET",
+ "composed_utc": "2026-12-09T13:20:49Z",
+ "board_stamp_et": "8:18 AM ET on Dec 9",
+ "answer": [
+  "On Wednesday, December 9, Bitcoin was up 5.35% since midnight ET, to $49,550.",
+  "Over the last 24 hours it was up 4.48%.",
+  "Ether was up 1.94% over the same 24 hours.",
+  "Among the Top 100, ENA gained 8.65% and KAS lost 9.32% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 49550,
+  "chg": 4.48,
+  "chg_day": 5.35
+ },
+ "eth": {
+  "price": 1473.16,
+  "chg": 1.94
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "ENA",
+   "name": "Ethena",
+   "chg": 8.65,
+   "slug": "ena"
+  },
+  {
+   "symbol": "NEXO",
+   "name": "NEXO",
+   "chg": 7.55,
+   "slug": "nexo"
+  },
+  {
+   "symbol": "HYPE",
+   "name": "Hyperliquid",
+   "chg": 6.7,
+   "slug": "hype"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "KAS",
+   "name": "Kaspa",
+   "chg": -9.32,
+   "slug": "kas"
+  },
+  {
+   "symbol": "M",
+   "name": "MemeCore",
+   "chg": -7.51,
+   "slug": "m"
+  },
+  {
+   "symbol": "MORPHO",
+   "name": "Morpho",
+   "chg": -7.04,
+   "slug": "morpho"
+  }
+ ],
+ "reported": [],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": 418.2,
+   "window": "one trading day, 08 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "8:18 AM ET on Dec 9",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 208631,
+   "shorts": 877770,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "8:18 AM ET on Dec 9",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": -0.0004,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "8:18 AM ET on Dec 9",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 5,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "8:18 AM ET on Dec 9",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Evening Brief, tonight at 6:08 PM ET",
+ "corrections": []
+}

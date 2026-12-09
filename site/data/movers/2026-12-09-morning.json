@@ -1,0 +1,107 @@
+{
+ "what": "Big movers, checked: the gate on the Board's top 100 (AUDIT.md 3.1 and 3.2), and for each coin past it the evidence by 9.2's rules with the coin's own candidates. Measured by code.",
+ "window": {
+  "start_utc": "2026-12-08T13:18:08Z",
+  "end_utc": "2026-12-09T13:18:08Z",
+  "hours": 24
+ },
+ "made_utc": "2026-12-09T13:21:33Z",
+ "gate": {
+  "rule": {
+   "version": "2026-10-19",
+   "source": "AUDIT.md section 3.1, the row 'Any top-100 coin', and section 3.2",
+   "move_min_pct": 10.0,
+   "vol_multiple_min": 2.5,
+   "excess_min_pts": 6.0,
+   "history_days": 30,
+   "per_slot": 8,
+   "per_day": 10
+  },
+  "board_utc": "2026-12-09T13:18:08Z",
+  "before_day": "2026-12-08",
+  "btc_24h_pct": 4.48,
+  "passed": [],
+  "over_cap": [],
+  "failed": [
+   {
+    "sym": "STRK",
+    "name": "Starknet",
+    "gecko_id": "starknet",
+    "rank": 109,
+    "pos": 84,
+    "move_pct": -20.01,
+    "vol_pct": 20.01,
+    "multiple": 1.0,
+    "beta": -1.312,
+    "btc_pct": 4.48,
+    "predicted_pct": -5.88,
+    "excess_pts": -14.13,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-06",
+     "through": "2026-12-06"
+    }
+   },
+   {
+    "sym": "M",
+    "name": "MemeCore",
+    "gecko_id": "memecore",
+    "rank": 54,
+    "pos": 44,
+    "move_pct": -7.51,
+    "vol_pct": 6.56,
+    "multiple": 1.15,
+    "beta": 0.866,
+    "btc_pct": 4.48,
+    "predicted_pct": 3.88,
+    "excess_pts": -11.39,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-06",
+     "through": "2026-12-06"
+    }
+   }
+  ],
+  "left_out": [
+   {
+    "sym": "BTT",
+    "name": "BitTorrent",
+    "gecko_id": "bittorrent",
+    "rank": 112,
+    "pos": 86,
+    "move_pct": 10.28,
+    "why": "the desk holds no stored daily closes for it"
+   }
+  ],
+  "own_card": [],
+  "log": [
+   "movers: left out BTT +10.28%: the desk holds no stored daily closes for it; never estimated",
+   "movers: 2 coin(s) passed one leg and failed another (the per-coin log ran through 2026-11-02)",
+   "movers: no top-100 coin passed the gate (10 measured, 1 left out for history)"
+  ],
+  "crash": {
+   "day": false,
+   "why": [],
+   "btc_pct": 4.48,
+   "market_pct": 3.06,
+   "past_move": 2,
+   "measured_past_move": 1,
+   "with_market": 0
+  },
+  "used_today": 0
+ },
+ "coins": {},
+ "shared": {},
+ "date_et": "2026-12-09",
+ "slot": "morning"
+}
