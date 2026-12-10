@@ -1,27 +1,27 @@
 {
   "example": false,
-  "generated": "2026-12-09",
-  "generated_utc": "2026-12-09T23:15:12Z",
+  "generated": "2026-12-10",
+  "generated_utc": "2026-12-10T13:17:41Z",
   "window_hours": 168,
-  "txn_count": 99,
+  "txn_count": 85,
   "volatile": {
-    "inflow_usd": 3928267825,
-    "outflow_usd": 18568538055,
-    "net_usd": 14640270230,
+    "inflow_usd": 3041413683,
+    "outflow_usd": 18274281515,
+    "net_usd": 15232867832,
     "direction": "off exchanges"
   },
   "stablecoins": {
-    "inflow_usd": 1778226714,
+    "inflow_usd": 1536187222,
     "outflow_usd": 1846429296,
-    "net_buying_power_usd": -68202582,
-    "net_usd": 68202582
+    "net_buying_power_usd": -310242074,
+    "net_usd": 310242074
   },
   "by_asset": [
     {
       "symbol": "BTC",
-      "inflow_usd": 3506720424,
-      "outflow_usd": 18442209967,
-      "net_usd": 14935489543
+      "inflow_usd": 2619866282,
+      "outflow_usd": 18147953427,
+      "net_usd": 15528087145
     },
     {
       "symbol": "ETH",
@@ -39,27 +39,27 @@
     },
     {
       "exchange": "Coinbase Institutional",
-      "inflow_usd": 2379480355,
-      "outflow_usd": 2393551857,
-      "net_usd": 14071502
+      "inflow_usd": 1896499080,
+      "outflow_usd": 2215238618,
+      "net_usd": 318739538
     },
     {
       "exchange": "Bitfinex",
-      "inflow_usd": 1172599506,
+      "inflow_usd": 930560014,
       "outflow_usd": 1411528367,
-      "net_usd": 238928861
-    },
-    {
-      "exchange": "Kraken",
-      "inflow_usd": 705305464,
-      "outflow_usd": 110711609,
-      "net_usd": -594593855
+      "net_usd": 480968353
     },
     {
       "exchange": "Coinbase",
-      "inflow_usd": 389123187,
+      "inflow_usd": 336531981,
       "outflow_usd": 290903155,
-      "net_usd": -98220032
+      "net_usd": -45628826
+    },
+    {
+      "exchange": "Kraken",
+      "inflow_usd": 468357321,
+      "outflow_usd": 57836885,
+      "net_usd": -410520436
     }
   ],
   "by_exchange_kind": [
@@ -73,30 +73,30 @@
     {
       "exchange": "Coinbase Institutional",
       "kind": "volatile",
-      "inflow_usd": 2379480355,
-      "outflow_usd": 2193500459,
-      "net_usd": -185979896
+      "inflow_usd": 1896499080,
+      "outflow_usd": 2015187220,
+      "net_usd": 118688140
     },
     {
       "exchange": "Bitfinex",
       "kind": "stablecoins",
-      "inflow_usd": 1121140208,
+      "inflow_usd": 879100716,
       "outflow_usd": 1343037164,
-      "net_usd": 221896956
-    },
-    {
-      "exchange": "Kraken",
-      "kind": "volatile",
-      "inflow_usd": 605104564,
-      "outflow_usd": 110711609,
-      "net_usd": -494392955
+      "net_usd": 463936448
     },
     {
       "exchange": "Coinbase",
       "kind": "volatile",
-      "inflow_usd": 389123187,
+      "inflow_usd": 336531981,
       "outflow_usd": 290903155,
-      "net_usd": -98220032
+      "net_usd": -45628826
+    },
+    {
+      "exchange": "Kraken",
+      "kind": "volatile",
+      "inflow_usd": 368156421,
+      "outflow_usd": 57836885,
+      "net_usd": -310319536
     },
     {
       "exchange": "Coinbase Institutional",
@@ -129,9 +129,9 @@
     {
       "exchange": "All other exchanges",
       "kind": "volatile",
-      "inflow_usd": 307821205,
-      "outflow_usd": 176546659,
-      "net_usd": -131274546
+      "inflow_usd": 193487687,
+      "outflow_usd": 113478082,
+      "net_usd": -80009605
     }
   ],
   "top_inflows": [
@@ -196,30 +196,6 @@
       "stable": true
     },
     {
-      "symbol": "USDT",
-      "amount": 242500000.0,
-      "usd": 242039492.0,
-      "to": "Bitfinex",
-      "from": "Unknown wallet",
-      "blockchain": "ethereum",
-      "hash": "0x471090a7d66a25250ba638bf883d322df686e5265408cdf08ed426dcda52d086",
-      "url": "",
-      "ts": 1796302967.0,
-      "stable": true
-    },
-    {
-      "symbol": "BTC",
-      "amount": 4037.0,
-      "usd": 236948143.0,
-      "to": "Kraken",
-      "from": "Unknown wallet",
-      "blockchain": "bitcoin",
-      "hash": "e2661e9f601124c66a266fccef54df45957877479b079428a42f350db0962a9b",
-      "url": "",
-      "ts": 1796274652.0,
-      "stable": false
-    },
-    {
       "symbol": "ETH",
       "amount": 136000.0,
       "usd": 195279216.0,
@@ -280,18 +256,6 @@
       "stable": false
     },
     {
-      "symbol": "BTC",
-      "amount": 2301.0,
-      "usd": 136705047.0,
-      "to": "Coinbase Institutional",
-      "from": "Unknown wallet",
-      "blockchain": "bitcoin",
-      "hash": "2f5cec82c206f5978d752c815b29a57eb78136bd2772fad2d1e27d0620226096",
-      "url": "",
-      "ts": 1796268200.0,
-      "stable": false
-    },
-    {
       "symbol": "USDT",
       "amount": 134500000.0,
       "usd": 134523873.0,
@@ -326,18 +290,6 @@
       "url": "",
       "ts": 1796306991.0,
       "stable": true
-    },
-    {
-      "symbol": "BTC",
-      "amount": 2201.0,
-      "usd": 114333518.0,
-      "to": "Deribit",
-      "from": "Unknown wallet",
-      "blockchain": "bitcoin",
-      "hash": "7ec475a57c70d0c110c41e66dd7c463f60339a8057303c5871d01022a0a16d38",
-      "url": "",
-      "ts": 1796300967.0,
-      "stable": false
     },
     {
       "symbol": "BTC",
@@ -485,18 +437,6 @@
     },
     {
       "symbol": "BTC",
-      "amount": 1317.0,
-      "usd": 78238316.0,
-      "to": "Coinbase Institutional",
-      "from": "Unknown wallet",
-      "blockchain": "bitcoin",
-      "hash": "2eed741f18927e0c71d61beec2ead5f90eb5ce20c1af06d8dded3adba961a864",
-      "url": "",
-      "ts": 1796268200.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
       "amount": 1577.0,
       "usd": 77642196.0,
       "to": "Coinbase Institutional",
@@ -505,30 +445,6 @@
       "hash": "97978a73afa5102e1384aa363b81b19fb7696e9cd47e6c4debab1b9f326dc9d1",
       "url": "",
       "ts": 1796411089.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
-      "amount": 1500.0,
-      "usd": 77089657.0,
-      "to": "Coinbase Institutional",
-      "from": "Unknown wallet",
-      "blockchain": "bitcoin",
-      "hash": "bfdde1eb35bca6ea868e6b65d49b3bb4cfa117d2090a49500e5a92e3ad03e17f",
-      "url": "",
-      "ts": 1796302744.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
-      "amount": 1279.0,
-      "usd": 75092574.0,
-      "to": "Coinbase Institutional",
-      "from": "Unknown wallet",
-      "blockchain": "bitcoin",
-      "hash": "f7317d86649999a21f8ec3aeca0a51d095cc4b08a735069e297a48ccbbfc5f7d",
-      "url": "",
-      "ts": 1796274652.0,
       "stable": false
     },
     {
@@ -618,30 +534,6 @@
     {
       "symbol": "BTC",
       "amount": 1000.0,
-      "usd": 57928101.0,
-      "to": "Coinbase Institutional",
-      "from": "Unknown wallet",
-      "blockchain": "bitcoin",
-      "hash": "c69e0d6480495fc4646b5018d4cf58eb1c8807219943d8144e2381e616f2b772",
-      "url": "",
-      "ts": 1796275473.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
-      "amount": 999.0,
-      "usd": 57927580.0,
-      "to": "Coinbase Institutional",
-      "from": "Unknown wallet",
-      "blockchain": "bitcoin",
-      "hash": "215371fca040c5ccaa636d523eb03a14a9abb9077f1c1a3f94ad3b3fa14c6bb8",
-      "url": "",
-      "ts": 1796275473.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
-      "amount": 1000.0,
       "usd": 52841002.0,
       "to": "Coinbase Institutional",
       "from": "Unknown wallet",
@@ -649,18 +541,6 @@
       "hash": "0ee63fe3378a439df518a2696a448f1ed7f91347370d1d429df7a51e10749d47",
       "url": "",
       "ts": 1796310023.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
-      "amount": 1000.0,
-      "usd": 52591206.0,
-      "to": "Coinbase",
-      "from": "Unknown wallet",
-      "blockchain": "bitcoin",
-      "hash": "eeb74c0b85d3811e9e9cee98003069bc4564661637712f0cc970a9caba86f293",
-      "url": "",
-      "ts": 1796299301.0,
       "stable": false
     },
     {
@@ -918,18 +798,6 @@
       "stable": true
     },
     {
-      "symbol": "BTC",
-      "amount": 2404.0,
-      "usd": 127951280.0,
-      "to": "Unknown wallet",
-      "from": "Coinbase Institutional",
-      "blockchain": "bitcoin",
-      "hash": "32e25b8ac5cdd4d551e85148a4ac055c26502f6136e5492e3ac0eb4483f308f2",
-      "url": "",
-      "ts": 1796294978.0,
-      "stable": false
-    },
-    {
       "symbol": "USDT",
       "amount": 110000000.0,
       "usd": 109866790.0,
@@ -1027,18 +895,6 @@
     },
     {
       "symbol": "BTC",
-      "amount": 1185.0,
-      "usd": 63068577.0,
-      "to": "Unknown wallet",
-      "from": "Bitstamp",
-      "blockchain": "bitcoin",
-      "hash": "249d44e8635edae4e68283fa24e7f30160ea13f2b4c25087110284d070ee64b5",
-      "url": "",
-      "ts": 1796294978.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
       "amount": 1200.0,
       "usd": 61355914.0,
       "to": "Unknown wallet",
@@ -1083,18 +939,6 @@
       "hash": "218065e759a676f41b567bef424ee51c4359ce84c3c5592167505f4cf819772b",
       "url": "",
       "ts": 1796408129.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
-      "amount": 1000.0,
-      "usd": 52874724.0,
-      "to": "abraxas capital",
-      "from": "Kraken",
-      "blockchain": "bitcoin",
-      "hash": "cfee6d09e8030f6178aba937336cd0d56b3828466bead391597c4d3e54ee3188",
-      "url": "",
-      "ts": 1796292135.0,
       "stable": false
     },
     {
@@ -1311,18 +1155,6 @@
       "hash": "6f30d130f71ae16eb796b49a0fcc4f73edd7dd66deeefc52722635a490a5bc9c",
       "url": "",
       "ts": 1796496227.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
-      "amount": 848.0,
-      "usd": 50361959.0,
-      "to": "Unknown wallet",
-      "from": "Coinbase Institutional",
-      "blockchain": "bitcoin",
-      "hash": "902ae8b68d9a11713fc3c202e08c0fa18e6116f3f4b80aea618a9c0bf79256b0",
-      "url": "",
-      "ts": 1796269214.0,
       "stable": false
     }
   ],
