@@ -1,0 +1,178 @@
+{
+ "date_et": "2026-12-10",
+ "slot": "evening",
+ "published_utc": "2026-12-10T23:19:03Z",
+ "first_utc": "2026-12-10T23:19:03Z",
+ "direction": "down",
+ "direction_basis": "et_day",
+ "title": "Why is crypto down today? Thursday, December 10, 2026",
+ "h1": "Why is crypto down today? Thursday, December 10, 2026",
+ "stamp_label": "Evening Brief, 6:19 PM ET",
+ "composed_utc": "2026-12-10T23:19:48Z",
+ "board_stamp_et": "6:16 PM ET on Dec 10",
+ "answer": [
+  "Europe and Hong Kong are charting divergent regulatory paths on Thursday, one tightening Russia sanctions enforcement on KuCoin with an EU-wide ban proposal awaiting approval from all 27 member states, the other competing for institutional crypto capital through tax breaks for private funds and family offices.",
+  "The market, meanwhile, is repricing in extreme fear, with bitcoin falling 6.04% over 24 hours and down 33.00% over thirty days; the desk's Whale Watch board shows $15,533M in bitcoin moving off exchanges this week, while leverage venues recorded heavy long liquidations.",
+  "The EU sanctions package carries no stated deadline for member-state approval; Austria's enforcement order and KuCoin's legal challenges are the near-term tests of whether the ban will hold."
+ ],
+ "answer_by": "evening",
+ "fallback": false,
+ "btc": {
+  "price": 47218,
+  "chg": -6.04,
+  "chg_day": -3.49
+ },
+ "eth": {
+  "price": 1453.65,
+  "chg": -3.47
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "chg": 3.16,
+   "slug": "algo"
+  },
+  {
+   "symbol": "LEO",
+   "name": "LEO Token",
+   "chg": 2.62,
+   "slug": "leo"
+  },
+  {
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "chg": 2.32,
+   "slug": "pieverse"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "NIGHT",
+   "name": "Midnight",
+   "chg": -8.68,
+   "slug": "night"
+  },
+  {
+   "symbol": "SKY",
+   "name": "Sky",
+   "chg": -7.42,
+   "slug": "sky"
+  },
+  {
+   "symbol": "ENA",
+   "name": "Ethena",
+   "chg": -6.37,
+   "slug": "ena"
+  }
+ ],
+ "reported": [
+  {
+   "line": "FDIC approves final rule governing stablecoin issuers, joining OCC and pending Federal Reserve sign-off.",
+   "time": "11:25 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/10/u-s-fdic-s-approval-of-genius-act-rule-means-most-regulators-are-set-for-stablecoins"
+    }
+   ]
+  },
+  {
+   "line": "US regulators advancing crypto rules independently as legislative pathway stalls, signaling aggressive agency action in 2027.",
+   "time": "3:05 PM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap"
+    }
+   ]
+  },
+  {
+   "line": "EU strikes deal on digital euro with offline payments and cash-access mandates, paving way for 2027 pilot.",
+   "time": "1:15 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/10/eu-announces-digital-euro-deal-laying-groundwork-for-future-offline-payments"
+    }
+   ]
+  },
+  {
+   "line": "Coinbase targets January 19 for quantum-resistant migration of all stored Bitcoin, with 85% of assets by end-February.",
+   "time": "2:46 PM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "Decrypt",
+     "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january"
+    }
+   ]
+  },
+  {
+   "line": "Remixpoint, a Tokyo-listed firm, approved additional \u00a5500M bitcoin purchase with surplus cash, three days after \u00a51B transaction.",
+   "time": "11:03 AM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/remixpoint-approves-million-more-bitcoin"
+    },
+    {
+     "outlet": "U.Today",
+     "url": "https://u.today/japans-remixpoint-approves-another-y500-million-bitcoin-buying-spree"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": 177.1,
+   "window": "one trading day, 09 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:16 PM ET on Dec 10",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 240214,
+   "shorts": 152186,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "6:16 PM ET on Dec 10",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0026,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:16 PM ET on Dec 10",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 5,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:16 PM ET on Dec 10",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}
