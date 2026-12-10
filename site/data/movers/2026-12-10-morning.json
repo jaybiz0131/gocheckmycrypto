@@ -1,11 +1,11 @@
 {
  "what": "Big movers, checked: the gate on the Board's top 100 (AUDIT.md 3.1 and 3.2), and for each coin past it the evidence by 9.2's rules with the coin's own candidates. Measured by code.",
  "window": {
-  "start_utc": "2026-12-09T13:17:41Z",
-  "end_utc": "2026-12-10T13:17:41Z",
+  "start_utc": "2026-12-09T13:48:06Z",
+  "end_utc": "2026-12-10T13:48:06Z",
   "hours": 24
  },
- "made_utc": "2026-12-10T13:20:06Z",
+ "made_utc": "2026-12-10T13:48:31Z",
  "gate": {
   "rule": {
    "version": "2026-10-19",
@@ -17,9 +17,9 @@
    "per_slot": 8,
    "per_day": 10
   },
-  "board_utc": "2026-12-10T13:17:41Z",
+  "board_utc": "2026-12-10T13:48:06Z",
   "before_day": "2026-12-09",
-  "btc_24h_pct": -2.37,
+  "btc_24h_pct": -3.11,
   "passed": [],
   "over_cap": [],
   "failed": [
@@ -27,15 +27,15 @@
     "sym": "KITE",
     "name": "Kite",
     "gecko_id": "kite-2",
-    "rank": 121,
+    "rank": 119,
     "pos": 91,
-    "move_pct": 10.74,
+    "move_pct": 12.76,
     "vol_pct": 5.71,
-    "multiple": 1.88,
+    "multiple": 2.24,
     "beta": 0.247,
-    "btc_pct": -2.37,
-    "predicted_pct": -0.59,
-    "excess_pts": 11.33,
+    "btc_pct": -3.11,
+    "predicted_pct": -0.77,
+    "excess_pts": 13.53,
     "legs": {
      "move": true,
      "multiple": false,
@@ -53,13 +53,13 @@
     "gecko_id": "layerzero",
     "rank": 99,
     "pos": 76,
-    "move_pct": 3.61,
+    "move_pct": 2.49,
     "vol_pct": 6.59,
-    "multiple": 0.55,
+    "multiple": 0.38,
     "beta": 1.17,
-    "btc_pct": -2.37,
-    "predicted_pct": -2.77,
-    "excess_pts": 6.38,
+    "btc_pct": -3.11,
+    "predicted_pct": -3.64,
+    "excess_pts": 6.13,
     "legs": {
      "move": false,
      "multiple": false,
@@ -77,33 +77,33 @@
     "sym": "VVV",
     "name": "Venice Token",
     "gecko_id": "venice-token",
-    "rank": 55,
+    "rank": 56,
     "pos": 44,
-    "move_pct": 13.86,
+    "move_pct": 13.59,
     "why": "the stored closes end 2026-12-02, more than two days before 2026-12-09"
    },
    {
     "sym": "FET",
     "name": "Artificial Superintelligence Alliance",
     "gecko_id": "fetch-ai",
-    "rank": 137,
-    "pos": 99,
-    "move_pct": 10.67,
+    "rank": 136,
+    "pos": 98,
+    "move_pct": 11.25,
     "why": "the stored closes end 2026-12-04, more than two days before 2026-12-09"
    }
   ],
   "own_card": [],
   "log": [
-   "movers: left out VVV +13.86%: the stored closes end 2026-12-02, more than two days before 2026-12-09; never estimated",
-   "movers: left out FET +10.67%: the stored closes end 2026-12-04, more than two days before 2026-12-09; never estimated",
+   "movers: left out VVV +13.59%: the stored closes end 2026-12-02, more than two days before 2026-12-09; never estimated",
+   "movers: left out FET +11.25%: the stored closes end 2026-12-04, more than two days before 2026-12-09; never estimated",
    "movers: 2 coin(s) passed one leg and failed another (the per-coin log ran through 2026-11-02)",
    "movers: no top-100 coin passed the gate (9 measured, 2 left out for history)"
   ],
   "crash": {
    "day": false,
    "why": [],
-   "btc_pct": -2.37,
-   "market_pct": -1.51,
+   "btc_pct": -3.11,
+   "market_pct": -2.0,
    "past_move": 3,
    "measured_past_move": 1,
    "with_market": 0
