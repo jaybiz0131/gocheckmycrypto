@@ -1,0 +1,114 @@
+{
+ "date_et": "2026-12-11",
+ "slot": "morning",
+ "published_utc": "2026-12-11T13:19:56Z",
+ "first_utc": "2026-12-11T13:19:56Z",
+ "direction": "flat",
+ "direction_basis": "et_day",
+ "title": "Crypto today: flat. Friday, December 11, 2026",
+ "h1": "Crypto today: flat. Friday, December 11, 2026",
+ "stamp_label": "Morning Brief, 8:19 AM ET",
+ "composed_utc": "2026-12-11T13:19:58Z",
+ "board_stamp_et": "8:18 AM ET on Dec 11",
+ "answer": [
+  "On Friday, December 11, Bitcoin was flat since midnight ET, at $46,764, a change of +0.07%.",
+  "Over the last 24 hours it was down 3.53%.",
+  "Ether was down 1.73% over the same 24 hours.",
+  "Among the Top 100, PIEVERSE gained 6.53% and VVV lost 17.28% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 46764,
+  "chg": -3.53,
+  "chg_day": 0.07
+ },
+ "eth": {
+  "price": 1452.65,
+  "chg": -1.73
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "chg": 6.53,
+   "slug": "pieverse"
+  },
+  {
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "chg": 6.37,
+   "slug": "algo"
+  },
+  {
+   "symbol": "LTC",
+   "name": "Litecoin",
+   "chg": 4.78,
+   "slug": "ltc"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "chg": -17.28,
+   "slug": "vvv"
+  },
+  {
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "chg": -8.61,
+   "slug": "zec"
+  },
+  {
+   "symbol": "HYPE",
+   "name": "Hyperliquid",
+   "chg": -8.0,
+   "slug": "hype"
+  }
+ ],
+ "reported": [],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -40.8,
+   "window": "one trading day, 10 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "8:18 AM ET on Dec 11",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 276266,
+   "shorts": 163,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "8:18 AM ET on Dec 11",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": -0.0028,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "8:18 AM ET on Dec 11",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 5,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "8:18 AM ET on Dec 11",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Evening Brief, tonight at 6:08 PM ET",
+ "corrections": []
+}
