@@ -1,0 +1,175 @@
+{
+ "date_et": "2026-12-11",
+ "slot": "evening",
+ "published_utc": "2026-12-11T23:18:12Z",
+ "first_utc": "2026-12-11T23:18:12Z",
+ "direction": "flat",
+ "direction_basis": "et_day",
+ "title": "Crypto today: flat. Friday, December 11, 2026",
+ "h1": "Crypto today: flat. Friday, December 11, 2026",
+ "stamp_label": "Evening Brief, 6:18 PM ET",
+ "composed_utc": "2026-12-11T23:18:49Z",
+ "board_stamp_et": "6:15 PM ET on Dec 11",
+ "answer": [
+  "On Friday, December 11, Bitcoin was flat since midnight ET, at $46,839, a change of +0.23%.",
+  "Over the last 24 hours it was down 0.79%.",
+  "Ether was down 0.54% over the same 24 hours.",
+  "Among the Top 100, PI gained 9.15% and VVV lost 7.34% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 46839,
+  "chg": -0.79,
+  "chg_day": 0.23
+ },
+ "eth": {
+  "price": 1445.66,
+  "chg": -0.54
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "PI",
+   "name": "Pi Network",
+   "chg": 9.15,
+   "slug": "pi"
+  },
+  {
+   "symbol": "LTC",
+   "name": "Litecoin",
+   "chg": 7.69,
+   "slug": "ltc"
+  },
+  {
+   "symbol": "OKB",
+   "name": "OKB",
+   "chg": 5.99,
+   "slug": "okb"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "chg": -7.34,
+   "slug": "vvv"
+  },
+  {
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "chg": -4.35,
+   "slug": "zec"
+  },
+  {
+   "symbol": "LIT",
+   "name": "Lighter",
+   "chg": -3.57,
+   "slug": "lit"
+  }
+ ],
+ "reported": [
+  {
+   "line": "FDIC finalizes stablecoin reserve rule requiring 1:1 backing, two-day redemptions, and deposit insurance for reserves.",
+   "time": "4:10 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693"
+    }
+   ]
+  },
+  {
+   "line": "Washington state court ruled Coinbase staking service is not a security, ending 3.5-year legal dispute.",
+   "time": "1:00 AM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684"
+    },
+    {
+     "outlet": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ]
+  },
+  {
+   "line": "Ledger confirmed vulnerability in older Bitcoin app versions exposes Taproot private keys; Galaxy estimates 1,211 BTC affected.",
+   "time": "5:01 AM ET",
+   "source_count": 3,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "Decrypt",
+     "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
+    },
+    {
+     "outlet": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711"
+    },
+    {
+     "outlet": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ]
+  },
+  {
+   "line": "Zcash activated quantum-resistant signatures on official testnet, enabling quantum-safe payments for 12M+ ZEC holders.",
+   "time": "1:52 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/11/zcash-s-quantum-resistant-payment-upgrade-goes-live-on-official-testnet"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -40.8,
+   "window": "one trading day, 10 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:15 PM ET on Dec 11",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 254739,
+   "shorts": 714794,
+   "window": "last 3 hours",
+   "source": "OKX",
+   "stamp": "6:15 PM ET on Dec 11",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": -0.0047,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:15 PM ET on Dec 11",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 5,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:15 PM ET on Dec 11",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}

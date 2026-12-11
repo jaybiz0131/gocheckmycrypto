@@ -1,60 +1,15 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "generated_by": "chartmaster.py (auto, from the live boards)",
   "mode": "live",
-  "path": "data-only",
-  "headline": "Chart data card: levels, 50-day and 200-day lines, RSI",
-  "paragraphs": [],
-  "data_only": true,
-  "levels": [
-    {
-      "symbol": "BTC",
-      "price": 47218,
-      "sma50": 66383.21,
-      "sma200": 70140.66,
-      "rsi14": 30.5
-    },
-    {
-      "symbol": "ETH",
-      "price": 1453.65,
-      "sma50": 1911.78,
-      "sma200": 2065.3,
-      "rsi14": 33.9
-    },
-    {
-      "symbol": "SOL",
-      "price": 58.17,
-      "sma50": 79.7,
-      "sma200": 86.29,
-      "rsi14": 31.9
-    },
-    {
-      "symbol": "XRP",
-      "price": 0.782996,
-      "sma50": 1.04,
-      "sma200": 1.19,
-      "rsi14": 31.3
-    },
-    {
-      "symbol": "BNB",
-      "price": 442.06,
-      "sma50": 611.4,
-      "sma200": 643.0,
-      "rsi14": 27.6
-    },
-    {
-      "symbol": "DOGE",
-      "price": 0.04710724,
-      "sma50": 0.06,
-      "sma200": 0.08,
-      "rsi14": 31.8
-    },
-    {
-      "symbol": "ADA",
-      "price": 0.12445,
-      "sma50": 0.16,
-      "sma200": 0.19,
-      "rsi14": 30.9
-    }
+  "path": "cut",
+  "headline": "Majors sit below their 200-day lines",
+  "paragraphs": [
+    "The regime is uniformly weak across all seven major assets. Bitcoin trades at 46,839, down 0.8% on the day and 11.3% over the week, sitting 33.1% below its 200-day simple moving average. Ethereum, Solana, XRP, BNB, Doge, and Cardano are all trading below their respective 200-day lines as well. None hold a golden cross. The distance from 12-month highs tells the larger story: Bitcoin is 62.5% off its peak, Ethereum 69.2%, and the altcoins even deeper, with Doge down 82.3% and Cardano down 85.7% from their yearly summits. This is not a correction within an uptrend. This is a prolonged drawdown with no technical recovery line in sight.",
+    "Momentum readings show oversold conditions but mixed directional commitment. Bitcoin's RSI sits at 30.1 and Ethereum's at 33.5, both deep in the oversold register (below 30 is the conventional floor). Most other majors cluster between 28.9 and 32.7. However, MACD tells a different story: Bitcoin and SOL show MACD below signal line, suggesting downward pressure is intact. Ethereum, XRP, and ADA each show MACD above signal line, indicating the smallest glimmer of potential momentum reversal in those names, but their prices remain down on every timeframe. This is a divergence worth noting: oversold oscillators in a downtrend can precede a bounce or trap buyers. The tape does not yet commit to either.",
+    "Derivatives positioning shows strain asymmetrically deployed. Liquidations over the most recent three to ten hour windows show shorts taking the larger wipeouts: Bitcoin saw 714k in short liquidations against 255k in long liquidations, and ETH saw 212k in long liquidations against 83k in shorts. This suggests long overleverage persists even as prices fell.",
+    "Whale behavior and ETF flows diverge. Over the last 48 hours, 775.6 million dollars in Bitcoin moved off exchanges, with the largest single outflow of 390.7 million coming from Upbit and additional outflows of 195.3 and 97.7 million from the same venue. Against this, inflows to Coinbase totaled 52.4 million and to Coinbase Institutional 51.0 million. The net tally: coins leaving the market. These are not clean trends.",
+    "The sentiment backdrop sits at extreme fear with a reading of 5, the low end of a 30-day range of 5 to 28. Stablecoin supply stands at 280.5 billion, down 2.66% over 30 days, suggesting dollar sidelines are not accumulating aggressively. Bitcoin dominance holds at 54.1%, stable but not resurgent. Network difficulty dropped 7.1% at the last retarget, with 45 blocks until the next adjustment, reflecting the reduction in hash rate that often follows extended downside.",
+    "Any reclaim of the 200-day moving average by Bitcoin would break the uniform downtrend regime; Ethereum holds that test just below 1600. ETF flows have already begun to roll over, so the next read is whether the five-session print turns decisively inward again or stabilizes flat."
   ]
 }
