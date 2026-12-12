@@ -1,14 +1,14 @@
 {
   "example": false,
-  "generated": "2026-12-11",
-  "generated_utc": "2026-12-11T23:15:10Z",
-  "window_hours": 48,
-  "txn_count": 7,
+  "generated": "2026-12-12",
+  "generated_utc": "2026-12-12T13:18:03Z",
+  "window_hours": 24,
+  "txn_count": 8,
   "volatile": {
-    "inflow_usd": 103472627,
-    "outflow_usd": 879064813,
-    "net_usd": 775592186,
-    "direction": "off exchanges"
+    "inflow_usd": 1718838515,
+    "outflow_usd": 50490332,
+    "net_usd": -1668348183,
+    "direction": "onto exchanges"
   },
   "stablecoins": {
     "inflow_usd": 0,
@@ -19,144 +19,173 @@
   "by_asset": [
     {
       "symbol": "BTC",
-      "inflow_usd": 103472627,
-      "outflow_usd": 879064813,
-      "net_usd": 775592186
+      "inflow_usd": 1589387365,
+      "outflow_usd": 50490332,
+      "net_usd": -1538897033
+    },
+    {
+      "symbol": "ETH",
+      "inflow_usd": 53643845,
+      "outflow_usd": 0,
+      "net_usd": -53643845
+    },
+    {
+      "symbol": "SOL",
+      "inflow_usd": 51247327,
+      "outflow_usd": 0,
+      "net_usd": -51247327
+    },
+    {
+      "symbol": "HYPE",
+      "inflow_usd": 24559978,
+      "outflow_usd": 0,
+      "net_usd": -24559978
     }
   ],
   "by_exchange": [
     {
-      "exchange": "Upbit",
-      "inflow_usd": 0,
-      "outflow_usd": 879064813,
-      "net_usd": 879064813
-    },
-    {
-      "exchange": "Coinbase",
-      "inflow_usd": 52422678,
+      "exchange": "Binance",
+      "inflow_usd": 1452435631,
       "outflow_usd": 0,
-      "net_usd": -52422678
+      "net_usd": -1452435631
     },
     {
       "exchange": "Coinbase Institutional",
-      "inflow_usd": 51049949,
+      "inflow_usd": 186872314,
+      "outflow_usd": 50490332,
+      "net_usd": -136381982
+    },
+    {
+      "exchange": "Bitfinex",
+      "inflow_usd": 79530570,
       "outflow_usd": 0,
-      "net_usd": -51049949
+      "net_usd": -79530570
     }
   ],
   "by_exchange_kind": [
     {
-      "exchange": "Upbit",
+      "exchange": "Binance",
       "kind": "volatile",
-      "inflow_usd": 0,
-      "outflow_usd": 879064813,
-      "net_usd": 879064813
-    },
-    {
-      "exchange": "Coinbase",
-      "kind": "volatile",
-      "inflow_usd": 52422678,
+      "inflow_usd": 1452435631,
       "outflow_usd": 0,
-      "net_usd": -52422678
+      "net_usd": -1452435631
     },
     {
       "exchange": "Coinbase Institutional",
       "kind": "volatile",
-      "inflow_usd": 51049949,
+      "inflow_usd": 186872314,
+      "outflow_usd": 50490332,
+      "net_usd": -136381982
+    },
+    {
+      "exchange": "Bitfinex",
+      "kind": "volatile",
+      "inflow_usd": 79530570,
       "outflow_usd": 0,
-      "net_usd": -51049949
+      "net_usd": -79530570
     }
   ],
   "top_inflows": [
     {
       "symbol": "BTC",
-      "amount": 1090.0,
-      "usd": 52422678.0,
-      "to": "Coinbase",
+      "amount": 20000.0,
+      "usd": 951917102.0,
+      "to": "Binance",
       "from": "Unknown wallet",
       "blockchain": "bitcoin",
-      "hash": "b1cc5491dfd6554869e5decfbc31a07c8f15614f17d9b37b0412a9f3d5977f4c",
+      "hash": "35a77ed18835a4b81dfcf46874a001df50553cb65e7b032bc7968faa93cac969",
       "url": "",
-      "ts": 1796910868.0,
+      "ts": 1797067296.0,
       "stable": false
     },
     {
       "symbol": "BTC",
-      "amount": 1075.0,
-      "usd": 51049949.0,
+      "amount": 10000.0,
+      "usd": 475958551.0,
+      "to": "Binance",
+      "from": "Unknown wallet",
+      "blockchain": "bitcoin",
+      "hash": "6d8da13f06894d1b8f4d4f99bcdfb7e1714645d275d0a39a8bd68c18c03a432e",
+      "url": "",
+      "ts": 1797067296.0,
+      "stable": false
+    },
+    {
+      "symbol": "BTC",
+      "amount": 1755.0,
+      "usd": 81981142.0,
       "to": "Coinbase Institutional",
       "from": "Unknown wallet",
       "blockchain": "bitcoin",
-      "hash": "bd76e74be1a6b3f21bd35bc208fee73c9a30c00d58b530fcba9ee6879e3c180d",
+      "hash": "da9481820a5c2d0bbc4c6018d1b9c00921e7c0d435d9e7debc1dd1d5ff21461a",
       "url": "",
-      "ts": 1796930270.0,
+      "ts": 1797005293.0,
+      "stable": false
+    },
+    {
+      "symbol": "BTC",
+      "amount": 1700.0,
+      "usd": 79530570.0,
+      "to": "Bitfinex",
+      "from": "Unknown wallet",
+      "blockchain": "bitcoin",
+      "hash": "b02e724e8eac041d646881805a613b5d5dde950bdc18a10d3051bc22918a5663",
+      "url": "",
+      "ts": 1797024871.0,
+      "stable": false
+    },
+    {
+      "symbol": "ETH",
+      "amount": 37042.0,
+      "usd": 53643845.0,
+      "to": "Coinbase Institutional",
+      "from": "Unknown wallet",
+      "blockchain": "ethereum",
+      "hash": "0x9ecaacb7bdb0e1ded6c615a507deecf66c3f093249e979c76dbc4dede1de69f5",
+      "url": "",
+      "ts": 1797015731.0,
+      "stable": false
+    },
+    {
+      "symbol": "SOL",
+      "amount": 899999.0,
+      "usd": 51247327.0,
+      "to": "Coinbase Institutional",
+      "from": "Unknown wallet",
+      "blockchain": "solana",
+      "hash": "5miZugbejy6g7r3c6MxumyJcd1HJkVQLskfZVEfHPxnVvtpmrLmL6hfNsyuQmDmTUS4KLSpiTiEytLYkhQBPfrkV",
+      "url": "",
+      "ts": 1797013601.0,
+      "stable": false
+    },
+    {
+      "symbol": "HYPE",
+      "amount": 417951.0,
+      "usd": 24559978.0,
+      "to": "Binance",
+      "from": "Unknown wallet",
+      "blockchain": "hyperliquid",
+      "hash": "0x6c607d6725546cd4877add1d12cbf6083ebaed53d50567c970ef7a88a347e814",
+      "url": "",
+      "ts": 1797016396.0,
       "stable": false
     }
   ],
   "top_outflows": [
     {
       "symbol": "BTC",
-      "amount": 8000.0,
-      "usd": 390695473.0,
+      "amount": 1101.0,
+      "usd": 50490332.0,
       "to": "Unknown wallet",
-      "from": "Upbit",
+      "from": "Coinbase Institutional",
       "blockchain": "bitcoin",
-      "hash": "e98f56b69e573251956a016b84afa30422d39b0c2bdc05a71e4fee565fa2c468",
+      "hash": "dc43fa583da5bdcb2f5eacdac718f46086f6860ba66df0c59b492a3467089b12",
       "url": "",
-      "ts": 1796886283.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
-      "amount": 4000.0,
-      "usd": 195347736.0,
-      "to": "Unknown wallet",
-      "from": "Upbit",
-      "blockchain": "bitcoin",
-      "hash": "61b9dfea9ff306fc79cf5743ae2a528df8ed95ca7042c876449d0bedc4a605b6",
-      "url": "",
-      "ts": 1796886283.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
-      "amount": 2000.0,
-      "usd": 97673868.0,
-      "to": "Unknown wallet",
-      "from": "Upbit",
-      "blockchain": "bitcoin",
-      "hash": "8d5376d4c6c23c0e30b125f23b6f7f1989b4260d78c3df74a675c69a0a664cdc",
-      "url": "",
-      "ts": 1796886283.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
-      "amount": 2000.0,
-      "usd": 97673868.0,
-      "to": "Unknown wallet",
-      "from": "Upbit",
-      "blockchain": "bitcoin",
-      "hash": "a0fb280a8d3df052c003c07070ef6df509e30402d41510ffb020a96594bed2c3",
-      "url": "",
-      "ts": 1796886283.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
-      "amount": 2000.0,
-      "usd": 97673868.0,
-      "to": "Unknown wallet",
-      "from": "Upbit",
-      "blockchain": "bitcoin",
-      "hash": "27ea61a11436191c3a068998dbbe46fa8d62efc63ea603a6265ae98d55428e5a",
-      "url": "",
-      "ts": 1796886283.0,
+      "ts": 1797000783.0,
       "stable": false
     }
   ],
   "note": "Data: Whale Alert public alert archive; exchanges identified by name, and only the very large transfers Whale Alert posts (roughly $50M+) appear. For volatile assets, coins moving onto exchanges can precede selling and coins moving off suggests accumulation or self-custody. Stablecoins are the opposite: onto an exchange is money staged to buy, so they are scored separately. Market data, not news, not advice.",
-  "window_widened_from": 24,
   "history": [
     {
       "week_ending": "Sep 19",
@@ -220,8 +249,8 @@
     },
     {
       "week_ending": "Dec 12",
-      "net_usd": 16066269148,
-      "moves": 83
+      "net_usd": 22886910624,
+      "moves": 96
     }
   ],
   "weekly_median_abs_usd": 1113606955

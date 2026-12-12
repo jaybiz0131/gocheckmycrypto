@@ -3,30 +3,129 @@
  "what_a_wire_line_is": "Each line is the desk's own one-line summary of a story it ranked, with its sources counted and linked. It is not a story the desk wrote or checked; only the item with a badge was checked.",
  "ranked_utc": "2026-12-11T23:15:30Z",
  "ranked_et": "6:15 PM ET on Dec 11",
- "refreshed_utc": "2026-12-11T23:15:30Z",
- "refreshed_et": "6:15 PM ET on Dec 11",
- "refreshes": 0,
+ "refreshed_utc": "2026-12-12T13:19:40Z",
+ "refreshed_et": "8:19 AM ET on Dec 12",
+ "refreshes": 1,
  "snapshot_stamp_utc": "2026-12-11T23:15:10Z",
  "items": [
   {
-   "rank": 1,
-   "id": "c030",
-   "line": "FDIC finalizes stablecoin reserve rule requiring 1:1 backing, two-day redemptions, and deposit insurance for reserves.",
+   "rank": 3,
+   "id": "c028",
+   "line": "Ledger confirmed vulnerability in older Bitcoin app versions exposes Taproot private keys; Galaxy estimates 1,211 BTC affected.",
    "titles": [
-    "FDIC board approves final rule implementing GENIUS Act for payment stablecoins"
+    "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+    "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+    "Ledger users urged to update devices over Bitcoin Taproot flaw"
    ],
-   "board_reading": "Stablecoin supply",
-   "source_count": 1,
+   "board_reading": "Bitcoin price",
+   "source_count": 6,
+   "primary": false,
+   "standing": "corroborated",
+   "links": [
+    {
+     "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
+     "outlet": "Decrypt",
+     "primary": false
+    },
+    {
+     "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
+     "outlet": "The Block",
+     "primary": false
+    },
+    {
+     "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "outlet": "Cointelegraph",
+     "primary": false
+    },
+    {
+     "url": "https://bitcoinmagazine.com/news/ledger-confirms-flaw-in-older-bitcoin",
+     "outlet": "Bitcoin Magazine",
+     "primary": false
+    },
+    {
+     "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "outlet": "Cointelegraph",
+     "primary": false
+    },
+    {
+     "url": "https://dailyhodl.com/2026/12/11/ledger-app-flaw-exposes-bitcoin-taproot-keys-triggering-urgent-updates-and-fund-moves/",
+     "outlet": "The Daily Hodl",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-12-11T10:01:56Z",
+   "verdict": "VERIFIED",
+   "mark": "wire"
+  },
+  {
+   "rank": 4,
+   "id": "c020",
+   "line": "US regulators advancing crypto rules for 2027 via SEC, CFTC, and banking agencies without new legislation.",
+   "titles": [
+    "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap"
+   ],
+   "board_reading": "",
+   "source_count": 5,
    "primary": false,
    "standing": "single",
    "links": [
     {
-     "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+     "url": "https://www.coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap",
+     "outlet": "CoinDesk",
+     "primary": false
+    },
+    {
+     "url": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+     "outlet": "CoinDesk",
+     "primary": false
+    },
+    {
+     "url": "https://www.coindesk.com/business/2026/12/11/ai-agents-went-mainstream-in-2026-but-their-use-of-crypto-was-mostly-limited-to-micropayments-that-might-not-change-in-2027",
+     "outlet": "CoinDesk",
+     "primary": false
+    },
+    {
+     "url": "https://www.coindesk.com/tech/2026/12/11/ai-is-solving-the-math-that-once-seemed-impossible-what-does-that-mean-for-bitcoin-in-2027",
+     "outlet": "CoinDesk",
+     "primary": false
+    },
+    {
+     "url": "https://www.coindesk.com/business/2026/12/11/onchain-perps-are-bound-for-a-2027-boom-via-wall-street-s-rails-and-with-liquidity-risks-included",
+     "outlet": "CoinDesk",
+     "primary": false
+    },
+    {
+     "url": "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733",
      "outlet": "The Block",
+     "primary": false
+    },
+    {
+     "url": "https://bitcoinmagazine.com/news/td-cowen-cuts-2027-bitcoin-target",
+     "outlet": "Bitcoin Magazine",
+     "primary": false
+    },
+    {
+     "url": "https://bitcoinmagazine.com/news/us-regulators-push-2027-crypto",
+     "outlet": "Bitcoin Magazine",
+     "primary": false
+    },
+    {
+     "url": "https://u.today/ripple-sets-2027-date-for-big-nyc-event-whats-coming",
+     "outlet": "U.Today",
+     "primary": false
+    },
+    {
+     "url": "https://u.today/xrp-trapped-at-078-why-reclaiming-1-could-take-until-summer-2027",
+     "outlet": "U.Today",
+     "primary": false
+    },
+    {
+     "url": "https://cryptobriefing.com/fed-raises-rates-signals-more-hikes-in-2027-to-fight-inflation/",
+     "outlet": "Crypto Briefing",
      "primary": false
     }
    ],
-   "reported_utc": "2026-12-11T09:10:43Z",
+   "reported_utc": "2026-12-10T20:05:47Z",
    "verdict": "NEEDS-HUMAN-REVIEW",
    "mark": "wire"
   },
@@ -59,58 +158,24 @@
    "mark": "checked"
   },
   {
-   "rank": 3,
-   "id": "c028",
-   "line": "Ledger confirmed vulnerability in older Bitcoin app versions exposes Taproot private keys; Galaxy estimates 1,211 BTC affected.",
+   "rank": 1,
+   "id": "c030",
+   "line": "FDIC finalizes stablecoin reserve rule requiring 1:1 backing, two-day redemptions, and deposit insurance for reserves.",
    "titles": [
-    "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
-    "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
-    "Ledger users urged to update devices over Bitcoin Taproot flaw"
+    "FDIC board approves final rule implementing GENIUS Act for payment stablecoins"
    ],
-   "board_reading": "Bitcoin price",
-   "source_count": 3,
-   "primary": false,
-   "standing": "corroborated",
-   "links": [
-    {
-     "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
-     "outlet": "Decrypt",
-     "primary": false
-    },
-    {
-     "url": "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711",
-     "outlet": "The Block",
-     "primary": false
-    },
-    {
-     "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "outlet": "Cointelegraph",
-     "primary": false
-    }
-   ],
-   "reported_utc": "2026-12-11T10:01:56Z",
-   "verdict": "VERIFIED",
-   "mark": "wire"
-  },
-  {
-   "rank": 4,
-   "id": "c020",
-   "line": "US regulators advancing crypto rules for 2027 via SEC, CFTC, and banking agencies without new legislation.",
-   "titles": [
-    "Wave of U.S. rules coming for crypto, prediction markets in 2027, despite legislative gap"
-   ],
-   "board_reading": "",
+   "board_reading": "Stablecoin supply",
    "source_count": 1,
    "primary": false,
    "standing": "single",
    "links": [
     {
-     "url": "https://www.coindesk.com/policy/2026/12/10/wave-of-u-s-rules-coming-for-crypto-prediction-markets-in-2027-despite-legislative-gap",
-     "outlet": "CoinDesk",
+     "url": "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693",
+     "outlet": "The Block",
      "primary": false
     }
    ],
-   "reported_utc": "2026-12-10T20:05:47Z",
+   "reported_utc": "2026-12-11T09:10:43Z",
    "verdict": "NEEDS-HUMAN-REVIEW",
    "mark": "wire"
   },
