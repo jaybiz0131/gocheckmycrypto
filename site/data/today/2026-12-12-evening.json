@@ -1,0 +1,171 @@
+{
+ "date_et": "2026-12-12",
+ "slot": "evening",
+ "published_utc": "2026-12-12T23:15:47Z",
+ "first_utc": "2026-12-12T23:15:47Z",
+ "direction": "up",
+ "direction_basis": "et_day",
+ "title": "Why is crypto up today? Saturday, December 12, 2026",
+ "h1": "Why is crypto up today? Saturday, December 12, 2026",
+ "stamp_label": "Evening Brief, 6:15 PM ET",
+ "composed_utc": "2026-12-12T23:16:45Z",
+ "board_stamp_et": "6:13 PM ET on Dec 12",
+ "answer": [
+  "On Saturday, December 12, Bitcoin was up 0.61% since midnight ET, to $47,685.",
+  "Over the last 24 hours it was up 1.82%.",
+  "Ether was up 1.01% over the same 24 hours.",
+  "Among the Top 100, QNT gained 9.56% and ALGO lost 9.44% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 47685,
+  "chg": 1.82,
+  "chg_day": 0.61
+ },
+ "eth": {
+  "price": 1460.29,
+  "chg": 1.01
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "QNT",
+   "name": "Quant",
+   "chg": 9.56,
+   "slug": "qnt"
+  },
+  {
+   "symbol": "LIT",
+   "name": "Lighter",
+   "chg": 5.84,
+   "slug": "lit"
+  },
+  {
+   "symbol": "NEXO",
+   "name": "NEXO",
+   "chg": 3.09,
+   "slug": "nexo"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "chg": -9.44,
+   "slug": "algo"
+  },
+  {
+   "symbol": "KAS",
+   "name": "Kaspa",
+   "chg": -6.38,
+   "slug": "kas"
+  },
+  {
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "chg": -5.51,
+   "slug": "pieverse"
+  }
+ ],
+ "reported": [
+  {
+   "line": "Kraken exited Babylon staking and withdrew ~33,000 BTC, triggering a 92% deposit collapse to 5,400 BTC in 17 days.",
+   "time": "1:55 PM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits"
+    }
+   ]
+  },
+  {
+   "line": "Australian crypto app Bamboo froze withdrawals with $18.5M customer funds at risk after service provider bankruptcy left users as unsecured creditors.",
+   "time": "11:55 AM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/12/australian-crypto-app-bamboo-freezes-withdrawals-leaving-usd18-5-million-of-customer-funds-in-limbo"
+    },
+    {
+     "outlet": "The Defiant",
+     "url": "https://thedefiant.io/news/cefi/crypto-app-bamboo-freezes-withdrawals-as-administrators-step-in"
+    }
+   ]
+  },
+  {
+   "line": "Hylo Solana protocol hacked for $5.2M in 12 seconds; Earn Pool lost $9.86M hyUSD while protocol collected $2.68M in fees.",
+   "time": "12:16 PM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/12/defi-protocol-collected-usd2-68-million-in-fees-as-a-hack-wiped-out-usd9-9-million-in-its-deposits"
+    },
+    {
+     "outlet": "theblock.co",
+     "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
+    }
+   ]
+  },
+  {
+   "line": "Bitcoin ETFs posted $571M weekly inflow, breaking a six-week outflow streak, with US spot funds drawing $493.3M despite Friday losses.",
+   "time": "2:01 PM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -197.2,
+   "window": "one trading day, 11 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:13 PM ET on Dec 12",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 514836,
+   "shorts": 0,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Dec 12",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": -0.0024,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Dec 12",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 7,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:13 PM ET on Dec 12",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}
