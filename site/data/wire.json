@@ -3,33 +3,11 @@
  "what_a_wire_line_is": "Each line is the desk's own one-line summary of a story it ranked, with its sources counted and linked. It is not a story the desk wrote or checked; only the item with a badge was checked.",
  "ranked_utc": "2026-12-12T23:14:00Z",
  "ranked_et": "6:14 PM ET on Dec 12",
- "refreshed_utc": "2026-12-12T23:14:00Z",
- "refreshed_et": "6:14 PM ET on Dec 12",
- "refreshes": 0,
+ "refreshed_utc": "2026-12-13T13:18:46Z",
+ "refreshed_et": "8:18 AM ET on Dec 13",
+ "refreshes": 1,
  "snapshot_stamp_utc": "2026-12-12T23:13:38Z",
  "items": [
-  {
-   "rank": 1,
-   "id": "c002",
-   "line": "Kraken exited Babylon staking and withdrew ~33,000 BTC, triggering a 92% deposit collapse to 5,400 BTC in 17 days.",
-   "titles": [
-    "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits"
-   ],
-   "board_reading": "Whale flows",
-   "source_count": 1,
-   "primary": false,
-   "standing": "single",
-   "links": [
-    {
-     "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
-     "outlet": "CoinDesk",
-     "primary": false
-    }
-   ],
-   "reported_utc": "2026-12-12T18:55:27Z",
-   "verdict": "NEEDS-HUMAN-REVIEW",
-   "mark": "wire"
-  },
   {
    "rank": 2,
    "id": "c005",
@@ -39,7 +17,7 @@
     "Crypto App Bamboo Freezes Withdrawals as Administrators Step In"
    ],
    "board_reading": "",
-   "source_count": 2,
+   "source_count": 3,
    "primary": false,
    "standing": "corroborated",
    "links": [
@@ -51,6 +29,11 @@
     {
      "url": "https://thedefiant.io/news/cefi/crypto-app-bamboo-freezes-withdrawals-as-administrators-step-in",
      "outlet": "The Defiant",
+     "primary": false
+    },
+    {
+     "url": "https://beincrypto.com/bamboo-crypto-app-freezes-customer-investments/",
+     "outlet": "BeInCrypto",
      "primary": false
     }
    ],
@@ -121,7 +104,7 @@
     "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses"
    ],
    "board_reading": "ETF flows",
-   "source_count": 1,
+   "source_count": 2,
    "primary": false,
    "standing": "single",
    "links": [
@@ -129,10 +112,37 @@
      "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
      "outlet": "The Block",
      "primary": false
+    },
+    {
+     "url": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/",
+     "outlet": "CryptoSlate",
+     "primary": false
     }
    ],
    "reported_utc": "2026-12-12T19:01:02Z",
    "verdict": "VERIFIED",
+   "mark": "wire"
+  },
+  {
+   "rank": 1,
+   "id": "c002",
+   "line": "Kraken exited Babylon staking and withdrew ~33,000 BTC, triggering a 92% deposit collapse to 5,400 BTC in 17 days.",
+   "titles": [
+    "Bitcoin staking pioneer Babylon sees deposits plunge 92% in 17 days as Kraken exits"
+   ],
+   "board_reading": "Whale flows",
+   "source_count": 1,
+   "primary": false,
+   "standing": "single",
+   "links": [
+    {
+     "url": "https://www.coindesk.com/business/2026/12/12/bitcoin-staking-pioneer-babylon-sees-deposits-plunge-92-in-17-days-as-kraken-exits",
+     "outlet": "CoinDesk",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-12-12T18:55:27Z",
+   "verdict": "NEEDS-HUMAN-REVIEW",
    "mark": "wire"
   },
   {
