@@ -1,13 +1,13 @@
 {
   "example": false,
-  "generated": "2026-12-13",
-  "generated_utc": "2026-12-13T23:12:50Z",
+  "generated": "2026-12-14",
+  "generated_utc": "2026-12-14T13:18:09Z",
   "window_hours": 48,
-  "txn_count": 4,
+  "txn_count": 2,
   "volatile": {
-    "inflow_usd": 1576847479,
+    "inflow_usd": 148971826,
     "outflow_usd": 51829050,
-    "net_usd": -1525018429,
+    "net_usd": -97142776,
     "direction": "onto exchanges"
   },
   "stablecoins": {
@@ -19,18 +19,12 @@
   "by_asset": [
     {
       "symbol": "BTC",
-      "inflow_usd": 1576847479,
+      "inflow_usd": 148971826,
       "outflow_usd": 51829050,
-      "net_usd": -1525018429
+      "net_usd": -97142776
     }
   ],
   "by_exchange": [
-    {
-      "exchange": "Binance",
-      "inflow_usd": 1427875653,
-      "outflow_usd": 0,
-      "net_usd": -1427875653
-    },
     {
       "exchange": "Coinbase Institutional",
       "inflow_usd": 148971826,
@@ -40,13 +34,6 @@
   ],
   "by_exchange_kind": [
     {
-      "exchange": "Binance",
-      "kind": "volatile",
-      "inflow_usd": 1427875653,
-      "outflow_usd": 0,
-      "net_usd": -1427875653
-    },
-    {
       "exchange": "Coinbase Institutional",
       "kind": "volatile",
       "inflow_usd": 148971826,
@@ -55,30 +42,6 @@
     }
   ],
   "top_inflows": [
-    {
-      "symbol": "BTC",
-      "amount": 20000.0,
-      "usd": 951917102.0,
-      "to": "Binance",
-      "from": "Unknown wallet",
-      "blockchain": "bitcoin",
-      "hash": "35a77ed18835a4b81dfcf46874a001df50553cb65e7b032bc7968faa93cac969",
-      "url": "",
-      "ts": 1797067296.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
-      "amount": 10000.0,
-      "usd": 475958551.0,
-      "to": "Binance",
-      "from": "Unknown wallet",
-      "blockchain": "bitcoin",
-      "hash": "6d8da13f06894d1b8f4d4f99bcdfb7e1714645d275d0a39a8bd68c18c03a432e",
-      "url": "",
-      "ts": 1797067296.0,
-      "stable": false
-    },
     {
       "symbol": "BTC",
       "amount": 3123.0,

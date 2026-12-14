@@ -1,0 +1,114 @@
+{
+ "date_et": "2026-12-14",
+ "slot": "morning",
+ "published_utc": "2026-12-14T13:20:48Z",
+ "first_utc": "2026-12-14T13:20:48Z",
+ "direction": "down",
+ "direction_basis": "et_day",
+ "title": "Why is crypto down today? Monday, December 14, 2026",
+ "h1": "Why is crypto down today? Monday, December 14, 2026",
+ "stamp_label": "Morning Brief, 8:20 AM ET",
+ "composed_utc": "2026-12-14T13:20:50Z",
+ "board_stamp_et": "8:18 AM ET on Dec 14",
+ "answer": [
+  "On Monday, December 14, Bitcoin was down 1.92% since midnight ET, to $46,742.",
+  "Over the last 24 hours it was down 2.09%.",
+  "Ether was down 1.70% over the same 24 hours.",
+  "Among the Top 100, CRO gained 7.31% and MNT lost 6.22% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 46742,
+  "chg": -2.09,
+  "chg_day": -1.92
+ },
+ "eth": {
+  "price": 1447.4,
+  "chg": -1.7
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "CRO",
+   "name": "Cronos",
+   "chg": 7.31,
+   "slug": "cro"
+  },
+  {
+   "symbol": "MORPHO",
+   "name": "Morpho",
+   "chg": 4.83,
+   "slug": "morpho"
+  },
+  {
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "chg": 4.72,
+   "slug": "pieverse"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "MNT",
+   "name": "Mantle",
+   "chg": -6.22,
+   "slug": "mnt"
+  },
+  {
+   "symbol": "OKB",
+   "name": "OKB",
+   "chg": -4.51,
+   "slug": "okb"
+  },
+  {
+   "symbol": "KAS",
+   "name": "Kaspa",
+   "chg": -3.55,
+   "slug": "kas"
+  }
+ ],
+ "reported": [],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -197.2,
+   "window": "one trading day, 11 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "8:18 AM ET on Dec 14",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 512696,
+   "shorts": 1319,
+   "window": "last 4 hours",
+   "source": "OKX",
+   "stamp": "8:18 AM ET on Dec 14",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0046,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "8:18 AM ET on Dec 14",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 6,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "8:18 AM ET on Dec 14",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Evening Brief, tonight at 6:08 PM ET",
+ "corrections": []
+}
