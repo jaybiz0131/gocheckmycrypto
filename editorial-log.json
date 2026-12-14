@@ -5,21 +5,6 @@
   "rejected": [
    {
     "id": "c009",
-    "headline": "Crypto roars back as bitcoin posts its second-best week since early 2021",
-    "category": "accuracy",
-    "reasons": [
-     "No research brief was provided for this draft. The approval protocol requires that every fact in a draft trace to either a data_point in the brief OR be rejected as smuggled. With no brief, the entire draft cannot be verified against the desk's evidentiary standard. The draft cites 'CoinDesk's reporting' and 'the desk's' various boards (Whale Watch, Leverage, Fear and Greed Index) but these are claims about external sources and internal tools, not verifiable facts from a research brief. The 24% weekly surge, the $64,000 level, the $197.95M outflow, the OKX open interest figures, the funding rates, and the ETH/SOL performance all lack a research brief to anchor them.",
-     "The source URL provided (https://www.coindesk.com/markets/2026/08/24/crypto-roars-back-as-bitcoin-posts-its-second-best-week-since-early-2021) contains a future date (2026) which is impossible and suggests the draft was not written against actual sourced research."
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-08-24",
-  "approved": 0,
-  "rejected": [
-   {
-    "id": "c009",
     "headline": "Bitcoin Declines as Major Outflows Resume",
     "category": "accuracy",
     "reasons": [
@@ -5080,5 +5065,21 @@
   "date": "2026-12-10",
   "approved": 2,
   "rejected": []
+ },
+ {
+  "date": "2026-12-14",
+  "approved": 2,
+  "rejected": [
+   {
+    "id": "c002",
+    "headline": "OCC opens stablecoin charter applications with January 18 deadline (December 14, 2026)",
+    "category": "accuracy",
+    "reasons": [
+     "The draft states 'roughly five weeks to file before a January 18, 2027 deadline' and 'The compressed timeline coincides with regulatory authority shifting, creating urgency for issuers to secure federal licensing before the January deadline takes effect.' Neither the brief nor its data_points mention 'regulatory authority shifting,' and the brief's open_questions ask what the GENIUS Act is and how it relates to the OCC's authority. The draft presents a causal mechanism (authority shift creating urgency) that is not in the brief. This is smuggled context.",
+     "The draft's framing that Tether operates under regulatory authority constraint ('secure federal licensing before the January deadline takes effect') is speculative and goes beyond the brief's claim that the OCC 'intends to meet a January deadline.' The brief says the OCC is 'urging rapid action' and there is a deadline, but does not confirm that missing it creates a legal constraint or that authority shifts on that date.",
+     "The brief explicitly labels this as 'thin' (true) with only two data_points and 323 source_chars. The draft uses those two facts but adds causal narrative (authority shift, urgency tied to it) not in the research."
+    ]
+   }
+  ]
  }
 ]

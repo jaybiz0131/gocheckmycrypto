@@ -1,0 +1,118 @@
+{
+ "date_et": "2026-12-14",
+ "slot": "evening",
+ "published_utc": "2026-12-14T23:09:24Z",
+ "first_utc": "2026-12-14T23:09:24Z",
+ "direction": "down",
+ "direction_basis": "et_day",
+ "title": "Why is crypto down today? Monday, December 14, 2026",
+ "h1": "Why is crypto down today? Monday, December 14, 2026",
+ "stamp_label": "Evening Brief, 6:09 PM ET",
+ "composed_utc": "2026-12-14T23:10:16Z",
+ "board_stamp_et": "6:03 PM ET on Dec 14",
+ "answer": [
+  "On Monday, December 14, Bitcoin was down 5.28% since midnight ET, to $45,141.",
+  "Over the last 24 hours it was down 5.76%.",
+  "The whole market's value was down 5.52% over the same 24 hours, to $1.70T.",
+  "Ether was down 7.27% over the same 24 hours.",
+  "Among the Top 100, CRO gained 8.80% and ZEC lost 13.47% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 45141,
+  "chg": -5.76,
+  "chg_day": -5.28
+ },
+ "eth": {
+  "price": 1370.1,
+  "chg": -7.27
+ },
+ "cap": {
+  "usd": 1696985885378,
+  "chg": -5.52
+ },
+ "gainers": [
+  {
+   "symbol": "CRO",
+   "name": "Cronos",
+   "chg": 8.8,
+   "slug": "cro"
+  },
+  {
+   "symbol": "XDC",
+   "name": "XDC Network",
+   "chg": 2.96,
+   "slug": "xdc"
+  },
+  {
+   "symbol": "\u5e01\u5b89\u4eba\u751f",
+   "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+   "chg": 1.69,
+   "slug": "story"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "chg": -13.47,
+   "slug": "zec"
+  },
+  {
+   "symbol": "NEAR",
+   "name": "NEAR Protocol",
+   "chg": -9.28,
+   "slug": "near"
+  },
+  {
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "chg": -8.76,
+   "slug": "vvv"
+  }
+ ],
+ "reported": [],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -5.6,
+   "window": "one trading day, 14 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:03 PM ET on Dec 14",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 951173,
+   "shorts": 59779,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "6:03 PM ET on Dec 14",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0026,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:03 PM ET on Dec 14",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 6,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:03 PM ET on Dec 14",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}
