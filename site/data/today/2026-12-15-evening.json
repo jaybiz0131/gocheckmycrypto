@@ -1,0 +1,131 @@
+{
+ "date_et": "2026-12-15",
+ "slot": "evening",
+ "published_utc": "2026-12-15T23:18:09Z",
+ "first_utc": "2026-12-15T23:18:09Z",
+ "direction": "down",
+ "direction_basis": "et_day",
+ "title": "Why is crypto down today? Tuesday, December 15, 2026",
+ "h1": "Why is crypto down today? Tuesday, December 15, 2026",
+ "stamp_label": "Evening Brief, 6:18 PM ET",
+ "composed_utc": "2026-12-15T23:18:52Z",
+ "board_stamp_et": "6:13 PM ET on Dec 15",
+ "answer": [
+  "Massachusetts' Supreme Judicial Court unanimously upheld an injunction blocking Kalshi's sports contracts without state licensing, rejecting federal derivatives preemption and creating precedent other states can use to regulate prediction markets.",
+  "The underlying case remains active, and the next 60 days will test whether other jurisdictions file similar suits.",
+  "Meanwhile, the trading tape reflects extreme fear, with Bitcoin down 28.71% over thirty days, spot ETF flows turning negative on the day despite weekly inflows, and large volumes moving onto exchanges; longs on OKX remain concentrated despite the selloff.",
+  "Watch for Kalshi's next legal move and retail sales data on Wednesday, December 16."
+ ],
+ "answer_by": "evening",
+ "fallback": false,
+ "btc": {
+  "price": 44873,
+  "chg": -1.1,
+  "chg_day": -0.77
+ },
+ "eth": {
+  "price": 1398.22,
+  "chg": 1.52
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "chg": 12.0,
+   "slug": "algo"
+  },
+  {
+   "symbol": "LIT",
+   "name": "Lighter",
+   "chg": 10.25,
+   "slug": "lit"
+  },
+  {
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "chg": 8.88,
+   "slug": "vvv"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "chg": -10.15,
+   "slug": "pieverse"
+  },
+  {
+   "symbol": "CRO",
+   "name": "Cronos",
+   "chg": -6.47,
+   "slug": "cro"
+  },
+  {
+   "symbol": "PI",
+   "name": "Pi Network",
+   "chg": -5.53,
+   "slug": "pi"
+  }
+ ],
+ "reported": [
+  {
+   "line": "Crypto hack losses hit record $9.6 billion in 2026, with the Binance breach accounting for two-thirds.",
+   "time": "9:01 AM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "Decrypt",
+     "url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik"
+    },
+    {
+     "outlet": "The Defiant",
+     "url": "https://thedefiant.io/news/security/binance-hack-drives-record-9-62b-in-losses-certik-says"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -289.0,
+   "window": "one trading day, 14 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:13 PM ET on Dec 15",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 510529,
+   "shorts": 0,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Dec 15",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0086,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Dec 15",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 5,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:13 PM ET on Dec 15",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}
