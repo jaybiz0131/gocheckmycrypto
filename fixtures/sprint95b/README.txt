@@ -17,3 +17,5 @@ Originally made from the branch head 2453529 (Sprint 9.5, review 2 PASS), before
   site.95.css, system.95.css                           site/assets/site.css and system.css at 2453529, byte for byte
 The ?v=<hash> on the asset links is the CSS content's hash and changes when the CSS does; the tests mask it on both sides.
 Records are real (Jack, October 13); nothing here is synthetic.
+December 16, 2026: system.95.css gained the three rules that give the weekly whale rows a column each for the date and the amount
+(body .lrow twice, body .ld-part). They are meant to change the page under 1280: on a phone the words ran under the bars.
