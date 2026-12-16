@@ -351,39 +351,92 @@ def stored_closes(gecko_id):
     return dict((s or {}).get("closes") or {})
 
 
-def week_closes(points, last_updated, now=None, stored=None):
-    """THE WEEK'S LINE (6 October 2026), from the sparkline the movers read already
-    carries (`sparkline=true` on /coins/markets): 168 hourly prices, no timestamps. Each
-    point is timed back one hour from the coin's `last_updated`, and the close of a UTC day
-    is the last price at or before its end (history.utc_day_closes). Completed days only,
-    the last seven; the week's low and high over every point. Nothing when the field is
-    short or the coin carries no `last_updated`.
+# THE SPARKLINE'S CLOCK (16 December 2026). `sparkline_in_7d` on /coins/markets is a list of hourly prices with no
+# times on it. The points stand on the hour, and the last is the hour BEFORE the last full hour: a read at 11:39 UTC ends
+# at 10:00. Until December 16 each point was timed back from the coin's `last_updated`, as if the last one were the price
+# at the read, so every "daily close" the site drew was the price at 22:00 UTC and "since midnight Eastern" was counted
+# from 10 PM the evening before. On 8 of the 66 daily answers then on file that turned the day's sign. Timed this way
+# the captured read of October 6 gives the stored closes (market_chart, which stamps every point) to the cent on all 63
+# coins that have them. spark_behind() proves it again on every read.
+SPARK_BEHIND_H = 1
 
-    THE 23:00 UTC HOUR (7 October 2026): 168 points read in a day's last hour start just
-    after midnight six days back, so the sparkline reaches six completed days, not seven,
-    and that hour is the Edition's. The seven days are always the seven ending yesterday
-    (UTC); a day the sparkline lacks is taken from `stored`, the coin's stored series of
-    daily closes under the same UTC-close rule, and a day the sparkline has is never
-    replaced. A coin with no stored series keeps the days its sparkline reaches."""
+
+def spark_times(points, last_updated, behind=SPARK_BEHIND_H):
+    """[(UTC datetime, price)] for a sparkline's points, oldest first; [] when the clock is not known. A missing point is
+    left out and keeps its hour, so it never moves the others."""
+    if behind is None:
+        return []
+    try:
+        end = datetime.strptime(str(last_updated)[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
+    except ValueError:
+        return []
+    last = end.replace(minute=0, second=0, microsecond=0) - timedelta(hours=behind)
+    n = len(points or [])
+    return [(last - timedelta(hours=n - 1 - i), p) for i, p in enumerate(points or [])
+            if isinstance(p, (int, float)) and not isinstance(p, bool)]
+
+
+def spark_behind(rows, stored=stored_closes):
+    """How many hours the line's last point stands before the last full hour, PROVED on this read: the one shift at which
+    the points at UTC midnight are the stored closes. It has been 1 on every read on file; another is used and said. None
+    when the stored closes fit no shift: then no close and no midnight price is read from the sparkline. With nothing
+    stored to check against, the known clock stands and the log says so."""
+    errs = {h: [] for h in range(7)}
+    for c in rows or []:
+        real = stored(c.get("id"))
+        if not real:
+            continue
+        pts = (c.get("sparkline_in_7d") or {}).get("price") or []
+        for h in errs:
+            for t, v in spark_times(pts, c.get("last_updated"), h):
+                d = (t.date() - timedelta(days=1)).isoformat()
+                if t.hour == 0 and isinstance(real.get(d), (int, float)) and real[d]:
+                    errs[h].append(abs(v / real[d] - 1))
+    if not any(errs.values()):
+        print("::warning::sparkline clock: no stored close to check this read against; the known clock stands")
+        return SPARK_BEHIND_H
+    mid = {h: sorted(e)[len(e) // 2] for h, e in errs.items() if e}
+    h = min(mid, key=lambda k: (mid[k], k))
+    if mid[h] > 0.0005:
+        print(f"::warning::sparkline clock: the stored closes fit no shift (best {h} h, {mid[h] * 100:.2f}% off); "
+              "no close and no midnight price is read from it")
+        return None
+    if h != SPARK_BEHIND_H:
+        print(f"::warning::sparkline clock: the last point stands {h} h before the last full hour, not {SPARK_BEHIND_H}")
+    return h
+
+
+def week_closes(points, last_updated, now=None, stored=None, behind=SPARK_BEHIND_H):
+    """THE WEEK'S LINE (6 October 2026), from the sparkline the movers read already
+    carries (`sparkline=true` on /coins/markets): 168 hourly prices, timed by spark_times.
+    The close of a UTC day is the price at its end (history.utc_day_closes, the stored
+    series' own rule), and a day has one only when the line reaches that end. Completed
+    days only, the seven ending yesterday (UTC); the week's low and high over every point.
+    Nothing when the field is short.
+
+    A day the line lacks is taken from `stored`, the coin's stored series of daily closes,
+    and a day the line has is never replaced. A coin with no stored series keeps the days
+    its line reaches."""
     import history
     pts = [p for p in (points or []) if isinstance(p, (int, float))]
-    try:
-        end = datetime.strptime(str(last_updated)[:19], "%Y-%m-%dT%H:%M:%S").replace(
-            tzinfo=timezone.utc)
-    except ValueError:
-        return {}
     if len(pts) < 24:
         return {}
-    n = len(pts)
-    stamped = [[(end.timestamp() - (n - 1 - i) * 3600) * 1000, v] for i, v in enumerate(pts)]
-    days = history.completed(history.utc_day_closes(stamped), now or end)
-    last = (max(days) if days else None)
-    if last and stored:
-        y = datetime.strptime(last, "%Y-%m-%d")
-        for k in range(1, 7):
-            d = (y - timedelta(days=k)).strftime("%Y-%m-%d")
-            if d not in days and isinstance(stored.get(d), (int, float)) and stored[d]:
-                days[d] = stored[d]
+    stamped = spark_times(points, last_updated, behind)
+    try:
+        read = now or datetime.strptime(str(last_updated)[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
+    except ValueError:
+        return {}
+    days = {}
+    if stamped:
+        reached = stamped[-1][0]
+        for d, v in history.completed(history.utc_day_closes([[t.timestamp() * 1000, v] for t, v in stamped]), read).items():
+            if datetime.strptime(d, "%Y-%m-%d").replace(tzinfo=timezone.utc) + timedelta(days=1) <= reached:
+                days[d] = v
+    yesterday = read.astimezone(timezone.utc).date() - timedelta(days=1)
+    for k in range(7):
+        d = (yesterday - timedelta(days=k)).isoformat()
+        if d not in days and isinstance((stored or {}).get(d), (int, float)) and stored[d]:
+            days[d] = stored[d]
     keep = sorted(days)[-7:]
 
     def px(v):                             # cents from a dollar up, six figures below it
@@ -392,30 +445,24 @@ def week_closes(points, last_updated, now=None, stored=None):
             "low7d": px(min(pts)), "high7d": px(max(pts))}
 
 
-def et_open(points, last_updated):
+def et_open(points, last_updated, behind=SPARK_BEHIND_H):
     """THE ET DAY'S OPEN (Sprint 9.1, AUDIT.md 1.1). The price at the most recent midnight
-    Eastern, from the same hourly sparkline week_closes reads (each point timed back one hour
-    from `last_updated`): the last point at or before 00:00 ET. {"open_et": price,
-    "open_et_day": "YYYY-MM-DD"} for that ET day, or {} when the sparkline does not reach it.
-    /today/'s direction is the move since this price, not Bitcoin's rolling 24 hours."""
+    Eastern, from the same hourly line week_closes reads: {"open_et": price, "open_et_day":
+    "YYYY-MM-DD"} for that ET day, or {} when the line does not reach it. From midnight to
+    1 AM the line still ends in the evening, so there is no open yet, and the pages say the
+    rolling 24 hours instead. /today/'s direction is the move since this price."""
     from zoneinfo import ZoneInfo
     et = ZoneInfo("America/New_York")
-    pts = [p for p in (points or []) if isinstance(p, (int, float))]
-    try:
-        end = datetime.strptime(str(last_updated)[:19], "%Y-%m-%dT%H:%M:%S").replace(
-            tzinfo=timezone.utc)
-    except ValueError:
+    stamped = spark_times(points, last_updated, behind)
+    if len(stamped) < 24:
         return {}
-    n = len(pts)
-    if n < 24:
+    read = datetime.strptime(str(last_updated)[:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
+    midnight = read.astimezone(et).replace(hour=0, minute=0, second=0, microsecond=0)
+    if stamped[-1][0] < midnight:
         return {}
-    local = end.astimezone(et)
-    midnight = local.replace(hour=0, minute=0, second=0, microsecond=0)
-    t0 = end.timestamp() - (n - 1) * 3600           # the first point's time
-    i = int((midnight.timestamp() - t0) // 3600)    # the last point at or before midnight
-    if i < 0 or i >= n:
+    v = next((p for t, p in reversed(stamped) if t <= midnight), None)
+    if v is None:
         return {}
-    v = pts[i]
     return {"open_et": round(v, 2) if v >= 1 else float(f"{v:.6g}"),
             "open_et_day": midnight.date().isoformat()}
 
@@ -432,6 +479,7 @@ def section_movers(top_n=5, universe=100, fetch=160):
                  f"&order=market_cap_desc&per_page={max(fetch, universe)}&page=1"
                  "&price_change_percentage=24h,7d,30d&sparkline=true")
     _read_at = datetime.now(timezone.utc)
+    _behind = spark_behind(d)
     import stablecoins
     stable_ids = stablecoins.ids()
 
@@ -477,8 +525,8 @@ def section_movers(top_n=5, universe=100, fetch=160):
             pts = ((c.get("sparkline_in_7d") or {}).get("price")) or []
             out["spark7d"] = downsample(pts, 28) if len(pts) >= 2 else []
             out.update(week_closes(pts, c.get("last_updated"), now=_read_at,
-                                   stored=stored_closes(c.get("id"))))
-            out.update(et_open(pts, c.get("last_updated")))
+                                   stored=stored_closes(c.get("id")), behind=_behind))
+            out.update(et_open(pts, c.get("last_updated"), behind=_behind))
         if (c.get("id") or "") in stable_ids:
             out["stablecoin"] = True
         return out

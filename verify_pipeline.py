@@ -974,26 +974,49 @@ def _week_movers_canary():
     btc = next(c for c in fx if c["id"] == "bitcoin")
     sp = btc["sparkline_in_7d"]["price"]
 
-    # 1. Seven closes on UTC day boundaries. last_updated 11:39:30Z, so the 168th point is
-    # today 11:39 and today holds twelve points (00:39 to 11:39): index 155 is 23:39 on
-    # October 5, that day's close, and index 11 is 23:39 on September 29.
+    # 1. THE SPARKLINE'S CLOCK (16 December 2026). The seven closes below are the stored series' (market_chart, which
+    # stamps every point), so the case holds the code to the real closes. Until December 16 it asked for the points two
+    # hours earlier ("index 155 is 23:39 on October 5"), the code's own clock, and passed for ten weeks while every
+    # close on the site was the price at 22:00 UTC and "midnight Eastern" was 10 PM the evening before. The points stand
+    # on the hour and the last is the hour before the last full hour: read at 11:39Z, index 167 is 10:00Z and index 157
+    # is 00:00Z, October 5's close.
+    REAL = {"2026-09-29": 83640.10, "2026-09-30": 83576.13, "2026-10-01": 84841.67, "2026-10-02": 84506.47,
+            "2026-10-03": 84742.79, "2026-10-04": 86489.73, "2026-10-05": 85770.87}
     w = _mp.week_closes(sp, btc["last_updated"])
-    days = sorted(w.get("closes7d") or {})
-    _check(days == ["2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03",
-                    "2026-10-04", "2026-10-05"], fails,
-           f"week: the seven closes are not the seven completed UTC days: {days}")
-    _check(w.get("closes7d", {}).get("2026-10-05") == round(sp[155], 2)
-           and w.get("closes7d", {}).get("2026-09-29") == round(sp[11], 2), fails,
-           "week: a close is not the last hourly price of its UTC day")
-    # a point stamped exactly midnight closes the day before it
-    w0 = _mp.week_closes(list(range(1, 49)), "2026-10-06T00:00:00Z")
-    _check(w0.get("closes7d", {}).get("2026-10-05") == 48
-           and "2026-10-06" not in w0.get("closes7d", {}), fails,
-           f"week: the midnight point does not close the day before it: {w0}")
-    # 1b. THE 23:00 UTC HOUR (7 October 2026). A read at 23:12Z, the Edition's own hour:
-    # 168 hourly points start at 00:12 six days back, so the sparkline holds six completed
-    # days, not seven. The day it lacks comes from the stored series (same UTC-close rule),
-    # and a day the sparkline has is never replaced by the series.
+    _check(w.get("closes7d") == REAL, fails,
+           f"week: the seven closes are not the real ones: {w.get('closes7d')}")
+    _bad = []
+    for c in fx:
+        real = _mp.stored_closes(c["id"])
+        got = _mp.week_closes(c["sparkline_in_7d"]["price"], c.get("last_updated")).get("closes7d") or {}
+        _as = lambda v: round(v, 2) if v >= 1 else float(f"{v:.6g}")      # the printed rounding, cents from a dollar up
+        if real and any(d in real and v != _as(real[d]) for d, v in got.items()):
+            _bad.append(c["id"])
+    _check(not _bad, fails, f"week: {len(_bad)} coins' closes are not their stored closes: {_bad[:5]}")
+    _o = _mp.et_open(sp, btc["last_updated"])
+    _check(_o == {"open_et": round(sp[161], 2), "open_et_day": "2026-10-06"}, fails,
+           f"week: the ET day's open is not the price at 04:00 UTC, midnight Eastern: {_o}")
+    # the line ends before midnight for the first hour of the day: no open, never the evening's last price
+    _check(_mp.et_open(sp, "2026-10-07T04:47:00Z") == {} and
+           _mp.et_open(sp, "2026-10-07T05:02:00Z") == {"open_et": round(sp[167], 2), "open_et_day": "2026-10-07"}, fails,
+           "week: a read before the line reaches midnight prints an open, or one after it does not")
+    # the clock is proved on every read against the stored closes, and a line that fits no clock is not read for one
+    _check(_mp.spark_behind(fx) == 1, fails, f"week: the clock is not proved on the captured read ({_mp.spark_behind(fx)})")
+    _late = [dict(c, sparkline_in_7d={"price": c["sparkline_in_7d"]["price"][:-2]}) for c in fx]
+    _check(_mp.spark_behind(_late) == 3, fails, "week: SYNTHETIC, a line that stops two hours sooner is not found out")
+    _off = [dict(c, sparkline_in_7d={"price": [v * (1 + 0.004 * (i % 5 - 2)) for i, v in enumerate(c["sparkline_in_7d"]["price"])]}) for c in fx]
+    _check(_mp.spark_behind(_off) is None, fails, "week: SYNTHETIC, a line that fits no clock is given one")
+    _w = _mp.week_closes(sp, btc["last_updated"], stored=_mp.stored_closes("bitcoin"), behind=None)
+    _check(_w.get("closes7d") == REAL and _mp.week_closes(sp, btc["last_updated"], behind=None).get("closes7d") in (None, {})
+           and _mp.et_open(sp, btc["last_updated"], behind=None) == {}, fails,
+           "week: with no clock the closes are not the stored series' alone, or an open is printed")
+    # a missing point leaves a gap; it never moves the others by an hour
+    _gap = list(sp)
+    _gap[100] = None
+    _check(_mp.week_closes(_gap, btc["last_updated"]).get("closes7d") == REAL, fails, "week: one missing point moves the closes")
+    # 1b. THE 23:00 UTC HOUR (7 October 2026), the Edition's own. A read at 23:12Z ends at 22:00Z: 168 points start at
+    # 23:00 seven days back, so the line holds the midnights of six days and of the seventh. A day it lacks comes from
+    # the stored series (same UTC-close rule), and a day it has is never replaced by the series.
     pts = [float(i + 1) for i in range(168)]
     stored = {f"2026-09-{d:02d}": 9000.0 + d for d in range(20, 31)}
     stored.update({f"2026-10-0{d}": 9100.0 + d for d in range(1, 7)})
@@ -1002,10 +1025,13 @@ def _week_movers_canary():
     _check(d23 == ["2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03",
                    "2026-10-04", "2026-10-05"], fails,
            f"week: a read at 23:12 UTC does not give the seven completed days: {d23}")
-    _check(w23.get("closes7d", {}).get("2026-09-29") == 9029.0
-           and w23.get("closes7d", {}).get("2026-10-05") == 144.0
-           and w23.get("closes7d", {}).get("2026-09-30") == 24.0, fails,
-           f"week: the 23:12 read's days are not the sparkline's, gap from the series: {w23}")
+    _check(w23.get("closes7d", {}).get("2026-10-05") == 146.0 and w23.get("closes7d", {}).get("2026-09-29") == 2.0, fails,
+           f"week: the 23:12 read's days are not the line's own midnights: {w23}")
+    # 1c. JUST AFTER MIDNIGHT UTC: the day is over and the line has not reached its end, so the stored close is used, or none
+    w0 = _mp.week_closes(pts, "2026-10-07T00:20:00Z", stored=stored)
+    w0n = _mp.week_closes(pts, "2026-10-07T00:20:00Z")
+    _check(w0.get("closes7d", {}).get("2026-10-06") == 9106.0 and "2026-10-06" not in w0n.get("closes7d", {}), fails,
+           f"week: at 00:20 UTC the day just ended prints the price at 23:00 as its close: {w0} {w0n}")
     _check(len(_mp.stored_closes("bitcoin")) >= 7 and _mp.stored_closes("no-such-coin") == {},
            fails, "week: the stored series is not read for the gap, or a coin without one "
                   "invents closes")
