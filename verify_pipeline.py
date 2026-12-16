@@ -625,11 +625,14 @@ def _live_layer_canary():
         _check('data-live="stamp"' not in html, fails,
                f"live layer: {path} carries a browser-filled 'updated' stamp")
 
-    # 2. The tape's own stamp says live, with its zone.
+    # 2. The tape's own stamp says when the price is from, with its zone.
     # SPRINT 9.1: the tape claims only what moved: "price live", with the build's stamp for the rest
-    _check("st.textContent='price live \\u00b7 '+etClock()" in strip, fails,
-           "live layer: the ticker's stamp no longer reads 'price live \u00b7 <time>'")
-    _check(bool(_r.search(r"function etClock\(\)\{.*?\+' ET';", strip, _r.S)), fails,
+    # 16 December 2026: the family's route answers with a price that can be minutes old, so that price prints its own time
+    # ("price as of 9:21 AM ET"), and "live" with the reader's clock is left to the reader's own read of CoinGecko
+    _check("st.textContent=VIA?'price as of '+clockOf(VIA.asOf):'price live \\u00b7 '+etClock();" in strip, fails,
+           "live layer: the ticker's stamp no longer reads 'price as of <the price's time>' or 'price live \u00b7 <time>'")
+    _check(bool(_r.search(r"function etClock\(\)\{.*?\+' ET';", strip, _r.S))
+           and bool(_r.search(r"function clockOf\(t\)\{[^\n]*timeZone:'America/New_York'[^\n]*\+' ET';\}", strip)), fails,
            "live layer: the ticker's live clock carries no zone")
     # "live" only after an OK answer that carried a price: a 429 is JSON too.
     # (15 December 2026: the request names the ids on the page, so the address is two strings around them)
@@ -2898,13 +2901,13 @@ def _color_truth_canary(built_pages=None):
 
 
 HOME_BUDGET_BYTES = 300 * 1024      # Program 5 section 7: the home page under 300 KB
-HOME_HOSTS = ("api.coingecko.com",   # the tape's live read; everything else is this site
+HOME_HOSTS = ("api.coingecko.com",   # the tape's read when the route does not answer; everything else is this site
               "static.cloudflareinsights.com")  # the analytics beacon, named by the ruling of 12 October 2026
 
 
 def home_hosts(live_url=None):
-    """The hosts the home page may request: HOME_HOSTS, and, once Jack has deployed the Worker's live-price route and the
-    build names it (site_build.LIVE_PRICE_URL, Sprint 9.7), that one host and no other. `live_url` None reads the build's."""
+    """The hosts the home page may request: HOME_HOSTS, and the live-price route the build names (site_build.LIVE_PRICE_URL),
+    that one host and no other. `live_url` None reads the build's."""
     if live_url is None:
         try:
             import site_build as _sbh
@@ -3476,7 +3479,7 @@ def _sprint96w_canary(out):
 def _sprint97_canary(out):
     """PROGRAM 9, SPRINT 9.7 (21 October 2026): app-ready feeds and the search pass. scripts/sprint97_test.py holds the cases:
     the one stale rule, each feed's shape and every shown figure on its page, the events from stored records, the backfill
-    refusing an unstored day, the Worker route's own cases, the fallback, the titles and the coin h1, the watchlist's
+    refusing an unstored day, the live-price route's client, the fallback, the titles and the coin h1, the watchlist's
     script (no request, no cookie), and on the tree this build wrote, every feed read against its page. The browser half
     (the watchlist with no network and no cookie, the live route absent, present, stale and failing, CLS) is
     scripts/sprint97_browser.mjs, run by the tree cases when node and playwright are here. The helpers are taken out of

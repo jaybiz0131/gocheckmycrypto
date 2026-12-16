@@ -57,6 +57,9 @@ HOME_JS_SHA256 = "b46841673ba000785c3b3e9d0c9a0f1ff3914e8253a28fb6ae15de885fc097
 # the two lines of Sprint 9.5's script that Sprint 9.7's marked block replaces (the tape's one CoinGecko read)
 HOME_JS_95_FETCH = ("  fetch('https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,solana,ripple&vs_currencies=usd&include_24hr_change=true')\n"
                     "   .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();}).then(function(d){\n")
+# and the two that 16 December 2026's marked block replaces (the stamp: whose price, and when)
+HOME_JS_95_STAMP = ("    var st=document.getElementById('tapeLive'); if(st){var b=st.getAttribute('data-built')||'';\n"
+                    "      st.textContent='price live \\u00b7 '+etClock()+(b?' \\u00b7 range and chart as of '+b:'');st.classList.add('on');}\n")
 # The script elements on Sprint 9.5's built home (ld+json, the as-of script and its call twice, the beacon, the tape's script,
 # the hero and motion scripts, the service worker registration).
 HOME_SCRIPT_COUNT_95 = 9
@@ -286,6 +289,8 @@ def _mask_band(h):
     # 16 December 2026 (Jack: "for a weekly standpoint"): one line under the week's chart says what the week came to; cut on both
     # sides, scripts/macro_test.py group 6 holds it to account
     h = re.sub(r"<li>Over the past week Bitcoin is .*?</li>", "", h)
+    # 16 December 2026: the head names the live-price route; cut on both sides, scripts/sprint97_test.py group 12 holds it to account
+    h = re.sub(r'<meta name="gcm-live-prices" content="[^"]*">\n', "", h)
     # SPRINT A: the withheld whole-market change reads "no 24h figure" (was the bare word "unchecked")
     return h.replace(">no 24h figure</span>", ">unchecked</span>")
 
@@ -352,14 +357,15 @@ def markup_cases(fails):
     guarded(fails, "SYNTHETIC: a Board with no Bitcoin price draws the tape's waiting line and no Ether line (the tape's own fallback)",
             lambda: "data-eth-line" not in home.tape(s4))
     # no script was edited or added, and the beacon is not the 9.5b's to touch
-    # Sprint 9.7 (the Worker live-price route, named by the board) adds one marked block to this script and replaces the two
-    # lines it wraps; with that block cut out and those two lines put back, the script is Sprint 9.5's text, byte for byte
+    # Sprint 9.7 (the live-price route, named by the board) adds one marked block to this script and replaces the two
+    # lines it wraps, and 16 December 2026 another around the stamp's two; with both cut out and those lines put back, the
+    # script is Sprint 9.5's text, byte for byte
     def _js95(js):
-        a = js.index("  // ===== Sprint 9.7: the Worker route")
-        e = "  // ===== end Sprint 9.7 =====\n"
-        b = js.index(e) + len(e)
-        return js[:a] + HOME_JS_95_FETCH + js[b:]
-    guarded(fails, "the tape's script is Sprint 9.5's (HOME_JS hashes the same, with Sprint 9.7's one marked block cut out): no new script, none edited",
+        for a, e, was in (("  // ===== Sprint 9.7: the live-price route", "  // ===== end Sprint 9.7 =====\n", HOME_JS_95_FETCH),
+                          ("    // ===== 16 December 2026: whose price it is", "    // ===== end 16 December 2026 =====\n", HOME_JS_95_STAMP)):
+            js = js[:js.index(a)] + was + js[js.index(e) + len(e):]
+        return js
+    guarded(fails, "the tape's script is Sprint 9.5's (HOME_JS hashes the same, with the two marked blocks cut out): no new script, none edited",
             lambda: hashlib.sha256(_js95(home.HOME_JS).encode()).hexdigest() == HOME_JS_SHA256)
 
 
@@ -392,9 +398,11 @@ def j11_cases(fails):
         guarded(fails, f"{fname}: the {label} block is there once and is the named text, character for character (a third rule inside it, or a changed one, is red)",
                 lambda css=css, want=want, n=n: css.count(f"/* ===== Sprint 9.5b, J-11 rule {n}") == 1 and (j11_block(css, n) or "").strip() == want)
     sy, si = read(SYSTEM_CSS), read(SITE_CSS)
-    guarded(fails, "rule 1 by width: the live stamp (#tapeLive's p.h-live) has min-height 54.45px (three lines of its 18.15px) at 375 and 520, and none at 521",
-            lambda: effective(sy, "body .h-tape .h-live", "min-height", 375) == "54.45px" and effective(sy, "body .h-tape .h-live", "min-height", 520) == "54.45px"
-            and effective(sy, "body .h-tape .h-live", "min-height", 521) is None)
+    # 16 December 2026: the line can carry its source's credit as well, 700px of type, so it keeps two lines wherever its room is narrower
+    keeps = lambda w: effective(sy, "body .h-tape .h-live", "min-height", w)
+    guarded(fails, "rule 1 by width: the live stamp (#tapeLive's p.h-live) keeps three lines of its 18.15px at 375 and 520, two at 521, 749, 1100 and 1279, "
+                   "and none at 750, 1099 and 1280",
+            lambda: [keeps(w) for w in (375, 520, 521, 749, 1100, 1279, 750, 1099, 1280)] == ["54.45px"] * 2 + ["36.3px"] * 4 + [None] * 3)
     guarded(fails, "rule 2 by width: the nav wraps at 700, 768, 900 and 1019, and not at 699 or 1020 (the tab bar below 700 is untouched)",
             lambda: all(effective(si, ".mh-nav .wrap", "flex-wrap", w) == "wrap" for w in (700, 768, 900, 1019))
             and all(effective(si, ".mh-nav .wrap", "flex-wrap", w) is None for w in (375, 699, 1020, 1280)))

@@ -755,4 +755,8 @@ body .h-cal .h-ct{font-weight:500;color:var(--muted);white-space:nowrap}
 body .lrow{grid-template-columns:84px 1fr 102px}
 body .ld-part{display:block;white-space:normal;line-height:1.2}
 @media (max-width:700px){body .lrow{grid-template-columns:54px 1fr 102px}}
+/* The price line can carry the price's time, its source's credit and the build's stamp: 700px of type. Where its room is narrower
+   it keeps two lines from the start (three under 521px already: Sprint 9.5b, J-11), so a price landing moves nothing. */
+@media (min-width:521px) and (max-width:749.98px){body .h-tape .h-live{min-height:36.3px}}
+@media (min-width:1100px) and (max-width:1279.98px){body .h-tape .h-live{min-height:36.3px}}
 /* ===== end December 15, 2026 ===== */

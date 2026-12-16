@@ -14,7 +14,7 @@ import subprocess
 import sys
 
 repo, tree_src, work, log = sys.argv[1:5]
-AF, SB, SN, HM, WK, VP = "api_feeds.py", "site_build.py", "snapshot.py", "home.py", "worker/live-prices.mjs", "verify_pipeline.py"
+AF, SB, SN, HM, VP = "api_feeds.py", "site_build.py", "snapshot.py", "home.py", "verify_pipeline.py"
 H = "index.html"
 PLANTS = [
     # ---- the one stale rule
@@ -50,18 +50,12 @@ PLANTS = [
     ("h1: the coin page's heading is an h2 again", "src", [(SB, '<h1 class="cn-title">{esc(name)}<span class="cn-sym">{esc(sym)}</span></h1>', '<h2 class="cn-title">{esc(name)}<span class="cn-sym">{esc(sym)}</span></h2>')]),
     ("h1: the h1 has lost the h2's margin", "src", [(SB, "margin:1.4em 0 .4em;color:var(--ink)}", "margin:0;color:var(--ink)}")]),
     ("h1: the h1 uses a hard-coded color", "src", [(SB, "letter-spacing:-.005em;margin:1.4em 0 .4em;color:var(--ink)}", "letter-spacing:-.005em;margin:1.4em 0 .4em;color:#0F1B2D}")]),
-    # ---- the route's client and the Worker
-    ("live: the home takes a stale route answer", "src", [(HM, "return d&&d.stale===false&&d.simple", "return d&&d.simple")]),
+    # ---- the route's client
+    ("live: the home takes a stale route answer", "src", [(HM, "r.ok===true&&r.stale===false&&r.data", "r.ok===true&&r.data")]),
     ("live: the home waits on the route with no time limit", "src", [(HM, "tm=ac?setTimeout(function(){ac.abort();},3000):0;", "tm=0;")]),
-    ("live: the home has lost the CoinGecko fallback", "src", [(HM, "return d?d.simple:cg();", "return d?d.simple:{};")]),
+    ("live: the home has lost the CoinGecko fallback", "src", [(HM, "return x?x.prices:cg();", "return x?x.prices:{};")]),
     ("live: every page carries the route meta even when none is set", "src", [(SB, "\"gcm-live-prices\" content=\"{esc(LIVE_PRICE_URL)}\">\\n' if LIVE_PRICE_URL else \"\"", "\"gcm-live-prices\" content=\"{esc(LIVE_PRICE_URL)}\">\\n'")]),
     ("live: the canary admits the route host whether or not the build names it", "src", [(VP, "return HOME_HOSTS + ((m.group(1),) if m else ())", "return HOME_HOSTS + ('worker.example',)")]),
-    ("worker: the cache holds an answer ten minutes", "src", [(WK, "export const LIVE_TTL_S = 60; ", "export const LIVE_TTL_S = 600;")]),
-    ("worker: the last good answer is served as if fresh", "src", [(WK, "{ ...good, stale: true }", "{ ...good, stale: false }")]),
-    ("worker: any origin may read it", "src", [(WK, "if (SITE_ORIGINS.includes(origin)) h[\"Access-Control-Allow-Origin\"] = origin;", "h[\"Access-Control-Allow-Origin\"] = origin || \"*\";")]),
-    ("worker: ids are not checked", "src", [(WK, "export const ID_RX = /^[a-z0-9][a-z0-9-]{0,59}$/;", "export const ID_RX = /.*/;")]),
-    ("worker: a CoinGecko failure with nothing held answers 200 with nothing", "src", [(WK, 'return json(request, { ok: false, why: "CoinGecko did not answer and no earlier answer is held" }, 502,', 'return json(request, { ok: false, why: "CoinGecko did not answer and no earlier answer is held" }, 200,')]),
-    ("worker: a cookie is set", "src", [(WK, '"content-type": "application/json", ...cors(request), ...(extra || {}) }', '"content-type": "application/json", "set-cookie": "a=1", ...cors(request), ...(extra || {}) }')]),
     # ---- the watchlist (marks the table's own rows; no figure of its own)
     ("watchlist: the script asks the network", "src", [(SB, "  var only=panel.querySelector('[data-wl-only-btn]')", "  fetch('/x');\n  var only=panel.querySelector('[data-wl-only-btn]')")]),
     ("watchlist: the script sets a cookie", "src", [(SB, "  only.addEventListener('click',", "  document.cookie='wl=1';\n  only.addEventListener('click',")]),
@@ -102,9 +96,13 @@ PLANTS = [
     ("browser: the panel reprints BTC's price", "browser", [("pulse/prices.html", '<h2 class="wp-h">Your watchlist</h2>', '<h2 class="wp-h">Your watchlist</h2><p>$82,893.00</p>')]),
     ("browser: the saved rows are not marked in the built page", "browser", [("pulse/prices.html", "td.sym2::after{content:", "td.sym2::first-line{content:")]),
     ("browser: the wiring script asks its own host", "browser", [("pulse/prices.html", "  var only=panel.querySelector('[data-wl-only-btn]')", "  fetch('/data/snapshot.json');\n  var only=panel.querySelector('[data-wl-only-btn]')")]),
-    ("browser: the home takes a stale route answer", "browser", [(H, "d.stale===false&&", "")]),
-    ("browser: the home has no fallback when the route fails", "browser", [(H, "return d?d.simple:cg();", "return d?d.simple:{};")]),
+    ("browser: the home takes a stale route answer", "browser", [(H, "r.stale===false&&", "")]),
+    ("browser: the home has no fallback when the route fails", "browser", [(H, "return x?x.prices:cg();", "return x?x.prices:{};")]),
     ("browser: the home asks the route even with no address named", "browser", [(H, "var LM=document.querySelector('meta[name=\"gcm-live-prices\"]'),LIVE=LM?LM.getAttribute('content'):'';", "var LIVE='https://worker.test/live/prices';")]),
+    ("browser: the home stamps the route's price with the reader's clock", "browser", [(H, "VIA?'price as of '+clockOf(VIA.asOf):", "VIA?'price live \\u00b7 '+etClock():")]),
+    ("browser: the source's credit is dropped", "browser", [(H, "if(cr&&cr.text&&", "if(0&&cr&&cr.text&&")]),
+    ("browser: Ether's line keeps naming CoinGecko over CoinMarketCap's price", "browser", [(H, "if(es)es.textContent='24h';", "")]),
+    ("browser: a price with no time is printed", "browser", [(H, "&&clockOf(x.asOf)?x:null", "?x:null")]),
     ("browser: the coin heading's size is not the h2's", "browser", [("coins/btc.html", "font-size:23px;line-height:1.2", "font-size:28px;line-height:1.2")]),
 ]
 

@@ -6611,9 +6611,12 @@ def render_privacy(dateline):
      its own privacy policy. We do not receive or store that data ourselves.</p>
 
   <h2>Live prices</h2>
-  <p>Pages with live prices fetch them directly from your browser to CoinGecko's public API
-     (api.coingecko.com). That request comes from you, so CoinGecko sees your IP address,
-     governed by CoinGecko's own privacy policy. No identifier from this site is attached.</p>
+  <p>The home page asks our own server (api.gocheckmy.com, also hosted by Netlify) for its live
+     prices. That server reads CoinMarketCap or CoinGecko once for every reader, so neither of them
+     sees your IP address. If it does not answer, and for the charts on coin pages, your browser asks
+     CoinGecko's public API (api.coingecko.com) directly. That request comes from you, so CoinGecko
+     sees your IP address, governed by its own privacy policy. No identifier from this site is
+     attached.</p>
 
   <h2>Fonts</h2>
   <p>Typefaces are served from this site. Your browser makes no request to Google, or to any
@@ -8058,12 +8061,13 @@ MOVERS_TITLE = f"Big movers: crypto top gainers and losers today, with why they 
 # C-DONE point 9 (Jack, 24 November 2026): the title and the description say what the site is in a searcher's words
 HOME_TITLE = f"Why crypto moved today: prices and big movers - {NAME}"
 
-# SPRINT 9.7, THE WORKER LIVE-PRICE ROUTE (Jack's ruling 7 of October 16; J-5). The route is written
-# (worker/live-prices.mjs) and NOT deployed: it needs Jack's gcm-newsroom deploy. Until he gives the address this stays
-# empty, no page carries any trace of it, and every page keeps today's path (the reader's browser asks CoinGecko). When
-# it is set, a page tries the route first, and any failure, any stale answer and any malformed one falls back to
-# CoinGecko, exactly as before. GCM_LIVE_PRICE_URL overrides it for a local preview.
-LIVE_PRICE_URL = (os.environ.get("GCM_LIVE_PRICE_URL") or "").strip()
+# THE LIVE-PRICE ROUTE (Jack's ruling 7 of October 16; his words of December 16, 2026: "whatever the best feed is, get
+# this data in there"). It is the family's own API (gocheckmy-api, /v1/crypto-prices): one read for every reader, from
+# CoinMarketCap's official feed when its key is set there and CoinGecko when it is not. Sprint 9.7 wrote it for the
+# gcm-newsroom Worker, which only Jack can deploy, and it waited from October 21; the API deploys from its own repository.
+# The home tries it first, and any failure, stale or malformed answer falls back to CoinGecko from the reader's browser,
+# as before. GCM_LIVE_PRICE_URL overrides it; set to an empty string, no page names a route.
+LIVE_PRICE_URL = os.environ.get("GCM_LIVE_PRICE_URL", "https://api.gocheckmy.com/v1/crypto-prices").strip()
 if not LIVE_PRICE_URL.startswith("https://"):
     LIVE_PRICE_URL = ""
 

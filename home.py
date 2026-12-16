@@ -354,7 +354,7 @@ def eth_line(snap):
 
     SOURCED AND STAMPED: it names the source the Board names for the coins, and it sits in the tape block under the
     one stamp the Board has (the coins' read time, Jack, 7 October): that stamp is drawn below both lines and the
-    tape's script writes "price live" into it when the live price lands, which covers this line too, because this
+    tape's script writes the new price's time into it when one lands, which covers this line too, because this
     line's price and change carry the same data-tape attributes the script reads. Nothing is invented: no Ether price
     is no line, and no 24-hour change is a price with no change, never a zero."""
     import site_build as sb
@@ -1459,18 +1459,18 @@ def load_json(path):
 
 
 # THE RUNTIME HALF: the tape's live read and the mine block. One script, first party, no
-# library. The tape asks CoinGecko once on load; a price that changes fades its digits; the
-# stamp says "live" only after an OK answer that carried a price. Mine reads the device's
+# library. The tape asks for prices once on load (the family's own route, CoinGecko behind it); a price
+# that changes fades its digits; the stamp changes only after an OK answer that carried a price. Mine reads the device's
 # pins and, only when there are some, the snapshot.
 HOME_JS = """<script>(function(){
   var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   function etClock(){try{return new Date().toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'})+' ET';}catch(e){return '';}}
   function px(n){return '$'+Number(n).toLocaleString('en-US',{minimumFractionDigits:n>=1?2:(n>=0.01?4:6),maximumFractionDigits:n>=1?2:(n>=0.01?4:6)});}
   function pc(p){return (p>=0?'+':'')+p.toFixed(2)+'%';}
-  // ===== Sprint 9.7: the Worker route (scripts/sprint95b_test.py cuts this block out and holds the rest to Sprint 9.5's text) =====
-  // SPRINT 9.7: the Worker route first, when the page names one (a gcm-live-prices meta, written only after Jack deploys
-  // the route, J-5); used only when it answers OK, fresh (stale is false), inside 3 seconds and with a Bitcoin price. Any other
-  // outcome, and a page with no meta, is the CoinGecko read below, as it always was.
+  // ===== Sprint 9.7: the live-price route (scripts/sprint95b_test.py cuts this block out and holds the rest to Sprint 9.5's text) =====
+  // The route first, when the page names one (a gcm-live-prices meta): the family's own /v1/crypto-prices, one read for every
+  // reader, from CoinMarketCap's official feed or CoinGecko. It is used only when it answers OK, inside 3 seconds, with a Bitcoin
+  // price and the time of that price. Any other outcome, and a page with no meta, is the CoinGecko read below, as it always was.
   var LM=document.querySelector('meta[name="gcm-live-prices"]'),LIVE=LM?LM.getAttribute('content'):'';
   // 15 December 2026: one request reads every price the page prints (Bitcoin's line and the Top coins), by the ids on the page
   var IDS=[].map.call(document.querySelectorAll('[data-tape]'),function(e){return e.getAttribute('data-tape');})
@@ -1482,11 +1482,13 @@ HOME_JS = """<script>(function(){
     var ac=window.AbortController?new AbortController():null,tm=ac?setTimeout(function(){ac.abort();},3000):0;
     return fetch(LIVE+'?ids='+encodeURIComponent(IDS),ac?{signal:ac.signal}:{})
       .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
-      .then(function(d){clearTimeout(tm);
-        return d&&d.stale===false&&d.simple&&d.global&&d.simple.bitcoin&&typeof d.simple.bitcoin.usd==='number'?d:null;})
+      .then(function(r){clearTimeout(tm);var x=r&&r.ok===true&&r.stale===false&&r.data,p=x&&x.prices;
+        return p&&p.bitcoin&&typeof p.bitcoin.usd==='number'&&clockOf(x.asOf)?x:null;})
       .catch(function(){clearTimeout(tm);return null;});
   }
-  (LIVE?viaRoute().then(function(d){return d?d.simple:cg();}):cg()).then(function(d){
+  function clockOf(t){var d=new Date(typeof t==='string'?t:NaN);return isNaN(d)?'':d.toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'})+' ET';}
+  var VIA=null;   // the route's answer, when it is the one the page prints
+  (LIVE?viaRoute().then(function(x){VIA=x;return x?x.prices:cg();}):cg()).then(function(d){
   // ===== end Sprint 9.7 =====
     var landed=0;
     document.querySelectorAll('[data-tape]').forEach(function(el){
@@ -1514,8 +1516,17 @@ HOME_JS = """<script>(function(){
     // high and low and the week's chart are the build's, so the line says so and keeps the build's
     // stamp for them (asof.js then adds its age). The masthead never claims LIVE: it is the page's
     // build stamp, and the Brief under it was written at the build, not now.
+    // ===== 16 December 2026: whose price it is, and when (scripts/sprint95b_test.py puts Sprint 9.5's two lines back) =====
+    // The route's price can be minutes old, so the line prints the price's own time, never the reader's clock, and the credit
+    // CoinMarketCap's terms ask for, with its link. The build's stamp stays last: an age asof.js adds at the end is that stamp's.
+    // Ether's line, from 1280 pixels, stands right above this one and stops naming CoinGecko: the credit here is its source now.
     var st=document.getElementById('tapeLive'); if(st){var b=st.getAttribute('data-built')||'';
-      st.textContent='price live \\u00b7 '+etClock()+(b?' \\u00b7 range and chart as of '+b:'');st.classList.add('on');}
+      st.textContent=VIA?'price as of '+clockOf(VIA.asOf):'price live \\u00b7 '+etClock();
+      var cr=VIA&&VIA.credit; if(cr&&cr.text&&/^https:\\/\\//.test(cr.url)){var a=document.createElement('a');a.href=cr.url;a.rel='noopener';a.textContent=cr.text;
+        st.appendChild(document.createTextNode(' \\u00b7 '));st.appendChild(a);
+        var es=document.querySelector('.h-eline .h-w');if(es)es.textContent='24h';}
+      st.appendChild(document.createTextNode(b?' \\u00b7 range and chart as of '+b:''));st.classList.add('on');}
+    // ===== end 16 December 2026 =====
   }).catch(function(){});
   var host=document.querySelector('[data-mine]'); if(!host)return;
   var picks=[]; try{picks=JSON.parse(localStorage.getItem('gcmc_coins')||'[]');}catch(e){return;}
