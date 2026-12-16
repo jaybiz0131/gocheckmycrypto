@@ -308,10 +308,11 @@ def trigger_cases(fails):
         out = tempfile.NamedTemporaryFile("w+", delete=False)
         out.close()
         saved = {k: getattr(watcher, k) for k in ("missed_slot", "desk_published_recently", "breaking_runs_today",
-                                                  "market_readings", "near_slot", "hot_cluster")}
+                                                  "market_readings", "near_slot", "hot_cluster", "release_now")}
         old_env = os.environ.get("GITHUB_OUTPUT")
         try:
             watcher.missed_slot = lambda *a, **k: None
+            watcher.release_now = lambda: None                 # its own cases: scripts/macro_test.py group 9
             watcher.desk_published_recently = lambda: False
             watcher.breaking_runs_today = lambda: already
 

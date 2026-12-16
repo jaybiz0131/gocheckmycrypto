@@ -231,7 +231,7 @@ def brief_cases(fails):
         prompt = fh.read()
     guarded(fails, "the run hands the writer and the checker the same block, and adds what went untold after the gates",
             lambda: "extras=permitted or None" in src and '"market_context", market_context' in src
-            and src.index("obj = twins_gate_brief(obj, status)") < src.index("macro.ensure_events(obj, market_context)") < src.index("item = build_item(edition, obj"))
+            and src.index("obj = twins_gate_brief(obj, status)") < src.index("macro.ensure_events(obj, market_context, date)") < src.index("item = build_item(edition, obj"))
     guarded(fails, "the writer is told what the block is, that every result is in, and never to claim a cause",
             lambda: "market_context" in prompt and "EVERY one is in the Brief" in prompt and "Never say one thing moved another" in prompt)
     import twins_gate
@@ -428,9 +428,106 @@ def week_cases(fails):
             lambda: "macro" in [t for t, rx in sb._TAG_RES if rx.search(quiet["title"])])
 
 
+def release_cases(fails):
+    print("9. the release run (Jack, 16 December 2026): one extra Brief after each Fed decision, jobs report and inflation report")
+    import contextlib
+    import io
+    import tempfile
+    import desk_calendar as dc
+    import macro
+    import watcher
+    from zoneinfo import ZoneInfo
+    et = ZoneInfo("America/New_York")
+    at = lambda *a: dt.datetime(*a, tzinfo=et).astimezone(UTC)
+    cal = {"entries": [e for e in dc.fomc_entries("2026-12-01") if e["date"] <= "2026-12-31"]
+           + [dc.entry("2026-12-10", "CPI: Consumer Price Index", "macro", "FRED release dates", "https://fred.stlouisfed.org/x", "2026-12-07T23:00:00Z", time_et="8:30 AM ET"),
+              dc.entry("2026-12-16", "Retail sales: Advance Monthly Sales for Retail and Food Services", "macro", "FRED release dates", "https://fred.stlouisfed.org/x", "2026-12-07T23:00:00Z", time_et="8:30 AM ET")]}
+    run = lambda when, **k: dict({"t": when.strftime("%Y-%m-%dT%H:%M:%SZ"), "breaking": True, "tokens": 126719, "pushed": True}, **k)
+    due = lambda when, runs=(), c=cal: watcher.release_due(when, c, None if runs is None else list(runs))
+    fed = at(2026, 12, 9, 14, 30)
+    guarded(fails, "December 9 at 2:30 PM: the Fed's decision came out at 2:00 PM and a run is due",
+            lambda: due(fed) and "The Fed's rate decision" in due(fed) and "2:00 PM ET" in due(fed))
+    guarded(fails, "at 2:00 PM it is not: the statement is seconds old", lambda: due(at(2026, 12, 9, 14, 0)) is None)
+    guarded(fails, "at 3:00 PM, with the run made, it is not due again", lambda: due(at(2026, 12, 9, 15, 0), [run(at(2026, 12, 9, 14, 47))]) is None)
+    guarded(fails, "SYNTHETIC: when the 2:30 check never ran, the 3:00 one is in time", lambda: due(at(2026, 12, 9, 15, 0)) is not None)
+    guarded(fails, "SYNTHETIC: a run that spent nothing and published nothing is tried again; one that spent is not",
+            lambda: due(at(2026, 12, 9, 15, 0), [run(at(2026, 12, 9, 14, 41), tokens=0, pushed=False)]) is not None
+            and due(at(2026, 12, 9, 15, 0), [run(at(2026, 12, 9, 14, 41), pushed=False)]) is None)
+    guarded(fails, "two hours on it is the evening Brief's", lambda: due(at(2026, 12, 9, 16, 0)) is None)
+    guarded(fails, "the runs made before the release do not stand in for it (the real December 9 run ended at 10:17 AM)",
+            lambda: due(fed, [run(dt.datetime(2026, 12, 9, 15, 17, 42, tzinfo=UTC))]) is not None)
+    guarded(fails, "December 10 at 9:00 AM: the inflation report is due", lambda: "Inflation report (CPI)" in (due(at(2026, 12, 10, 9, 0)) or ""))
+    guarded(fails, "retail sales, GDP and PCE never start one, nor does a day with nothing on it",
+            lambda: due(at(2026, 12, 16, 9, 0)) is None and due(at(2026, 12, 15, 9, 0)) is None)
+    guarded(fails, "SYNTHETIC: an unreadable ledger allows the first check and not a second; an unreadable calendar starts nothing and raises nothing",
+            lambda: due(fed, None) is not None and due(at(2026, 12, 9, 15, 0), None) is None and due(fed, (), None) is None and due(fed, (), {"entries": [{"date": "2026-12-09"}]}) is None)
+
+    # every half-hour check the Worker makes in 2027, on the agencies' own dates, with each run recorded 17 minutes on
+    made, rows, day = [], [], dt.date(2027, 1, 1)
+    while day.year == 2027:
+        c = watcher.release_calendar({}, day.isoformat())         # with no stored calendar at all
+        for half in range(16, 46):                               # 8:00 AM to 10:30 PM
+            t = at(day.year, day.month, day.day, half // 2, 30 * (half % 2))
+            why = watcher.release_due(t, c, rows[-4:])
+            if why:
+                made.append((day.isoformat(), t.astimezone(et).strftime("%H:%M"), why))
+                rows.append(run(t + dt.timedelta(minutes=17)))
+        day += dt.timedelta(days=1)
+    kinds = [sum(1 for m in made if k in m[2]) for k in ("rate decision", "Jobs report", "Inflation report")]
+    guarded(fails, f"the whole of 2027: 8 Fed decisions, 12 jobs reports, 12 inflation reports, one run each ({kinds}, {len(made)} in all)",
+            lambda: kinds == [8, 12, 12] and len(made) == 32 and {m[1] for m in made} == {"09:00", "14:30"})
+
+    def tick(now, already, recent=True, recover=None, rows=()):
+        """watcher.main() at `now`: (its output, the market reads it made)"""
+        out, reads = tempfile.NamedTemporaryFile("w+", delete=False), []
+        out.close()
+        stub = {"missed_slot": lambda *a, **k: recover, "desk_published_recently": lambda: recent, "breaking_runs_today": lambda: already,
+                "market_readings": lambda *a, **k: reads.append(1) or {}, "market_trigger": lambda *a, **k: None, "hot_cluster": lambda: None,
+                "near_slot": lambda now=None: None, "release_now": lambda: watcher.release_due(now, cal, list(rows))}
+        saved, env = {k: getattr(watcher, k) for k in stub}, os.environ.get("GITHUB_OUTPUT")
+        try:
+            for k, v in stub.items():
+                setattr(watcher, k, v)
+            os.environ["GITHUB_OUTPUT"] = out.name
+            with contextlib.redirect_stdout(io.StringIO()):
+                watcher.main()
+            return open(out.name).read(), len(reads)
+        finally:
+            for k, v in saved.items():
+                setattr(watcher, k, v)
+            os.environ.pop("GITHUB_OUTPUT", None)
+            if env is not None:
+                os.environ["GITHUB_OUTPUT"] = env
+            os.unlink(out.name)
+    guarded(fails, "the watcher starts it as a breaking run that names no slot, an hour after another run and with the day's two already made",
+            lambda: all(x in tick(fed, 2)[0] for x in ("trigger=true", "breaking=true", "slot=\n", "The Fed's rate decision")) and tick(fed, 2)[1] == 0)
+    guarded(fails, "a missed evening slot still comes first", lambda: "slot=evening-brief" in tick(fed, 0, recover="evening-brief")[0])
+    guarded(fails, "with no release due the day's limit and the cooldown stand as they were",
+            lambda: "breaking cap reached" in tick(at(2026, 12, 15, 14, 30), 2, recent=False)[0] and "trigger=false" in tick(at(2026, 12, 15, 14, 30), 0)[0])
+
+    # the Brief that run writes: the release is its news
+    with open(os.path.join(HERE, "data", "calendar", "macro-2026-12-15.json"), encoding="utf-8") as fh:
+        rec = json.load(fh)
+    blk = macro.brief_block({"entries": []}, rec, "2026-12-10")
+    plain_obj = {"hook_title": "Bitcoin Steadies as Exchanges Report Inflows", "dek": "Bitcoin held above $46,000.", "body": "Bitcoin held.\n\nFees fell.", "bottom_line": "A quiet day."}
+    led, _a = macro.ensure_events(plain_obj, blk, "2026-12-10")
+    guarded(fails, "a report that came out on the Brief's own day opens its summary, in the agency's figures, and is said once",
+            lambda: led["dek"].startswith("Consumer prices were up 3.7% over the year in November") and led["dek"].endswith("Bitcoin held above $46,000.")
+            and " ".join([led["dek"], led["body"]]).count("Consumer prices were up") == 1)
+    told = dict(plain_obj, hook_title="Inflation Holds at 3.7% as Bitcoin Steadies")
+    guarded(fails, "a title that already says it is left alone", lambda: macro.ensure_events(told, blk, "2026-12-10")[0]["dek"] == told["dek"])
+    later = macro.brief_block({"entries": []}, rec, "2026-12-12")
+    guarded(fails, "a result from an earlier day goes in the body, as before, and does not take the summary",
+            lambda: macro.ensure_events(plain_obj, later, "2026-12-12")[0]["dek"] == plain_obj["dek"] and macro.ensure_events(plain_obj, later, "2026-12-12")[1])
+    src = open(os.path.join(HERE, "wrap.py"), encoding="utf-8").read()
+    prompt = open(os.path.join(HERE, "prompts", "wrap.md"), encoding="utf-8").read()
+    guarded(fails, "the Brief hands its own date over, and the writer is told the day's release is the lead",
+            lambda: "macro.ensure_events(obj, market_context, date)" in src and "came out on the edition's own day" in prompt)
+
+
 def unit():
     fails = []
-    for fn in (reading_cases, failing_cases, wire_cases, brief_cases, calendar_cases, home_cases, page_cases, week_cases):
+    for fn in (reading_cases, failing_cases, wire_cases, brief_cases, calendar_cases, home_cases, page_cases, week_cases, release_cases):
         try:
             fn(fails)
         except Exception as e:                                   # noqa: BLE001

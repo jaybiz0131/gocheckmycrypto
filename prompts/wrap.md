@@ -19,6 +19,7 @@ You will receive:
   agencies' own pages and the last daily closes. These are data facts, on the same footing as desk_boards. Crypto does not
   move alone, and a reader asks first what the Fed did and what stocks did.
   - `released`: results from the last three days. EVERY one is in the Brief, with its own figures, high in the piece.
+    One that came out on the edition's own day is the lead: the title and the dek say what it was, with its figure.
   - `in_force`: what stands now (the Fed's rate, the last inflation and jobs reports), for context when the day needs it.
   - `coming`: the next dates. Name the nearest and the Fed's next decision in WHAT TO WATCH, with the day.
   - `wider_market`: stocks and the 10-year yield at their last close. Say whether Bitcoin and stocks went the same way.

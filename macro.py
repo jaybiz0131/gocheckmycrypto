@@ -520,17 +520,28 @@ def sources(rec, text):
     return out
 
 
-def ensure_events(obj, block):
+def ensure_events(obj, block, edition_date=None):
     """(obj, added). A RESULT THE WHOLE MARKET WAITED FOR IS NEVER LEFT OUT (15 December 2026): one the writer did not
     mention is added as the body's second paragraph, in the sentence read from the agency's own page. Nothing the writer
-    wrote is changed, and a Brief that covered it gains nothing."""
+    wrote is changed, and a Brief that covered it gains nothing.
+
+    THE DAY'S RELEASE IS THE DAY'S NEWS (16 December 2026, the release run): one that came out on the Brief's own day and is
+    in neither the title nor the summary opens the summary, where the home and every list print it. It is then said, so the
+    body does not say it again."""
+    added = []
+    if edition_date:
+        own = f"{_weekday(edition_date)}, {_day(edition_date, year=True)}"
+        top = " ".join(str(obj.get(k) or "") for k in ("hook_title", "dek"))
+        lead = [r["result"] for r in (block or {}).get("released") or [] if r["date"] == own and not said(r["event"], top)]
+        if lead:
+            obj, added = dict(obj, dek=" ".join(lead + [str(obj.get("dek") or "")]).strip()), lead
     text = " ".join(str(obj.get(k) or "") for k in ("dek", "body", "bottom_line"))
     lines = missing_events(text, block)
     if not lines:
-        return obj, []
+        return obj, added
     paras = [p for p in str(obj.get("body") or "").split("\n") if p.strip()]
     paras.insert(min(1, len(paras)), " ".join(lines))
-    return dict(obj, body="\n\n".join(paras)), lines
+    return dict(obj, body="\n\n".join(paras)), added + lines
 
 
 def main():

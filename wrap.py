@@ -1372,7 +1372,7 @@ def main():
                              f"Brief publishes as the trace check and belts passed it")
     # a result the whole market waited for is never left out: one the writer did not mention is added in the agency's figures
     try:
-        obj, added = macro.ensure_events(obj, market_context)
+        obj, added = macro.ensure_events(obj, market_context, date)
         if added:
             common.gh("notice", f"wrap: the Brief did not mention {len(added)} scheduled result(s); added from the "
                                 f"agencies' own pages: {' '.join(added)}")
