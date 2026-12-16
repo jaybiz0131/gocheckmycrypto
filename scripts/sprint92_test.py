@@ -348,7 +348,7 @@ def page_cases(fails):
     btc = visible(pages.get("/coins/btc", ""))
     guarded(fails, "a wire item is printed once: the Russia P2P line is in the section, not again under the page's own lists",
             lambda: btc.count("Russia's Central Bank confirmed ban") == 1)
-    guarded(fails, "each unread source is named on the page with its reason",
+    guarded(fails, "each unread source is named on the page (its reason is in the record, not the page: 15 December 2026)",
             lambda: "Not read, so not shown:" in btc and "Hyperliquid liquidations" in btc)
     planted = copy.deepcopy(r15)
     planted["candidates"][0]["line"] = "Likely the trigger, because traders said so."
@@ -557,7 +557,7 @@ def budget_cases(fails):
             and r["coins"]["ETH"]["run"] == rec(D15)["coins"]["ETH"]["run"]
             and [t["result"] for t in r["coins"]["BTC"]["tests"]] == [t["result"] for t in rec(D15)["coins"]["BTC"]["tests"]])
     guarded(fails, "and the late sources print in the section's not-read list",
-            lambda: "not read in time" in visible(we.section_html(r, "BTC")))
+            lambda: late and all(we._renamed(n) in visible(we.section_html(r, "BTC")) for n in late))
 
     def broken(url, kind="json"):
         if any(h in url for h in ("coinbase.com", "okx.com/api/v5/market", "binance.vision")):

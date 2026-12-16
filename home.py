@@ -7,7 +7,13 @@ site does now): the verdict card when Bitcoin's move is graded (it is the first 
 then the tape (Bitcoin in one line), the Brief card, where Bitcoin stands (the chart card, the 200-day average),
 top story checked, what was reported, the money, sentiment, moving today (top 20), today, mine:
 
-    [verdict], tape, narrative, since, why, wire, money, mood, movers, today, mine
+    [verdict], tape, top, narrative, since, why, wire, outside, today, money, mood, movers, mine
+
+JACK, 15 DECEMBER 2026: "Make sure that we got the proper number showing all the correct pricing top coins ... be aware
+of things that are coming up ... that could affect the market like Fed meetings." Three blocks answer it, each the day's
+own stored data: `top` (the biggest coins' prices, under Bitcoin's line; they used to be three tiles far down the page),
+`outside` (stocks, the Fed's rate, inflation and the 10-year yield, macro.py) and `today`, now "Coming up" (the next ten
+days' dates, then the next Fed decision, inflation report and jobs report). It used to name one next date.
 
 The desktop at 1440 is the same blocks in two columns (left: tape to the wire; right: the
 money to mine), so the DOM order is the phone order and the desktop only places it.
@@ -26,12 +32,14 @@ closes, never from a 7-day percentage.
 import datetime as _dt
 import json
 import os
+import re
 
-ABOVE_FOLD = ("tape", "narrative", "since", "why", "wire", "money", "mood", "movers",
-              "today", "mine")
-LEFT = ABOVE_FOLD[:5]
-TAPE_ALTS = (("ETH", "Ether", "ethereum"), ("SOL", "Solana", "solana"),
-             ("XRP", "XRP", "ripple"))
+ABOVE_FOLD = ("tape", "top", "narrative", "since", "why", "wire", "outside", "today", "money", "mood",
+              "movers", "mine")
+LEFT = ABOVE_FOLD[:6]
+OPTIONAL = ("outside", "today")     # drawn only when the day's data holds something for them
+TOP_COINS = 12                      # the biggest coins after Bitcoin, whose price is the tape's
+COIN_NAMES = {"ETH": "Ether"}       # the site's word where it is not CoinGecko's
 # The Edition's cron, 23:08 UTC (crypto-news-brief.yml), said in Eastern time on the day.
 EDITION_UTC = (23, 8)
 # The morning read's slot, 8:15 AM Eastern. The Worker computes it in America/New_York, so it
@@ -103,6 +111,12 @@ def _block(name, inner, label=None, cls=""):
     lab = f'<h2 class="h-h">{_e(label)}</h2>' if label else ""
     extra = f" {cls}" if cls else ""
     return f'<section class="h-b h-{name}{extra}" data-block="{name}">{lab}{inner}</section>'
+
+
+def drawn(html):
+    """The blocks of section 2 a page must carry, in order, given what its data let it draw: an optional block is
+    expected only where the page has it. One rule for every check that reads a home."""
+    return tuple(b for b in ABOVE_FOLD if b not in OPTIONAL or f'data-block="{b}"' in html)
 
 
 # ---- the tape ------------------------------------------------------------------------------
@@ -229,17 +243,69 @@ def _asof_attr(ts):
     return snapshot.asof_attr(ts)
 
 
-def _coin_tile(name, price_html, chg, gid=None, unchecked=False):
+def _coin_tile(name, price_html, chg, gid=None, href=""):
     d = _dir(chg) if isinstance(chg, (int, float)) else ""
     attrs = f' data-tape-chg="{gid}"' if gid else ""
     ch = change_html(chg, "h-ac", attrs) if isinstance(chg, (int, float)) else ""
-    if unchecked and not ch:
-        # SPRINT 9.1: a change the desk withheld says so, in words, rather than showing nothing
-        ch = ('<span class="h-ac unchecked" title="The reported 24-hour change disagreed with '
-              'Bitcoin, Ether and the Top 100, so the desk does not print it">no 24h figure</span>')
     tile_attr = f' data-tile="{gid}"' if gid else ""
+    label = f'<a href="{_e(href)}">{_e(name)}</a>' if href else _e(name)
     return (f'<li class="h-coin {d or "flat"}"{tile_attr}>'
-            f'<span class="h-as">{_e(name)}</span>{price_html}{ch}</li>')
+            f'<span class="h-as">{label}</span>{price_html}{ch}</li>')
+
+
+# ---- the top coins ------------------------------------------------------------------------
+
+def top_coins(snap):
+    """[(symbol, coin)]: the biggest coins after Bitcoin by market value, from the snapshot's Top 100. A stablecoin is left
+    out: its price is a dollar by design and tells a reader nothing."""
+    import snapshot
+    rows = [(s, c) for s, c in (snapshot.value(snap, "coins") or {}).items()
+            if s != "BTC" and not c.get("stablecoin") and isinstance(c.get("price"), (int, float))]
+    rows.sort(key=lambda r: -(r[1].get("mcap_usd") or 0))
+    return rows[:TOP_COINS]
+
+
+def _coin_name(sym, c):
+    """The name on a tile, or the ticker when the name is too long for one."""
+    n = COIN_NAMES.get(sym) or str(c.get("name") or sym)
+    return n if len(n) <= 9 else sym
+
+
+def whole_market(snap):
+    """'All crypto $1.69T, the Top 100 down 0.35% in 24 hours'. CoinGecko's own change for the whole market prints only when
+    it passed the desk's check (snapshot.check_market_change); otherwise the line carries the change the desk works out
+    from the Top 100 and names it. It used to say "no 24h figure" on every day the check failed."""
+    import site_build as sb
+    import snapshot
+    cap = snapshot.value(snap, "total_cap") or {}
+    if not isinstance(cap.get("usd"), (int, float)):
+        return ""
+    chg, own = cap.get("chg_24h_pct"), cap.get("top100_chg_24h_pct")
+    tail = ""
+    if isinstance(chg, (int, float)):
+        tail = f' {change_html(chg, "h-ac")} 24h'
+    elif isinstance(own, (int, float)):
+        tail = f' &middot; the Top 100 together {change_html(own, "h-ac")} 24h'
+    return f'All crypto <b>{_e(sb.fmt_usd(cap["usd"]))}</b>{tail}'
+
+
+def coins(snap):
+    """TOP COINS: the price and the 24-hour change of the twelve biggest coins after Bitcoin, a tile each, every tile a link
+    to its coin's page. The tape's script reads a live price into each one, in the one request it already makes."""
+    import site_build as sb
+    rows = top_coins(snap)
+    if not rows:
+        return _block("top", '<p class="h-wait">Waiting for the snapshot\'s Top 100.</p>', "Top coins")
+    tiles = "".join(_coin_tile(_coin_name(s, c),
+                               f'<span class="h-ap"{_tape_attr(c)}>{_e(sb._price_fmt(c["price"]))}</span>',
+                               c.get("chg_24h_pct"), c.get("id"), "/coins/" + sb._coin_slug(dict(c, symbol=s)))
+                    for s, c in rows)
+    foot = " &middot; ".join(x for x in (whole_market(snap), '<a href="/pulse/prices">All 100 prices</a>') if x)
+    return _block("top", f'<ul class="h-coins">{tiles}</ul><p class="h-allc">{foot}</p>', "Top coins")
+
+
+def _tape_attr(c):
+    return f' data-tape="{_e(c["id"])}"' if c.get("id") else ""
 
 
 def _tape_parts(snap):
@@ -309,8 +375,8 @@ def eth_line(snap):
 
 
 def bitcoin_card(snap):
-    """The Bitcoin card that used to open the home, now under "Where Bitcoin stands": the week's chart, the
-    24-hour high and low, and the other coins' tiles. The price and its change print once, on the tape's line."""
+    """The Bitcoin card that used to open the home, now under "Where Bitcoin stands": the week's chart and the
+    24-hour high and low. The price and its change print once, on the tape's line; the other coins are coins()."""
     import site_build as sb
     import snapshot
     parts = _tape_parts(snap)
@@ -326,22 +392,8 @@ def bitcoin_card(snap):
     if isinstance(btc.get("high_24h"), (int, float)) and isinstance(btc.get("low_24h"), (int, float)):
         hl24 = (f'<p class="h-hl24" data-hl24>24h high <b>{_e(_whole(btc["high_24h"]))}</b>'
                 f' \u00b7 low <b>{_e(_whole(btc["low_24h"]))}</b></p>')
-    alts = []
-    for sym, name, gid in TAPE_ALTS:
-        c = snapshot.coin(snap, sym)
-        if not isinstance(c.get("price"), (int, float)):
-            continue
-        alts.append(_coin_tile(name, f'<span class="h-ap" data-tape="{gid}">'
-                                     f'{_e(sb._price_fmt(c["price"]))}</span>',
-                               c.get("chg_24h_pct"), gid))
-    cap = snapshot.value(snap, "total_cap") or {}
-    if isinstance(cap.get("usd"), (int, float)):
-        alts.append(_coin_tile("All crypto", f'<span class="h-ap">{_e(sb.fmt_usd(cap["usd"]))}'
-                                             f'</span>', cap.get("chg_24h_pct"),
-                               unchecked=cap.get("chg_state") == "unchecked"))
     inner = (f'<div class="h-btc {d or "flat"}" data-btc-card>'
              f'{hl24}{chart}</div>'
-             f'<ul class="h-coins">{"".join(alts)}</ul>'
              f'<p class="h-board">Readings below are as of {_e(_board_stamp(snap) or asof)}.'
              f'{_e(__import__("snapshot").older_note(snap))}</p>')
     return inner
@@ -364,7 +416,7 @@ def band_line(narr, snap=None):
     return line, narr.get("readings"), False
 
 
-_SLOT_NAMES = (("morning", "MORNING"), ("midday", "MIDDAY"), ("evening", "EVENING"))
+_SLOT_NAMES = (("morning", "MORNING"), ("midday", "MIDDAY"), ("afternoon", "MIDDAY"), ("evening", "EVENING"))
 
 
 def brief_name(ed):
@@ -459,7 +511,7 @@ def last_brief_note(ed, now=None):
 def _brief_title(ed):
     t = str((ed or {}).get("title") or "")
     for pre in ("The Evening Brief:", "The Morning Brief:", "The Midday Update:",
-                "The Midday Brief:"):
+                "The Midday Brief:", "The Afternoon Brief:"):
         if t.startswith(pre):
             return t[len(pre):].strip()
     return t
@@ -1036,80 +1088,161 @@ def mood(snap, pulse, deltas):
 
 # ---- moving today, today, mine ------------------------------------------------------------
 
-HOME_STANDOUTS = 6      # the home names this many of the top 100's standouts, the biggest moves first
+HOME_STANDOUTS = 6      # the home names this many of the Top 100's standouts, the biggest moves first
 
 
 def movers(snap):
+    """MOVING TODAY: the Top 100's biggest 24-hour moves, beyond 5% either way, a row each with its price. The biggest coins
+    carry their own change on their tiles now, so a coin the tape or a tile prints is not listed again here (nothing twice,
+    Sprint 6.2), and the rows a top-20 list used to fill go to the coins that actually moved."""
+    import site_build as sb
     import snapshot
     mv = snapshot.value(snap, "movers") or {}
+    title = "Moving today, Top 100"
     if not mv:
-        return _block("movers", '<p class="h-wait">Waiting for the snapshot\'s top 100.</p>',
-                      "Moving today, top 20")
+        return _block("movers", '<p class="h-wait">Waiting for the snapshot\'s top 100.</p>', title)
+    shown = {"BTC"} | {s for s, _c in top_coins(snap)}
+    # the movers board's order (/pulse/movers): the size of the 24-hour move, then rank
+    stand = sorted((c for c in mv.get("standouts") or [] if c.get("symbol") not in shown),
+                   key=lambda c: (-abs(c.get("chg_24h_pct") or 0), c.get("rank") or 0))
 
     def row(c):
-        ch = c.get("chg_24h_pct")
-        return (f'<li><span class="h-mr">#{_e(c.get("rank"))}</span>'
-                f'<a href="/coins/{_e(str(c.get("symbol")).lower())}">{_e(c.get("symbol"))}</a>'
-                f'<span class="h-mn">{_e(c.get("name") or "")}</span>'
+        ch, px = c.get("chg_24h_pct"), snapshot.coin(snap, c.get("symbol")).get("price")
+        price = f'<span class="h-mx">{_e(sb._price_fmt(px))}</span>' if isinstance(px, (int, float)) else '<span class="h-mx"></span>'
+        return (f'<li><a href="/coins/{_e(sb._coin_slug(c))}">{_e(c.get("symbol"))}</a>'
+                f'<span class="h-mn">{_e(c.get("name") or "")}</span>{price}'
                 f'<span class="h-mc {_dir(ch)}">{_pctx(ch)}</span></li>')
-    # nothing twice: a coin the tape prints is not listed again here (Sprint 6.2)
-    taped = {"BTC"} | {sym for sym, _n, _g in TAPE_ALTS}
-    rises = [c for c in mv.get("top20_rises") or [] if c.get("symbol") not in taped]
-    fall = mv.get("top20_fall")
-    if fall and fall.get("symbol") in taped:
-        fall = None
-    # SPRINT A, A4: the rows print in the movers board's order (/pulse/movers), by the size of the 24-hour move
-    shown = rises + ([fall] if fall else [])
-    shown.sort(key=lambda c: (-abs(c.get("chg_24h_pct") or 0), c.get("rank") or 0))
-    lis = "".join(row(c) for c in shown)
-    # C-DONE: nothing twice on one block either: a coin in the rows above is not printed again in the standouts line
-    _rows = {c.get("symbol") for c in shown}
-    stand = [c for c in mv.get("standouts") or [] if c.get("symbol") not in taped and c.get("symbol") not in _rows]
-    if stand:
-        # C-DONE (26 November 2026): THE SIX BIGGEST, THEN HOW MANY MORE. On a day Bitcoin rose 3.69% this line listed 34
-        # coins in rank order, eleven lines on a phone. The home names the standouts; the Big movers page lists them all.
-        stand.sort(key=lambda c: (-abs(c.get("chg_24h_pct") or 0), c.get("rank") or 0))
-        more = len(stand) - HOME_STANDOUTS
-        sl = ", ".join(f'{_e(c["symbol"])} <span class="h-mc {_dir(c["chg_24h_pct"])}">'
-                       f'{_pctx(c["chg_24h_pct"])}</span>' for c in stand[:HOME_STANDOUTS])
-        sl += f' and <a href="/pulse/movers">{more} more</a>' if more > 0 else ""
-    else:
-        sl = _e(mv.get("standouts_line") or "none today")
-    return _block("movers", f'<ol class="h-movers">{lis}</ol>'
-                            f'<p class="h-stand">Top 100 beyond 5% either way: {sl}</p>',
-                  "Moving today, top 20")
+    more = len(stand) - HOME_STANDOUTS
+    link = f'<a href="/pulse/movers">{more} more</a>' if more > 0 else '<a href="/pulse/movers">All movers</a>'
+    if not stand:
+        return _block("movers", f'<p class="h-stand">None of the rest has moved 5% either way in 24 hours. {link}</p>', title)
+    return _block("movers", f'<ol class="h-movers">{"".join(row(c) for c in stand[:HOME_STANDOUTS])}</ol>'
+                            f'<p class="h-stand">Beyond 5% either way in 24 hours. {link}</p>', title)
 
 
-def today(cal, now=None):
-    """Today's dated events, or THE NEXT DATED EVENT when today has none (C-DONE point 3, Jack, 24 November 2026): the
-    first later date on the calendar with everything dated that day, under "Next date" with the date said. No dated
-    entry ahead draws no block: an empty day is not a section."""
-    now = now or _now()
-    day = now.astimezone(_ET).date().isoformat()
-    every = [e for e in ((cal or {}).get("entries") or []) if e.get("date") and e.get("title")]
-    ents = [e for e in every if e.get("date") == day]
-    label, when = "Today", ""
-    if not ents:
-        ahead = sorted({e["date"] for e in every if e["date"] > day})
-        if not ahead:
-            return ""
-        ents = [e for e in every if e["date"] == ahead[0]]
-        try:
-            d = _dt.date.fromisoformat(ahead[0])
-            label, when = f"Next date: {d.strftime('%a, %b')} {d.day}", "next"
-        except ValueError:
-            return ""
-    lis = []
+def _src_links(sources):
+    """'Federal Reserve &middot; FRED': each source once, linked, under the name a reader knows it by."""
+    out, seen = [], set()
+    for src in sources:
+        url = str((src or {}).get("url") or "")
+        name = next((n for host, n in SOURCE_NAMES if host in url), (src or {}).get("name") or "")
+        if name and name not in seen:
+            seen.add(name)
+            out.append(f'<a href="{_e(url)}" rel="noopener">{_e(name)}</a>' if url else _e(name))
+    return " &middot; ".join(out)
+
+
+SOURCE_NAMES = (("fred.stlouisfed.org", "FRED"), ("bls.gov", "BLS"), ("bea.gov", "BEA"), ("census.gov", "Census Bureau"),
+                ("federalreserve.gov", "Federal Reserve"), ("nyse.com", "NYSE"), ("deribit.com", "Deribit"),
+                ("federalregister.gov", "Federal Register"), ("finance.yahoo.com", "Yahoo Finance"))
+
+
+def outside(cal, now=None):
+    """OUTSIDE CRYPTO: stocks, the Fed's rate, inflation and the 10-year yield, each at its last reading with that reading's
+    own date (macro.py). It says what they are. It does not say what they did to Bitcoin: the desk does not know that."""
+    import macro
+    import tile
+    rec = macro.standing((cal or {}).get("macro"), (now or _now()).astimezone(_ET).date().isoformat())
+    rows = {r["name"]: r for r in rec.get("markets") or []}
+    wk = lambda r: _dt.date.fromisoformat(r["date"]).strftime("%A") + "'s close"
+
+    def five(r):
+        size = f'{abs(r["chg5"]):.2f}' + (" points" if r["unit"] == "points" else "%")
+        return f'{"up" if r["chg5"] > 0 else "down"} {size} in five sessions' if r["chg5"] else "level over five sessions"
+    cards, srcs = [], []
+    st, ty, fed, cpi = rows.get("S&P 500"), rows.get("10-year Treasury yield"), rec.get("fed"), rec.get("cpi")
+    if st:
+        d = _dir(st["chg"])
+        cards.append(tile.card("stocks", f'{ARROW.get(d, "")} {abs(st["chg"]):.2f}%'.strip(), f"{wk(st)} \u00b7 {five(st)}", direction=d))
+        srcs.append(st.get("source"))
+    if fed:
+        what = "held" if fed["action"] == "held" else fed["action"] + (f' {macro._STEP.get(fed["by"], "")}' if fed.get("by") in macro._STEP else "")
+        cards.append(tile.card("fed-rate", f'{fed["low"]:.2f}-{fed["high"]:.2f}%', f'{what}, {macro._day(fed["date"])}'))
+        srcs.append(fed.get("source"))
+    if cpi:
+        cards.append(tile.card("inflation", f'{cpi["year_pct"]:.1f}%', f'over the year to {cpi["month"]}'))
+        srcs.append(cpi.get("source"))
+    if ty:
+        cards.append(tile.card("treasury-10y", f'{ty["close"]:.2f}%', f"{wk(ty)} \u00b7 {five(ty)}"))
+        srcs.append(ty.get("source"))
+    if not cards:
+        return ""
+    return _block("outside", tile.grid(cards, "tl-cards") + f'<p class="h-src">{_src_links(srcs)}</p>', "Outside crypto")
+
+
+COMING_ROWS = 9         # the home's list stops here; /data/calendar.json holds every date
+
+
+def _expiry_words(ents, snap):
+    """'Bitcoin and Ether options expire, $10.6B open': one line for the day, the open contracts at the snapshot's prices."""
+    import site_build as sb
+    import snapshot
+    open_by = {}
     for e in ents:
-        src = e.get("source") or {}
-        s = (f'<a href="{_e(src["url"])}" rel="noopener">{_e(src.get("name") or "Source")}</a>'
-             if src.get("url") else _e(src.get("name") or ""))
-        # a later date with no published time prints no time line: the heading already says the day
-        tm = "" if (when and not e.get("time_et")) else (f'<span class="h-ct">{_e(e.get("time_et") or "time not published")}'
-                                                         f'</span>')
-        lis.append(f'<li>{tm}<span class="h-ce">{_e(e.get("title"))}</span>'
-                   f'<span class="h-cs">{s}</span></li>')
-    return _block("today", f'<ul class="h-cal">{"".join(lis)}</ul>', label)
+        if e.get("unit") and isinstance(e.get("open_interest"), (int, float)):
+            open_by[e["unit"]] = max(open_by.get(e["unit"], 0), e["open_interest"])     # a month that ends a quarter is listed twice
+    usd, names = 0.0, []
+    for sym, word in (("BTC", "Bitcoin"), ("ETH", "Ether")):
+        px = snapshot.coin(snap, sym).get("price") if sym in open_by and snap else None
+        if sym in open_by:
+            names.append(word)
+            usd = usd + open_by[sym] * px if isinstance(px, (int, float)) and usd is not None else None
+    if not names:
+        return str(ents[0].get("title") or "")
+    return f'{" and ".join(names)} options expire' + (f", {sb.fmt_usd(usd)} open" if usd else "")
+
+
+def coming(cal, now=None, snap=None):
+    """[(date, time, words, [sources])] for "Coming up": everything dated in the next ten days that a market waits on, then
+    the next Fed decision, inflation report and jobs report after that, in date order."""
+    import macro
+    et = (now or _now()).astimezone(_ET)
+    day, clock = et.date(), et.time()
+    when = lambda t: _dt.datetime.strptime(t.replace(" ET", ""), "%I:%M %p").time() if t else _dt.time(0, 0)
+    hi = (day + _dt.timedelta(days=macro.COMING_DAYS)).isoformat()
+
+    def ahead(e):
+        """Still to come: a later day, or today with no time or a time not yet passed."""
+        d = str(e.get("date") or "")
+        return d > day.isoformat() or (d == day.isoformat() and not (e.get("time_et") and when(e["time_et"]) <= clock))
+    ents = sorted((e for e in (cal or {}).get("entries") or [] if e.get("title") and ahead(e)
+                   and e.get("kind") != "difficulty" and not str(e["title"]).startswith("FOMC meeting begins")),
+                  key=lambda e: e["date"])
+    rows, far = [], set()
+    for d in sorted({e["date"] for e in ents}):
+        same = [e for e in ents if e["date"] == d]
+        exp = [e for e in same if e.get("kind") == "expiry"]
+        for e in same:
+            big = re.match(r"(FOMC|CPI|Jobs report)", str(e["title"]))
+            if d > hi:
+                if not big or big.group(1) in far:
+                    continue
+            if big:
+                far.add(big.group(1))
+            if e.get("kind") == "expiry":
+                if e is exp[0]:
+                    rows.append((d, e.get("time_et"), _expiry_words(exp, snap), [x.get("source") for x in exp]))
+                continue
+            rows.append((d, e.get("time_et"), macro.plain_event(e), [e.get("source")]))
+    rows.sort(key=lambda r: (r[0], when(r[1])))
+    return rows[:COMING_ROWS]
+
+
+def today(cal, now=None, snap=None):
+    """COMING UP (it was "Next date", one date). Each row is the day, the event in a reader's words and its Eastern time when
+    the source gives one. No date ahead draws no block: an empty day is not a section (C-DONE, 24 November 2026)."""
+    now = now or _now()
+    rows = coming(cal, now, snap)
+    if not rows:
+        return ""
+    lis = []
+    for d, tm, words, _src in rows:
+        dd = _dt.date.fromisoformat(d)
+        # a date, never "today" or "tomorrow": the page stands from one build to the next, and those go false at midnight
+        lis.append(f'<li><time class="h-cd" datetime="{_e(d)}">{dd.strftime("%a, %b")} {dd.day}</time>'
+                   f'<span class="h-ce">{_e(words)}</span><span class="h-ct">{_e((tm or "").replace(" ET", ""))}</span></li>')
+    srcs = _src_links([s for r in rows for s in r[3]])
+    return _block("today", f'<ul class="h-cal">{"".join(lis)}</ul><p class="h-src">Times are Eastern. {srcs}</p>', "Coming up")
 
 
 def mine():
@@ -1130,7 +1263,7 @@ BELOW_FOLD = ("board", "whales", "record")
 # Program 7, Sprint 7.1: the mood is the Fear & Greed gauge alone and funding sits in the
 # money, so open interest, no longer above, draws in the Board below.
 ABOVE_READINGS = ("bitcoin", "total-cap", "etf-net", "whale-net", "stablecoin-float",
-                  "funding", "fear-greed")
+                  "funding", "fear-greed", "stocks", "fed-rate", "inflation", "treasury-10y")
 
 
 def board(snap, pulse, flows, deltas):
@@ -1261,11 +1394,12 @@ def above_fold(snap, pulse, flows, deltas, wire, narr, cal, cadence, now=None, e
     day on the ET day, the cap reached) nothing stands in for it: no empty slot, no invented card. The first
     object is then the tape's one line, and the Brief card, the desk's own read of the day, follows it at once."""
     blocks = {
-        "tape": tape(snap), "narrative": narrative_band(narr, snap, ed, now, morning),
+        "tape": tape(snap), "top": coins(snap), "narrative": narrative_band(narr, snap, ed, now, morning),
+        "outside": outside(cal, now),
         "since": since(pulse, deltas, bitcoin_card(snap)), "why": why(wire, now),
         "wire": wire_top(wire, cadence, now, skip_id=_top_story_id(wire)), "money": money(snap, pulse, flows, deltas),
         "mood": mood(snap, pulse, deltas), "movers": movers(snap),
-        "today": today(cal, now), "mine": mine(),
+        "today": today(cal, now, snap), "mine": mine(),
     }
     card, graded = "", False
     try:
@@ -1327,12 +1461,15 @@ HOME_JS = """<script>(function(){
   // the route, J-5); used only when it answers OK, fresh (stale is false), inside 3 seconds and with a Bitcoin price. Any other
   // outcome, and a page with no meta, is the CoinGecko read below, as it always was.
   var LM=document.querySelector('meta[name="gcm-live-prices"]'),LIVE=LM?LM.getAttribute('content'):'';
-  function cg(){return fetch('https://api.coingecko.com/api/v3/simple/price?ids=bitcoin,ethereum,solana,ripple&vs_currencies=usd&include_24hr_change=true')
+  // 15 December 2026: one request reads every price the page prints (Bitcoin's line and the Top coins), by the ids on the page
+  var IDS=[].map.call(document.querySelectorAll('[data-tape]'),function(e){return e.getAttribute('data-tape');})
+    .filter(function(x,i,a){return a.indexOf(x)===i;}).sort().join(',')||'bitcoin';
+  function cg(){return fetch('https://api.coingecko.com/api/v3/simple/price?ids='+encodeURIComponent(IDS)+'&vs_currencies=usd&include_24hr_change=true')
    .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();});}
   function viaRoute(){
     if(!LIVE||!window.fetch)return Promise.resolve(null);
     var ac=window.AbortController?new AbortController():null,tm=ac?setTimeout(function(){ac.abort();},3000):0;
-    return fetch(LIVE+'?ids=bitcoin,ethereum,solana,ripple',ac?{signal:ac.signal}:{})
+    return fetch(LIVE+'?ids='+encodeURIComponent(IDS),ac?{signal:ac.signal}:{})
       .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
       .then(function(d){clearTimeout(tm);
         return d&&d.stale===false&&d.simple&&d.global&&d.simple.bitcoin&&typeof d.simple.bitcoin.usd==='number'?d:null;})

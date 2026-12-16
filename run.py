@@ -55,9 +55,21 @@ def run_wire(client, report, record):
     import twins_gate
     items = common.read_out("items.json")
     gate = twins_gate.Gate(twins_gate.current_snapshot())
+    # a line is judged against the pages the verifier read for it, not only the feeds' summaries (15 December 2026)
+    try:
+        pages = common.read_out("source_texts.json")
+    except Exception as e:                                                   # noqa: BLE001
+        pages = {}
+        common.gh("notice", f"wire: the verifier's page texts are not on file ({e}); lines are judged on feed text alone")
+    try:
+        import macro
+        readings = macro.current(client.mode)
+    except Exception as e:                                                   # noqa: BLE001
+        readings = {}
+        common.gh("notice", f"wire: the macro readings were not read ({type(e).__name__}: {e})")
     obj = wire.build(common.read_out("editor.json"), items,
                      common.read_out("verifier.json"), gate.snap,
-                     items["_meta"]["generated"], gate=gate)
+                     items["_meta"]["generated"], gate=gate, source_texts=pages, readings=readings)
     gate.save()
     wire.write(obj)
     common.write_out("wire.json", obj)

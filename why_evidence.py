@@ -1637,6 +1637,11 @@ def resolve_window(rec, window=None):
     return {"basis": None if window is None else "rolling_24h", "rec": rec}
 
 
+def _venue(source):
+    """'Coinbase 5-minute candles' is Coinbase; 'Binance 5-minute klines (data-api.binance.vision)' is Binance."""
+    return re.split(r" \d+-minute ", str(source or ""))[0]
+
+
 def section_html(rec, sym, live=True, skip_wire_ids=(), corrections=None, graded=None, marks=(), window=None, note=None):
     """The section for one coin, or '' (fail open) when the record has no series for it. `live`
     marks the window's stamp for the stale state (asof.js); a dated page passes False. Wire items
@@ -1680,11 +1685,15 @@ def _section(rec, sym, live, skip, quoted=(), graded=None, marks=frozenset(), re
     wattr = f' data-ev-window="{res["basis"]}"' if res else ""
     win = f'the 24 hours to {clock(w1)}, {long_day(w1)}'
     seconds = coin.get("seconds") or ([coin["second"]] if coin.get("second") else [])
-    src = f'{_e(coin["series"]["source"])}'
-    for o in seconds:
-        src += (f'; beside it, {_e(o["source"])} '
-                + ("agrees within 0.1 point" if o["gap_pts"] <= 0.1
-                   else f'differs by {o["gap_pts"]:.2f} points over the window'))
+    # one clause, where it was one per exchange (15 December 2026): who the price was checked against, and the widest gap
+    src = _e(_venue(coin["series"]["source"]))
+    if seconds:
+        names = [_venue(o["source"]) for o in seconds]
+        gap = max(o["gap_pts"] for o in seconds)
+        who = ", ".join(names[:-1]) + (" and " if len(names) > 1 else "") + names[-1]
+        src += (f', checked against {_e(who)}: '
+                + ("all within 0.1 point" if gap <= 0.1 and len(names) > 1 else "within 0.1 point" if gap <= 0.1
+                   else f"at most {gap:.2f} points apart over the window"))
     head = (f'<p class="ev-win"{asof}>{_e(name)}, {_e(win)}. Prices: {src}.</p>')
     runp = ""
     if run:
@@ -1790,7 +1799,8 @@ def _section(rec, sym, live, skip, quoted=(), graded=None, marks=frozenset(), re
     for u in unread:
         if u["name"] not in seen:
             seen.add(u["name"])
-            names.append(_renamed(f'{u["name"]} ({u["why"]})'))
+            # the name, not the reason: why a page refused is the desk's business and is in the record (15 December 2026)
+            names.append(_renamed(u["name"]))
     srcs_html = (f'<p class="ev-src">Not read, so not shown: {_e("; ".join(names))}.</p>' if names else "")
     day = rec.get("day") or {}
     daily = [x for x, ok in (("Farside spot ETF flows (daily; on Markets)", day.get("etf_btc")),

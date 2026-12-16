@@ -530,7 +530,8 @@ TAG_RULES = [
               r"plea|pleaded|guilty|settlement|subpoena\w*|sentenc\w*|litigation|"
               r"attorney general|class action)\b"),
     ("macro", r"\b(fomc|federal reserve|rate (?:decision|cut|hike)|interest rates?|"
-              r"cpi|inflation|jobs report|treasury yield\w*|ecb|bank of england)\b"),
+              r"cpi|inflation|jobs report|treasury yield\w*|ecb|bank of england|"
+              r"retail sales|economic growth|gdp|pce|payrolls?)\b"),
     ("regulation", r"\b(sec|cftc|occ|fincen|doj|finra|esma|fca|"
                    r"regulat\w*|rulemaking|congress|senate|parliament|lawmaker\w*|"
                    r"legislat\w*|cbdc|inquiry|executive order|sanction\w*|"
@@ -5462,9 +5463,10 @@ def _record_inventory(items):
     now = _build_now()
 
     def _passed_week(i):
-        # a Week Ahead piece is a schedule: once its week is behind the build it is not a lane's newest work
-        d = _utc_dt(i.get("published_utc") or "")
-        return "week-ahead" in str(i.get("slug") or "") and (not d or (now - d).days > 7)
+        # a Week Ahead piece is a schedule: once its week is behind the build it is not a lane's newest work. The week is
+        # its own Monday to Sunday (15 December 2026: seven days from its evening publish kept it a day into the next week)
+        m = re.search(r"week-ahead-(\d{4}-\d{2}-\d{2})", str(i.get("slug") or ""))
+        return bool(m) and (now.astimezone(_ET).date() - _dtmod.date.fromisoformat(m.group(1))).days > 6
     return {L["slug"]: [i for i in L["items"] if not _passed_week(i)] for L in lanes}, picks
 
 
@@ -5948,6 +5950,21 @@ def _data_lead(snap, deltas):
         return None
 
 
+def home_calendar():
+    """The calendar the home prints: the file the evening run wrote, with the agencies' own dates it lacks and the last
+    readings of what they published (15 December 2026). Fails open to the file as it stands."""
+    import home as _home
+    cal = _home.load_json(os.path.join(SITE, "data", "calendar.json"))
+    try:
+        import desk_calendar
+        import macro
+        cal = desk_calendar.with_schedules(cal, _build_now().astimezone(desk_calendar.ET).date().isoformat())
+        cal["macro"] = cal.get("macro") or macro.previous()
+    except Exception as e:                                                   # noqa: BLE001
+        print(f"::warning::home: the calendar is drawn as the last run wrote it ({type(e).__name__}: {e})")
+    return cal
+
+
 def render_home(items, flows, pulse, cm, dateline):
     """The home page: the five-minute read (Program 5, sections 2 and 3; Sprint 2).
 
@@ -5973,8 +5990,7 @@ def render_home(items, flows, pulse, cm, dateline):
     edition_item = current_bottom_line(items)
     above = _home.above_fold(
         snap, pulse, flows, deltas, _home.load_json(WIRE_JSON),
-        _home.load_json(NARRATIVE_JSON),
-        _home.load_json(os.path.join(SITE, "data", "calendar.json")), NEWS_CADENCE_LINE,
+        _home.load_json(NARRATIVE_JSON), home_calendar(), NEWS_CADENCE_LINE,
         now=_build_now(), ed=edition_item,
         morning=_home.load_json(MORNING_JSON), verdict=_current_verdict(pulse),
         lead=_data_lead(snap, deltas))

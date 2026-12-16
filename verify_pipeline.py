@@ -632,7 +632,8 @@ def _live_layer_canary():
     _check(bool(_r.search(r"function etClock\(\)\{.*?\+' ET';", strip, _r.S)), fails,
            "live layer: the ticker's live clock carries no zone")
     # "live" only after an OK answer that carried a price: a 429 is JSON too.
-    _pf = _r.search(r"/simple/price[^']*'\)\s*\.then\(function\(r\)\{if\(!r\.ok\)throw", strip)
+    # (15 December 2026: the request names the ids on the page, so the address is two strings around them)
+    _pf = _r.search(r"/simple/price\?ids='\+encodeURIComponent\(IDS\)\+'[^']*'\)\s*\.then\(function\(r\)\{if\(!r\.ok\)throw", strip)
     _check(bool(_pf) and "if(!landed)return;" in strip
            and strip.find("if(!landed)return;") < strip.find("'price live \\u00b7 '"), fails,
            "live layer: the ticker can say 'live' without a price having landed (a 429 or "
@@ -2578,17 +2579,18 @@ def _home_canary(index_html=None):
     full = page()
     # 1. the order of the blocks as rendered, and nothing above the fold section 2 omits
     order = _re.findall(r'data-block="([a-z]+)"', full)
-    _check(tuple(order) == _h.ABOVE_FOLD, fails,
+    _check(tuple(order) == _h.drawn(full), fails,
            f"home canary: the blocks render as {order}, not section 2's order "
-           f"{list(_h.ABOVE_FOLD)}")
-    _check(full.count("<section") == len(_h.ABOVE_FOLD), fails,
+           f"{list(_h.drawn(full))}")
+    _check(full.count("<section") == len(_h.drawn(full)), fails,
            f"home canary: {full.count('<section')} sections above the fold; section 2 names "
-           f"{len(_h.ABOVE_FOLD)}")
+           f"{len(_h.drawn(full))}")
 
     # 2. every tape field from the snapshot fixture. SPRINT 9.5: the tape is Bitcoin's one line (price, change, stamp);
     # the card that used to open the page (the week's chart, the 24-hour range, the other coins) sits under
-    # "Where Bitcoin stands", so the fields are read from the two blocks together.
-    t = blk(full, "tape") + blk(full, "since")
+    # "Where Bitcoin stands", so the fields are read from the two blocks together. 15 December 2026: the other coins are
+    # the Top coins block, under the tape (scripts/macro_test.py holds all twelve).
+    t = blk(full, "tape") + blk(full, "since") + blk(full, "top")
     _check("<svg" not in blk(full, "tape") and 'class="h-bline' in blk(full, "tape"), fails,
            "home canary: Bitcoin is not one line in the tape block")
     btc = _s.coin(snap, "BTC")
@@ -2764,44 +2766,35 @@ def _home_canary(index_html=None):
            "home canary: with no wire.json the block does not say the wire arrives with the "
            "Edition, and the time")
 
-    # 6. the movers, the standouts line, and "none today"
+    # 6. Moving today, and a quiet day. 15 December 2026: the biggest coins carry their change on their tiles (Top
+    # coins), so the rows are the Top 100's moves beyond 5% either way, the six biggest, in the movers board's order (the
+    # size of the 24-hour move, then rank), each with its price; the rest are counted and linked.
     mv = _s.value(snap, "movers")
     mb = blk(full, "movers")
-    rows = _re.findall(r'<span class="h-mr">#(\d+)</span>', mb)
-    # SPRINT A, A4: the same coins, printed in the movers board's order (size of the 24-hour move, then rank)
-    _mvr = list(mv["top20_rises"]) + ([mv["top20_fall"]] if mv.get("top20_fall") else [])
-    _mvr.sort(key=lambda c: (-abs(c.get("chg_24h_pct") or 0), c.get("rank") or 0))
-    want = [str(c["rank"]) for c in _mvr]
-    _check(rows == want, fails, f"home canary: the movers show ranks {rows}, the snapshot "
-                                f"{want}")
-    # C-DONE (26 November 2026): the home names the six biggest standouts and counts the rest with a link to the Big
-    # movers page, which lists every one. This check held every standout on the home; on a day with 34 of them that was
-    # eleven lines on a phone. A coin already in the rows above is not named twice (merge 11).
-    _std = [c for c in mv["standouts"] if _hx(c["symbol"]) not in _re.findall(r'<a href="/coins/[a-z0-9]+">([^<]+)</a>', mb)]
-    _std.sort(key=lambda c: (-abs(c.get("chg_24h_pct") or 0), c.get("rank") or 0))
-    _sline = _re.search(r'<p class="h-stand">(.*?)</p>', mb, _re.S)
-    _sline = _sline.group(1) if _sline else ""
+    _tiles = {"BTC"} | {sym for sym, _c in _h.top_coins(snap)}
+    _std = sorted((c for c in mv["standouts"] if c["symbol"] not in _tiles),
+                  key=lambda c: (-abs(c.get("chg_24h_pct") or 0), c.get("rank") or 0))
+    rows = _re.findall(r'<a href="/coins/[a-z0-9-]+">([^<]+)</a>', mb)
+    _check(rows == [_hx(c["symbol"]) for c in _std[:_h.HOME_STANDOUTS]], fails,
+           f"home canary: the movers show {rows}, the snapshot {[c['symbol'] for c in _std[:_h.HOME_STANDOUTS]]}")
     _rest = len(_std) - _h.HOME_STANDOUTS
-    _check(all(_hx(c["symbol"]) + " <span" in _sline for c in _std[:_h.HOME_STANDOUTS])
-           and (f'<a href="/pulse/movers">{_rest} more</a>' in _sline if _rest > 0 else "more</a>" not in _sline), fails,
-           "home canary: the standouts line does not name the six biggest standouts and count the rest")
+    _check((f'<a href="/pulse/movers">{_rest} more</a>' in mb) if _rest > 0 else ("more</a>" not in mb), fails,
+           "home canary: the movers do not count the ones left out and link them")
     _sn = _cp.deepcopy(snap)
     _sn["fields"]["movers"]["value"].update(standouts=[], standouts_line="none today")
-    _check("beyond 5% either way: none today" in blk(page(snap=_sn), "movers"), fails,
-           "home canary: with no standouts the line does not say none today")
+    _check("None of the rest has moved 5% either way" in blk(page(snap=_sn), "movers"), fails,
+           "home canary: with no standouts the block does not say so")
 
-    # 7. the calendar line, and nothing scheduled
+    # 7. COMING UP (Jack, 15 December 2026: "things that are coming up to be aware of that could affect the market"). It was
+    # the day's events, or one next date. Every dated event of the next ten days still to come, each with its day and its
+    # time when the source gives one; nothing already past; no empty day (C-DONE, 24 November 2026).
     cb = blk(full, "today")
-    _check("8:30 AM ET" in cb and "FRED release dates" in cb and "time not published" in cb
-           and "another day" not in cb, fails,
-           "home canary: today's calendar line does not list today's events with time and "
-           "source, and only today's")
-    # C-DONE (Jack, 24 November 2026): a day with no events names the NEXT dated event, or draws no block when the
-    # calendar holds none ahead; it never prints an empty day (was: "Nothing scheduled")
-    _p0 = page(now=now + _d.timedelta(days=1))
-    cb0 = blk(_p0, "today") if 'data-block="today"' in _p0 else ""
-    _check("othing scheduled" not in _p0 and (cb0 == "" or "Next date: " in cb0), fails,
-           "home canary: a day with no events prints an empty day instead of the next dated event (or no block)")
+    _check("Fixture: an event with no published time" in cb and "Fixture: another day" in cb and "2:00 PM" in cb
+           and "FRED" in cb and "Fixture: CPI release" not in cb, fails,
+           "home canary: Coming up does not list what is still ahead with its day, time and source, or lists an event already past")
+    _p0 = page(now=now + _d.timedelta(days=9))
+    _check("othing scheduled" not in _p0 and 'data-block="today"' not in _p0, fails,
+           "home canary: with nothing dated ahead the home prints an empty day instead of no block")
 
     # 7b. one stamp for the Board (Jack, 7 October): every tile carries the snapshot's
     # Program 7: the money cards carry one line, so the Board's one stamp is the tape's line
@@ -3504,7 +3497,7 @@ def _fold_expected(got):
     the dated block ("today") when the calendar holds no date ahead. This check reads the built home, so it reads the
     day's stored data: on the morning of November 25 it failed on main because the day's line was drawn."""
     import home as _h
-    want = [b for b in _h.ABOVE_FOLD if b != "today" or "today" in got]
+    want = [b for b in _h.ABOVE_FOLD if b not in _h.OPTIONAL or b in got]
     if "lead" in got:
         want.insert(want.index("tape") + 1, "lead")
     return tuple(want)
@@ -4418,6 +4411,7 @@ def _layer1_canary_body():
     fails.extend(_merge_state_canary())
     fails.extend(_edition_repair_canary())
     fails.extend(_checkin_canary())
+    fails.extend(_macro_canary())
     fails.extend(_calendar_duty_canary())
 
     # full offline replay end-to-end over the fixture
@@ -5368,6 +5362,27 @@ def _checkin_canary():
         fails = ["check-in: " + f for f in _c.unit()]
     finally:
         _sys.modules.pop("checkin_test", None)
+        if _sd in _sys.path:
+            _sys.path.remove(_sd)
+    return fails
+
+
+def _macro_canary():
+    """What moves crypto from outside it (Jack, 15 December 2026): scripts/macro_test.py. The Fed raised its rate on
+    December 9 and no Brief that week said so; the records are the agencies' own pages and the two wire lines the desk
+    lost. The helpers are taken out of sys.modules again (U-11)."""
+    import sys as _sys
+    _sd = os.path.join(os.path.dirname(os.path.abspath(__file__)), "scripts")
+    _was = set(_sys.modules)
+    _sys.path.insert(0, _sd)
+    try:
+        import macro_test as _m
+        fails = ["macro: " + f for f in _m.unit()]
+    finally:
+        for m in ("macro_test", "sprint95b_test", "sprint95b_fixture", "sprint95_test", "sprint94_test", "sprint93_test",
+                  "sprint92_test"):
+            if m not in _was:
+                _sys.modules.pop(m, None)
         if _sd in _sys.path:
             _sys.path.remove(_sd)
     return fails

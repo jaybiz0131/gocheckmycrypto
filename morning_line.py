@@ -16,6 +16,7 @@ Pure on its arguments, so the canary renders it from fixtures.
 """
 
 import datetime as _dt
+import re
 
 try:
     from zoneinfo import ZoneInfo
@@ -141,6 +142,8 @@ def lead(snap, deltas=None, now=None):
     # of eighty words; each is its own sentence, so the answer reads in a glance and the gate that drops a sentence it
     # cannot stand behind drops one fact, not the whole second half.
     sents = [s1] + [c[0].upper() + c[1:] + "." for c in clauses]
+    # the sentences a page that prints Bitcoin's and the movers' rows from its own stored read does not need (today.py)
+    beside = [c for c in sents[1:] if not re.match(r"The top 20's biggest mover|\d+ top 100 coin|No top 100 coin", c)]
     # THE HOME'S LINE (C-DONE point 3, 25 November 2026). The home prints nothing twice: the price and the 24 hours
     # are on the tape, the money, the mood and the movers each have their block on the same screen. The one figure no
     # other block prints is Bitcoin since midnight ET, so that is the home's line; the full read stays /today/'s.
@@ -149,7 +152,7 @@ def lead(snap, deltas=None, now=None):
     if parts and parts[0].endswith("since midnight ET") and day == now.date():
         home_line = f"Bitcoin is {parts[0]}" + (f", as of {stamp}." if stamp else ".")
     return {"date_et": day.isoformat(), "dateline": dateline, "stamp_et": stamp,
-            "sentences": sents, "text": " ".join(sents), "home": home_line}
+            "sentences": sents, "text": " ".join(sents), "home": home_line, "beside": beside}
 
 
 def card_html(ld, brief_html=""):

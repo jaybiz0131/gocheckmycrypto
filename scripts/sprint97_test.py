@@ -884,7 +884,9 @@ def live_cases(fails):
             and __import__("verify_pipeline").home_hosts("")[-1] != "x.workers.dev")
 
 
-HOME_JS_97_BLOCK_SHA256 = "ea3baeea2494e8f62f1b6bc2bf6b27db0b17214fd8233b7114172c8a75bfd0e5"
+# 15 December 2026 (Jack: "all the correct pricing top coins"): both reads ask for the ids on the page instead of four fixed ones;
+# nothing else in the block changed (was ea3baeea2494e8f6...)
+HOME_JS_97_BLOCK_SHA256 = "5c37ae5d20179f05d33b8505fa237632a2acaff0464dff0862c2df93762c538c"
 
 
 def home_block_cases(fails):

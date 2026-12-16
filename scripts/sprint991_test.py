@@ -345,7 +345,7 @@ def front_cases(fails):
             guarded(fails, f"{name}: the ten blocks keep section 2's order after it",
                     # C-DONE (Jack, 24 November 2026): with nothing dated ahead the dated block is not drawn
                     lambda h=h: tuple(re.findall(r'data-block="([a-z]+)"', h))
-                    == tuple(b for b in home.ABOVE_FOLD if b != "today" or 'data-block="today"' in h))
+                    == home.drawn(h))
     with Draw(NOW_NEXT_DAY) as d:
         fb = first_blocks(d.home())
         guarded(fails, "the no-read notice: the card first, the tape next",

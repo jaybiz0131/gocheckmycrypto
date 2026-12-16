@@ -682,21 +682,24 @@ body .h-eline{display:none}
   body .h-cols{grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:0 36px}
   body .h-l{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:36px;align-content:start}
   body .h-l>*{min-width:0}
-  /* C-DONE (Jack, 24 and 25 November 2026): the Board leads the home. The tape is the first row, Bitcoin's line for the day the second, the verdict card the third; every block is placed, none left to the first free cell */
+  /* C-DONE (Jack, 24 and 25 November 2026): the Board leads the home. The tape is the first row, Bitcoin's line for the day the second, the top coins the third (Jack, 15 December 2026), the verdict card the fourth; every block is placed, none left to the first free cell */
   body .h-l>[data-block="tape"]{grid-column:1 / -1;grid-row:1}
   body .h-l>[data-block="lead"]{grid-column:1 / -1;grid-row:2}
-  body .h-l>aside.vd{grid-column:1 / -1;grid-row:3;max-width:none}
-  body .h-l>[data-block="narrative"]{grid-column:1;grid-row:4;align-self:start}
-  body .h-l>[data-block="since"]{grid-column:2;grid-row:4 / span 3}
-  body .h-l>[data-block="why"]{grid-column:1;grid-row:5}
-  body .h-l>[data-block="wire"]{grid-column:1;grid-row:6}
+  body .h-l>[data-block="top"]{grid-column:1 / -1;grid-row:3}
+  body .h-l>aside.vd{grid-column:1 / -1;grid-row:4;max-width:none}
+  body .h-l>[data-block="narrative"]{grid-column:1;grid-row:5;align-self:start}
+  body .h-l>[data-block="since"]{grid-column:2;grid-row:5 / span 3}
+  body .h-l>[data-block="why"]{grid-column:1;grid-row:6}
+  body .h-l>[data-block="wire"]{grid-column:1;grid-row:7}
   body .h-tape{display:grid;grid-template-columns:minmax(0,1fr) minmax(max-content,calc(50% - 18px));column-gap:24px;align-items:center}  /* Ether starts on the board's column line when its line fits there, and never wraps to find it */
   body .h-tape .h-bline{grid-column:1;grid-row:1}
   body .h-tape .h-eline{display:flex;grid-column:2;grid-row:1}
   body .h-tape .h-live{grid-column:1 / -1;grid-row:2;max-width:none}
   body .h-eline:has(.h-badge.up) .h-px{color:var(--up)}
   body .h-eline:has(.h-badge.down) .h-px{color:var(--down)}
-  body .h-coins{grid-template-columns:repeat(3,minmax(0,1fr))}
+  body .h-coins{grid-template-columns:repeat(11,minmax(0,1fr))}  /* the twelve top coins less Ether, which has its own line here */
+  body .h-coin{padding:8px 4px 7px 7px}
+  body .h-as,body .h-ap,body .h-ac{font-size:12px}
   body .h-coin[data-tile="ethereum"]{display:none}
 }
 /* ===== end Sprint 9.5b ===== */
@@ -707,7 +710,9 @@ body .h-eline{display:none}
 
 /* ===== C-DONE (25 November 2026): the home answers in order on a phone =====
    Jack's ruling of 24 November: the Board leads the home, and above the fold at 375 it answers in this order: what the
-   market did (the tape and Bitcoin's line for the day), why (the Brief card), the movers, the next dated event. The
+   market did (the tape and Bitcoin's line for the day), why (the Brief card), the movers, the next dated event. Since 15
+   December 2026 (Jack): the top coins after Bitcoin's line, and after the Brief what is outside crypto and what is coming
+   up, then the movers. The
    blocks live in two columns from 1100 px; below that the columns hand their blocks to one column so the order can
    cross them. The markup is unchanged. An empty watchlist draws no block at any width. */
 @media (max-width:1099.98px){
@@ -715,16 +720,18 @@ body .h-eline{display:none}
   body.h-home .h-l,body.h-home .h-r{display:contents}
   body .h-l>[data-block="tape"]{order:1}
   body .h-l>[data-block="lead"]{order:2}
-  body .h-l>[data-block="narrative"]{order:3}
-  body .h-r>[data-block="movers"]{order:4}
-  body .h-r>[data-block="today"]{order:5}
-  body .h-l>aside.vd{order:6}
-  body .h-l>[data-block="since"]{order:7}
-  body .h-l>[data-block="why"]{order:8}
-  body .h-l>[data-block="wire"]{order:9}
-  body .h-r>[data-block="money"]{order:10}
-  body .h-r>[data-block="mood"]{order:11}
-  body .h-r>[data-block="mine"]{order:12}
+  body .h-l>[data-block="top"]{order:3}
+  body .h-l>[data-block="narrative"]{order:4}
+  body .h-r>[data-block="outside"]{order:5}
+  body .h-r>[data-block="today"]{order:6}
+  body .h-r>[data-block="movers"]{order:7}
+  body .h-l>aside.vd{order:8}
+  body .h-l>[data-block="since"]{order:9}
+  body .h-l>[data-block="why"]{order:10}
+  body .h-l>[data-block="wire"]{order:11}
+  body .h-r>[data-block="money"]{order:12}
+  body .h-r>[data-block="mood"]{order:13}
+  body .h-r>[data-block="mine"]{order:14}
 }
 body .h-b[data-block="mine"]:has(.h-mine-empty){display:none}
 body .h-b.h-lead{border-top:0;padding:0 0 10px}
@@ -756,3 +763,28 @@ body .h-band .h-nsum+.h-ncb~.h-nbody{margin-top:8px!important}
   body .h-band .h-ncb:focus-visible+.h-nmore{outline:2px solid var(--band-ink);outline-offset:2px}
 }
 /* ===== end C-DONE ===== */
+
+/* ===== December 15, 2026 =====
+   Jack's ask: the top coins' prices where a reader lands, what is outside crypto and moves it, and what is coming up.
+   Top coins are the coin tiles the page already had, twelve of them, moved up under Bitcoin's line; each tile is one link
+   to its coin's page. Outside crypto is the money's card grid. Coming up is one line a date. No new token, face or color. */
+body .h-coins{margin:0}
+@media (max-width:359.98px){body .h-coins{grid-template-columns:repeat(3,minmax(0,1fr))}}  /* a four-figure price fits its tile */
+body .h-coin{position:relative}
+body .h-as{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+body .h-as a{color:inherit;text-decoration:none}
+body .h-as a::after{content:"";position:absolute;inset:0;border-radius:10px}
+body .h-as a:focus-visible{outline:0}
+body .h-as a:focus-visible::after{outline:2px solid var(--link);outline-offset:1px}
+body .h-allc{font-family:var(--sans);font-size:13px;line-height:1.5;color:var(--muted);margin-top:9px!important}
+body .h-allc b{font-family:var(--mono);font-weight:700;color:var(--ink)}
+body .h-allc a,body .h-src a,body .h-stand a{color:var(--link)}
+body .h-src{font-family:var(--mono);font-size:11px;line-height:1.6;color:var(--muted);margin-top:8px!important}
+body .h-movers li{grid-template-columns:72px minmax(0,1fr) auto 72px;gap:10px}
+body .h-mx{font-family:var(--mono);font-size:13px;font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+body .h-movers .h-mc{text-align:right}
+body .h-cal li{display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:7px 0}
+body .h-cd{font-family:var(--mono);font-size:12px;font-weight:700;color:var(--ink)}
+body .h-cal .h-ce{line-height:1.3}
+body .h-cal .h-ct{font-weight:500;color:var(--muted);white-space:nowrap}
+/* ===== end December 15, 2026 ===== */
