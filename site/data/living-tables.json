@@ -1,10 +1,10 @@
 {
  "fetched": {
-  "etf_by_issuer": "2026-12-15T23:19:32Z",
-  "stables_by_issuer": "2026-12-15T23:19:32Z",
-  "whales_by_week": "2026-12-15T23:19:32Z"
+  "etf_by_issuer": "2026-12-16T13:19:20Z",
+  "stables_by_issuer": "2026-12-16T13:19:20Z",
+  "whales_by_week": "2026-12-16T13:19:20Z"
  },
- "fetched_at": "2026-12-15T23:19:32Z",
+ "fetched_at": "2026-12-16T13:19:20Z",
  "tables": {
   "etf_by_issuer": {
    "days": [
@@ -222,6 +222,23 @@
       "MSBT": -5.6
      },
      "total_usd_m": -289.0
+    },
+    {
+     "date": "15 Dec 2026",
+     "funds": {
+      "BITB": 0.0,
+      "BRRR": 0.0,
+      "BTC": 0.0,
+      "BTCO": 0.0,
+      "BTCW": 0.0,
+      "EZBC": 0.0,
+      "FBTC": -111.4,
+      "GBTC": 0.0,
+      "HODL": 1.3,
+      "IBIT": -140.7,
+      "MSBT": 0.0
+     },
+     "total_usd_m": -250.8
     }
    ],
    "issuers": [
@@ -243,120 +260,120 @@
   "stables_by_issuer": {
    "rows": [
     {
-     "chg_7d_pct": 0.34143953374725644,
-     "circulating_usd": 172233894480,
+     "chg_7d_pct": 0.05018889986365682,
+     "circulating_usd": 172244241447,
      "name": "Tether",
      "peg": "peggedUSD",
-     "share_pct": 61.07,
+     "share_pct": 60.98,
      "symbol": "USDT"
     },
     {
-     "chg_7d_pct": -0.49002072345859515,
-     "circulating_usd": 68988122040,
+     "chg_7d_pct": -0.4413501886169069,
+     "circulating_usd": 69045023604,
      "name": "USD Coin",
      "peg": "peggedUSD",
-     "share_pct": 24.46,
+     "share_pct": 24.44,
      "symbol": "USDC"
     },
     {
-     "chg_7d_pct": 3.0745869356963107,
-     "circulating_usd": 4722356609,
+     "chg_7d_pct": 3.2184340786145516,
+     "circulating_usd": 4712807703,
      "name": "Ethena USDe",
      "peg": "peggedUSD",
      "share_pct": 1.67,
      "symbol": "USDe"
     },
     {
-     "chg_7d_pct": 5.594558474068356,
-     "circulating_usd": 4418108811,
+     "chg_7d_pct": 5.323686347652923,
+     "circulating_usd": 4417380485,
      "name": "Sky Dollar",
      "peg": "peggedUSD",
-     "share_pct": 1.57,
+     "share_pct": 1.56,
      "symbol": "USDS"
     },
     {
-     "chg_7d_pct": -0.42512460235952787,
-     "circulating_usd": 3573786227,
+     "chg_7d_pct": -0.05919195741709293,
+     "circulating_usd": 3570929760,
      "name": "Dai",
      "peg": "peggedUSD",
-     "share_pct": 1.27,
+     "share_pct": 1.26,
      "symbol": "DAI"
     },
     {
-     "chg_7d_pct": 4.500830272306255,
-     "circulating_usd": 2914686957,
+     "chg_7d_pct": 0.05491641691226512,
+     "circulating_usd": 2879260091,
      "name": "Ripple USD",
      "peg": "peggedUSD",
-     "share_pct": 1.03,
+     "share_pct": 1.02,
      "symbol": "RLUSD"
     },
     {
-     "chg_7d_pct": 3.557725127884548,
-     "circulating_usd": 2586204153,
+     "chg_7d_pct": 3.105391924602774,
+     "circulating_usd": 2576724317,
      "name": "Global Dollar",
      "peg": "peggedUSD",
-     "share_pct": 0.92,
+     "share_pct": 0.91,
      "symbol": "USDG"
     },
     {
-     "chg_7d_pct": 6.969967248944253,
-     "circulating_usd": 2511288753,
+     "chg_7d_pct": 3.086096753491785,
+     "circulating_usd": 2520210422,
      "name": "PayPal USD",
      "peg": "peggedUSD",
      "share_pct": 0.89,
      "symbol": "PYUSD"
     },
     {
-     "chg_7d_pct": -4.009612218916237,
-     "circulating_usd": 2037386059,
+     "chg_7d_pct": -5.257237080486144,
+     "circulating_usd": 2007400977,
      "name": "World Liberty Financial USD",
      "peg": "peggedUSD",
-     "share_pct": 0.72,
+     "share_pct": 0.71,
      "symbol": "USD1"
     },
     {
-     "chg_7d_pct": 8.094805692218522,
-     "circulating_usd": 1742357649,
+     "chg_7d_pct": 8.017856302507198,
+     "circulating_usd": 1744492915,
      "name": "United Stables",
      "peg": "peggedUSD",
      "share_pct": 0.62,
      "symbol": "U"
     },
     {
-     "chg_7d_pct": 1.0936894726359503,
-     "circulating_usd": 1502015965,
+     "chg_7d_pct": 1.0371679980117454,
+     "circulating_usd": 1513011008,
      "name": "Open USD",
      "peg": "peggedUSD",
-     "share_pct": 0.53,
+     "share_pct": 0.54,
      "symbol": "OUSD"
     },
     {
-     "chg_7d_pct": 6.145215730347364,
-     "circulating_usd": 1444183128,
+     "chg_7d_pct": 4.311838426266812,
+     "circulating_usd": 1448827369,
      "name": "USDD",
      "peg": "peggedUSD",
      "share_pct": 0.51,
      "symbol": "USDD"
     },
     {
-     "chg_7d_pct": 2.8695426705692473,
-     "circulating_usd": 1336722471,
+     "chg_7d_pct": 2.9096102118820744,
+     "circulating_usd": 1337333589,
      "name": "Falcon USD",
      "peg": "peggedUSD",
      "share_pct": 0.47,
      "symbol": "USDf"
     },
     {
-     "chg_7d_pct": 21.58324941167915,
-     "circulating_usd": 1193306582,
+     "chg_7d_pct": 23.74876176011238,
+     "circulating_usd": 1219397124,
      "name": "USDGO",
      "peg": "peggedUSD",
-     "share_pct": 0.42,
+     "share_pct": 0.43,
      "symbol": "USDGO"
     },
     {
-     "chg_7d_pct": 0.008638722610854188,
-     "circulating_usd": 709667685,
+     "chg_7d_pct": -0.004798199366451428,
+     "circulating_usd": 712039918,
      "name": "SoFiUSD",
      "peg": "peggedUSD",
      "share_pct": 0.25,
@@ -364,7 +381,7 @@
     }
    ],
    "source": "DefiLlama stablecoin circulating supply",
-   "total_usd": 282021900306
+   "total_usd": 282466410581
   },
   "whales_by_week": {
    "source": "Whale Alert public feed, transfers of $50M and up",
