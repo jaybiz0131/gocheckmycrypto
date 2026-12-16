@@ -47,19 +47,54 @@ def _sources(events):
     return out
 
 
-def build_item(monday, events, now_iso):
-    """The story, every sentence sourced from the calendar file."""
-    events = sorted(events, key=lambda e: (e.get("date", ""), e.get("kind", "")))
+def _known(e):
+    """The macro module's name for an entry and whether the whole market waits on it; the calendar's own title without it."""
+    try:
+        import macro
+        return macro.plain_event(e), macro.decisive(e)
+    except Exception:                                                        # noqa: BLE001
+        return e["title"], False
+
+
+def _last_time(events, readings):
+    """'Last time' for each event the desk holds a reading of (macro.py): the sentence read from the agency's own page."""
+    import macro
+    out = []
+    for e in events:
+        key = next((k for pat, k in (("FOMC meeting concludes", "fed"), ("CPI", "cpi"), ("Jobs report", "jobs"))
+                    if str(e["title"]).startswith(pat)), "")
+        line = next((fn(readings[k]) for k, fn, _n in macro.LINES if k == key and (readings or {}).get(k)), "")
+        if line:
+            out.append(line)
+    return out
+
+
+def build_item(monday, events, now_iso, readings=None):
+    """The story, every sentence sourced from the calendar file. 15 December 2026: each event goes by the name a reader uses
+    and its Eastern time, the headline names the ones the market waits on and the day, and the last result of each is said
+    when the desk holds it. It was the calendar's own titles joined by semicolons ("Retail sales: Advance Monthly Sales for
+    Retail and Food Services")."""
+    events = sorted((e for e in events if not str(e.get("title", "")).startswith("FOMC meeting begins")),
+                    key=lambda e: (e.get("date", ""), e.get("kind", "")))
     date = monday.strftime("%Y-%m-%d")
-    parts = []
+    parts, names = [], []
     for e in events:
         d = datetime.strptime(e["date"], "%Y-%m-%d")
-        parts.append(f"{WEEKDAY[d.weekday()]}, {d.strftime('%B %d').replace(' 0', ' ')}: "
-                     f"{e['title']}. {e.get('detail', '')}".strip())
-    titles = [e["title"] for e in events[:3]]
+        name, big = _known(e)
+        at = f", {e['time_et']}" if e.get("time_et") else ""
+        parts.append(f"{WEEKDAY[d.weekday()]}, {d.strftime('%B %d').replace(' 0', ' ')}{at}: "
+                     f"{name}. {e.get('detail', '')}".strip())
+        names.append((big, f"{name} {WEEKDAY[d.weekday()]}"))
+    titles = [n for big, n in names if big][:3] or [n for _b, n in names[:2]]
     body = ([f"This is the week's known calendar: scheduled dates only, published in "
              f"advance by the institutions involved. What happens at them is the week's "
              f"news; this story only tells you when to watch."] + parts)
+    try:
+        last = _last_time(events, readings)
+    except Exception:                                                        # noqa: BLE001
+        last = []
+    if last:
+        body.append("Last time: " + " ".join(last))
     return {
         "id": f"week-ahead-{date}",
         "slug": f"week-ahead-{date}",
@@ -69,7 +104,7 @@ def build_item(monday, events, now_iso):
         "category": "week ahead",
         "rank": -1,
         "author": "GoCheckMyCrypto",
-        "title": "The Week Ahead: " + "; ".join(titles),
+        "title": "The Week Ahead: " + ", ".join(titles),
         "dek": (f"What is on the calendar for the week of "
                 f"{monday.strftime('%B %d').replace(' 0', ' ')}: scheduled events only, "
                 f"no predictions."),
@@ -105,7 +140,7 @@ def run(force=False):
         print("week_ahead: no scheduled events in the calendar for this week; a Week "
               "Ahead with nothing in it is not a story.")
         return 0
-    item = build_item(monday, events, now.strftime("%Y-%m-%dT%H:%M:%SZ"))
+    item = build_item(monday, events, now.strftime("%Y-%m-%dT%H:%M:%SZ"), readings=cal.get("macro"))
     item["slug"] = f"week-ahead-{monday.strftime('%Y-%m-%d')}"
     os.makedirs(CONTENT, exist_ok=True)
     json.dump(item, open(out, "w", encoding="utf-8"), indent=1)

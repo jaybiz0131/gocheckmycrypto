@@ -309,7 +309,8 @@ def today_cases(fails):
     print("7. /today/'s direction follows the ET day")
     pts = [100 + i * 0.1 for i in range(168)]
     guarded(fails, "et_open: the price at the last midnight Eastern, for the ET day it belongs to",
-            lambda: market_pulse.et_open(pts, "2026-10-16T12:18:00.000Z") == {"open_et": 115.8, "open_et_day": "2026-10-16"})
+            # 16 December 2026: the read at 12:18Z ends at 11:00Z, so midnight Eastern (04:00Z) is index 160, not 158
+            lambda: market_pulse.et_open(pts, "2026-10-16T12:18:00.000Z") == {"open_et": 116.0, "open_et_day": "2026-10-16"})
     s = snap16()
     c = s["fields"]["coins"]["value"]["BTC"]
     c.update({"price": 82216.0, "chg_24h_pct": -2.60, "open_et": 80990.0, "open_et_day": "2026-10-16",

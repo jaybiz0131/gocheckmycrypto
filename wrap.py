@@ -46,7 +46,9 @@ NFA = "GoCheckMyCrypto reports events. It never advises trades. Nothing here is 
 EDITIONS = {
     "morning": {"name": "The Morning Brief", "slug": "morning-brief", "rank": -1,
                 "id_prefix": "wrap-am"},
-    "midday": {"name": "The Afternoon Brief", "slug": "afternoon-brief", "rank": -2,
+    # named for the part of the day it covers: a breaking run writes it at any hour between the two slots, and on December 9
+    # and 10 "The Afternoon Brief" was published at 10:15 in the morning. The slug is an address and does not change.
+    "midday": {"name": "The Midday Brief", "slug": "afternoon-brief", "rank": -2,
                "id_prefix": "wrap-md"},
     "evening": {"name": "The Evening Brief", "slug": "evening-brief", "rank": -3,
                 "id_prefix": "wrap-pm"},
@@ -692,8 +694,13 @@ def check(client, obj, stories, boards, extras=None, edition_date=None):
         if boards:
             for k, val in boards.items():
                 out.append(json.dumps({k: val}))
-        if extras:
-            out.append(json.dumps(extras))
+        # each permitted block is its own excerpt, and the market context's parts are theirs: one long chunk would put the
+        # Fed's sentence and a lawsuit's date in one window
+        for k, val in (extras.items() if isinstance(extras, dict) else [("extras", extras)] if extras else []):
+            if k == "market_context":
+                out += [json.dumps({part: v}) for part, v in val.items()]
+            else:
+                out.append(json.dumps({k: val}))
         return out
 
     def _best_excerpts(claim, n=2, size=500):
@@ -890,6 +897,25 @@ def repair_by_cutting(cand, claims):
         return None, cut
     return repaired, (f"cutting {cut} sentence(s) the trace check flagged"
                       + (" and withdrawing the narrative line it flagged (the clause table writes it)" if line else ""))
+
+
+def _read_json(path):
+    try:
+        with open(path, encoding="utf-8") as fh:
+            return json.load(fh)
+    except (OSError, ValueError):
+        return {}
+
+
+def _earlier_briefs(date, days):
+    """The text of the Briefs published on the `days` days before `date`."""
+    out = []
+    for n in range(1, days + 1):
+        d = (datetime.date.fromisoformat(date) - datetime.timedelta(days=n)).isoformat()
+        for ed in EDITIONS.values():
+            b = _read_json(os.path.join(CONTENT, f"{d}-{ed['slug']}.json"))
+            out += [str(b.get("dek") or ""), str(b.get("bottom_line") or "")] + [str(x) for x in b.get("body") or []]
+    return " ".join(out)
 
 
 def build_item(edition, obj, stories, date, published_utc):
@@ -1123,6 +1149,20 @@ def main():
 
     cfg = common.load_config()
     client = llmlib.Client(cfg)
+    # WHAT CAME OUT, WHAT IS NEXT, AND THE WIDER MARKET (Jack, 15 December 2026). The Brief was written from the desk's
+    # stories and its own boards, and neither carried the Fed, an inflation report or the stock market: the Fed raised its
+    # rate on December 9 and no Brief that week said so. macro.py reads the agencies' own pages; every line it hands over
+    # is a finished sentence. No model call. Fail-open: without it the Brief is the Brief it was.
+    market_context, macro_rec = {}, {}
+    try:
+        import desk_calendar
+        import macro
+        macro_rec = macro.current("dry" if dry else client.mode)
+        market_context = macro.brief_block(desk_calendar.with_schedules(_read_json(macro.CALENDAR), date), macro_rec,
+                                           date, earlier=_earlier_briefs(date, macro.RELEASED_DAYS))
+    except Exception as e:
+        common.gh("warning", f"wrap: the market context is unavailable ({type(e).__name__}: {e}); edition continues")
+    permitted = {k: v for k, v in (("regulatory_watch", regwatch_block), ("market_context", market_context)) if v}
     system = common.load_prompt("wrap.md")
     # one outcome record per slot (out/wrap-status.json): mode synthesis|digest|failed,
     # the repairs applied, and the reasons; the ops ledger and the workflow read it
@@ -1151,6 +1191,11 @@ def main():
                 "reporting stated; name any whose checkpoint is near in WHAT TO WATCH, and "
                 "only these dates, never invented ones):\n"
                 + json.dumps(regwatch_block, indent=1) + "\n\n") if regwatch_block else "")
+            + (("market_context (the Fed, inflation, jobs and stocks, read by the desk from the agencies' own pages and "
+                "the last daily closes. `released` came out in the last three days: say what each one said, in its own "
+                "figures. `in_force` is what stands. `coming` goes in WHAT TO WATCH with its date. Say what moved and "
+                "when; never that one moved the other, unless a story says so):\n"
+                + json.dumps(market_context, indent=1) + "\n\n") if market_context else "")
             + (("earlier_editions_today (UPDATE and EXTEND, never repeat; lead with what "
                 "changed since):\n" + json.dumps(earlier, indent=1) + "\n") if earlier else ""))
 
@@ -1259,7 +1304,7 @@ def main():
         if client.mode != "live":
             return True, [], []
         ok_, reasons_ = check(client, o, stories, boards or {},
-                                extras=regwatch_block or None, edition_date=date)
+                                extras=permitted or None, edition_date=date)
         return ok_, reasons_, list(getattr(check, "last_claims", []) or [])
 
     obj, failure = None, ""
@@ -1325,6 +1370,15 @@ def main():
         # the gate drops sentences; a crash in it must not cost the slot its Brief
         common.gh("warning", f"wrap: twins gate crashed ({type(e).__name__}: {e}); the "
                              f"Brief publishes as the trace check and belts passed it")
+    # a result the whole market waited for is never left out: one the writer did not mention is added in the agency's figures
+    try:
+        obj, added = macro.ensure_events(obj, market_context, date)
+        if added:
+            common.gh("notice", f"wrap: the Brief did not mention {len(added)} scheduled result(s); added from the "
+                                f"agencies' own pages: {' '.join(added)}")
+            status["repairs"].append(f"added {len(added)} scheduled result(s)")
+    except Exception as e:
+        common.gh("warning", f"wrap: the scheduled results were not checked ({type(e).__name__}: {e})")
     if not dry:
         try:
             write_narrative(obj.get("narrative_line"), narr_r, narr_wire,
@@ -1333,6 +1387,10 @@ def main():
             common.gh("warning", f"wrap: the narrative line was not written ({e}); the "
                                  f"previous one stands")
     item = build_item(edition, obj, stories, date, now.strftime("%Y-%m-%dT%H:%M:%SZ"))
+    try:
+        item["sources"] += macro.sources(macro_rec, " ".join([item["dek"], item["bottom_line"]] + item["body"]))
+    except Exception as e:
+        common.gh("warning", f"wrap: the agencies' pages were not added to the sources ({type(e).__name__}: {e})")
     if obj.get("digest"):
         item["digest"] = True
     status["words"] = len(" ".join(item["body"]).split())

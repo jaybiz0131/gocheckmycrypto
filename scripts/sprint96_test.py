@@ -148,16 +148,16 @@ def card_cases(fails):
                    "(no Brief, no Evening Edition, no morning read on it)",
             lambda: s["heading"] == "Why Bitcoin moved" and not re.search(r"\bBrief\b|Edition|morning read", words_of(s)))
     guarded(fails, "14 October (real): both 8:30 AM events share the hour after, so its figure prints ONCE and names both events "
-                   "(not once per event), with the price source named once ('Prices: Coinbase 5-minute candles')",
-            lambda: [f["text"] for f in s["figures"]] == ["1.45%"] and sum(1 for w in s["words"] if "1.45%" in w) == 1
+                   "(not once per event), with the price source named once ('Prices: OKX 5-minute candles')",
+            lambda: [f["text"] for f in s["figures"]] == ["1.43%"] and sum(1 for w in s["words"] if "1.43%" in w) == 1
             and len(s["shared"]) == 1 and len(s["shared"][0]["names"]) == 2
             and any("the Real Earnings release" in n for n in s["shared"][0]["names"])
             and any("the Consumer Price Index release" in n for n in s["shared"][0]["names"])
             and all(e["figure"] is None for e in s["events"])
-            and sum(1 for w in s["words"] if w.startswith("Prices: Coinbase 5-minute candles")) == 1)
+            and sum(1 for w in s["words"] if w.startswith("Prices: OKX 5-minute candles")) == 1)
     d0 = spec_of("disputed")
     guarded(fails, "SYNTHETIC Disputed: two events at different hours keep their own figure each (nothing is merged that is not the same hour)",
-            lambda: d0["shared"] == [] and [e["figure"]["text"] for e in d0["events"]] == ["1.45%", "0.63%"])
+            lambda: d0["shared"] == [] and [e["figure"]["text"] for e in d0["events"]] == ["1.43%", "0.64%"])
     u = spec_of("unclear")
     guarded(fails, "15 October Bitcoin (real): the card exists, grade Unclear, and says exactly "
                    "'No reported event lines up with this move.'",

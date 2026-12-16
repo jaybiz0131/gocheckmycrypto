@@ -6,6 +6,8 @@ Five sources of record, each named on every entry it makes, and nothing else:
   macro         FRED fred/release/dates, include_release_dates_with_no_data=true (key:
                 FRED_API_KEY from the repository's secrets, passed by the workflow; without
                 it the macro entries are absent and one placeholder names FRED)
+                and data/calendar/releases-<year>.json, the agencies' own yearly schedules, which carry the
+                release time and the dates FRED has not opened yet (merge_releases)
   fomc          data/calendar/fomc-<year>.json, from the Federal Reserve's meeting page
   holiday       data/calendar/us-market-holidays-<year>.json, from the NYSE's page
   expiry        Deribit public/get_instruments and public/get_book_summary_by_currency
@@ -18,6 +20,9 @@ Five sources of record, each named on every entry it makes, and nothing else:
 
 Every entry: date, time_et (when the source gives one), title, kind, source {name, url},
 read_utc, computed, computed_from. No entry exists without a source URL and a read stamp.
+
+The file also carries `macro` (macro.py, 15 December 2026): the Fed's last decision, the last inflation
+and jobs reports and the wider market's closes, so the home can say what came out beside what is next.
 
     python3 desk_calendar.py            # read the sources now and write the file
 """
@@ -34,6 +39,7 @@ OUT = os.path.join(HERE, "site", "data", "calendar.json")
 CAL_DIR = os.path.join(HERE, "data", "calendar")
 UA = "GoCheckMyCrypto/1.0 (+https://gocheckmycrypto.com)"
 HORIZON_DAYS = 120
+FED_DECISION_ET = "2:00 PM ET"
 KINDS = ("macro", "fomc", "expiry", "difficulty", "etf-deadline", "unlock", "holiday")
 
 try:
@@ -122,6 +128,56 @@ def read_fred(today, key, fetch=_get):
     return out, ""
 
 
+# ---- yearly files: the agencies' own release schedules ------------------------------
+
+RESCHEDULED_DAYS = 10     # FRED's date for the same release this close to the yearly file's is the same release, moved
+
+
+def release_entries(today, root=CAL_DIR):
+    names = {short: name for _rid, short, name, _page in FRED_RELEASES}
+    out = []
+    for fn in sorted(os.listdir(root)):
+        if not re.fullmatch(r"releases-\d{4}\.json", fn):
+            continue
+        d = json.load(open(os.path.join(root, fn), encoding="utf-8"))
+        for r in d.get("releases") or []:
+            if r["date"] >= today and r["short"] in names:
+                out.append(entry(r["date"], f"{r['short']}: {names[r['short']]}", "macro", r["source_name"],
+                                 r["source_url"], d["read_date"], time_et=r.get("time_et")))
+    return out
+
+
+def merge_releases(entries):
+    """One entry per release and date. FRED is read on every run, so its date stands wherever it has one: the yearly
+    file gives that entry its time, and a yearly date FRED has moved is dropped. What FRED has not opened yet is the
+    yearly file's own."""
+    fred = [e for e in entries if e["kind"] == "macro" and e["source"]["name"].startswith("FRED")]
+    yearly = [e for e in entries if e["kind"] == "macro" and not e["source"]["name"].startswith("FRED")]
+    rest = [e for e in entries if e["kind"] != "macro"]
+    days = lambda a, b: abs((_dt.date.fromisoformat(a) - _dt.date.fromisoformat(b)).days)
+    kept = []
+    for y in yearly:
+        same = [f for f in fred if f["title"] == y["title"] and days(f["date"], y["date"]) <= RESCHEDULED_DAYS]
+        for f in same:
+            f["time_et"] = f.get("time_et") or y.get("time_et")
+        if not same:
+            kept.append(y)
+    return rest + fred + kept
+
+
+def with_schedules(cal, today, root=CAL_DIR):
+    """A stored calendar with the agencies' own dates it lacks. The build reads the file an evening run wrote, and a run
+    with no FRED answer writes none of the reports a reader is waiting for; those dates are in this repository."""
+    ents = list((cal or {}).get("entries") or [])
+    have = {(e.get("title"), e.get("date")) for e in ents}
+    end = (cal or {}).get("window", {}).get("to") or add_days(today, HORIZON_DAYS)
+    more = [e for e in release_entries(today, root) if (e["title"], e["date"]) not in have and e["date"] <= end]
+    times = {(e["title"], e["date"]): e.get("time_et") for e in release_entries(today, root)}
+    ents = [dict(e, time_et=e.get("time_et") or times.get((e.get("title"), e.get("date")))
+                 or (FED_DECISION_ET if str(e.get("title")).startswith("FOMC meeting concludes") else None)) for e in ents]
+    return dict(cal or {}, entries=sorted(merge_releases(ents + more), key=_tsort))
+
+
 # ---- yearly files: FOMC and market holidays -----------------------------------------
 
 def fomc_entries(today, root=CAL_DIR):
@@ -136,8 +192,9 @@ def fomc_entries(today, root=CAL_DIR):
             sep = ", with a Summary of Economic Projections" if m.get("sep") else ""
             out.append(entry(m["start"], f"FOMC meeting begins ({m['as_printed'].rstrip('*')})",
                              "fomc", d["source_name"], d["source_url"], d["read_date"]))
+            # the meeting page gives no times; every statement in 2026 carries its own, "For release at 2:00 p.m."
             out.append(entry(m["end"], f"FOMC meeting concludes{sep}", "fomc",
-                             d["source_name"], d["source_url"], d["read_date"]))
+                             d["source_name"], d["source_url"], d["read_date"], time_et=FED_DECISION_ET))
     return out
 
 
@@ -193,7 +250,10 @@ def parse_deribit(currency, instruments, book, read_utc, now):
                       _dt.datetime.fromtimestamp(t / 1000, tz=_dt.timezone.utc).month
                       in (3, 6, 9, 12)), None)
     out = []
-    for label, ts in (("monthly", monthly), ("quarterly", quarterly)):
+    # the last month of a quarter is both expiries at once: one date, one open interest, one line (15 December 2026)
+    pair = ((("monthly and quarterly", monthly),) if monthly is not None and monthly == quarterly
+            else (("monthly", monthly), ("quarterly", quarterly)))
+    for label, ts in pair:
         if ts is None:
             continue
         t = _dt.datetime.fromtimestamp(ts / 1000, tz=_dt.timezone.utc)
@@ -461,6 +521,8 @@ def build(now=None, key=None):
             placeholders.append(ph)
         return got
     run("FRED release dates", fred)
+    run("Agency schedules yearly file", lambda: release_entries(today))
+    entries[:] = merge_releases(entries)
     run("FOMC yearly file", lambda: fomc_entries(today))
     run("NYSE holidays yearly file", lambda: holiday_entries(today))
     run("Deribit", lambda: read_deribit(now))
@@ -478,6 +540,16 @@ def build(now=None, key=None):
 
 def main():
     cal, fr = build(key=os.environ.get("FRED_API_KEY", "").strip() or None)
+    # what came out (15 December 2026): read before the file is rewritten, so a page that refuses keeps its last reading
+    try:
+        import macro
+        cal["macro"] = macro.read()
+    except Exception as e:                                                   # noqa: BLE001
+        print(f"::warning::calendar: the macro readings were not read ({type(e).__name__}: {e}); the last ones stand")
+        try:
+            cal["macro"] = json.load(open(OUT, encoding="utf-8")).get("macro") or {}
+        except (OSError, ValueError):
+            cal["macro"] = {}
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as fh:
         json.dump(cal, fh, indent=1)

@@ -1,0 +1,85 @@
+{
+ "what": "the Fed, inflation and jobs from the agencies' own pages, and the wider market's closes (macro.py)",
+ "read_utc": "2026-12-16T04:05:00Z",
+ "not_read": [],
+ "fed": {
+  "action": "raised",
+  "by": 0.25,
+  "low": 4.0,
+  "high": 4.25,
+  "vote": "12 to 0",
+  "date": "2026-12-09",
+  "source": {
+   "name": "Federal Reserve",
+   "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+  },
+  "read_utc": "2026-12-16T04:05:00Z"
+ },
+ "cpi": {
+  "date": "2026-12-10",
+  "month": "November",
+  "month_pct": -0.1,
+  "year_pct": 3.7,
+  "core_year_pct": 2.9,
+  "source": {
+   "name": "Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+  },
+  "read_utc": "2026-12-16T04:05:00Z"
+ },
+ "jobs": {
+  "date": "2026-12-04",
+  "month": "November",
+  "change": -6000,
+  "unemployment_pct": 4.0,
+  "source": {
+   "name": "Bureau of Labor Statistics",
+   "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+  },
+  "read_utc": "2026-12-16T04:05:00Z"
+ },
+ "markets": [
+  {
+   "name": "S&P 500",
+   "unit": "pct",
+   "date": "2026-12-15",
+   "close": 6893.46,
+   "chg": -1.3,
+   "chg5": -5.01,
+   "from5": "2026-12-08",
+   "source": {
+    "name": "Yahoo Finance daily closes",
+    "url": "https://finance.yahoo.com/quote/%5EGSPC"
+   },
+   "read_utc": "2026-12-16T04:05:00Z"
+  },
+  {
+   "name": "Nasdaq",
+   "unit": "pct",
+   "date": "2026-12-15",
+   "close": 23106.428,
+   "chg": -0.87,
+   "chg5": -3.83,
+   "from5": "2026-12-08",
+   "source": {
+    "name": "Yahoo Finance daily closes",
+    "url": "https://finance.yahoo.com/quote/%5EIXIC"
+   },
+   "read_utc": "2026-12-16T04:05:00Z"
+  },
+  {
+   "name": "10-year Treasury yield",
+   "unit": "points",
+   "date": "2026-12-15",
+   "close": 4.839,
+   "chg": -0.02,
+   "chg5": -0.16,
+   "from5": "2026-12-08",
+   "source": {
+    "name": "Yahoo Finance daily closes",
+    "url": "https://finance.yahoo.com/quote/%5ETNX"
+   },
+   "read_utc": "2026-12-16T04:05:00Z"
+  }
+ ]
+}

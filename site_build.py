@@ -530,7 +530,8 @@ TAG_RULES = [
               r"plea|pleaded|guilty|settlement|subpoena\w*|sentenc\w*|litigation|"
               r"attorney general|class action)\b"),
     ("macro", r"\b(fomc|federal reserve|rate (?:decision|cut|hike)|interest rates?|"
-              r"cpi|inflation|jobs report|treasury yield\w*|ecb|bank of england)\b"),
+              r"cpi|inflation|jobs report|treasury yield\w*|ecb|bank of england|"
+              r"retail sales|economic growth|gdp|pce|payrolls?)\b"),
     ("regulation", r"\b(sec|cftc|occ|fincen|doj|finra|esma|fca|"
                    r"regulat\w*|rulemaking|congress|senate|parliament|lawmaker\w*|"
                    r"legislat\w*|cbdc|inquiry|executive order|sanction\w*|"
@@ -5462,9 +5463,10 @@ def _record_inventory(items):
     now = _build_now()
 
     def _passed_week(i):
-        # a Week Ahead piece is a schedule: once its week is behind the build it is not a lane's newest work
-        d = _utc_dt(i.get("published_utc") or "")
-        return "week-ahead" in str(i.get("slug") or "") and (not d or (now - d).days > 7)
+        # a Week Ahead piece is a schedule: once its week is behind the build it is not a lane's newest work. The week is
+        # its own Monday to Sunday (15 December 2026: seven days from its evening publish kept it a day into the next week)
+        m = re.search(r"week-ahead-(\d{4}-\d{2}-\d{2})", str(i.get("slug") or ""))
+        return bool(m) and (now.astimezone(_ET).date() - _dtmod.date.fromisoformat(m.group(1))).days > 6
     return {L["slug"]: [i for i in L["items"] if not _passed_week(i)] for L in lanes}, picks
 
 
@@ -5948,6 +5950,21 @@ def _data_lead(snap, deltas):
         return None
 
 
+def home_calendar():
+    """The calendar the home prints: the file the evening run wrote, with the agencies' own dates it lacks and the last
+    readings of what they published (15 December 2026). Fails open to the file as it stands."""
+    import home as _home
+    cal = _home.load_json(os.path.join(SITE, "data", "calendar.json"))
+    try:
+        import desk_calendar
+        import macro
+        cal = desk_calendar.with_schedules(cal, _build_now().astimezone(desk_calendar.ET).date().isoformat())
+        cal["macro"] = cal.get("macro") or macro.previous()
+    except Exception as e:                                                   # noqa: BLE001
+        print(f"::warning::home: the calendar is drawn as the last run wrote it ({type(e).__name__}: {e})")
+    return cal
+
+
 def render_home(items, flows, pulse, cm, dateline):
     """The home page: the five-minute read (Program 5, sections 2 and 3; Sprint 2).
 
@@ -5973,8 +5990,7 @@ def render_home(items, flows, pulse, cm, dateline):
     edition_item = current_bottom_line(items)
     above = _home.above_fold(
         snap, pulse, flows, deltas, _home.load_json(WIRE_JSON),
-        _home.load_json(NARRATIVE_JSON),
-        _home.load_json(os.path.join(SITE, "data", "calendar.json")), NEWS_CADENCE_LINE,
+        _home.load_json(NARRATIVE_JSON), home_calendar(), NEWS_CADENCE_LINE,
         now=_build_now(), ed=edition_item,
         morning=_home.load_json(MORNING_JSON), verdict=_current_verdict(pulse),
         lead=_data_lead(snap, deltas))
@@ -6577,12 +6593,10 @@ def render_privacy(dateline):
   <p class="lede">What this site actually collects, which is very little, and where the little
      goes. No accounts, no ads, no cookies set by us.</p>
 
-  <h2>The newsletter</h2>
-  <p>If you sign up for the daily brief, the email address you submit is stored by Netlify Forms,
-     the form service of our hosting provider, and delivered to our company inbox. We use it only
-     to send the newsletter. We do not sell your email address, and we do not share it with anyone
-     else. Every issue includes an unsubscribe option, and unsubscribing removes you from the
-     list. The signup form is the only place this site asks you for anything.</p>
+  <h2>Email addresses</h2>
+  <p>This site has no sign-up form and sends no newsletter. It asks you for nothing. An earlier form
+     closed in September 2026, before any newsletter was sent; if you used it and want your address
+     deleted, write to the desk at the address below.</p>
 
   <h2>Analytics</h2>
   <p>Every page, the home page included, loads one Cloudflare Web Analytics beacon. It sets no cookies:
@@ -6595,9 +6609,12 @@ def render_privacy(dateline):
      its own privacy policy. We do not receive or store that data ourselves.</p>
 
   <h2>Live prices</h2>
-  <p>Pages with live prices fetch them directly from your browser to CoinGecko's public API
-     (api.coingecko.com). That request comes from you, so CoinGecko sees your IP address,
-     governed by CoinGecko's own privacy policy. No identifier from this site is attached.</p>
+  <p>The home page asks our own server (api.gocheckmy.com, also hosted by Netlify) for its live
+     prices. That server reads CoinMarketCap or CoinGecko once for every reader, so neither of them
+     sees your IP address. If it does not answer, and for the charts on coin pages, your browser asks
+     CoinGecko's public API (api.coingecko.com) directly. That request comes from you, so CoinGecko
+     sees your IP address, governed by its own privacy policy. No identifier from this site is
+     attached.</p>
 
   <h2>Fonts</h2>
   <p>Typefaces are served from this site. Your browser makes no request to Google, or to any
@@ -6610,16 +6627,16 @@ def render_privacy(dateline):
   <h2>Contact</h2>
   <p>This website is operated by Go Check My Brands LLC, a South Carolina limited liability company.
      Contact: <a href="mailto:hello@gocheckmycrypto.com">hello@gocheckmycrypto.com</a>.</p>
-  <p>Questions about this policy, your data, or the newsletter, including unsubscribe requests:
+  <p>Questions about this policy or your data:
      <a href="mailto:desk@gocheckmycrypto.com">desk@gocheckmycrypto.com</a>. A human reads it.</p>
 
   <h2>Changes</h2>
   <p>This policy changes only when the site's behavior changes, and the date below moves when it
-     does. Last updated July 14, 2026.</p>
+     does. Last updated December 16, 2026.</p>
 </section></main>"""
     return shell(f"Privacy - {NAME}",
-                 "What GoCheckMyCrypto collects and where it goes: newsletter emails via Netlify Forms, "
-                 "cookieless Cloudflare analytics, and nothing else.",
+                 "What GoCheckMyCrypto collects and where it goes: cookieless Cloudflare analytics, "
+                 "and nothing else. No accounts, no sign-up form, no ads.",
                  "Privacy", body, dateline, path="/privacy.html")
 
 
@@ -6680,7 +6697,7 @@ def flows_chart_svg(by_asset, narrow=False):
     SYM_W, VAL_W, GAP = 64, 118, 10
     if narrow:      # Sprint 9.5: the phone geometry (NARROW_FS-unit labels in a NARROW_W box)
         W, row_h, bar_h = NARROW_W, 40, 18
-        SYM_W, VAL_W, GAP = 42, 60, 8
+        SYM_W, VAL_W, GAP = 42, 98, 8     # 98 units hold "+$296.0M off"; at 60 the longest bar ran under it
     bar_l, bar_r = SYM_W, W - VAL_W
     cx = (bar_l + bar_r) / 2
     half = (bar_r - bar_l) / 2 - GAP
@@ -6693,8 +6710,8 @@ def flows_chart_svg(by_asset, narrow=False):
              f'style="max-width:100%;height:auto">']
     # axis labels + zero line
     if narrow:
-        parts.append(f'<text x="{cx-8:.0f}" y="20" text-anchor="end" class="ax">&#8592; onto exchanges</text>')
-        parts.append(f'<text x="{cx+8:.0f}" y="20" text-anchor="start" class="ax">off exchanges &#8594;</text>')
+        parts.append(f'<text x="{cx-8:.0f}" y="20" text-anchor="end" class="ax">&#8592; onto</text>')
+        parts.append(f'<text x="{cx+8:.0f}" y="20" text-anchor="start" class="ax">off &#8594;</text>')
     else:
         parts.append(f'<text x="{cx-12:.0f}" y="20" text-anchor="end" class="ax">&#8592; onto exchanges (sell pressure)</text>')
         parts.append(f'<text x="{cx+12:.0f}" y="20" text-anchor="start" class="ax">off exchanges (accumulation) &#8594;</text>')
@@ -6765,6 +6782,19 @@ def whale_window(flows):
                     f"window. " + sentence)
     return {"inflows": ins, "outflows": outs, "moves": ins + outs, "count": n,
             "window": win, "net": net, "sentence": sentence}
+
+
+def left_out_words(history):
+    """What the weekly bars leave out, in words, from the file's own weeks; "" for a file written before it recorded them."""
+    weeks = [w for w in history or [] if isinstance(w.get("set_apart_usd"), (int, float))]
+    if not weeks:
+        return ""
+    top = max(weeks, key=lambda w: w["set_apart_usd"])
+    said = " An exchange moving coins between its own wallets is not counted."
+    if top["set_apart_usd"] > 0:
+        said += (f" Nor are coins moved between an exchange's cold storage and a wallet with no name on it: "
+                 f"{fmt_usd(top['set_apart_usd'])} in the week ending {top.get('week_ending')}, the most of these weeks.")
+    return said
 
 
 def render_flows(flows, dateline):
@@ -6848,6 +6878,7 @@ def render_flows(flows, dateline):
 
     move_rows = _move_rows(ww["inflows"])
     out_rows = _move_rows(ww["outflows"])
+    apart_rows = _move_rows((flows.get("set_apart") or {}).get("moves") or [])
     _kind_rows = flows.get("by_exchange_kind")
     if _kind_rows:
         # SPRINT B, B1: one row per exchange and class, so the stablecoin and volatile tiles are sums of rows on this table
@@ -6927,7 +6958,7 @@ def render_flows(flows, dateline):
             f'{w.get("moves", 0)} exchange-size moves') for w in flows.get("history", [])],
           aria="Weekly net exchange flow, last 13 weeks", compact=True, fmt=flow_tag, partial_last=True)}</div>
       <p class="pc-note" style="margin-top:8px">Weekly net flow for volatile assets, calendar weeks ending Saturday (Eastern),
-      newest first. The newest bar, drawn hatched, is the week to date: it is still filling in and will change.</p>''' if flows.get("history") else ""}
+      newest first. The newest bar, drawn hatched, is the week to date: it is still filling in and will change.{esc(left_out_words(flows.get("history")))}</p>''' if flows.get("history") else ""}
       {f'''<div class="sec-head" style="margin-top:18px"><h2>By exchange</h2><span class="bar"></span></div>
       {fit_toggle("fit-ex")}<div class="movetable fit-tbl" tabindex="0" role="region" aria-label="Net flow by exchange (scrollable)"><table>
         <thead><tr><th><span class="sr-only">Exchange</span></th><th class="xs-x">Onto exchange</th><th class="xs-x">Off exchange</th><th>Net</th></tr></thead>
@@ -6940,6 +6971,10 @@ def render_flows(flows, dateline):
       <div class="movetable" tabindex="0" role="region" aria-label="Biggest moves onto exchanges (scrollable)"><table><tbody>{move_rows or '<tr><td class=mut>None in window.</td></tr>'}</tbody></table></div>
       <div class="sec-head"><h2>Biggest moves off exchanges</h2><span class="bar"></span></div>
       <div class="movetable" tabindex="0" role="region" aria-label="Biggest moves off exchanges (scrollable)"><table><tbody>{out_rows or '<tr><td class=mut>None in window.</td></tr>'}</tbody></table></div>
+      {f'''<div class="sec-head"><h2>Listed, not counted</h2><span class="bar"></span></div>
+      <div class="movetable" tabindex="0" role="region" aria-label="Moves between an exchange's cold storage and a wallet with no name (scrollable)"><table><tbody>{apart_rows}</tbody></table></div>
+      <p class="pc-note" style="margin-top:6px">Coins moved between an exchange&rsquo;s cold storage and a wallet with no name on it. Cold storage is the
+      exchange&rsquo;s own, so these are in none of the totals here.</p>''' if apart_rows else ""}
     </div>
   </div>
 
@@ -7220,8 +7255,9 @@ def flow_ledger(rows, aria="", compact=False, fmt=None, partial_last=False):
     out = [f'<div class="ledger{" compact" if compact else ""}" role="img" aria-label="{esc(aria)}">']
     for _i, (label, val, tip) in enumerate(reversed(rows)):
         part = partial_last and _i == 0
+        lab = esc(label)
         if part:
-            label = f"{label} (week to date)"
+            lab += ' <span class="ld-part">(week to date)</span>'     # on its own line: beside the date it ran under the bar
             tip = f"{tip}, week to date" if tip else "week to date"
         pct = abs(val) / max_abs * 50
         side = "pos" if val >= 0 else "neg"
@@ -7229,7 +7265,7 @@ def flow_ledger(rows, aria="", compact=False, fmt=None, partial_last=False):
                  f"right:50%;width:{pct:.1f}%")
         tip_attr = f' title="{esc(tip)}"' if tip else ""
         out.append(
-            f'<div class="lrow"{tip_attr}><span class="ldate">{esc(label)}</span>'
+            f'<div class="lrow"{tip_attr}><span class="ldate">{lab}</span>'
             f'<span class="ltrack"><span class="lbar {side}{" partial" if part else ""}" style="{style}"></span></span>'
             f'<span class="lval {"up" if val >= 0 else "down"}">'
             f'{esc(fmt(val) if fmt else ("+" if val >= 0 else "") + fmt_usd(val))}</span></div>')
@@ -8023,12 +8059,13 @@ MOVERS_TITLE = f"Big movers: crypto top gainers and losers today, with why they 
 # C-DONE point 9 (Jack, 24 November 2026): the title and the description say what the site is in a searcher's words
 HOME_TITLE = f"Why crypto moved today: prices and big movers - {NAME}"
 
-# SPRINT 9.7, THE WORKER LIVE-PRICE ROUTE (Jack's ruling 7 of October 16; J-5). The route is written
-# (worker/live-prices.mjs) and NOT deployed: it needs Jack's gcm-newsroom deploy. Until he gives the address this stays
-# empty, no page carries any trace of it, and every page keeps today's path (the reader's browser asks CoinGecko). When
-# it is set, a page tries the route first, and any failure, any stale answer and any malformed one falls back to
-# CoinGecko, exactly as before. GCM_LIVE_PRICE_URL overrides it for a local preview.
-LIVE_PRICE_URL = (os.environ.get("GCM_LIVE_PRICE_URL") or "").strip()
+# THE LIVE-PRICE ROUTE (Jack's ruling 7 of October 16; his words of December 16, 2026: "whatever the best feed is, get
+# this data in there"). It is the family's own API (gocheckmy-api, /v1/crypto-prices): one read for every reader, from
+# CoinMarketCap's official feed when its key is set there and CoinGecko when it is not. Sprint 9.7 wrote it for the
+# gcm-newsroom Worker, which only Jack can deploy, and it waited from October 21; the API deploys from its own repository.
+# The home tries it first, and any failure, stale or malformed answer falls back to CoinGecko from the reader's browser,
+# as before. GCM_LIVE_PRICE_URL overrides it; set to an empty string, no page names a route.
+LIVE_PRICE_URL = os.environ.get("GCM_LIVE_PRICE_URL", "https://api.gocheckmy.com/v1/crypto-prices").strip()
 if not LIVE_PRICE_URL.startswith("https://"):
     LIVE_PRICE_URL = ""
 

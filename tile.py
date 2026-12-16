@@ -100,6 +100,20 @@ READINGS = {r.key: r for r in (
     Reading("network-fee", "Bitcoin fees", False,
             "What it costs to get a Bitcoin transaction into the next block, in satoshis "
             "per virtual byte."),
+    # Jack, 15 December 2026: what is outside crypto and moves it. An index day has a direction a reader can act on; a
+    # rate, a yield and an inflation figure have no good one, so they print in ink.
+    Reading("stocks", "Stocks (S&P 500)", True,
+            "The S&P 500's change on its last trading day: the 500 largest US companies in "
+            "one number. Crypto and stocks often fall together when investors cut risk."),
+    Reading("fed-rate", "The Fed's rate", False,
+            "The range the Federal Reserve sets for overnight lending between banks. Other "
+            "US interest rates follow it. The Fed decides it eight times a year."),
+    Reading("inflation", "Inflation (CPI)", False,
+            "How much consumer prices rose over the last 12 months, from the Bureau of "
+            "Labor Statistics' monthly report. The Fed aims for 2%."),
+    Reading("treasury-10y", "10-year yield", False,
+            "The yearly return on a 10-year US Treasury note. When a safe return is high, "
+            "there is less reason to hold something risky."),
 )}
 
 _ZONE = re.compile(r"\b(ET|UTC)\b")

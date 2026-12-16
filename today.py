@@ -613,7 +613,14 @@ def body_html(rec, archive_dates, here=None, evidence=None, verdict=None, clock=
     lead_html = ""
     if lead and here != "dated" and rec.get("answer_by") != "lead":
         day = f'{_e(lead.get("dateline") or lead["date_et"])}: ' if lead.get("date_et") != rec.get("date_et") else ""
-        lead_html = f'<p class="td-lead" data-lead="{_e(lead["date_et"])}">{day}{_e(lead["text"])}</p>'
+        text = lead["text"]
+        if not day and lead.get("beside"):
+            # ONE READ PER FACT (15 December 2026). The build reads the prices again minutes after the record was written,
+            # so this page said Bitcoin was at $44,722, down 1.10% since midnight, over a list that had it at $44,873, down
+            # 0.77% since midnight and 1.10% over 24 hours. The list below is the day's record; the paragraph keeps what
+            # the list does not carry: the ETFs, the whales, funding and sentiment.
+            text = " ".join(lead["beside"])
+        lead_html = f'<p class="td-lead" data-lead="{_e(lead["date_et"])}">{day}{_e(text)}</p>'
     # SPRINT 9.9.1 (Review 2, failure 5): one next read per page. The living page names the next slot off the build's clock, the one
     # the verdict notice names (home.next_slot), so a slot already past is never shown as the next; a dated page keeps its record's own
     nxt = next_update(rec["slot"], clock) if (clock is not None and here != "dated") else rec["next"]

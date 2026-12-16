@@ -48,6 +48,9 @@ HARD RULES (non-negotiable, the desk's license to exist):
 - Every number you cite must appear in the input. If a board is missing from the input,
   read the tape without it; never fill the gap.
 - Contradictions in the data are content, not problems: surface them honestly.
+- EVERY SENTENCE STANDS ON ITS OWN. A sentence that fails a check is cut and the rest publishes,
+  so never open one with "The same applies" or "Both", and never announce a count ("three things
+  to watch"): name the thing in the sentence that is about it.
 
 Respond with ONLY a JSON object, no prose, no code fence, in exactly this shape:
 

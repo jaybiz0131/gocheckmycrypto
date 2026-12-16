@@ -296,7 +296,7 @@ def front_cases(fails):
             and card.index("<aside") < card.index('data-block="tape"'))
     # C-DONE (Jack, 24 November 2026): with nothing dated ahead the dated block is not drawn (an empty day is not a section), so the
     # order is section 2's less that block when the fixture's calendar is empty
-    _fold = lambda h: tuple(b for b in home.ABOVE_FOLD if b != "today" or 'data-block="today"' in h)
+    _fold = home.drawn
     guarded(fails, "with a graded card: the ten blocks keep section 2's order after it",
             lambda: tuple(re.findall(r'data-block="([a-z]+)"', card)) == _fold(card))
     tape = re.search(r'<section class="h-b h-tape" data-block="tape">.*?</section>', card, re.S).group(0)
@@ -306,8 +306,10 @@ def front_cases(fails):
     # (Sprint 9.5b: the Ether line, marked data-wide and display:none under 1280, is cut out before the count: it is not drawn where 9.5's
     # one-line Bitcoin is judged, and scripts/sprint95b_test.py holds it to account.)
     since = re.search(r'<section class="h-b h-since" data-block="since">.*?</section>', card, re.S).group(0)
-    guarded(fails, "the card Bitcoin used to have (the week's chart, the 24-hour range, the other coins) is under 'Where Bitcoin stands'",
-            lambda: "h-chart" in since and "data-hl24" in since and "h-coins" in since and "Where Bitcoin stands" in since)
+    # 15 December 2026 (Jack: "all the correct pricing top coins"): the other coins left that card for the Top coins block under the tape
+    guarded(fails, "the card Bitcoin used to have (the week's chart, the 24-hour range) is under 'Where Bitcoin stands'; the other coins are Top coins",
+            lambda: "h-chart" in since and "data-hl24" in since and "h-coins" not in since and "Where Bitcoin stands" in since
+            and card.count('<ul class="h-coins">') == 1 and card.index('data-block="tape"') < card.index('<ul class="h-coins">') < card.index('data-block="narrative"'))
     guarded(fails, "the price and its change print once on the home: not in the tape and again in the chart card",
             lambda: len(re.findall(r'data-tape="bitcoin"', card)) == 1 and len(re.findall(r'data-tape-chg="bitcoin"', card)) == 1)
     # CHANGED BY Sprint 9.9.1 (the strategist's ruling on J-8 of October 20, "Verdict at the next read" always prints why: the window

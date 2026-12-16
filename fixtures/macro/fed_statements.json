@@ -1,0 +1,71 @@
+{
+ "note": "Read in a browser on December 15, 2026 (ET), trimmed to the sentences the parser reads. Not edited.",
+ "statements": [
+  {
+   "date": "2025-12-10",
+   "text": "In support of its goals and in light of the shift in the balance of risks, the Committee decided to lower the target range for the federal funds rate by 1/4 percentage point to 3-1/2 to 3\u20113/4 percent. In considering the extent and timing of additional adjustments to the target range for the federal funds rate, the Committee will carefully assess incoming data",
+   "want": [
+    "lowered",
+    0.25,
+    3.5,
+    3.75,
+    ""
+   ]
+  },
+  {
+   "date": "2026-01-28",
+   "text": "In support of its goals, the Committee decided to maintain the target range for the federal funds rate at 3\u20111/2 to 3\u20113/4 percent. In considering the extent and timing of additional adjustments to the target range for the federal funds rate, the Committee will carefully assess incoming data",
+   "want": [
+    "held",
+    null,
+    3.5,
+    3.75,
+    ""
+   ]
+  },
+  {
+   "date": "2026-07-29",
+   "text": "The Federal Open Market Committee approved the following statement for release by a 9 \u2013 3 vote: The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent, in support of the Federal Reserve's dual mandate.",
+   "want": [
+    "held",
+    null,
+    3.5,
+    3.75,
+    "9 to 3"
+   ]
+  },
+  {
+   "date": "2026-09-16",
+   "text": "The Federal Open Market Committee approved the following statement for release by a 12 \u2013 0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate.",
+   "want": [
+    "raised",
+    0.25,
+    3.75,
+    4.0,
+    "12 to 0"
+   ]
+  },
+  {
+   "date": "2026-10-28",
+   "text": "The Federal Open Market Committee approved the following statement for release by a 10 \u2013 2 vote: The Committee decided to maintain the target range for the federal funds rate at 3-3/4 to 4 percent, in support of the Federal Reserve's dual mandate.",
+   "want": [
+    "held",
+    null,
+    3.75,
+    4.0,
+    "10 to 2"
+   ]
+  },
+  {
+   "date": "2026-12-09",
+   "text": "December 09, 2026 Federal Reserve issues FOMC statement For release at 2:00 p.m. EST Share The Federal Open Market Committee approved the following statement for release by a 12-0 vote: The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent, in support of the Federal Reserve's dual mandate. The Committee is continuing its policy of maintaining ample reserves in the banking system. Economic activity is expanding at a strong pace. While uncertainty remains elevated owing, in part, to geopolitical developments, domestic spending has been resilient. Productivity growth is strong, and capital investment is robust. Job gains have kept pace with the workforce, and the unemployment rate has changed little. Inflation remains elevated. Today's policy action will help support a timely return of inflation to the Committee's 2 percent goal. The Committee will deliver price stability.",
+   "want": [
+    "raised",
+    0.25,
+    4.0,
+    4.25,
+    "12 to 0"
+   ]
+  }
+ ]
+}

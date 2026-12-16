@@ -110,10 +110,10 @@ CAUSE_WORDS = re.compile(
     r"\b(?:triggered|triggers?|triggering|sparked|sparks?|sparking|prompted|spurred|fuell?ed|"
     r"caused|causes?|drove|driven|because|due to|owing to|thanks to|as a result of|"
     r"in response to|on the back of|led to|forced)\b", re.I)
-_CLAUSE_SPLIT = re.compile(r"(?:,\s+|;\s+|\s+(?:as|while|after|amid|with|despite|following)\s+)", re.I)
+_CLAUSE_SPLIT = re.compile(r"(?:,\s+|;\s+|\s+(?:as|while|after|amid|with|despite|following|but|though|although)\s+)", re.I)
 _MAG = {"trillion": 1e12, "billion": 1e9, "bn": 1e9, "b": 1e9, "million": 1e6, "m": 1e6,
         "thousand": 1e3, "k": 1e3}
-_NUM_RE = re.compile(r"(\$)?\s?(\d[\d,]*(?:\.\d+)?)\s*(%|percent|trillion|billion|million|thousand|bn|m|k|b)?(?![a-z])",
+_NUM_RE = re.compile(r"(\$)?\s?(\d[\d,]*(?:\.\d+)?)\s*(%|percentage points?|percent|trillion|billion|million|thousand|bn|m|k|b)?(?![a-z])",
                      re.I)
 _MONTHS = r"(?:jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec)[a-z]*\.?"
 _STOP = set("that this with from have been were will would their there which about after before "
@@ -122,11 +122,49 @@ _STOP = set("that this with from have been were will would their there which abo
 MIN_SOURCE_CHARS = 300        # under this the sources were not read; the check cannot speak
 
 
+# ---- a figure is the same figure however its source writes it (15 December 2026) --------------------------------
+#
+# On 9 December the Federal Reserve raised its rate. The editor ranked it first, and this check threw the line out:
+# "its sources do not carry the figure 4%". The Fed had written "by 1/4 percentage point to 4 to 4-1/4 percent", so
+# the line's 4.0%, 4.25% and 25 basis points were all there and none could be seen. The next evening November's
+# inflation report went the same way. A true line must never be cut (Jack, 13 October 2026), so the text is read in
+# the forms agencies and outlets use before its numbers are compared: a fraction, a mixed number, "25 basis points",
+# "a quarter point", "0.7-percent", and a range whose unit is written once, at its end.
+
+_DASHES = "-\u2010\u2011\u2012\u2013\u2014"
+_WORD_STEPS = (("three[- ]quarters?(?: of an?)?", "0.75"), ("(?:an? )?quarters?(?: of an?)?", "0.25"),
+               ("(?:an? )?half(?: of)?(?: an?)?", "0.5"))
+_MIXED = re.compile(rf"(?<![\d/.$])(?:(\d{{1,3}})[{_DASHES} ])?([1-7])/([248])(?![\d/])")
+_BPS = re.compile(rf"(\d+(?:\.\d+)?)[{_DASHES}\s]*(?:basis[{_DASHES}\s]points?|bps?)\b", re.I)
+_PAIR = r"(?<![\d.,$])(\d{1,3}(?:\.\d+)?)\s?%s\s?(\d{1,3}(?:\.\d+)?)\s?(%%|percent\b)"
+_RANGES = (re.compile(_PAIR % rf"(to|[{_DASHES}])", re.I), re.compile(r"(?<=between )" + _PAIR % "(and)", re.I))
+
+
+def _spelled(text):
+    """`text` with those forms written as plain figures: '4 to 4-1/4 percent' reads '4% to 4.25 percent'."""
+    import macro
+    t = macro.plain(text)
+    for words, v in _WORD_STEPS:
+        t = re.sub(rf"\b{words}[{_DASHES} ](?:percentage[{_DASHES} ]points?|point)\b", f"{v} percentage points", t, flags=re.I)
+
+    def mixed(m):
+        if int(m.group(2)) >= int(m.group(3)):
+            return m.group(0)
+        return f"{int(m.group(1) or 0) + int(m.group(2)) / int(m.group(3)):g}"
+    t = _MIXED.sub(mixed, t)
+    t = _BPS.sub(lambda m: f"{float(m.group(1)) / 100:g} percentage points", t)
+    t = re.sub(rf"(\d)[{_DASHES}](percent(?:age points?)?)\b", r"\1 \2", t, flags=re.I)
+    for rx in _RANGES:
+        t = rx.sub(r"\1% \2 \3 \4", t)
+    return t
+
+
 def _numbers(text, with_kind=True):
     """[(value, kind)] for each number in `text`: kind is 'pct', 'usd' (a $ or a magnitude
     word), or 'n' (a bare number). A month's day number and a bare year carry no claim."""
     out = []
-    for m in _NUM_RE.finditer(text or ""):
+    text = _spelled(text)
+    for m in _NUM_RE.finditer(text):
         dollar, raw, unit = m.group(1), m.group(2), (m.group(3) or "").lower()
         try:
             v = float(raw.replace(",", ""))
@@ -135,7 +173,7 @@ def _numbers(text, with_kind=True):
         before = (text[max(0, m.start() - 8):m.start()]).lower()
         if re.search(_MONTHS + r"\s*$", before) and not dollar and not unit:
             continue                                   # "Oct. 21": a date, not a figure
-        if unit in ("%", "percent"):
+        if unit in ("%", "percent") or unit.startswith("percentage"):
             out.append((v, "pct"))
         elif dollar or unit in _MAG:
             out.append((v * _MAG.get(unit, 1.0), "usd"))
@@ -258,11 +296,32 @@ def _et(utc):
         return ""
 
 
-def build(editor_obj, items_obj, verifier_obj, snap, run_utc, gate=None, log=print):
-    """The wire from one Edition run's own outputs. Returns the wire.json object."""
+def read_pages(source_texts, cid):
+    """The text of the pages the verifier fetched for one ranked item (out/source_texts.json): its linked reports as they
+    read, not as the feed summed them up. The desk's own boards are not a source a wire line links, so they are left out."""
+    return [t.get("source_text") or "" for t in (source_texts or {}).get(cid) or []
+            if isinstance(t, dict) and not str(t.get("url") or "").startswith("desk://")]
+
+
+def event_line(title, readings):
+    """THE LINE FOR A DATE THE DESK PROMISED (15 December 2026). The editor decided to cover this scheduled event and its
+    own line failed the check; a gate whose only answer is nothing lost the Federal Reserve's decision to the reader. The
+    line is macro.py's, read from the agency's own page, so every figure in it is the agency's. "" when none is on file."""
+    import macro
+    key = ("fed" if re.search(r"FOMC|Federal Reserve", title or "") else "cpi" if re.match(r"CPI\b", title or "")
+           else "jobs" if re.match(r"Jobs report\b", title or "") else "")
+    rec = (readings or {}).get(key)
+    return next((fn(rec) for k, fn, _n in macro.LINES if k == key and rec), "")
+
+
+def build(editor_obj, items_obj, verifier_obj, snap, run_utc, gate=None, log=print, source_texts=None, readings=None):
+    """The wire from one Edition run's own outputs. Returns the wire.json object. `source_texts` is the verifier's
+    out/source_texts.json and `readings` macro.py's record; without them a line is judged on its feed text alone."""
     import standing
     import twins_gate
     gate = gate or twins_gate.Gate(snap)
+    promised = {d.get("cluster_id"): d.get("title") for d in (editor_obj or {}).get("calendar_decisions") or []
+                if d.get("decision") == "cover"}
     clusters = {c.get("id"): c for c in (items_obj or {}).get("clusters") or []}
     verdicts = {v.get("id"): v for v in (verifier_obj or {}).get("verdicts") or []}
     wire, dropped, source_cuts = [], [], []
@@ -284,12 +343,17 @@ def build(editor_obj, items_obj, verifier_obj, snap, run_utc, gate=None, log=pri
             # cause none of them carries is cut and logged; a line with no subject left is out.
             texts = ([c.get("headline"), c.get("snippet"), c.get("feed_text")]
                      + [x.get("headline") for x in c.get("corroboration") or []]
-                     + [x.get("snippet") for x in c.get("corroboration") or []])
+                     + [x.get("snippet") for x in c.get("corroboration") or []]
+                     + read_pages(source_texts, r.get("id")))
             checked, cuts = source_check(line, texts)
             for cut in cuts:
                 log(f"wire: #{rank} {r.get('id')} source check cut a clause: {cut['why']}: "
                     f"\"{cut['clause'][:120]}\"")
                 source_cuts.append({"rank": rank, "id": r.get("id"), **cut})
+            if not checked and r.get("id") in promised:
+                checked = event_line(promised[r["id"]], readings)
+                if checked:
+                    log(f"wire: #{rank} {r.get('id')} covers a scheduled event; the agency's own line prints: \"{checked}\"")
             if not checked:
                 why = "the source check left no clause its sources support"
             else:
