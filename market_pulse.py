@@ -467,6 +467,18 @@ def et_open(points, last_updated, behind=SPARK_BEHIND_H):
             "open_et_day": midnight.date().isoformat()}
 
 
+def hold_range(row):
+    """The coin's 24-hour high and low, widened to hold its own price. CoinGecko's pair trails its price by minutes: at
+    9:59 AM ET on December 16, 2026 a Bitcoin of $43,310 was sent beside a 24-hour low of $43,560. The price was paid inside
+    those 24 hours, so a price past an end of the range is that end. A missing end stays missing."""
+    p = row.get("price")
+    for key, past in (("low_24h", lambda v: p < v), ("high_24h", lambda v: p > v)):
+        v = row.get(key)
+        if isinstance(p, (int, float)) and p > 0 and isinstance(v, (int, float)) and past(v):
+            row[key] = p
+    return row
+
+
 def section_movers(top_n=5, universe=100, fetch=160):
     """One call, two boards: the full top-100 price table (with 7-day sparklines) and the
     top gainers/losers derived from it, so micro-cap pump coins never make either board.
@@ -521,6 +533,7 @@ def section_movers(top_n=5, universe=100, fetch=160):
             v = c.get(src)
             if v is not None:
                 out[key] = v
+        hold_range(out)
         if spark:
             pts = ((c.get("sparkline_in_7d") or {}).get("price")) or []
             out["spark7d"] = downsample(pts, 28) if len(pts) >= 2 else []

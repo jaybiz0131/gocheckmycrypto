@@ -6593,12 +6593,10 @@ def render_privacy(dateline):
   <p class="lede">What this site actually collects, which is very little, and where the little
      goes. No accounts, no ads, no cookies set by us.</p>
 
-  <h2>The newsletter</h2>
-  <p>If you sign up for the daily brief, the email address you submit is stored by Netlify Forms,
-     the form service of our hosting provider, and delivered to our company inbox. We use it only
-     to send the newsletter. We do not sell your email address, and we do not share it with anyone
-     else. Every issue includes an unsubscribe option, and unsubscribing removes you from the
-     list. The signup form is the only place this site asks you for anything.</p>
+  <h2>Email addresses</h2>
+  <p>This site has no sign-up form and sends no newsletter. It asks you for nothing. An earlier form
+     closed in September 2026, before any newsletter was sent; if you used it and want your address
+     deleted, write to the desk at the address below.</p>
 
   <h2>Analytics</h2>
   <p>Every page, the home page included, loads one Cloudflare Web Analytics beacon. It sets no cookies:
@@ -6629,16 +6627,16 @@ def render_privacy(dateline):
   <h2>Contact</h2>
   <p>This website is operated by Go Check My Brands LLC, a South Carolina limited liability company.
      Contact: <a href="mailto:hello@gocheckmycrypto.com">hello@gocheckmycrypto.com</a>.</p>
-  <p>Questions about this policy, your data, or the newsletter, including unsubscribe requests:
+  <p>Questions about this policy or your data:
      <a href="mailto:desk@gocheckmycrypto.com">desk@gocheckmycrypto.com</a>. A human reads it.</p>
 
   <h2>Changes</h2>
   <p>This policy changes only when the site's behavior changes, and the date below moves when it
-     does. Last updated July 14, 2026.</p>
+     does. Last updated December 16, 2026.</p>
 </section></main>"""
     return shell(f"Privacy - {NAME}",
-                 "What GoCheckMyCrypto collects and where it goes: newsletter emails via Netlify Forms, "
-                 "cookieless Cloudflare analytics, and nothing else.",
+                 "What GoCheckMyCrypto collects and where it goes: cookieless Cloudflare analytics, "
+                 "and nothing else. No accounts, no sign-up form, no ads.",
                  "Privacy", body, dateline, path="/privacy.html")
 
 

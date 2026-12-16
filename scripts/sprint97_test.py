@@ -883,7 +883,7 @@ def live_cases(fails):
 # nothing else in the block changed (was ea3baeea2494e8f6...)
 # 16 December 2026 (Jack: "whatever the best feed is, get this data in there"): the route is the family's own API, which answers
 # with the prices, their time and the source's credit (was 5c37ae5d20179f05...); the stamp that prints them is a second block
-HOME_JS_97_BLOCK_SHA256 = "89b476fefd84e2ca5315a021bc38dde45a72d1f085b5e27d63639d590db7276f"
+HOME_JS_97_BLOCK_SHA256 = "ca1d07df858a97fa19d31176e05d1ebcbfb693c1e62488def297d2cbf06a54c7"
 HOME_JS_STAMP_BLOCK_SHA256 = "c02c6d4ed7fa170dced10e7b5a69bbce368b785c797fabf90c4adb4b35d40e61"
 
 

@@ -525,9 +525,45 @@ def release_cases(fails):
             lambda: "macro.ensure_events(obj, market_context, date)" in src and "came out on the edition's own day" in prompt)
 
 
+def price_cases(fails):
+    print("10. a price and what stands beside it: the 24-hour range holds it, and the browser writes it as the build does")
+    import shutil
+    import subprocess
+    import home
+    import market_pulse as mp
+    import site_build as sb
+    row = lambda p, lo, hi: mp.hold_range({"price": p, "low_24h": lo, "high_24h": hi})
+    ends = lambda r: (r.get("low_24h"), r.get("high_24h"))
+    guarded(fails, "December 16, 9:59 AM: Bitcoin at $43,310 was sent beside a low of $43,560; the low is the price",
+            lambda: ends(row(43310.0, 43560.0, 45723.0)) == (43310.0, 45723.0))
+    guarded(fails, "a price above the high is the high, and a price inside the range moves neither end",
+            lambda: ends(row(45800.0, 43560.0, 45723.0)) == (43560.0, 45800.0) and ends(row(44000.0, 43560.0, 45723.0)) == (43560.0, 45723.0))
+    guarded(fails, "an end the source did not send stays missing, and a row with no price is left as it came",
+            lambda: ends(row(43310.0, None, 45723.0)) == (None, 45723.0) and ends(row(None, 43560.0, 45723.0)) == (43560.0, 45723.0))
+    with open(os.path.join(HERE, "market_pulse.py"), encoding="utf-8") as fh:
+        src = fh.read()
+    guarded(fails, "every coin the Board packs goes through it, after the pair is read and before anything is drawn from it",
+            lambda: src.index('("high_24h", "high_24h"), ("low_24h", "low_24h")') < src.index("        hold_range(out)\n") < src.index('out["spark7d"]'))
+    with open(os.path.join(HERE, "site", "data", "pulse.json"), encoding="utf-8") as fh:
+        top = ((json.load(fh).get("movers") or {}).get("top100")) or []
+    prices = sorted({float(c["price"]) for c in top if isinstance(c.get("price"), (int, float)) and c["price"] >= 0.0001}
+                    | {0.0430012, 0.04408, 0.99996, 1.0, 0.00012345, 0.1, 9999.995})
+    node = shutil.which("node")
+    if not node:
+        print("  INFO node is not here, so the browser's price format was not compared with the build's")
+        return
+    js = home.HOME_JS
+    a = js.index("  px=function(n){")
+    code = "var px;" + js[a:js.index("  function cg()", a)] + f"console.log(JSON.stringify({json.dumps(prices)}.map(function(n){{return px(n);}})))"
+    got = json.loads(subprocess.run([node, "-e", code], capture_output=True, text=True, timeout=60).stdout)
+    off = [(p, g, sb._price_fmt(p)) for p, g in zip(prices, got) if g != sb._price_fmt(p)]
+    guarded(fails, f"the live read writes {len(prices)} prices, the Top 100's own among them, exactly as the build does (off: {off[:3]})", lambda: len(prices) > 80 and not off)
+
+
 def unit():
     fails = []
-    for fn in (reading_cases, failing_cases, wire_cases, brief_cases, calendar_cases, home_cases, page_cases, week_cases, release_cases):
+    for fn in (reading_cases, failing_cases, wire_cases, brief_cases, calendar_cases, home_cases, page_cases, week_cases, release_cases,
+               price_cases):
         try:
             fn(fails)
         except Exception as e:                                   # noqa: BLE001

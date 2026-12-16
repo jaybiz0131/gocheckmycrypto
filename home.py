@@ -1475,6 +1475,10 @@ HOME_JS = """<script>(function(){
   // 15 December 2026: one request reads every price the page prints (Bitcoin's line and the Top coins), by the ids on the page
   var IDS=[].map.call(document.querySelectorAll('[data-tape]'),function(e){return e.getAttribute('data-tape');})
     .filter(function(x,i,a){return a.indexOf(x)===i;}).sort().join(',')||'bitcoin';
+  // 16 December 2026: a live price is written as the build writes it (site_build._price_fmt): cents from a dollar up, four digits
+  // below it. Dogecoin's $0.04408 came back from a live read as $0.0430, one digit short.
+  px=function(n){return '$'+(n>=1?Number(n).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})
+    :n>0?n.toFixed(Math.min(20,3-Math.floor(Math.log10(Number(n.toExponential(3)))))):'?');};
   function cg(){return fetch('https://api.coingecko.com/api/v3/simple/price?ids='+encodeURIComponent(IDS)+'&vs_currencies=usd&include_24hr_change=true')
    .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();});}
   function viaRoute(){
