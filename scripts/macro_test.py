@@ -332,6 +332,23 @@ def home_cases(fails):
             lambda: (lambda h: 'data-block="outside"' not in h and 'data-block="top"' in h)(home.above_fold(snap, pulse, flows, {}, wire, narr, dict(cal, macro={}), "", now=NIGHT)))
     guarded(fails, "a decision a later meeting has replaced is not printed as the rate", lambda: "The Fed" not in vis(home.outside(cal, dt.datetime(2027, 1, 29, tzinfo=UTC)) or ""))
     c = vis(blk("today"))
+    # 16 December 2026 (Jack: "for a weekly standpoint"): the chart is the week, and no number on the home said what it came to
+    def stands(wk, rolling=-4.99):
+        p = copy.deepcopy(pulse)
+        for a in p["assets"]:
+            if a["symbol"] == "BTC":
+                a.pop("series_chg_7d_pct", None)
+                a["chg_7d_pct"] = rolling
+                if wk is not None:
+                    a["series_chg_7d_pct"] = wk
+        return vis(home.since(p, {}))
+    guarded(fails, "Where Bitcoin stands says what the week came to, from the stored daily closes and never the rolling seven days",
+            lambda: "Over the past week Bitcoin is down 3.6% , by its daily closes." in stands(-3.6) and "4.99" not in stands(-3.6) and "5.0%" not in stands(-3.6))
+    guarded(fails, "SYNTHETIC: a week up says up, a week that came to nothing says level, and the 200-day still leads",
+            lambda: "Bitcoin is up 2.0% , by its daily closes." in stands(2.04) and "Bitcoin is level, by its daily closes." in stands(-0.04)
+            and stands(2.04).index("200-day average") < stands(2.04).index("Over the past week"))
+    guarded(fails, "SYNTHETIC: with no week on file the line is not drawn, and the lines beside it stand",
+            lambda: "past week" not in stands(None) and "200-day average" in stands(None) and "of the whole market" in stands(None))
     guarded(fails, "Coming up: the next ten days in order, then the next jobs report, inflation report and Fed decision, each with its time",
             lambda: [x in c for x in ("Wed, Dec 16 Retail sales 8:30 AM", "Wed, Dec 23 The Fed's inflation gauge (PCE) 8:30 AM", "Thu, Dec 24 US stock markets close early 1:00 PM",
                                       "Fri, Jan 8 Jobs report 8:30 AM", "Wed, Jan 13 Inflation report (CPI) 8:30 AM", "Wed, Jan 27 The Fed's rate decision 2:00 PM")] == [True] * 6

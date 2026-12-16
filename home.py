@@ -612,9 +612,9 @@ def gap_bar(gap):
 
 def since(pulse, deltas, card=""):
     """Where Bitcoin stands (Sprint 6.2; Sprint 9.5): the card that used to open the page (the week's chart,
-    the 24-hour range, the other coins), then Bitcoin against its 200-day average, then Bitcoin's share of
-    the whole market. No day change here: Bitcoin's prints on the tape's line only, the whole market's
-    beside the other coins, and Fear & Greed's in the sentiment block."""
+    the 24-hour range, the other coins), then Bitcoin against its 200-day average, then what the week came
+    to, then Bitcoin's share of the whole market. No day change here: Bitcoin's prints on the tape's line
+    only, the whole market's beside the other coins, and Fear & Greed's in the sentiment block."""
     import site_build as sb
     import snapshot
     rows = []
@@ -628,6 +628,15 @@ def since(pulse, deltas, card=""):
                     f'{"above" if gap >= 0 else "below"} its 200-day average of '
                     f'<span class="h-d">{_e(sb._price_fmt(sma))}</span>{thru}.'
                     f'{gap_bar(gap)}</li>')
+    # THE WEEK IN ONE FIGURE (16 December 2026; Jack: "for a weekly standpoint"). The chart above is the week, and no number
+    # on the page said what it came to. It is the stored closes' own week (snapshot.series_windows), the figure the desk's
+    # text prints and the same series as the chart and the 200-day, so the line above dates it. Never the rolling seven days
+    # of /coins/markets, which ends at the read: the two were 1.4 points apart on December 15.
+    wk = btc.get("series_chg_7d_pct")
+    if isinstance(wk, (int, float)):
+        came = ("level" if round(abs(wk), 1) == 0 else
+                f'{"up" if wk > 0 else "down"} <span class="h-d">{abs(wk):.1f}%</span>')
+        rows.append(f'<li>Over the past week Bitcoin is {came}, by its daily closes.</li>')
     mkt = (pulse or {}).get("market") or {}
     dom = mkt.get("btc_dominance_pct")
     if isinstance(dom, (int, float)):

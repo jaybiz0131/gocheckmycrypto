@@ -283,6 +283,9 @@ def _mask_band(h):
     # C-DONE (Jack, 24 November 2026): a day with nothing dated draws no block (9.5 printed "Nothing scheduled."); cut on both sides,
     # scripts/cdone_test.py group 6 holds the dated block to account
     h = h.replace('<section class="h-b h-today" data-block="today"><h2 class="h-h">Today</h2><p class="h-cal-none">Nothing scheduled.</p></section>', "")
+    # 16 December 2026 (Jack: "for a weekly standpoint"): one line under the week's chart says what the week came to; cut on both
+    # sides, scripts/macro_test.py group 6 holds it to account
+    h = re.sub(r"<li>Over the past week Bitcoin is .*?</li>", "", h)
     # SPRINT A: the withheld whole-market change reads "no 24h figure" (was the bare word "unchecked")
     return h.replace(">no 24h figure</span>", ">unchecked</span>")
 
