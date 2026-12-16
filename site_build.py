@@ -6696,7 +6696,7 @@ def flows_chart_svg(by_asset, narrow=False):
     SYM_W, VAL_W, GAP = 64, 118, 10
     if narrow:      # Sprint 9.5: the phone geometry (NARROW_FS-unit labels in a NARROW_W box)
         W, row_h, bar_h = NARROW_W, 40, 18
-        SYM_W, VAL_W, GAP = 42, 60, 8
+        SYM_W, VAL_W, GAP = 42, 98, 8     # 98 units hold "+$296.0M off"; at 60 the longest bar ran under it
     bar_l, bar_r = SYM_W, W - VAL_W
     cx = (bar_l + bar_r) / 2
     half = (bar_r - bar_l) / 2 - GAP
@@ -6709,8 +6709,8 @@ def flows_chart_svg(by_asset, narrow=False):
              f'style="max-width:100%;height:auto">']
     # axis labels + zero line
     if narrow:
-        parts.append(f'<text x="{cx-8:.0f}" y="20" text-anchor="end" class="ax">&#8592; onto exchanges</text>')
-        parts.append(f'<text x="{cx+8:.0f}" y="20" text-anchor="start" class="ax">off exchanges &#8594;</text>')
+        parts.append(f'<text x="{cx-8:.0f}" y="20" text-anchor="end" class="ax">&#8592; onto</text>')
+        parts.append(f'<text x="{cx+8:.0f}" y="20" text-anchor="start" class="ax">off &#8594;</text>')
     else:
         parts.append(f'<text x="{cx-12:.0f}" y="20" text-anchor="end" class="ax">&#8592; onto exchanges (sell pressure)</text>')
         parts.append(f'<text x="{cx+12:.0f}" y="20" text-anchor="start" class="ax">off exchanges (accumulation) &#8594;</text>')
@@ -6781,6 +6781,19 @@ def whale_window(flows):
                     f"window. " + sentence)
     return {"inflows": ins, "outflows": outs, "moves": ins + outs, "count": n,
             "window": win, "net": net, "sentence": sentence}
+
+
+def left_out_words(history):
+    """What the weekly bars leave out, in words, from the file's own weeks; "" for a file written before it recorded them."""
+    weeks = [w for w in history or [] if isinstance(w.get("set_apart_usd"), (int, float))]
+    if not weeks:
+        return ""
+    top = max(weeks, key=lambda w: w["set_apart_usd"])
+    said = " An exchange moving coins between its own wallets is not counted."
+    if top["set_apart_usd"] > 0:
+        said += (f" Nor are coins moved between an exchange's cold storage and a wallet with no name on it: "
+                 f"{fmt_usd(top['set_apart_usd'])} in the week ending {top.get('week_ending')}, the most of these weeks.")
+    return said
 
 
 def render_flows(flows, dateline):
@@ -6864,6 +6877,7 @@ def render_flows(flows, dateline):
 
     move_rows = _move_rows(ww["inflows"])
     out_rows = _move_rows(ww["outflows"])
+    apart_rows = _move_rows((flows.get("set_apart") or {}).get("moves") or [])
     _kind_rows = flows.get("by_exchange_kind")
     if _kind_rows:
         # SPRINT B, B1: one row per exchange and class, so the stablecoin and volatile tiles are sums of rows on this table
@@ -6943,7 +6957,7 @@ def render_flows(flows, dateline):
             f'{w.get("moves", 0)} exchange-size moves') for w in flows.get("history", [])],
           aria="Weekly net exchange flow, last 13 weeks", compact=True, fmt=flow_tag, partial_last=True)}</div>
       <p class="pc-note" style="margin-top:8px">Weekly net flow for volatile assets, calendar weeks ending Saturday (Eastern),
-      newest first. The newest bar, drawn hatched, is the week to date: it is still filling in and will change.</p>''' if flows.get("history") else ""}
+      newest first. The newest bar, drawn hatched, is the week to date: it is still filling in and will change.{esc(left_out_words(flows.get("history")))}</p>''' if flows.get("history") else ""}
       {f'''<div class="sec-head" style="margin-top:18px"><h2>By exchange</h2><span class="bar"></span></div>
       {fit_toggle("fit-ex")}<div class="movetable fit-tbl" tabindex="0" role="region" aria-label="Net flow by exchange (scrollable)"><table>
         <thead><tr><th><span class="sr-only">Exchange</span></th><th class="xs-x">Onto exchange</th><th class="xs-x">Off exchange</th><th>Net</th></tr></thead>
@@ -6956,6 +6970,10 @@ def render_flows(flows, dateline):
       <div class="movetable" tabindex="0" role="region" aria-label="Biggest moves onto exchanges (scrollable)"><table><tbody>{move_rows or '<tr><td class=mut>None in window.</td></tr>'}</tbody></table></div>
       <div class="sec-head"><h2>Biggest moves off exchanges</h2><span class="bar"></span></div>
       <div class="movetable" tabindex="0" role="region" aria-label="Biggest moves off exchanges (scrollable)"><table><tbody>{out_rows or '<tr><td class=mut>None in window.</td></tr>'}</tbody></table></div>
+      {f'''<div class="sec-head"><h2>Listed, not counted</h2><span class="bar"></span></div>
+      <div class="movetable" tabindex="0" role="region" aria-label="Moves between an exchange's cold storage and a wallet with no name (scrollable)"><table><tbody>{apart_rows}</tbody></table></div>
+      <p class="pc-note" style="margin-top:6px">Coins moved between an exchange&rsquo;s cold storage and a wallet with no name on it. Cold storage is the
+      exchange&rsquo;s own, so these are in none of the totals here.</p>''' if apart_rows else ""}
     </div>
   </div>
 
@@ -7236,8 +7254,9 @@ def flow_ledger(rows, aria="", compact=False, fmt=None, partial_last=False):
     out = [f'<div class="ledger{" compact" if compact else ""}" role="img" aria-label="{esc(aria)}">']
     for _i, (label, val, tip) in enumerate(reversed(rows)):
         part = partial_last and _i == 0
+        lab = esc(label)
         if part:
-            label = f"{label} (week to date)"
+            lab += ' <span class="ld-part">(week to date)</span>'     # on its own line: beside the date it ran under the bar
             tip = f"{tip}, week to date" if tip else "week to date"
         pct = abs(val) / max_abs * 50
         side = "pos" if val >= 0 else "neg"
@@ -7245,7 +7264,7 @@ def flow_ledger(rows, aria="", compact=False, fmt=None, partial_last=False):
                  f"right:50%;width:{pct:.1f}%")
         tip_attr = f' title="{esc(tip)}"' if tip else ""
         out.append(
-            f'<div class="lrow"{tip_attr}><span class="ldate">{esc(label)}</span>'
+            f'<div class="lrow"{tip_attr}><span class="ldate">{lab}</span>'
             f'<span class="ltrack"><span class="lbar {side}{" partial" if part else ""}" style="{style}"></span></span>'
             f'<span class="lval {"up" if val >= 0 else "down"}">'
             f'{esc(fmt(val) if fmt else ("+" if val >= 0 else "") + fmt_usd(val))}</span></div>')

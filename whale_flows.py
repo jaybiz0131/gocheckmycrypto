@@ -13,11 +13,14 @@ was retired behind paid plans -- see DEVIATIONS D7). The archive names owners ("
 "unknown wallet"), so exchanges are identified by a curated name list in common.py, and only
 the very large transfers Whale Alert posts publicly (roughly $50M+) appear.
 
-CLASSIFICATION (owner names matched against common.KNOWN_EXCHANGES):
+CLASSIFICATION (owner names matched against common.KNOWN_EXCHANGES, read from the address labels inside each alert where
+it has them: common._whale_parties):
   wallet/unknown -> exchange   = INFLOW  (money onto an exchange; potential sell pressure)
   exchange -> wallet/unknown   = OUTFLOW (money off an exchange; accumulation / self-custody)
-  exchange -> exchange         = INTERNAL (ignored; not directional signal)
+  exchange -> exchange         = INTERNAL (ignored; not directional signal, and most of it is one exchange's own wallets)
   wallet -> wallet             = WALLET  (ignored; no exchange involved)
+  an exchange's cold storage <-> a wallet with no name
+                               = RESERVE (listed apart, never counted: cold storage is the exchange's own)
   net_usd per asset = outflow - inflow   (positive = net leaving exchanges = accumulation)
 
 This is a HEURISTIC and market data, not news and not advice. Exchange labels come from Whale
@@ -52,6 +55,8 @@ def classify(txn):
     ft = (txn.get("from", {}) or {}).get("owner_type", "")
     tt = (txn.get("to", {}) or {}).get("owner_type", "")
     f_ex, t_ex = ft == "exchange", tt == "exchange"
+    if f_ex != t_ex and txn.get("reserve"):
+        return "reserve"
     if t_ex and not f_ex:
         return "inflow"
     if f_ex and not t_ex:
@@ -64,7 +69,8 @@ def classify(txn):
 # Stablecoins invert the signal: a stablecoin moving ONTO an exchange is buying power arriving
 # (dry powder), not sell pressure. So we score the sell-pressure/accumulation signal on volatile
 # assets only, and report stablecoin exchange inflow separately as incoming buying power.
-STABLES = {"USDT", "USDC", "DAI", "BUSD", "TUSD", "FDUSD", "USDE", "PYUSD", "USDD", "GUSD"}
+STABLES = {"USDT", "USDC", "DAI", "BUSD", "TUSD", "FDUSD", "USDE", "PYUSD", "USDD", "GUSD",
+           "USDS", "SUSDS", "RLUSD", "USD1"}   # the four the archive carried in 2026 and the volatile total was counting
 
 
 def analyze(txns, window_hours, top_assets=6, top_moves=6, example=False, date=None):
@@ -74,13 +80,20 @@ def analyze(txns, window_hours, top_assets=6, top_moves=6, example=False, date=N
     counted = 0
     inflow_moves = []
     outflow_moves = []
+    apart = []
     exchanges = {}
     ex_kind = {}   # SPRINT B, B1: (exchange, "stablecoins"|"volatile") -> in/out, so the tiles can be summed from rows
     for t in txns:
         kind = classify(t)
         sym = (t.get("symbol") or "?").upper()
         usd = float(t.get("amount_usd") or 0)
-        if kind in ("internal", "wallet"):
+        if kind == "reserve":
+            apart.append({"symbol": sym, "usd": round(usd),
+                          "from": venues.canonical((t.get("from", {}) or {}).get("owner") or "unknown wallet"),
+                          "to": venues.canonical((t.get("to", {}) or {}).get("owner") or "unknown wallet"),
+                          "blockchain": t.get("blockchain", ""), "hash": t.get("hash", ""),
+                          "ts": float(t.get("timestamp") or 0)})
+        if kind in ("internal", "wallet", "reserve"):
             continue
         counted += 1
         is_stable = sym in STABLES
@@ -182,8 +195,11 @@ def analyze(txns, window_hours, top_assets=6, top_moves=6, example=False, date=N
         "by_exchange_kind": kind_rows,
         "top_inflows": inflow_moves[:top_moves],
         "top_outflows": outflow_moves[:top_moves],
-        "note": ("Data: Whale Alert public alert archive; exchanges identified by name, and only "
-                 "the very large transfers Whale Alert posts (roughly $50M+) appear. For volatile "
+        "set_apart": {"usd": sum(m["usd"] for m in apart), "count": len(apart),
+                      "moves": sorted(apart, key=lambda m: -m["usd"])[:top_moves]},
+        "note": ("Data: Whale Alert public alert archive; exchanges identified by the name on each "
+                 "address, and only the very large transfers Whale Alert posts (roughly $50M+) "
+                 "appear. An exchange moving coins between its own wallets is not counted. For volatile "
                  "assets, coins moving onto exchanges can precede selling and coins moving off "
                  "suggests accumulation or self-custody. Stablecoins are the opposite: onto an "
                  "exchange is money staged to buy, so they are scored separately. Market data, "
@@ -388,7 +404,7 @@ def weekly_history(txns, weeks=HISTORY_WEEKS, now=None):
     now = now or _time.time()
     today = datetime.fromtimestamp(now, et).date()
     cur_end = today + timedelta(days=(5 - today.weekday()) % 7)      # Monday=0, Saturday=5
-    buckets = [{"net_usd": 0.0, "moves": 0} for _ in range(weeks)]
+    buckets = [{"net_usd": 0.0, "moves": 0, "apart": 0.0} for _ in range(weeks)]
     for t in txns:
         d = datetime.fromtimestamp(float(t.get("timestamp") or 0), et).date()
         e = d + timedelta(days=(5 - d.weekday()) % 7)
@@ -399,6 +415,10 @@ def weekly_history(txns, weeks=HISTORY_WEEKS, now=None):
         if kind in ("internal", "wallet"):
             continue
         b = buckets[idx]
+        if kind == "reserve":
+            if (t.get("symbol") or "").upper() not in STABLES:
+                b["apart"] += float(t.get("amount_usd") or 0)
+            continue
         b["moves"] += 1
         if (t.get("symbol") or "").upper() in STABLES:
             continue  # stables are scored separately on the board; the trend is volatile-only
@@ -408,7 +428,7 @@ def weekly_history(txns, weeks=HISTORY_WEEKS, now=None):
     for i in range(weeks - 1, -1, -1):
         end = (cur_end - timedelta(days=7 * i)).strftime("%b %d")
         out.append({"week_ending": end, "net_usd": round(buckets[i]["net_usd"]),
-                    "moves": buckets[i]["moves"]})
+                    "moves": buckets[i]["moves"], "set_apart_usd": round(buckets[i]["apart"])})
     return out
 
 

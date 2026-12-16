@@ -5610,6 +5610,46 @@ def _consistency_gate_canary():
     _check(cg.is_blocking(_c, None, _paths), fails,
            "consistency gate: with git unavailable every conflict must block")
 
+    # A BRIEF LOSES THE SENTENCE, NOT THE EVENING (15 December 2026). Sunday, December 13 had no Brief: a whale sentence
+    # collided with the board and the whole Brief was withheld. The Brief here is the one published December 12, which makes
+    # the same claim in its key fact, beside a board reading the other way over two days.
+    import shutil
+    import tempfile
+    real = json.load(open(os.path.join(HERE, "site", "content", "2026-12-12-evening-brief.json"), encoding="utf-8"))
+
+    def gate(**changes):
+        """(the Brief left on disk or None, withheld, still blocking) after the gate runs on it and that board."""
+        tmp = tempfile.mkdtemp()
+        was = cg.HERE, cg.CONTENT, cg.DATA, cg._snapshot_dir
+        try:
+            cg.HERE, cg.CONTENT, cg.DATA = tmp, os.path.join(tmp, "site", "content"), os.path.join(tmp, "site", "data")
+            cg._snapshot_dir = lambda *a, **k: None
+            os.makedirs(cg.CONTENT)
+            os.makedirs(cg.DATA)
+            fp = os.path.join(cg.CONTENT, "2026-12-12-evening-brief.json")
+            json.dump(dict(real, published_utc=today, **changes), open(fp, "w", encoding="utf-8"), indent=2)
+            json.dump({"volatile": {"direction": "onto exchanges"}, "window_hours": 48}, open(os.path.join(cg.DATA, "flows.json"), "w"))
+            mine, paths = {"site/content/2026-12-12-evening-brief.json"}, cg.surface_paths()
+            left, out = cg._quarantine(cg._blocking_now(mine, paths), mine, paths)
+            return (json.load(open(fp, encoding="utf-8")) if os.path.exists(fp) else None), out, left
+        finally:
+            cg.HERE, cg.CONTENT, cg.DATA, cg._snapshot_dir = was
+            shutil.rmtree(tmp, ignore_errors=True)
+    got, out, left = gate()
+    _check(got and not out and not left and "off exchanges" not in got["key_fact"], fails,
+           "consistency gate: one whale sentence still costs the evening its Brief")
+    _check(got and got["bottom_line"] == real["bottom_line"] and got["body"] == real["body"] and got["title"] == real["title"],
+           fails, "consistency gate: cutting one sentence changed another part of the Brief")
+    claim = "Whales moved $22.9 billion in bitcoin off exchanges."
+    got, out, left = gate(bottom_line=claim, key_fact="")
+    _check(got is None and out == ["story:evening-brief-2026-12-12"] and not left, fails,
+           "consistency gate: a Brief whose whole Bottom Line is the claim must be withheld, not emptied")
+    got, out, left = gate(title=claim, key_fact="")
+    _check(got is None and out and not left, fails, "consistency gate: a claim in the title cannot be cut around")
+    got, out, left = gate(dek=claim, key_fact="", bottom_line="Extreme Fear dominates the market. Funding is negative.")
+    _check(got and got["dek"] == "Extreme Fear dominates the market.", fails,
+           "consistency gate: a dek that was only the claim is left empty")
+
     return fails
 
 
@@ -5741,6 +5781,58 @@ def _whale_flow_canary():
     _check(btc and btc["net_usd"] < 0, fails, "whale canary: BTC should be net onto exchanges (negative)")
     _check(all(a["symbol"] not in whale_flows.STABLES for a in r["by_asset"]), fails,
            "whale canary: a stablecoin leaked into the volatile by_asset chart")
+    # WHOSE WALLET IT WAS (15 December 2026): the archive's own alerts from the week the board drew as $22.79 billion leaving
+    # exchanges. Seventeen are an exchange's own two wallets by the labels inside them, eleven run between an exchange's cold
+    # storage and a wallet with no name, and ten are money crossing an exchange's door. The totals were worked out twice, here
+    # and by a separate program in a browser over the whole archive, and agree.
+    import collections
+    import datetime as _dt
+    alerts = json.load(open(os.path.join(HERE, "fixtures", "whales", "alerts_2026-12.json"), encoding="utf-8"))["alerts"]
+
+    def read(rows):
+        tx = [t for a in rows for t in common._whale_alert_to_txns(a)]
+        return tx, whale_flows.analyze(tx, 168), collections.Counter(whale_flows.classify(t) for t in tx)
+    tx, r, kinds = read(alerts)
+    _check(kinds == {"internal": 17, "reserve": 11, "outflow": 5, "inflow": 5}, fails,
+           f"whale canary: the December week's 38 alerts are sorted as {dict(kinds)}, not 17 own, 11 reserve, 5 out and 5 in")
+    _check(r["volatile"]["net_usd"] == 60244168 and r["txn_count"] == 10, fails,
+           f"whale canary: the December week nets {r['volatile']['net_usd']} over {r['txn_count']} moves, not 60244168 over 10")
+    _check((r["set_apart"]["usd"], r["set_apart"]["count"]) == (12369352717, 11), fails,
+           f"whale canary: set apart {r['set_apart']['usd']} in {r['set_apart']['count']}, not 12369352717 in 11")
+    wk = whale_flows.weekly_history(tx, now=_dt.datetime(2026, 12, 15, 23, tzinfo=_dt.timezone.utc).timestamp())[-2]
+    _check(wk == {"week_ending": "Dec 12", "net_usd": 60244168, "moves": 10, "set_apart_usd": 12369352717}, fails,
+           f"whale canary: the week's bar is {wk}")
+    _check(not any(m["from"] == "Binance" for m in r["top_outflows"]), fails,
+           "whale canary: Binance's move to its own cold wallets is listed as a withdrawal")
+    _tx, bare, _k = read([dict(a, transaction={}) for a in alerts])
+    _check(bare["volatile"]["net_usd"] == 23701351387 and not bare["set_apart"]["count"], fails,
+           "whale canary: an alert with no addresses inside it is no longer read by its headline names")
+    # SYNTHETIC: one transfer whose labels place 600 of 1,000 coins on Coinbase counts the 600
+    part = {"timestamp": 1, "from": "unknown wallet", "to": "unknown wallet", "amounts": [{"symbol": "BTC", "amount": 1000, "value_usd": 100}],
+            "transaction": {"sub_transactions": [{"symbol": "BTC", "inputs": [{"amount": "1000"}], "outputs": [
+                {"amount": "600", "owner": "coinbase", "owner_type": "exchange"}, {"amount": "400"}]}]}}
+    _tx, half, _k = read([part])
+    _check(half["volatile"]["inflow_usd"] == 60, fails,
+           f"whale canary: 600 of 1,000 coins reached Coinbase and the board counts {half['volatile']['inflow_usd']} of 100")
+    # SYNTHETIC: coins one exchange sent to another keep both names, so the news desk's line about them is right
+    cross = dict(part, **{"from": "kraken"}, transaction={"sub_transactions": [{"symbol": "BTC", "inputs": [
+        {"amount": "1000", "owner": "kraken", "owner_type": "exchange"}], "outputs": [
+        {"amount": "1000", "owner": "binance", "owner_type": "exchange"}]}]})
+    t2 = common._whale_alert_to_txns(cross)[0]
+    _check((t2["from"]["owner"], t2["to"]["owner"], whale_flows.classify(t2)) == ("kraken", "binance", "internal"), fails,
+           f"whale canary: coins sent from Kraken to Binance read as {t2['from']['owner']} to {t2['to']['owner']}")
+    _tx, usds, _k = read([dict(part, amounts=[{"symbol": "USDS", "amount": 1000, "value_usd": 100}], to="binance", transaction={})])
+    _check(usds["volatile"]["inflow_usd"] == 0, fails, "whale canary: USDS, a dollar stablecoin, counts as a volatile coin")
+    # what the page says it leaves out comes from the file's own weeks, and a file from before the rule says nothing
+    import site_build as _sb
+    _check(_sb.left_out_words([{"week_ending": "Dec 12", "net_usd": 22789767848, "moves": 98}]) == "", fails,
+           "whale canary: weeks counted the old way are described as leaving an exchange's own moves out")
+    said = _sb.left_out_words([{"week_ending": "Dec 05", "set_apart_usd": 431406244}, wk])
+    _check("$12.37B in the week ending Dec 12" in said, fails, f"whale canary: the page says {said!r}")
+    with_rows = _sb.render_flows(dict(r, history=[wk]), "x")
+    without = _sb.render_flows(dict(r, history=[wk], set_apart={"usd": 0, "count": 0, "moves": []}), "x")
+    _check("Listed, not counted" in with_rows and "Listed, not counted" not in without, fails,
+           "whale canary: the moves set apart are not listed, or the heading stands over nothing")
     return fails
 
 

@@ -1328,9 +1328,11 @@ def whales(flows):
            f'aria-label="Weekly whale net, {len(bars)} weeks, week ending {_e(first)} to '
            f'{_e(last)}"><line x1="0" y1="75" x2="600" y2="75"/>{rects}</svg>')
     n = len(bars)
+    # said only of weeks counted that way (15 December 2026): a file written before the rule carries no such field
+    own = " An exchange moving its own coins is not counted." if "set_apart_usd" in hist[-1] else ""
     return _block("whales", f'<p class="h-sub">{n} weeks, week ending {_e(first)} to '
                             f'{_e(last)}. <a href="/flows.html">{_e(_tn("flows"))}</a></p>{svg}'
-                            f'<p class="h-sign">{_e(SIGN_LINE)} Source: Whale Alert public '
+                            f'<p class="h-sign">{_e(SIGN_LINE)}{own} Source: Whale Alert public '
                             f'archive.</p>', f"Whales, {n} weeks")
 
 

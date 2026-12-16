@@ -350,6 +350,86 @@ def _whale_owner(name):
             "owner_type": "exchange" if is_exchange else "unknown"}
 
 
+# WHOSE WALLET IT WAS (15 December 2026). An alert's `from` and `to` are the names Whale Alert had the minute it posted, and
+# they are never rewritten. The transfer inside the alert carries a label on every address, and those are kept current. The
+# desk read only the first pair. On December 6 Binance moved its bitcoin to new cold wallets of its own, as it had announced
+# the day before; the alerts say "binance to unknown wallet", the addresses inside them say binance to binance, and the
+# Whale Watch board counted $15.7 billion of it as withdrawn. It was not one event: of the 2,297 transfers the board read as
+# volatile coins crossing an exchange's door from April 2 to December 15, 707 were an exchange moving its own coins.
+_SAME_HOUSE = {"okex": "okx", "cryptocom": "crypto.com", "huobi": "htx"}
+
+
+def exchange_house(name):
+    """The exchange behind a feed name ("coinbase institutional" and "coinbase" are one house), or ""."""
+    n = (name or "").strip().lower()
+    hit = next((x for x in KNOWN_EXCHANGES if x in n), "")
+    return _SAME_HOUSE.get(hit, hit)
+
+
+def _whale_side(alert, symbol, side):
+    """One side of a transfer as its address labels have it: ({house: coins, "" for no exchange}, {house: coins in its
+    cold storage}, {house: the feed's own name for it})."""
+    held, cold, names = {}, {}, {}
+    for st in (alert.get("transaction") or {}).get("sub_transactions") or []:
+        if (st.get("symbol") or "").upper() != (symbol or "").upper():
+            continue
+        for a in st.get(side) or []:
+            try:
+                amt = float(a.get("amount") or 0)
+            except (TypeError, ValueError):
+                continue
+            h = exchange_house(a.get("owner"))
+            held[h] = held.get(h, 0.0) + amt
+            if h:
+                names.setdefault(h, a.get("owner"))
+                if a.get("address_type") == "cold_wallet":
+                    cold[h] = cold.get(h, 0.0) + amt
+    return held, cold, names
+
+
+def _whale_parties(alert, amt):
+    """(from, to, share, reserve) for one amount of one alert, read from the address labels where the alert has them.
+
+    An exchange's change and its own wallets are told apart by what reached anyone else: when less than half the amount did,
+    the exchange moved its own coins, and both sides carry its name. `share` is how much of the amount the labels place with
+    the side they named. `reserve` marks a transfer between an exchange's COLD STORAGE and a wallet with no name on it. A
+    customer is paid from a hot wallet and pays into a deposit address; cold storage is the exchange's own, so such a move is
+    listed and never counted, until somebody puts a name on the other wallet."""
+    frm, to = _whale_owner(alert.get("from")), _whale_owner(alert.get("to"))
+    total = float(amt.get("amount") or 0)
+    ins, ins_cold, in_names = _whale_side(alert, amt.get("symbol"), "inputs")
+    outs, outs_cold, out_names = _whale_side(alert, amt.get("symbol"), "outputs")
+    if not total or not ins or not outs or alert.get("transaction_type", "transfer") != "transfer":
+        return frm, to, 1.0, False
+    f, t = exchange_house(frm["owner"]), exchange_house(to["owner"])
+    if f and t:
+        return frm, to, 1.0, False
+    half, share = total / 2, 1.0
+    if not f:
+        top = max(ins, key=ins.get)
+        if top and ins[top] >= sum(ins.values()) / 2:
+            f, frm = top, _whale_owner(in_names[top])
+    if f:
+        elsewhere = sum(v for h, v in outs.items() if h != f)
+        if elsewhere < half:
+            return frm, _whale_owner(frm["owner"]), 1.0, False
+        if not t:
+            named = {h: v for h, v in outs.items() if h and h != f}
+            top = max(named, key=named.get) if named else ""
+            if top and named[top] >= half:
+                t, to = top, _whale_owner(out_names[top])
+        share = min(1.0, elsewhere / total)
+    elif not t:
+        named = {h: v for h, v in outs.items() if h}
+        top = max(named, key=named.get) if named else ""
+        if top and named[top] >= half:
+            t, to = top, _whale_owner(out_names[top])
+            share = min(1.0, named[top] / total)
+    reserve = bool((f and not t and ins_cold.get(f, 0.0) >= ins.get(f, 0.0) / 2 > 0)
+                   or (t and not f and outs_cold.get(t, 0.0) >= outs.get(t, 0.0) / 2 > 0))
+    return frm, to, share, reserve
+
+
 def _whale_alert_to_txns(alert):
     """Map one archive alert to the pipeline's canonical transaction dicts (one per amount)."""
     tx_hash = ""
@@ -358,20 +438,20 @@ def _whale_alert_to_txns(alert):
         if m:
             tx_hash = m.group(1)
             break
-    frm = _whale_owner(alert.get("from"))
-    to = _whale_owner(alert.get("to"))
     txns = []
     for amt in alert.get("amounts", []) or []:
+        frm, to, share, reserve = _whale_parties(alert, amt)
         txns.append({
             "timestamp": alert.get("timestamp", 0),
             "blockchain": alert.get("blockchain", ""),
             "transaction_type": alert.get("transaction_type", "transfer"),
             "hash": tx_hash,
             "symbol": amt.get("symbol") or "?",
-            "amount": amt.get("amount", 0),
-            "amount_usd": amt.get("value_usd", 0),
+            "amount": float(amt.get("amount") or 0) * share if share < 1 else amt.get("amount", 0),
+            "amount_usd": float(amt.get("value_usd") or 0) * share if share < 1 else amt.get("value_usd", 0),
             "from": frm,
             "to": to,
+            "reserve": reserve,
             "text": alert.get("text", ""),
         })
     return txns
