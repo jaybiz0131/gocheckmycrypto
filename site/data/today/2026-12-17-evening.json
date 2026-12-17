@@ -1,0 +1,183 @@
+{
+ "date_et": "2026-12-17",
+ "slot": "evening",
+ "published_utc": "2026-12-17T23:16:11Z",
+ "first_utc": "2026-12-17T23:16:11Z",
+ "direction": "up",
+ "direction_basis": "et_day",
+ "title": "Why is crypto up today? Thursday, December 17, 2026",
+ "h1": "Why is crypto up today? Thursday, December 17, 2026",
+ "stamp_label": "Evening Brief, 6:16 PM ET",
+ "composed_utc": "2026-12-17T23:16:58Z",
+ "board_stamp_et": "6:13 PM ET on Dec 17",
+ "answer": [
+  "On Thursday, December 17, Bitcoin was up 1.75% since midnight ET, to $45,498.",
+  "Over the last 24 hours it was up 3.58%.",
+  "Ether was up 8.15% over the same 24 hours.",
+  "Among the Top 100, WLD gained 17.46% and PIEVERSE lost 16.39% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 45498,
+  "chg": 3.58,
+  "chg_day": 1.75
+ },
+ "eth": {
+  "price": 1465.51,
+  "chg": 8.15
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "WLD",
+   "name": "Worldcoin",
+   "chg": 17.46,
+   "slug": "wld"
+  },
+  {
+   "symbol": "ENA",
+   "name": "Ethena",
+   "chg": 17.33,
+   "slug": "ena"
+  },
+  {
+   "symbol": "SKY",
+   "name": "Sky",
+   "chg": 16.65,
+   "slug": "sky"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "chg": -16.39,
+   "slug": "pieverse"
+  },
+  {
+   "symbol": "LEO",
+   "name": "LEO Token",
+   "chg": -2.21,
+   "slug": "leo"
+  },
+  {
+   "symbol": "TRX",
+   "name": "TRON",
+   "chg": -0.47,
+   "slug": "trx"
+  }
+ ],
+ "reported": [
+  {
+   "line": "Block Inc. agreed to pay $964.4 million to DOJ for Cash App anti-money laundering violations that enabled fraud and illicit bitcoin flows.",
+   "time": "4:47 PM ET",
+   "source_count": 3,
+   "primary": true,
+   "links": [
+    {
+     "outlet": "justice.gov",
+     "url": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted"
+    },
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations"
+    },
+    {
+     "outlet": "decrypt.co",
+     "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures"
+    }
+   ]
+  },
+  {
+   "line": "EU expanded Russia sanctions to ban crypto transactions with Kyrgyzstan-based platforms linked to sanctions evasion; KuCoin plans legal challenge.",
+   "time": "11:09 AM ET",
+   "source_count": 3,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package"
+    },
+    {
+     "outlet": "theblock.co",
+     "url": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938"
+    },
+    {
+     "outlet": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms"
+    }
+   ]
+  },
+  {
+   "line": "OCC began accepting stablecoin license applications December 14; issuers seeking waivers to operate under GENIUS Act face practical January 15 filing deadline.",
+   "time": "2:25 PM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "DL News",
+     "url": "https://www.dlnews.com/articles/regulation/occ-opens-stablecoin-licensing-under-genius-act/"
+    }
+   ]
+  },
+  {
+   "line": "Brazil's Senate passed bill requiring crypto exchanges to segregate customer funds from company assets, ensuring funds return to customers on bankruptcy.",
+   "time": "9:25 AM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/news/brazil-senate-passes-bill-to-ring-fence"
+    },
+    {
+     "outlet": "cointelegraph.com",
+     "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -281.6,
+   "window": "one trading day, 16 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:13 PM ET on Dec 17",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 338586,
+   "shorts": 0,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Dec 17",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0065,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Dec 17",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 8,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:13 PM ET on Dec 17",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}

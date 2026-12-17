@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-17T15:11:21Z",
+ "checked_utc": "2026-12-17T23:16:50Z",
  "sources": [
   {
    "name": "SEC Press Releases",
@@ -52,7 +52,7 @@
    "tier": "major",
    "state": "OK",
    "detail": "HTTP 200",
-   "items": 36,
+   "items": 35,
    "newest_age_h": null,
    "lane_state": "OK"
   },
@@ -204,11 +204,11 @@
    "kind": "rss",
    "url": "https://u.today/rss",
    "tier": "mixed",
-   "state": "OK",
-   "detail": "HTTP 200",
-   "items": 96,
+   "state": "CHALLENGED",
+   "detail": "HTTP 403",
+   "items": 0,
    "newest_age_h": null,
-   "lane_state": "OK"
+   "lane_state": "CHALLENGED"
   },
   {
    "name": "The Daily Hodl",

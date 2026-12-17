@@ -1,19 +1,51 @@
 {
  "what": "the day's ranked clusters, in the desk's own one line, sources counted and linked (Jack, 5 October 2026)",
  "what_a_wire_line_is": "Each line is the desk's own one-line summary of a story it ranked, with its sources counted and linked. It is not a story the desk wrote or checked; only the item with a badge was checked.",
- "ranked_utc": "2026-12-16T23:13:33Z",
- "ranked_et": "6:13 PM ET on Dec 16",
- "refreshed_utc": "2026-12-17T13:18:36Z",
- "refreshed_et": "8:18 AM ET on Dec 17",
- "refreshes": 1,
- "snapshot_stamp_utc": "2026-12-16T23:13:12Z",
+ "ranked_utc": "2026-12-17T23:14:17Z",
+ "ranked_et": "6:14 PM ET on Dec 17",
+ "refreshed_utc": "2026-12-17T23:14:17Z",
+ "refreshed_et": "6:14 PM ET on Dec 17",
+ "refreshes": 0,
+ "snapshot_stamp_utc": "2026-12-17T23:13:56Z",
  "items": [
   {
-   "rank": 5,
-   "id": "c003",
-   "line": "Sen. Sherrod Brown, a known crypto critic, was elected to chair the Senate Agriculture Committee, which oversees CFTC and crypto/prediction market regulation.",
+   "rank": 1,
+   "id": "c001",
+   "line": "Block Inc. agreed to pay $964.4 million to DOJ for Cash App anti-money laundering violations that enabled fraud and illicit bitcoin flows.",
    "titles": [
-    "U.S. Senator Sherrod Brown wins leadership of Senate panel overseeing CFTC"
+    "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations"
+   ],
+   "board_reading": "Bitcoin price",
+   "source_count": 3,
+   "primary": true,
+   "standing": "corroborated",
+   "links": [
+    {
+     "url": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted",
+     "outlet": "justice.gov",
+     "primary": true
+    },
+    {
+     "url": "https://www.coindesk.com/policy/2026/12/17/cash-app-builder-block-to-pay-usd1-billion-to-settle-bank-secrecy-act-violations",
+     "outlet": "CoinDesk",
+     "primary": false
+    },
+    {
+     "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
+     "outlet": "decrypt.co",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-12-17T21:47:02Z",
+   "verdict": "VERIFIED",
+   "mark": "wire"
+  },
+  {
+   "rank": 3,
+   "id": "c005",
+   "line": "EU expanded Russia sanctions to ban crypto transactions with Kyrgyzstan-based platforms linked to sanctions evasion; KuCoin plans legal challenge.",
+   "titles": [
+    "EU cuts off Kyrgyzstan\u2019s entire crypto sector in latest Russia sanctions package"
    ],
    "board_reading": "",
    "source_count": 3,
@@ -21,100 +53,86 @@
    "standing": "corroborated",
    "links": [
     {
-     "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc",
+     "url": "https://www.coindesk.com/policy/2026/12/17/eu-cuts-off-kyrgyzstan-s-entire-crypto-sector-in-latest-russia-sanctions-package",
      "outlet": "CoinDesk",
      "primary": false
     },
     {
-     "url": "https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown",
-     "outlet": "bitcoinmagazine.com",
+     "url": "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938",
+     "outlet": "theblock.co",
      "primary": false
     },
     {
-     "url": "https://cryptobriefing.com/sherrod-brown-chair-senate-agriculture-cftc/",
-     "outlet": "Crypto Briefing",
+     "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms",
+     "outlet": "cointelegraph.com",
      "primary": false
     }
    ],
-   "reported_utc": "2026-12-16T18:50:08Z",
-   "verdict": "VERIFIED",
-   "mark": "checked"
-  },
-  {
-   "rank": 6,
-   "id": "c023",
-   "line": "Initia blockchain suffered its third exploit in nine weeks, losing $3.5 million, bringing total losses to roughly $6.8 million and forcing network halt.",
-   "titles": [
-    "Initia hit with $3.5 million exploit in third attack in less than two months"
-   ],
-   "board_reading": "",
-   "source_count": 2,
-   "primary": false,
-   "standing": "corroborated",
-   "links": [
-    {
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821",
-     "outlet": "The Block",
-     "primary": false
-    },
-    {
-     "url": "https://protos.com/initia-hacked-for-third-time-in-three-months-losses-approach-7m/",
-     "outlet": "protos.com",
-     "primary": false
-    }
-   ],
-   "reported_utc": "2026-12-16T16:07:03Z",
-   "verdict": "VERIFIED",
+   "reported_utc": "2026-12-17T16:09:17Z",
+   "verdict": "NEEDS-HUMAN-REVIEW",
    "mark": "wire"
   },
   {
-   "rank": 1,
-   "id": "c005",
-   "line": "Ukraine sold $7.7 million in seized crypto to fund defense and compensate victims of a hacking group that caused over $100 million in losses.",
+   "rank": 4,
+   "id": "c050",
+   "line": "OCC began accepting stablecoin license applications December 14; issuers seeking waivers to operate under GENIUS Act face practical January 15 filing deadline.",
    "titles": [
-    "Ukraine raises $7.7 million for war effort with first-ever sale of seized crypto"
+    "OCC opens stablecoin licensing under Genius Act"
    ],
-   "board_reading": "",
+   "board_reading": "Stablecoin supply",
    "source_count": 1,
    "primary": false,
    "standing": "single",
    "links": [
     {
-     "url": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto",
-     "outlet": "CoinDesk",
+     "url": "https://www.dlnews.com/articles/regulation/occ-opens-stablecoin-licensing-under-genius-act/",
+     "outlet": "DL News",
      "primary": false
     }
    ],
-   "reported_utc": "2026-12-16T17:53:34Z",
-   "verdict": "NEEDS-HUMAN-REVIEW",
+   "reported_utc": "2026-12-17T19:25:21Z",
+   "verdict": "VERIFIED",
+   "mark": "wire"
+  },
+  {
+   "rank": 6,
+   "id": "c057",
+   "line": "Brazil's Senate passed bill requiring crypto exchanges to segregate customer funds from company assets, ensuring funds return to customers on bankruptcy.",
+   "titles": [
+    "Brazil Senate Passes Bill to Ring-Fence Crypto Customer Funds"
+   ],
+   "board_reading": "Whale flows",
+   "source_count": 2,
+   "primary": false,
+   "standing": "corroborated",
+   "links": [
+    {
+     "url": "https://bitcoinmagazine.com/news/brazil-senate-passes-bill-to-ring-fence",
+     "outlet": "Bitcoin Magazine",
+     "primary": false
+    },
+    {
+     "url": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation",
+     "outlet": "cointelegraph.com",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-12-17T14:25:00Z",
+   "verdict": "VERIFIED",
    "mark": "wire"
   }
  ],
- "checked": {
-  "id": "c003",
-  "rank": 5,
-  "says": "Bitcoin Magazine reports Sherrod Brown was elected Wednesday to chair the Senate Agriculture Committee, which oversees the CFTC and writes the Senate's crypto market structure rules.",
-  "unconfirmed": "The forward-looking claim that this 'signals tighter oversight ahead' is characterization rather than reported fact from the source.",
-  "badge": "Verified",
-  "standing": "corroborated",
-  "source": "https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown",
-  "outlet": "bitcoinmagazine.com"
- },
+ "checked": null,
  "dropped": [
   {
    "rank": 2,
-   "id": "c009",
-   "why": "the wire line runs 166 characters, over 160"
+   "id": "c026",
+   "why": "the wire line runs 171 characters, over 160"
   },
   {
-   "rank": 3,
-   "id": "c061",
-   "why": "the wire line runs 189 characters, over 160"
-  },
-  {
-   "rank": 4,
-   "id": "c017",
-   "why": "the wire line runs 202 characters, over 160"
+   "rank": 5,
+   "id": "c014",
+   "why": "the wire line runs 165 characters, over 160"
   }
  ],
  "source_cuts": []
