@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-16T23:16:04Z",
+ "checked_utc": "2026-12-17T15:11:21Z",
  "sources": [
   {
    "name": "SEC Press Releases",
@@ -30,7 +30,7 @@
    "tier": "major",
    "state": "OK",
    "detail": "HTTP 200",
-   "items": 25,
+   "items": 15,
    "newest_age_h": null,
    "lane_state": "OK"
   },
@@ -52,7 +52,7 @@
    "tier": "major",
    "state": "OK",
    "detail": "HTTP 200",
-   "items": 37,
+   "items": 36,
    "newest_age_h": null,
    "lane_state": "OK"
   },
@@ -160,11 +160,11 @@
    "kind": "rss",
    "url": "https://www.justice.gov/news/rss?type=press_release&m=1",
    "tier": "primary",
-   "state": "CHALLENGED",
-   "detail": "HTTP 401",
-   "items": 0,
+   "state": "OK",
+   "detail": "HTTP 200",
+   "items": 25,
    "newest_age_h": null,
-   "lane_state": "CHALLENGED"
+   "lane_state": "OK"
   },
   {
    "name": "MarketWatch",
@@ -204,11 +204,11 @@
    "kind": "rss",
    "url": "https://u.today/rss",
    "tier": "mixed",
-   "state": "CHALLENGED",
-   "detail": "HTTP 403",
-   "items": 0,
+   "state": "OK",
+   "detail": "HTTP 200",
+   "items": 96,
    "newest_age_h": null,
-   "lane_state": "CHALLENGED"
+   "lane_state": "OK"
   },
   {
    "name": "The Daily Hodl",
