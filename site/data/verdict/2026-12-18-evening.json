@@ -1,0 +1,478 @@
+{
+ "what": "The verdict under 'Why it moved': the grade computed by code from the evidence record (why_evidence.py) on the page's window, the graded line built from phrases, and the model's two checked sentences when they passed every check.",
+ "date_et": "2026-12-18",
+ "slot": "evening",
+ "window": {
+  "start_utc": "2026-12-17T23:12:56Z",
+  "end_utc": "2026-12-18T23:12:56Z",
+  "hours": 24
+ },
+ "evidence_made_utc": "2026-12-18T23:16:05Z",
+ "made_utc": "2026-12-18T23:16:39Z",
+ "timing_rule": {
+  "version": "2026-10-20",
+  "source": "AUDIT.md section 3.1; strategist's rulings of October 19, 2026 and October 20, 2026 (J-8)",
+  "lead_min": 60,
+  "done_max_pct": 25.0,
+  "share_min_pct": 40.0
+ },
+ "day": {
+  "basis": "et_day",
+  "date": "2026-12-18",
+  "BTC": 2.79,
+  "ETH": 6.91
+ },
+ "coins": {
+  "BTC": {
+   "sym": "BTC",
+   "name": "Bitcoin",
+   "kind": "graded",
+   "grade": "Likely",
+   "cand": {
+    "id": "bea-20261218-u-s-international-transactions-and-investment-position",
+    "kind": "release",
+    "line": "U.S. International Transactions and Investment Position (Bureau of Economic Analysis)",
+    "t_utc": "2026-12-18T13:30:00Z",
+    "timing": "lead",
+    "stated": false,
+    "outlets": 0,
+    "primary": false,
+    "readings": "agree",
+    "readings_hour": "after",
+    "patterns": [
+     "risk-on across assets"
+    ]
+   },
+   "refs": [
+    {
+     "id": "bea-20261218-u-s-international-transactions-and-investment-position",
+     "text": "the U.S. International Transactions and Investment Position release",
+     "key": [
+      "U.S. International Transactions and Investment Position"
+     ]
+    }
+   ],
+   "dir": "up",
+   "reasons": [
+    "the timing test passes",
+    "the readings agree",
+    "no primary source"
+   ],
+   "phrases": [
+    "Bitcoin's rise since midnight ET lines up with the U.S. International Transactions and Investment Position release (8:30 AM ET).",
+    "The run began at its scheduled release time.",
+    "In the hour after it, the market readings show risk-on across assets."
+   ],
+   "phrases_sec": [
+    "Bitcoin's rise since midnight ET lines up with the U.S. International Transactions and Investment Position release.",
+    "The run began at its scheduled release time.",
+    "In the hour after it, the market readings read as they did in the hour the run began."
+   ],
+   "line": [
+    "Bitcoin's rise since midnight ET lines up with the U.S. International Transactions and Investment Position release (8:30 AM ET).",
+    "The run began at its scheduled release time."
+   ],
+   "required": [
+    0
+   ],
+   "readings": {
+    "hour": "after",
+    "start_utc": "2026-12-18T13:30:00Z",
+    "end_utc": "2026-12-18T14:30:00Z",
+    "rows": [
+     {
+      "key": "ETH",
+      "label": "Ether",
+      "value": 0.66,
+      "unit": "pct"
+     },
+     {
+      "key": "ES=F",
+      "label": "S&P 500 futures",
+      "value": 0.34,
+      "unit": "pct"
+     },
+     {
+      "key": "NQ=F",
+      "label": "Nasdaq 100 futures",
+      "value": 0.29,
+      "unit": "pct"
+     },
+     {
+      "key": "DX-Y.NYB",
+      "label": "Dollar index",
+      "value": 0.15,
+      "unit": "pct"
+     },
+     {
+      "key": "^TNX",
+      "label": "10-year Treasury yield",
+      "value": 1.0,
+      "unit": "bp"
+     },
+     {
+      "key": "ZT=F",
+      "label": "2-year Treasury note futures",
+      "value": -0.03,
+      "unit": "pct"
+     },
+     {
+      "key": "GC=F",
+      "label": "Gold futures",
+      "value": -0.31,
+      "unit": "pct"
+     },
+     {
+      "key": "CL=F",
+      "label": "Oil futures (WTI)",
+      "value": 0.41,
+      "unit": "pct"
+     },
+     {
+      "key": "^VIX",
+      "label": "VIX",
+      "value": -2.75,
+      "unit": "pct"
+     }
+    ],
+    "patterns": [
+     "risk-on across assets"
+    ],
+    "shut": false,
+    "onset_rows": [
+     [
+      "BTC",
+      1.13
+     ],
+     [
+      "ETH",
+      1.14
+     ],
+     [
+      "ES=F",
+      0.33
+     ],
+     [
+      "NQ=F",
+      0.44
+     ],
+     [
+      "DX-Y.NYB",
+      0.12
+     ],
+     [
+      "^TNX",
+      0.2
+     ],
+     [
+      "ZT=F",
+      -0.01
+     ],
+     [
+      "GC=F",
+      -0.2
+     ],
+     [
+      "CL=F",
+      0.15
+     ],
+     [
+      "^VIX",
+      -3.33
+     ],
+     [
+      "IBIT",
+      11629024
+     ],
+     [
+      "FBTC",
+      488943
+     ],
+     [
+      "oi",
+      0.52
+     ],
+     [
+      "liq",
+      null
+     ],
+     [
+      "taker",
+      null
+     ],
+     [
+      "liq-gate",
+      null
+     ],
+     [
+      "kalshi-KXFED-27JAN-T4.25",
+      null
+     ],
+     [
+      "funding",
+      0.0043
+     ]
+    ],
+    "onset_patterns": [
+     "risk-on across assets"
+    ],
+    "onset_shut": false
+   },
+   "basis": "et_day",
+   "window_words": "since midnight ET",
+   "move_pct": 2.79,
+   "text": [
+    "Bitcoin's rise since midnight ET lines up with the U.S. International Transactions and Investment Position release (8:30 AM ET).",
+    "The run began at its scheduled release time; in the hour after it, the market readings show risk-on across assets."
+   ],
+   "by": "model",
+   "fail_reason": null,
+   "corrections": [],
+   "url": "/why/2026-12-18-bitcoin",
+   "check": [
+    {
+     "sentence": 1,
+     "claim": "Bitcoin has risen since midnight ET.",
+     "why": "The first phrase states Bitcoin's rise since midnight ET, so the event, time and direction match exactly. No figure is added.",
+     "stands": true
+    },
+    {
+     "sentence": 1,
+     "claim": "The rise lines up with the U.S. International Transactions and Investment Position release (8:30 AM ET).",
+     "why": "The first phrase says the rise lines up with that release at 8:30 AM ET, using the same wording. This is an alignment claim, not a causal one, and nothing is added.",
+     "stands": true
+    },
+    {
+     "sentence": 2,
+     "claim": "The run began at its scheduled release time.",
+     "why": "The second phrase says exactly this. The 'its' refers to the release, which is consistent with the phrases.",
+     "stands": true
+    },
+    {
+     "sentence": 2,
+     "claim": "In the hour after the release, the market readings show risk-on across assets.",
+     "why": "The third phrase says that in the hour after it, the market readings show risk-on across assets. The sentence repeats this without adding a cause, figure or prediction.",
+     "stands": true
+    }
+   ]
+  },
+  "ETH": {
+   "sym": "ETH",
+   "name": "Ether",
+   "kind": "graded",
+   "grade": "Unclear",
+   "cand": null,
+   "refs": [],
+   "dir": "up",
+   "reasons": [
+    "no candidate passes the timing test"
+   ],
+   "phrases": [
+    "No reported event lines up with this move.",
+    "In the hour the run began, the market readings show risk-on across assets."
+   ],
+   "phrases_sec": [
+    "No reported event lines up with this move.",
+    ""
+   ],
+   "line": [
+    "No reported event lines up with this move.",
+    "In the hour the run began, the market readings show risk-on across assets."
+   ],
+   "required": [
+    0
+   ],
+   "readings": {
+    "hour": "onset",
+    "start_utc": "2026-12-18T02:45:00Z",
+    "end_utc": "2026-12-18T03:45:00Z",
+    "rows": [
+     {
+      "key": "BTC",
+      "label": "Bitcoin",
+      "value": 0.64,
+      "unit": "pct"
+     },
+     {
+      "key": "ES=F",
+      "label": "S&P 500 futures",
+      "value": 0.19,
+      "unit": "pct"
+     },
+     {
+      "key": "NQ=F",
+      "label": "Nasdaq 100 futures",
+      "value": 0.24,
+      "unit": "pct"
+     },
+     {
+      "key": "DX-Y.NYB",
+      "label": "Dollar index",
+      "value": 0.01,
+      "unit": "pct"
+     },
+     {
+      "key": "^TNX",
+      "label": "10-year Treasury yield",
+      "value": null,
+      "unit": "bp"
+     },
+     {
+      "key": "ZT=F",
+      "label": "2-year Treasury note futures",
+      "value": -0.01,
+      "unit": "pct"
+     },
+     {
+      "key": "GC=F",
+      "label": "Gold futures",
+      "value": -0.15,
+      "unit": "pct"
+     },
+     {
+      "key": "CL=F",
+      "label": "Oil futures (WTI)",
+      "value": 0.12,
+      "unit": "pct"
+     },
+     {
+      "key": "^VIX",
+      "label": "VIX",
+      "value": null,
+      "unit": "pct"
+     }
+    ],
+    "patterns": [
+     "risk-on across assets"
+    ],
+    "shut": false,
+    "onset_rows": [
+     [
+      "ETH",
+      0.63
+     ],
+     [
+      "BTC",
+      0.64
+     ],
+     [
+      "ES=F",
+      0.19
+     ],
+     [
+      "NQ=F",
+      0.24
+     ],
+     [
+      "DX-Y.NYB",
+      0.01
+     ],
+     [
+      "^TNX",
+      null
+     ],
+     [
+      "ZT=F",
+      -0.01
+     ],
+     [
+      "GC=F",
+      -0.15
+     ],
+     [
+      "CL=F",
+      0.12
+     ],
+     [
+      "^VIX",
+      null
+     ],
+     [
+      "IBIT",
+      null
+     ],
+     [
+      "FBTC",
+      null
+     ],
+     [
+      "oi",
+      1.46
+     ],
+     [
+      "liq",
+      null
+     ],
+     [
+      "taker",
+      null
+     ],
+     [
+      "liq-gate",
+      null
+     ],
+     [
+      "kalshi-KXFED-27JAN-T4.25",
+      null
+     ],
+     [
+      "funding",
+      -0.0058
+     ]
+    ],
+    "onset_patterns": [
+     "risk-on across assets"
+    ],
+    "onset_shut": false
+   },
+   "basis": "et_day",
+   "window_words": "since midnight ET",
+   "move_pct": 6.91,
+   "text": [
+    "No reported event lines up with this move.",
+    "In the hour the run began, the market readings show risk-on across assets."
+   ],
+   "by": "model",
+   "fail_reason": null,
+   "corrections": [],
+   "url": "/why/2026-12-18-ether",
+   "check": [
+    {
+     "sentence": 1,
+     "claim": "No reported event lines up with this move.",
+     "why": "The sentence repeats the first phrase word for word. It states the same event relationship and adds no cause, time, figure, direction, prediction or advice.",
+     "stands": true
+    },
+    {
+     "sentence": 2,
+     "claim": "In the hour the run began, the market readings show risk-on across assets.",
+     "why": "The sentence repeats the second phrase word for word. It carries the same time (the hour the run began) and the same direction (risk-on across assets), with nothing added.",
+     "stands": true
+    }
+   ]
+  }
+ },
+ "spend": {
+  "kind": "run",
+  "date": "2026-12-18",
+  "slot": "evening",
+  "t": "2026-12-18T23:16:39Z",
+  "calls": 4,
+  "tokens": 2760,
+  "usd": 0.007665,
+  "by_stage": {
+   "verdict_draft": 0.000365,
+   "verdict_check": 0.0073
+  },
+  "models": {
+   "verdict_draft": "claude-haiku-5-5",
+   "verdict_check": "claude-sonnet-5-5"
+  },
+  "day_usd": 0.010354,
+  "cap_usd": 1.5,
+  "coins": {
+   "BTC": "Likely (model)",
+   "ETH": "Unclear (model)"
+  }
+ }
+}

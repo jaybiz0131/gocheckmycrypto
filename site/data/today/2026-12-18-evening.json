@@ -1,0 +1,114 @@
+{
+ "date_et": "2026-12-18",
+ "slot": "evening",
+ "published_utc": "2026-12-18T23:15:05Z",
+ "first_utc": "2026-12-18T23:15:05Z",
+ "direction": "up",
+ "direction_basis": "et_day",
+ "title": "Why is crypto up today? Friday, December 18, 2026",
+ "h1": "Why is crypto up today? Friday, December 18, 2026",
+ "stamp_label": "Evening Brief, 6:15 PM ET",
+ "composed_utc": "2026-12-18T23:16:04Z",
+ "board_stamp_et": "6:12 PM ET on Dec 18",
+ "answer": [
+  "The SEC's safe harbor for permissionless lending applies only to truly immutable protocols with zero governance control, excluding most of DeFi and leaving the regulatory treatment of time locks and DAO voting unanswered.",
+  "The market sits in Extreme Fear with Bitcoin down 31% over thirty days, spot ETF outflows persisting, and stablecoin movement mixed between retail outflows and institutional positioning.",
+  "The reporting does not state when the SEC will address governance-controlled protocols or time-locked updates.",
+  "Watch for follow-up guidance from the Division of Corporation Finance on whether time locks and DAO voting can coexist with the safe harbor."
+ ],
+ "answer_by": "evening",
+ "fallback": false,
+ "btc": {
+  "price": 45726,
+  "chg": 0.53,
+  "chg_day": 2.79
+ },
+ "eth": {
+  "price": 1518.82,
+  "chg": 3.69
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "UNI",
+   "name": "Uniswap",
+   "chg": 8.13,
+   "slug": "uni"
+  },
+  {
+   "symbol": "PUMP",
+   "name": "Pump.fun",
+   "chg": 7.87,
+   "slug": "pump"
+  },
+  {
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "chg": 7.15,
+   "slug": "vvv"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "SKY",
+   "name": "Sky",
+   "chg": -5.28,
+   "slug": "sky"
+  },
+  {
+   "symbol": "XLM",
+   "name": "Stellar",
+   "chg": -3.07,
+   "slug": "xlm"
+  },
+  {
+   "symbol": "BCH",
+   "name": "Bitcoin Cash",
+   "chg": -2.79,
+   "slug": "bch"
+  }
+ ],
+ "reported": [],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -89.4,
+   "window": "one trading day, 17 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:12 PM ET on Dec 18",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 493527,
+   "shorts": 312809,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "6:12 PM ET on Dec 18",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0071,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:12 PM ET on Dec 18",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 10,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:12 PM ET on Dec 18",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}
