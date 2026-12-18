@@ -3,9 +3,9 @@
  "what_a_wire_line_is": "Each line is the desk's own one-line summary of a story it ranked, with its sources counted and linked. It is not a story the desk wrote or checked; only the item with a badge was checked.",
  "ranked_utc": "2026-12-17T23:14:17Z",
  "ranked_et": "6:14 PM ET on Dec 17",
- "refreshed_utc": "2026-12-17T23:14:17Z",
- "refreshed_et": "6:14 PM ET on Dec 17",
- "refreshes": 0,
+ "refreshed_utc": "2026-12-18T13:18:39Z",
+ "refreshed_et": "8:18 AM ET on Dec 18",
+ "refreshes": 1,
  "snapshot_stamp_utc": "2026-12-17T23:13:56Z",
  "items": [
   {
@@ -16,7 +16,7 @@
     "Cash App builder Block to pay $1 billion to settle Bank Secrecy Act violations"
    ],
    "board_reading": "Bitcoin price",
-   "source_count": 3,
+   "source_count": 5,
    "primary": true,
    "standing": "corroborated",
    "links": [
@@ -33,6 +33,16 @@
     {
      "url": "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
      "outlet": "decrypt.co",
+     "primary": false
+    },
+    {
+     "url": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "outlet": "Cointelegraph",
+     "primary": false
+    },
+    {
+     "url": "https://thedefiant.io/converge/regulation/block-to-pay-764-4-million-in-cash-app-case-after-credits",
+     "outlet": "The Defiant",
      "primary": false
     }
    ],
@@ -66,32 +76,15 @@
      "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms",
      "outlet": "cointelegraph.com",
      "primary": false
+    },
+    {
+     "url": "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "outlet": "Cointelegraph",
+     "primary": false
     }
    ],
    "reported_utc": "2026-12-17T16:09:17Z",
    "verdict": "NEEDS-HUMAN-REVIEW",
-   "mark": "wire"
-  },
-  {
-   "rank": 4,
-   "id": "c050",
-   "line": "OCC began accepting stablecoin license applications December 14; issuers seeking waivers to operate under GENIUS Act face practical January 15 filing deadline.",
-   "titles": [
-    "OCC opens stablecoin licensing under Genius Act"
-   ],
-   "board_reading": "Stablecoin supply",
-   "source_count": 1,
-   "primary": false,
-   "standing": "single",
-   "links": [
-    {
-     "url": "https://www.dlnews.com/articles/regulation/occ-opens-stablecoin-licensing-under-genius-act/",
-     "outlet": "DL News",
-     "primary": false
-    }
-   ],
-   "reported_utc": "2026-12-17T19:25:21Z",
-   "verdict": "VERIFIED",
    "mark": "wire"
   },
   {
@@ -118,6 +111,28 @@
     }
    ],
    "reported_utc": "2026-12-17T14:25:00Z",
+   "verdict": "VERIFIED",
+   "mark": "wire"
+  },
+  {
+   "rank": 4,
+   "id": "c050",
+   "line": "OCC began accepting stablecoin license applications December 14; issuers seeking waivers to operate under GENIUS Act face practical January 15 filing deadline.",
+   "titles": [
+    "OCC opens stablecoin licensing under Genius Act"
+   ],
+   "board_reading": "Stablecoin supply",
+   "source_count": 1,
+   "primary": false,
+   "standing": "single",
+   "links": [
+    {
+     "url": "https://www.dlnews.com/articles/regulation/occ-opens-stablecoin-licensing-under-genius-act/",
+     "outlet": "DL News",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-12-17T19:25:21Z",
    "verdict": "VERIFIED",
    "mark": "wire"
   }
