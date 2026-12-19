@@ -1,15 +1,60 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "generated_by": "chartmaster.py (auto, from the live boards)",
   "mode": "live",
-  "path": "cut",
-  "headline": "Majors sit below their 200-day lines",
-  "paragraphs": [
-    "The regime is uniform: every major asset sits below its 200-day simple moving average. Bitcoin trades 32 percent below the 200-day line at 46,876, Ethereum 23.4 percent below at 1,563, Solana 30.2 percent below at 59.41. No golden crosses anywhere. The 12-month picture is worse still: Bitcoin is 62.4 percent down from its yearly high of 124,740; Ethereum 66.7 percent down; Solana 74.5 percent down. This is not ambiguous. The prevailing structure is a downtrend that has persisted through the month, with Bitcoin down 27.4 percent and Ethereum down 14.7 percent over the last 30 days.",
-    "What lifts the tape today is momentum that refuses to break. All seven majors show MACD above signal line, and the 24-hour moves are uniformly positive: Bitcoin up 5.4 percent, Ethereum up 9.7 percent, Solana up 7.5 percent, Dogecoin up 8.8 percent. RSI readings are muted, however. Bitcoin's RSI sits at 37.3 (oversold territory but not extremity), Ethereum at 50.5 (neutral), Solana at 41.9. This is not the momentum of a reversal gathering steam; this is a one-day bounce inside an oversold regime. The divergence between positive MACD and weak or moderate RSI tells you the bounce is real but not yet self-reinforcing. The weekly and monthly windows paint a sharp contrast: Bitcoin is down 2.6 percent on the week and 27.4 percent on the month; Ethereum is up 4.5 percent on the week but down 14.7 percent on the month. The day has disconnected from the broader trend, a classic hallmark of capitulation followed by a snapback.",
-    "Positioning on leverage is heavy and skewed bullish, which matters because the shorts are being liquidated. These are elevated rates that reward shorts for bearing the bet. At the same time, long-to-short ratios are uniformly above parity: Bitcoin 2.43-to-1, Ethereum 2.1-to-1, Solana 3.49-to-1. That imbalance, paired with shorts being liquidated hard (Bitcoin shorts liquidated 971,180 dollars in the last hour, Ethereum shorts 324,935 dollars), suggests longs have crowded in and are winning the intraday battle. The setup is not fragile yet, but it is tilted and expensive on the long side.",
-    "Whale flows reveal a critical tension. Over the last 24 hours, 167.4 million dollars moved off exchanges in net Bitcoin, with 230.4 million moving out against 63 million moving in. That is deliberate accumulation into cold storage at a price down 62 percent from the yearly peak. At the same time, stablecoins are flowing hard the other direction: 489.6 million in stablecoin net outflows off exchanges over 24 hours, the biggest transfers moving USDT out of Bitfinex in tranches of 306 million, 252 million, and 154 million. This is not ambiguous: the holder class is moving coins to cold wallets while liquidating stablecoin reserves, behavior consistent with long-term conviction during a drawdown. The weekly view deepens the picture. The week ending December 12 saw 22.79 billion move off exchanges, an epic withdrawal. Even the week ending December 19 (incomplete) shows 2.49 billion net off. The holding class is walking coins away.",
-    "Sentiment remains in Extreme Fear at 12 on the gauge, the bottom of its 30-day range of 5 to 19. The Fear and Greed meter is screaming capitulation. Yet spot Bitcoin ETF flows tell a different story: Bitcoin recorded 8.3 million in outflows on the 18th, but over the last five sessions the net is 923.3 million in outflows, same direction all seven days. Ethereum, by contrast, has seen 5.1 million inflow on the day and 9.8 million net inflow over five sessions. The traditional finance bid is mixed, with Bitcoin investors redeeming into the collapse but Ethereum holders holding or trickling back in. BTC dominance sits at 53.4 percent. Total stablecoin supply is 278.8 billion, down 1.98 percent over 30 days, so dry powder has not rebuilt.",
-    "What to watch: whether the MACD positivity can push RSI higher and stabilize above 50 on intraday bounces, or whether today's move rolls over into another leg down and the bounce reveals itself as noise. If Bitcoin reclaims above its 200-day line (currently around 69,000), the structural read flips. For now, the tape shows a bounce inside a downtrend, funded by shorts covering losses, while the holder class walks coins away. That contradition is the read."
+  "path": "data-only",
+  "headline": "Chart data card: levels, 50-day and 200-day lines, RSI",
+  "paragraphs": [],
+  "data_only": true,
+  "levels": [
+    {
+      "symbol": "BTC",
+      "price": 47088,
+      "sma50": 60240.18,
+      "sma200": 68907.11,
+      "rsi14": 37.9
+    },
+    {
+      "symbol": "ETH",
+      "price": 1561.34,
+      "sma50": 1752.44,
+      "sma200": 2039.75,
+      "rsi14": 50.4
+    },
+    {
+      "symbol": "SOL",
+      "price": 60.21,
+      "sma50": 71.79,
+      "sma200": 85.16,
+      "rsi14": 43.7
+    },
+    {
+      "symbol": "XRP",
+      "price": 0.792686,
+      "sma50": 0.95,
+      "sma200": 1.17,
+      "rsi14": 41.6
+    },
+    {
+      "symbol": "BNB",
+      "price": 454.04,
+      "sma50": 558.97,
+      "sma200": 632.75,
+      "rsi14": 38.3
+    },
+    {
+      "symbol": "DOGE",
+      "price": 0.050112,
+      "sma50": 0.06,
+      "sma200": 0.08,
+      "rsi14": 47.0
+    },
+    {
+      "symbol": "ADA",
+      "price": 0.13413,
+      "sma50": 0.15,
+      "sma200": 0.18,
+      "rsi14": 48.7
+    }
   ]
 }

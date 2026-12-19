@@ -1,35 +1,41 @@
 {
   "example": false,
   "generated": "2026-12-19",
-  "generated_utc": "2026-12-19T13:17:00Z",
-  "window_hours": 24,
-  "txn_count": 9,
+  "generated_utc": "2026-12-19T23:12:41Z",
+  "window_hours": 48,
+  "txn_count": 14,
   "volatile": {
-    "inflow_usd": 62999568,
-    "outflow_usd": 163457710,
-    "net_usd": 100458142,
+    "inflow_usd": 170311205,
+    "outflow_usd": 337996165,
+    "net_usd": 167684960,
     "direction": "off exchanges"
   },
   "stablecoins": {
-    "inflow_usd": 119882160,
-    "outflow_usd": 831210390,
-    "net_buying_power_usd": -711328230,
-    "net_usd": 711328230
+    "inflow_usd": 341643510,
+    "outflow_usd": 981069150,
+    "net_buying_power_usd": -639425640,
+    "net_usd": 639425640
   },
   "by_asset": [
     {
       "symbol": "BTC",
-      "inflow_usd": 62999568,
-      "outflow_usd": 163457710,
-      "net_usd": 100458142
+      "inflow_usd": 170311205,
+      "outflow_usd": 337996165,
+      "net_usd": 167684960
     }
   ],
   "by_exchange": [
     {
       "exchange": "Bitfinex",
-      "inflow_usd": 119882160,
+      "inflow_usd": 341643510,
       "outflow_usd": 831210390,
-      "net_usd": 711328230
+      "net_usd": 489566880
+    },
+    {
+      "exchange": "Coinbase Institutional",
+      "inflow_usd": 107311637,
+      "outflow_usd": 360623163,
+      "net_usd": 253311526
     },
     {
       "exchange": "Coinbase",
@@ -38,19 +44,33 @@
       "net_usd": -2667875
     },
     {
-      "exchange": "Coinbase Institutional",
+      "exchange": "Binance",
       "inflow_usd": 0,
-      "outflow_usd": 103126017,
-      "net_usd": 103126017
+      "outflow_usd": 66900069,
+      "net_usd": 66900069
     }
   ],
   "by_exchange_kind": [
     {
       "exchange": "Bitfinex",
       "kind": "stablecoins",
-      "inflow_usd": 119882160,
+      "inflow_usd": 341643510,
       "outflow_usd": 831210390,
-      "net_usd": 711328230
+      "net_usd": 489566880
+    },
+    {
+      "exchange": "Coinbase Institutional",
+      "kind": "volatile",
+      "inflow_usd": 107311637,
+      "outflow_usd": 210764403,
+      "net_usd": 103452766
+    },
+    {
+      "exchange": "Coinbase Institutional",
+      "kind": "stablecoins",
+      "inflow_usd": 0,
+      "outflow_usd": 149858760,
+      "net_usd": 149858760
     },
     {
       "exchange": "Coinbase",
@@ -60,14 +80,26 @@
       "net_usd": -2667875
     },
     {
-      "exchange": "Coinbase Institutional",
+      "exchange": "Binance",
       "kind": "volatile",
       "inflow_usd": 0,
-      "outflow_usd": 103126017,
-      "net_usd": 103126017
+      "outflow_usd": 66900069,
+      "net_usd": 66900069
     }
   ],
   "top_inflows": [
+    {
+      "symbol": "USDT",
+      "amount": 222000000.0,
+      "usd": 221761350.0,
+      "to": "Bitfinex",
+      "from": "Unknown wallet",
+      "blockchain": "ethereum",
+      "hash": "0x4a00869a31a672f6031ac9c808ad864d156acc36c74056f340809e0ca8268cc2",
+      "url": "",
+      "ts": 1797597107.0,
+      "stable": true
+    },
     {
       "symbol": "USDT",
       "amount": 120000000.0,
@@ -79,6 +111,18 @@
       "url": "",
       "ts": 1797609431.0,
       "stable": true
+    },
+    {
+      "symbol": "BTC",
+      "amount": 2400.0,
+      "usd": 107311637.0,
+      "to": "Coinbase Institutional",
+      "from": "Unknown wallet",
+      "blockchain": "bitcoin",
+      "hash": "ae17b853578af8dd4a2a3897db9b568abc81377e6b497eea286fba5236335a51",
+      "url": "",
+      "ts": 1797551421.0,
+      "stable": false
     },
     {
       "symbol": "BTC",
@@ -132,6 +176,18 @@
     },
     {
       "symbol": "USDT",
+      "amount": 149971989.0,
+      "usd": 149858760.0,
+      "to": "Unknown wallet",
+      "from": "Coinbase Institutional",
+      "blockchain": "ethereum",
+      "hash": "0xd655fbd35c2f045791262c667a8742ef9837adf9bf14b4b9e40cbdfad8a2a005",
+      "url": "",
+      "ts": 1797556919.0,
+      "stable": true
+    },
+    {
+      "symbol": "USDT",
       "amount": 120000000.0,
       "usd": 119894400.0,
       "to": "Tether Treasury",
@@ -141,6 +197,30 @@
       "url": "",
       "ts": 1797609266.0,
       "stable": true
+    },
+    {
+      "symbol": "BTC",
+      "amount": 2400.0,
+      "usd": 107638386.0,
+      "to": "Unknown wallet",
+      "from": "Coinbase Institutional",
+      "blockchain": "bitcoin",
+      "hash": "691238db1a4473f54b5eecfb390535ff74d966a178c68a4a47bf926771e4e303",
+      "url": "",
+      "ts": 1797551665.0,
+      "stable": false
+    },
+    {
+      "symbol": "BTC",
+      "amount": 1499.0,
+      "usd": 66900069.0,
+      "to": "Unknown wallet",
+      "from": "Binance",
+      "blockchain": "bitcoin",
+      "hash": "a87a263eeb53b9e6403093b6372fa9866455bd28ad0d89ec749140ffd4a7ed11",
+      "url": "",
+      "ts": 1797565105.0,
+      "stable": false
     },
     {
       "symbol": "BTC",
@@ -180,6 +260,7 @@
     }
   ],
   "note": "Data: Whale Alert public alert archive; exchanges identified by name, and only the very large transfers Whale Alert posts (roughly $50M+) appear. For volatile assets, coins moving onto exchanges can precede selling and coins moving off suggests accumulation or self-custody. Stablecoins are the opposite: onto an exchange is money staged to buy, so they are scored separately. Market data, not news, not advice.",
+  "window_widened_from": 24,
   "history": [
     {
       "week_ending": "Sep 26",

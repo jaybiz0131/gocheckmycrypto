@@ -1,0 +1,167 @@
+{
+ "date_et": "2026-12-19",
+ "slot": "evening",
+ "published_utc": "2026-12-19T23:14:46Z",
+ "first_utc": "2026-12-19T23:14:46Z",
+ "direction": "up",
+ "direction_basis": "et_day",
+ "title": "Why is crypto up today? Saturday, December 19, 2026",
+ "h1": "Why is crypto up today? Saturday, December 19, 2026",
+ "stamp_label": "Evening Brief, 6:14 PM ET",
+ "composed_utc": "2026-12-19T23:15:44Z",
+ "board_stamp_et": "6:12 PM ET on Dec 19",
+ "answer": [
+  "Saturday brought modest price gains across major assets, but the Fear and Greed Index at 12 reflects Extreme Fear, and conviction in the market remains tested by a cascade of protocol exploits and record annual theft figures now topping $10 billion.",
+  "Whale flows show $167.7 million in bitcoin and $639.4 million in stablecoins moving off exchanges over 48 hours, a pattern aligned with large accumulation in recent weeks, but sentiment remains depressed.",
+  "Bitcoin sits 62.3% below its 12-month high and 31.7% below its 200-day average; spot ETF flows are split (inflows of $12.6M on December 18 versus weekly outflows of $902.4M), leaving the institutional bid ambiguous.",
+  "Watch Monday's market open for follow-through on the week's security incidents and any shift in whale positioning as year-end approaches."
+ ],
+ "answer_by": "evening",
+ "fallback": false,
+ "btc": {
+  "price": 47088,
+  "chg": 3.02,
+  "chg_day": 0.75
+ },
+ "eth": {
+  "price": 1561.34,
+  "chg": 2.82
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "ENA",
+   "name": "Ethena",
+   "chg": 14.23,
+   "slug": "ena"
+  },
+  {
+   "symbol": "WLD",
+   "name": "Worldcoin",
+   "chg": 12.35,
+   "slug": "wld"
+  },
+  {
+   "symbol": "MORPHO",
+   "name": "Morpho",
+   "chg": 11.67,
+   "slug": "morpho"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "chg": -12.47,
+   "slug": "pieverse"
+  },
+  {
+   "symbol": "NEXO",
+   "name": "NEXO",
+   "chg": -2.29,
+   "slug": "nexo"
+  },
+  {
+   "symbol": "M",
+   "name": "MemeCore",
+   "chg": -2.18,
+   "slug": "m"
+  }
+ ],
+ "reported": [
+  {
+   "line": "Hylo depositors lost $9.9M via flash-loan exploit of pricing flaw that an auditor had flagged five months earlier.",
+   "time": "10:00 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million"
+    }
+   ]
+  },
+  {
+   "line": "Gala Games lost $4.5M when attacker re-enabled paused Ethereum bridge to drain it, linked to similar Fusionist attack.",
+   "time": "1:32 PM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Block",
+     "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215"
+    }
+   ]
+  },
+  {
+   "line": "Bitcoin surged 6% to $47K as short-covering drove the rally.",
+   "time": "7:39 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts"
+    }
+   ]
+  },
+  {
+   "line": "Canton Network activated post-quantum signing on mainnet, securing its institutional RWA infrastructure without requiring validator key migration.",
+   "time": "3:43 PM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Defiant",
+     "url": "https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet"
+    },
+    {
+     "outlet": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": 12.6,
+   "window": "one trading day, 18 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:12 PM ET on Dec 19",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 160230,
+   "shorts": 816952,
+   "window": "last 2 hours",
+   "source": "OKX",
+   "stamp": "6:12 PM ET on Dec 19",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0047,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:12 PM ET on Dec 19",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 12,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:12 PM ET on Dec 19",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}
