@@ -1,0 +1,114 @@
+{
+ "date_et": "2026-12-19",
+ "slot": "morning",
+ "published_utc": "2026-12-19T13:17:17Z",
+ "first_utc": "2026-12-19T13:17:17Z",
+ "direction": "up",
+ "direction_basis": "et_day",
+ "title": "Why is crypto up today? Saturday, December 19, 2026",
+ "h1": "Why is crypto up today? Saturday, December 19, 2026",
+ "stamp_label": "Morning Brief, 8:17 AM ET",
+ "composed_utc": "2026-12-19T13:17:19Z",
+ "board_stamp_et": "8:17 AM ET on Dec 19",
+ "answer": [
+  "On Saturday, December 19, Bitcoin was up 1.15% since midnight ET, to $47,274.",
+  "Over the last 24 hours it was up 7.47%.",
+  "Ether was up 9.55% over the same 24 hours.",
+  "Among the Top 100, NIGHT gained 19.64% and PIEVERSE lost 13.26% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 47274,
+  "chg": 7.47,
+  "chg_day": 1.15
+ },
+ "eth": {
+  "price": 1563.06,
+  "chg": 9.55
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "NIGHT",
+   "name": "Midnight",
+   "chg": 19.64,
+   "slug": "night"
+  },
+  {
+   "symbol": "WLD",
+   "name": "Worldcoin",
+   "chg": 16.75,
+   "slug": "wld"
+  },
+  {
+   "symbol": "TAO",
+   "name": "Bittensor",
+   "chg": 16.07,
+   "slug": "tao"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "chg": -13.26,
+   "slug": "pieverse"
+  },
+  {
+   "symbol": "NEXO",
+   "name": "NEXO",
+   "chg": -1.1,
+   "slug": "nexo"
+  },
+  {
+   "symbol": "PI",
+   "name": "Pi Network",
+   "chg": -0.91,
+   "slug": "pi"
+  }
+ ],
+ "reported": [],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": 12.6,
+   "window": "one trading day, 18 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "8:17 AM ET on Dec 19",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 1007,
+   "shorts": 483061,
+   "window": "last 2 hours",
+   "source": "OKX",
+   "stamp": "8:17 AM ET on Dec 19",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.007,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "8:17 AM ET on Dec 19",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 12,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "8:17 AM ET on Dec 19",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Evening Brief, tonight at 6:08 PM ET",
+ "corrections": []
+}

@@ -1,35 +1,35 @@
 {
   "example": false,
   "generated": "2026-12-19",
-  "generated_utc": "2026-12-19T02:33:31Z",
+  "generated_utc": "2026-12-19T13:17:00Z",
   "window_hours": 24,
-  "txn_count": 11,
+  "txn_count": 9,
   "volatile": {
     "inflow_usd": 62999568,
-    "outflow_usd": 230357779,
-    "net_usd": 167358211,
+    "outflow_usd": 163457710,
+    "net_usd": 100458142,
     "direction": "off exchanges"
   },
   "stablecoins": {
-    "inflow_usd": 341643510,
+    "inflow_usd": 119882160,
     "outflow_usd": 831210390,
-    "net_buying_power_usd": -489566880,
-    "net_usd": 489566880
+    "net_buying_power_usd": -711328230,
+    "net_usd": 711328230
   },
   "by_asset": [
     {
       "symbol": "BTC",
       "inflow_usd": 62999568,
-      "outflow_usd": 230357779,
-      "net_usd": 167358211
+      "outflow_usd": 163457710,
+      "net_usd": 100458142
     }
   ],
   "by_exchange": [
     {
       "exchange": "Bitfinex",
-      "inflow_usd": 341643510,
+      "inflow_usd": 119882160,
       "outflow_usd": 831210390,
-      "net_usd": 489566880
+      "net_usd": 711328230
     },
     {
       "exchange": "Coinbase",
@@ -42,21 +42,15 @@
       "inflow_usd": 0,
       "outflow_usd": 103126017,
       "net_usd": 103126017
-    },
-    {
-      "exchange": "Binance",
-      "inflow_usd": 0,
-      "outflow_usd": 66900069,
-      "net_usd": 66900069
     }
   ],
   "by_exchange_kind": [
     {
       "exchange": "Bitfinex",
       "kind": "stablecoins",
-      "inflow_usd": 341643510,
+      "inflow_usd": 119882160,
       "outflow_usd": 831210390,
-      "net_usd": 489566880
+      "net_usd": 711328230
     },
     {
       "exchange": "Coinbase",
@@ -71,28 +65,9 @@
       "inflow_usd": 0,
       "outflow_usd": 103126017,
       "net_usd": 103126017
-    },
-    {
-      "exchange": "Binance",
-      "kind": "volatile",
-      "inflow_usd": 0,
-      "outflow_usd": 66900069,
-      "net_usd": 66900069
     }
   ],
   "top_inflows": [
-    {
-      "symbol": "USDT",
-      "amount": 222000000.0,
-      "usd": 221761350.0,
-      "to": "Bitfinex",
-      "from": "Unknown wallet",
-      "blockchain": "ethereum",
-      "hash": "0x4a00869a31a672f6031ac9c808ad864d156acc36c74056f340809e0ca8268cc2",
-      "url": "",
-      "ts": 1797597107.0,
-      "stable": true
-    },
     {
       "symbol": "USDT",
       "amount": 120000000.0,
@@ -166,18 +141,6 @@
       "url": "",
       "ts": 1797609266.0,
       "stable": true
-    },
-    {
-      "symbol": "BTC",
-      "amount": 1499.0,
-      "usd": 66900069.0,
-      "to": "Unknown wallet",
-      "from": "Binance",
-      "blockchain": "bitcoin",
-      "hash": "a87a263eeb53b9e6403093b6372fa9866455bd28ad0d89ec749140ffd4a7ed11",
-      "url": "",
-      "ts": 1797565105.0,
-      "stable": false
     },
     {
       "symbol": "BTC",
