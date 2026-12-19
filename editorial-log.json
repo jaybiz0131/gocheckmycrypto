@@ -5,22 +5,6 @@
   "rejected": [
    {
     "id": "c009",
-    "headline": "CoinDesk reports Bitcoin rally; desk data shows week ending in retreat",
-    "category": "accuracy",
-    "reasons": [
-     "The draft cites a CoinDesk article dated August 24, 2026, but no research brief was provided. The approval protocol requires every fact to trace to a data_point in the brief. Without a brief, the desk has no way to verify that CoinDesk reported what the draft attributes to it, that the specific figures (24% surge, Treasury buybacks, ETF inflows, weaker dollar) are accurately paraphrased from that source, or that the source even exists. The draft's core structure\u2014'CoinDesk reported X; desk data shows Y'\u2014cannot be validated.",
-     "The draft also contains internal logical problems: it states the desk's data cutoff is July 29, yet the article discusses events attributed to August 24 (26 days later). The draft acknowledges a 'gap in the timeline' but frames this as normal market volatility rather than a potential data verification failure. Without the brief, there is no way to confirm whether the CoinDesk article is real, whether its claims are accurately represented, or whether the temporal mismatch reflects an error in sourcing.",
-     "The draft references six internal desk data sources (Market Pulse, Whale Watch, Leverage board, ETF Flows board, Fear and Greed Index) but provides no brief to validate that these figures were drawn correctly from those systems or that the figures themselves are accurate."
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-08-24",
-  "approved": 0,
-  "rejected": [
-   {
-    "id": "c009",
     "headline": "Story c009 cannot be drafted without research brief",
     "category": "accuracy",
     "reasons": [
@@ -5078,6 +5062,22 @@
      "The story does not explicitly state total theft but the bottom_line reference to 'majority of 2026 crypto theft' and the implicit framing could mislead readers into inferring a total. The brief's thin status (thin=true) and sparse data_points suggest the writer has insufficient sourcing for broader claims.",
      "The story conflates two separate claims without clarity: (1) 350+ hacks recorded, (2) $8 billion stolen by North Korean actors. Neither the brief nor the story establishes what percentage of the 350 hacks the $8 billion represents, or whether there are other theft figures the Cointelegraph source contains but the brief did not extract.",
      "The open_questions flag that attribution methodology and breakdown by attack vector 'remain unclear from available reporting'\u2014the writer should not have published these claims as settled."
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "approved": 3,
+  "rejected": [
+   {
+    "id": "c025",
+    "headline": "Chainalysis reports $10 billion in crypto theft in 2026, with North Korea attributed to majority",
+    "category": "accuracy",
+    "reasons": [
+     "The draft presents three factual claims from the brief but omits critical bear_case and open_questions material that directly undercuts the story's credibility. The brief explicitly flags that 'No detailed methodology from Chainalysis is provided in the available source text' and that attribution confidence is 'unverified.' The draft presents the 86% North Korea figure as a fact without indicating this methodological gap.",
+     "The bottom_line correctly identifies the missing methodology, but the body narrates the claim as settled ('North Korea is attributed to roughly 86 percent of the thefts') without qualification. This violates the rule: confidence labels must survive. A brief claim marked 'reported' (not verified independently) presented as bare fact is an accuracy failure when the source itself is thin and attribution is unconfirmed.",
+     "The draft states 'The concentration of theft among state-sponsored actors reflects a shift in the threat landscape' and 'organized attackers with significant resources are targeting crypto firms with increasingly sophisticated methods'\u2014but the brief contains no data_point supporting either claim about 'shift' or 'sophisticated methods.' The brief lists only 'Attackers are increasingly hunting the richest wallets' as a data point. The draft has smuggled interpretive framing beyond the brief."
     ]
    }
   ]
