@@ -1,44 +1,133 @@
 {
  "what": "the day's ranked clusters, in the desk's own one line, sources counted and linked (Jack, 5 October 2026)",
  "what_a_wire_line_is": "Each line is the desk's own one-line summary of a story it ranked, with its sources counted and linked. It is not a story the desk wrote or checked; only the item with a badge was checked.",
- "ranked_utc": "2026-12-19T23:13:02Z",
- "ranked_et": "6:13 PM ET on Dec 19",
- "refreshed_utc": "2026-12-20T13:18:59Z",
- "refreshed_et": "8:18 AM ET on Dec 20",
- "refreshes": 1,
- "snapshot_stamp_utc": "2026-12-19T23:12:41Z",
+ "ranked_utc": "2026-12-20T23:12:57Z",
+ "ranked_et": "6:12 PM ET on Dec 20",
+ "refreshed_utc": "2026-12-20T23:12:57Z",
+ "refreshed_et": "6:12 PM ET on Dec 20",
+ "refreshes": 0,
+ "snapshot_stamp_utc": "2026-12-20T23:12:37Z",
  "items": [
   {
-   "rank": 3,
-   "id": "c016",
-   "line": "Crypto theft surged to record $10B in 2026, with North Korea behind 86% and attackers increasingly targeting high-value accounts.",
+   "rank": 1,
+   "id": "c000",
+   "line": "U.S. Senate confirmed Trump's SEC and CFTC commissioner picks Sunday, putting crypto-aware regulators in control of the nation's top market overseers.",
    "titles": [
-    "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It"
+    "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+    "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules"
    ],
-   "board_reading": "Bitcoin price",
-   "source_count": 3,
+   "board_reading": "",
+   "source_count": 2,
+   "primary": false,
+   "standing": "corroborated",
+   "links": [
+    {
+     "url": "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179",
+     "outlet": "The Block",
+     "primary": false
+    },
+    {
+     "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+     "outlet": "CoinDesk",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-12-20T14:53:50Z",
+   "verdict": "NEEDS-HUMAN-REVIEW",
+   "mark": "wire"
+  },
+  {
+   "rank": 2,
+   "id": "c002",
+   "line": "Hacker exploited doge.gay bridge to mint 2 septillion fake DOGE tokens and extracted $5 million in real crypto before departing.",
+   "titles": [
+    "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million"
+   ],
+   "board_reading": "",
+   "source_count": 1,
    "primary": false,
    "standing": "single",
    "links": [
     {
-     "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-     "outlet": "Decrypt",
-     "primary": false
-    },
-    {
-     "url": "https://blockworks-co.imgix.net/wp-content/uploads/2026/01/bw-saylor-2026.png",
-     "outlet": "Blockworks",
+     "url": "https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245",
+     "outlet": "The Block",
      "primary": false
     }
    ],
-   "reported_utc": "2026-12-18T21:36:02Z",
-   "verdict": "VERIFIED",
+   "reported_utc": "2026-12-20T21:13:10Z",
+   "verdict": "NEEDS-HUMAN-REVIEW",
+   "mark": "wire"
+  },
+  {
+   "rank": 3,
+   "id": "c003",
+   "line": "Bitcoin developers split on Hashstone vs. Waystone quantum-safety proposals; Waystone co-author warns of systemic risk in wallet choice divergence.",
+   "titles": [
+    "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of \u2018systemic risk\u2019"
+   ],
+   "board_reading": "Bitcoin price",
+   "source_count": 1,
+   "primary": false,
+   "standing": "single",
+   "links": [
+    {
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236",
+     "outlet": "The Block",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-12-20T18:12:08Z",
+   "verdict": "NEEDS-HUMAN-REVIEW",
+   "mark": "wire"
+  },
+  {
+   "rank": 4,
+   "id": "c058",
+   "line": "European Commission escalated MiCA enforcement against Poland and Romania, giving both countries two months to close regulatory gaps or face court action.",
+   "titles": [
+    "EU Escalates MiCA Cases Against Poland and Romania"
+   ],
+   "board_reading": "",
+   "source_count": 1,
+   "primary": false,
+   "standing": "single",
+   "links": [
+    {
+     "url": "https://thedefiant.io/news/regulation/eu-escalates-mica-cases-against-poland-and-romania",
+     "outlet": "The Defiant",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-12-20T08:42:59Z",
+   "verdict": "NEEDS-HUMAN-REVIEW",
+   "mark": "wire"
+  },
+  {
+   "rank": 5,
+   "id": "c001",
+   "line": "Delaware court ruled in favor of late Ondo founder's mother in control dispute; token fell 14% as market processed leadership transition.",
+   "titles": [
+    "ONDO drops 14% as late founder\u2019s mother wins Delaware ruling in fight for control of tokenization firm: WSJ"
+   ],
+   "board_reading": "",
+   "source_count": 1,
+   "primary": false,
+   "standing": "single",
+   "links": [
+    {
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249",
+     "outlet": "The Block",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-12-20T21:48:21Z",
+   "verdict": "NEEDS-HUMAN-REVIEW",
    "mark": "wire"
   },
   {
    "rank": 6,
-   "id": "c007",
-   "line": "Canton Network activated post-quantum signing on mainnet, securing its institutional RWA infrastructure without requiring validator key migration.",
+   "id": "c004",
+   "line": "Canton Network activated post-quantum signatures on mainnet after fast-tracking rollout; validators updated but key switching remains optional.",
    "titles": [
     "Canton Network Activates Post-Quantum Signing on Mainnet",
     "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout"
@@ -57,114 +146,14 @@
      "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
      "outlet": "The Block",
      "primary": false
-    },
-    {
-     "url": "https://thedefiant.io/news/blockchains/solana-opens-public-testnet-for-post-quantum-signing",
-     "outlet": "The Defiant",
-     "primary": false
     }
    ],
    "reported_utc": "2026-12-19T20:43:42Z",
-   "verdict": "NEEDS-HUMAN-REVIEW",
-   "mark": "wire"
-  },
-  {
-   "rank": 1,
-   "id": "c001",
-   "line": "Hylo depositors lost $9.9M via flash-loan exploit of pricing flaw that an auditor had flagged five months earlier.",
-   "titles": [
-    "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million"
-   ],
-   "board_reading": "",
-   "source_count": 1,
-   "primary": false,
-   "standing": "single",
-   "links": [
-    {
-     "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
-     "outlet": "CoinDesk",
-     "primary": false
-    }
-   ],
-   "reported_utc": "2026-12-19T15:00:00Z",
-   "verdict": "NEEDS-HUMAN-REVIEW",
-   "mark": "wire"
-  },
-  {
-   "rank": 2,
-   "id": "c009",
-   "line": "Gala Games lost $4.5M when attacker re-enabled paused Ethereum bridge to drain it, linked to similar Fusionist attack.",
-   "titles": [
-    "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack"
-   ],
-   "board_reading": "Ether price",
-   "source_count": 1,
-   "primary": false,
-   "standing": "single",
-   "links": [
-    {
-     "url": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
-     "outlet": "The Block",
-     "primary": false
-    }
-   ],
-   "reported_utc": "2026-12-19T18:32:21Z",
-   "verdict": "NEEDS-HUMAN-REVIEW",
-   "mark": "wire"
-  },
-  {
-   "rank": 4,
-   "id": "c005",
-   "line": "SEC grants no-action relief to Bullish and Equiniti for Digital Share Bridge, enabling instant conversion of traditional shares to blockchain tokens.",
-   "titles": [
-    "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock"
-   ],
-   "board_reading": "",
-   "source_count": 1,
-   "primary": false,
-   "standing": "single",
-   "links": [
-    {
-     "url": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
-     "outlet": "CoinDesk",
-     "primary": false
-    }
-   ],
-   "reported_utc": "2026-12-18T19:09:13Z",
-   "verdict": "VERIFIED",
-   "mark": "wire"
-  },
-  {
-   "rank": 5,
-   "id": "c003",
-   "line": "Bitcoin surged 6% to $47K as short-covering drove the rally.",
-   "titles": [
-    "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts"
-   ],
-   "board_reading": "Ether price",
-   "source_count": 1,
-   "primary": false,
-   "standing": "single",
-   "links": [
-    {
-     "url": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
-     "outlet": "CoinDesk",
-     "primary": false
-    }
-   ],
-   "reported_utc": "2026-12-19T12:39:00Z",
    "verdict": "NEEDS-HUMAN-REVIEW",
    "mark": "wire"
   }
  ],
  "checked": null,
  "dropped": [],
- "source_cuts": [
-  {
-   "rank": 5,
-   "id": "c003",
-   "clause": "liquidating $313M in BTC and ETH shorts",
-   "why": "its sources do not carry the figure $313 million"
-  }
- ]
+ "source_cuts": []
 }
