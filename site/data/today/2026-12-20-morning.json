@@ -1,0 +1,114 @@
+{
+ "date_et": "2026-12-20",
+ "slot": "morning",
+ "published_utc": "2026-12-20T13:18:59Z",
+ "first_utc": "2026-12-20T13:18:59Z",
+ "direction": "up",
+ "direction_basis": "et_day",
+ "title": "Why is crypto up today? Sunday, December 20, 2026",
+ "h1": "Why is crypto up today? Sunday, December 20, 2026",
+ "stamp_label": "Morning Brief, 8:18 AM ET",
+ "composed_utc": "2026-12-20T13:19:01Z",
+ "board_stamp_et": "8:17 AM ET on Dec 20",
+ "answer": [
+  "On Sunday, December 20, Bitcoin was up 0.86% since midnight ET, to $47,032.",
+  "Over the last 24 hours it was down 0.47%.",
+  "Ether was up 0.16% over the same 24 hours.",
+  "Among the Top 100, VVV gained 10.11% and CRO lost 5.13% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 47032,
+  "chg": -0.47,
+  "chg_day": 0.86
+ },
+ "eth": {
+  "price": 1564.52,
+  "chg": 0.16
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "chg": 10.11,
+   "slug": "vvv"
+  },
+  {
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "chg": 5.38,
+   "slug": "pieverse"
+  },
+  {
+   "symbol": "MORPHO",
+   "name": "Morpho",
+   "chg": 4.41,
+   "slug": "morpho"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "CRO",
+   "name": "Cronos",
+   "chg": -5.13,
+   "slug": "cro"
+  },
+  {
+   "symbol": "SKY",
+   "name": "Sky",
+   "chg": -5.07,
+   "slug": "sky"
+  },
+  {
+   "symbol": "TAO",
+   "name": "Bittensor",
+   "chg": -3.22,
+   "slug": "tao"
+  }
+ ],
+ "reported": [],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": 12.6,
+   "window": "one trading day, 18 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "8:17 AM ET on Dec 20",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 142084,
+   "shorts": 604181,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "8:17 AM ET on Dec 20",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0017,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "8:17 AM ET on Dec 20",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 13,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "8:17 AM ET on Dec 20",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Evening Brief, tonight at 6:08 PM ET",
+ "corrections": []
+}

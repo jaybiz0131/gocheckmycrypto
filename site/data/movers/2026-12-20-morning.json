@@ -1,0 +1,107 @@
+{
+ "what": "Big movers, checked: the gate on the Board's top 100 (AUDIT.md 3.1 and 3.2), and for each coin past it the evidence by 9.2's rules with the coin's own candidates. Measured by code.",
+ "window": {
+  "start_utc": "2026-12-19T13:17:20Z",
+  "end_utc": "2026-12-20T13:17:20Z",
+  "hours": 24
+ },
+ "made_utc": "2026-12-20T13:19:40Z",
+ "gate": {
+  "rule": {
+   "version": "2026-10-19",
+   "source": "AUDIT.md section 3.1, the row 'Any top-100 coin', and section 3.2",
+   "move_min_pct": 10.0,
+   "vol_multiple_min": 2.5,
+   "excess_min_pts": 6.0,
+   "history_days": 30,
+   "per_slot": 8,
+   "per_day": 10
+  },
+  "board_utc": "2026-12-20T13:17:20Z",
+  "before_day": "2026-12-19",
+  "btc_24h_pct": -0.47,
+  "passed": [],
+  "over_cap": [],
+  "failed": [
+   {
+    "sym": "AERO",
+    "name": "Aero",
+    "gecko_id": "aero",
+    "rank": 115,
+    "pos": 87,
+    "move_pct": 7.87,
+    "vol_pct": 4.69,
+    "multiple": 1.68,
+    "beta": 0.8,
+    "btc_pct": -0.47,
+    "predicted_pct": -0.38,
+    "excess_pts": 8.25,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-18",
+     "through": "2026-12-18"
+    }
+   },
+   {
+    "sym": "VET",
+    "name": "VeChain",
+    "gecko_id": "vechain",
+    "rank": 104,
+    "pos": 79,
+    "move_pct": 6.27,
+    "vol_pct": 4.1,
+    "multiple": 1.53,
+    "beta": 0.72,
+    "btc_pct": -0.47,
+    "predicted_pct": -0.34,
+    "excess_pts": 6.61,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-18",
+     "through": "2026-12-18"
+    }
+   }
+  ],
+  "left_out": [
+   {
+    "sym": "VVV",
+    "name": "Venice Token",
+    "gecko_id": "venice-token",
+    "rank": 50,
+    "pos": 42,
+    "move_pct": 10.11,
+    "why": "the stored closes end 2026-12-02, more than two days before 2026-12-19"
+   }
+  ],
+  "own_card": [],
+  "log": [
+   "movers: left out VVV +10.11%: the stored closes end 2026-12-02, more than two days before 2026-12-19; never estimated",
+   "movers: 2 coin(s) passed one leg and failed another (the per-coin log ran through 2026-11-02)",
+   "movers: no top-100 coin passed the gate (12 measured, 1 left out for history)"
+  ],
+  "crash": {
+   "day": false,
+   "why": [],
+   "btc_pct": -0.47,
+   "market_pct": -0.23,
+   "past_move": 1,
+   "measured_past_move": 0,
+   "with_market": 0
+  },
+  "used_today": 0
+ },
+ "coins": {},
+ "shared": {},
+ "date_et": "2026-12-20",
+ "slot": "morning"
+}

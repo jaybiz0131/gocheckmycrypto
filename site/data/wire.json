@@ -3,11 +3,71 @@
  "what_a_wire_line_is": "Each line is the desk's own one-line summary of a story it ranked, with its sources counted and linked. It is not a story the desk wrote or checked; only the item with a badge was checked.",
  "ranked_utc": "2026-12-19T23:13:02Z",
  "ranked_et": "6:13 PM ET on Dec 19",
- "refreshed_utc": "2026-12-19T23:13:02Z",
- "refreshed_et": "6:13 PM ET on Dec 19",
- "refreshes": 0,
+ "refreshed_utc": "2026-12-20T13:18:59Z",
+ "refreshed_et": "8:18 AM ET on Dec 20",
+ "refreshes": 1,
  "snapshot_stamp_utc": "2026-12-19T23:12:41Z",
  "items": [
+  {
+   "rank": 3,
+   "id": "c016",
+   "line": "Crypto theft surged to record $10B in 2026, with North Korea behind 86% and attackers increasingly targeting high-value accounts.",
+   "titles": [
+    "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It"
+   ],
+   "board_reading": "Bitcoin price",
+   "source_count": 3,
+   "primary": false,
+   "standing": "single",
+   "links": [
+    {
+     "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+     "outlet": "Decrypt",
+     "primary": false
+    },
+    {
+     "url": "https://blockworks-co.imgix.net/wp-content/uploads/2026/01/bw-saylor-2026.png",
+     "outlet": "Blockworks",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-12-18T21:36:02Z",
+   "verdict": "VERIFIED",
+   "mark": "wire"
+  },
+  {
+   "rank": 6,
+   "id": "c007",
+   "line": "Canton Network activated post-quantum signing on mainnet, securing its institutional RWA infrastructure without requiring validator key migration.",
+   "titles": [
+    "Canton Network Activates Post-Quantum Signing on Mainnet",
+    "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout"
+   ],
+   "board_reading": "Ether price",
+   "source_count": 2,
+   "primary": false,
+   "standing": "corroborated",
+   "links": [
+    {
+     "url": "https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet",
+     "outlet": "The Defiant",
+     "primary": false
+    },
+    {
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
+     "outlet": "The Block",
+     "primary": false
+    },
+    {
+     "url": "https://thedefiant.io/news/blockchains/solana-opens-public-testnet-for-post-quantum-signing",
+     "outlet": "The Defiant",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-12-19T20:43:42Z",
+   "verdict": "NEEDS-HUMAN-REVIEW",
+   "mark": "wire"
+  },
   {
    "rank": 1,
    "id": "c001",
@@ -53,28 +113,6 @@
    "mark": "wire"
   },
   {
-   "rank": 3,
-   "id": "c016",
-   "line": "Crypto theft surged to record $10B in 2026, with North Korea behind 86% and attackers increasingly targeting high-value accounts.",
-   "titles": [
-    "Crypto Thefts Topped a Record $10 Billion in 2026\u2014With North Korea Behind Most of It"
-   ],
-   "board_reading": "Bitcoin price",
-   "source_count": 1,
-   "primary": false,
-   "standing": "single",
-   "links": [
-    {
-     "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
-     "outlet": "Decrypt",
-     "primary": false
-    }
-   ],
-   "reported_utc": "2026-12-18T21:36:02Z",
-   "verdict": "VERIFIED",
-   "mark": "wire"
-  },
-  {
    "rank": 4,
    "id": "c005",
    "line": "SEC grants no-action relief to Bullish and Equiniti for Digital Share Bridge, enabling instant conversion of traditional shares to blockchain tokens.",
@@ -115,34 +153,6 @@
     }
    ],
    "reported_utc": "2026-12-19T12:39:00Z",
-   "verdict": "NEEDS-HUMAN-REVIEW",
-   "mark": "wire"
-  },
-  {
-   "rank": 6,
-   "id": "c007",
-   "line": "Canton Network activated post-quantum signing on mainnet, securing its institutional RWA infrastructure without requiring validator key migration.",
-   "titles": [
-    "Canton Network Activates Post-Quantum Signing on Mainnet",
-    "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout"
-   ],
-   "board_reading": "Ether price",
-   "source_count": 2,
-   "primary": false,
-   "standing": "corroborated",
-   "links": [
-    {
-     "url": "https://thedefiant.io/converge/infrastructure/canton-network-activates-post-quantum-signing-on-mainnet",
-     "outlet": "The Defiant",
-     "primary": false
-    },
-    {
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-19-canton-network-activates-post-quantum-signatures-11-days-after-fast-tracking-rollout-456221",
-     "outlet": "The Block",
-     "primary": false
-    }
-   ],
-   "reported_utc": "2026-12-19T20:43:42Z",
    "verdict": "NEEDS-HUMAN-REVIEW",
    "mark": "wire"
   }
