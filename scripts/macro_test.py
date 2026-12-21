@@ -547,7 +547,7 @@ def price_cases(fails):
     with open(os.path.join(HERE, "site", "data", "pulse.json"), encoding="utf-8") as fh:
         top = ((json.load(fh).get("movers") or {}).get("top100")) or []
     prices = sorted({float(c["price"]) for c in top if isinstance(c.get("price"), (int, float)) and c["price"] >= 0.0001}
-                    | {0.0430012, 0.04408, 0.99996, 1.0, 0.00012345, 0.1, 9999.995})
+                    | {0.0430012, 0.04408, 0.99996, 1.0, 0.00012345, 0.1, 9999.995, 1.025, 2.675})
     node = shutil.which("node")
     if not node:
         print("  INFO node is not here, so the browser's price format was not compared with the build's")

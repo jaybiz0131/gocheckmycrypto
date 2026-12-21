@@ -8205,7 +8205,11 @@ def _price_fmt(price):
     if not price:
         return "?"
     if price >= 1:
-        return f"${price:,.2f}"
+        # cents from the price as it is written (its shortest form), half up: the browser's own rule, so the build and
+        # a live read write it alike. December 21, 2026: RENDER at $1.025 was $1.02 here and $1.03 live, and the
+        # canary every run makes went red on it.
+        from decimal import Decimal, ROUND_HALF_UP
+        return f"${Decimal(repr(float(price))).quantize(Decimal('0.01'), rounding=ROUND_HALF_UP):,}"
     import math
     if _compressed(price):
         z, d = _price_parts(price)
