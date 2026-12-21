@@ -9,7 +9,7 @@ THE FOUR PARTS, each from a named source, each source that cannot be read left o
   the intraday series   Bitcoin and Ether over the 24 hours ending at the Board's reading.
                         CoinGecko market_chart?days=1 (5-minute points, the last 24 hours only)
                         first; OKX, Binance and Kraken 5-minute candles in that order after it.
-                        Coinbase's candles were read until December 16, 2026: its market data terms
+                        Coinbase's candles were read until December 21, 2026: its market data terms
                         (updated August 7, 2026) bar them from a public site without its consent.
                         The first that answers is the series; the next that answers is a second
                         read, kept to show whether the venues agree.
