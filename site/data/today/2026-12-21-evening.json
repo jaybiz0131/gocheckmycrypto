@@ -1,0 +1,182 @@
+{
+ "date_et": "2026-12-21",
+ "slot": "evening",
+ "published_utc": "2026-12-21T23:15:48Z",
+ "first_utc": "2026-12-21T23:15:48Z",
+ "direction": "down",
+ "direction_basis": "et_day",
+ "title": "Why is crypto down today? Monday, December 21, 2026",
+ "h1": "Why is crypto down today? Monday, December 21, 2026",
+ "stamp_label": "Evening Brief, 6:15 PM ET",
+ "composed_utc": "2026-12-21T23:17:00Z",
+ "board_stamp_et": "6:13 PM ET on Dec 21",
+ "answer": [
+  "Monday saw crypto tumble into Extreme Fear, with Bitcoin down 2.80% on the day and down 21.08% over the month, while liquidations spiked and spot ETF outflows persisted despite small inflows on the session itself.",
+  "Whales rotated capital: Bitcoin left exchanges en masse while stablecoins poured into major venues, a defensive posture rather than a capitulation.",
+  "The desk's boards confirm oversold technicals and negative funding rates, hallmarks of bear pressure.",
+  "The Fed's next rate decision lands January 27, 2027; inflation and growth data release Wednesday, December 23."
+ ],
+ "answer_by": "evening",
+ "fallback": false,
+ "btc": {
+  "price": 45001,
+  "chg": -2.8,
+  "chg_day": -1.43
+ },
+ "eth": {
+  "price": 1480.11,
+  "chg": -3.67
+ },
+ "cap": {
+  "usd": 1699011309315,
+  "chg": -3.15
+ },
+ "gainers": [
+  {
+   "symbol": "\u5e01\u5b89\u4eba\u751f",
+   "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+   "chg": 4.41,
+   "slug": "story"
+  },
+  {
+   "symbol": "CC",
+   "name": "Canton",
+   "chg": 3.59,
+   "slug": "cc"
+  },
+  {
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "chg": 1.52,
+   "slug": "pieverse"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "ONDO",
+   "name": "Ondo",
+   "chg": -20.82,
+   "slug": "ondo"
+  },
+  {
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "chg": -7.57,
+   "slug": "algo"
+  },
+  {
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "chg": -7.45,
+   "slug": "zec"
+  }
+ ],
+ "reported": [
+  {
+   "line": "SEC charged Broad Street Capital Markets, its CEO, and SRN Advisors co-founders in a $68 million fraud scheme.",
+   "time": "11:52 AM ET",
+   "source_count": 1,
+   "primary": true,
+   "links": [
+    {
+     "outlet": "SEC Press Releases",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million"
+    }
+   ]
+  },
+  {
+   "line": "SEC eliminated a 20-year-old trading rule that could ease entry for blockchain-based market competition.",
+   "time": "3:34 PM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets"
+    }
+   ]
+  },
+  {
+   "line": "BitMine reached its 5% Ethereum supply target after 17 months of weekly purchases.",
+   "time": "8:44 AM ET",
+   "source_count": 4,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Defiant",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/bitmine-says-it-reached-its-5-ether-supply-target"
+    },
+    {
+     "outlet": "The Block",
+     "url": "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310"
+    },
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss"
+    },
+    {
+     "outlet": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ]
+  },
+  {
+   "line": "Hong Kong securities regulator ordered crypto brokers to meet withdrawal safeguards or suspend the service following multiple hacks.",
+   "time": "11:30 AM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325"
+    },
+    {
+     "outlet": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": 8.7,
+   "window": "one trading day, 21 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:13 PM ET on Dec 21",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 189,
+   "shorts": 1174097,
+   "window": "last 2 hours",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Dec 21",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": -0.0012,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Dec 21",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 14,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:13 PM ET on Dec 21",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}

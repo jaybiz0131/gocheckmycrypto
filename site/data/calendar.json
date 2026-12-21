@@ -1,15 +1,20 @@
 {
- "generated_utc": "2026-12-20T23:14:51Z",
- "stamp_et": "6:14 PM ET on Dec 20",
+ "generated_utc": "2026-12-21T23:16:46Z",
+ "stamp_et": "6:16 PM ET on Dec 21",
  "window": {
-  "from": "2026-12-20",
-  "to": "2027-04-19"
+  "from": "2026-12-21",
+  "to": "2027-04-20"
  },
  "sources": [
   {
    "source": "FRED release dates",
    "status": "ok",
    "entries": 2
+  },
+  {
+   "source": "Agency schedules yearly file",
+   "status": "ok",
+   "entries": 62
   },
   {
    "source": "FOMC yearly file",
@@ -24,7 +29,7 @@
   {
    "source": "Deribit",
    "status": "ok",
-   "entries": 4
+   "entries": 2
   },
   {
    "source": "mempool.space",
@@ -45,21 +50,21 @@
  "placeholders": [],
  "dropped_without_source": 0,
  "today": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "entries": [],
   "line": "nothing scheduled"
  },
  "entries": [
   {
    "date": "2026-12-23",
-   "time_et": null,
+   "time_et": "8:30 AM ET",
    "title": "PCE: Personal Income and Outlays",
    "kind": "macro",
    "source": {
     "name": "FRED release dates",
     "url": "https://fred.stlouisfed.org/releases/calendar?rid=54"
    },
-   "read_utc": "2026-12-20T23:14:52Z",
+   "read_utc": "2026-12-21T23:16:46Z",
    "computed": false,
    "computed_from": null,
    "release_id": 54,
@@ -67,14 +72,14 @@
   },
   {
    "date": "2026-12-23",
-   "time_et": null,
+   "time_et": "8:30 AM ET",
    "title": "GDP: Gross Domestic Product",
    "kind": "macro",
    "source": {
     "name": "FRED release dates",
     "url": "https://fred.stlouisfed.org/releases/calendar?rid=53"
    },
-   "read_utc": "2026-12-20T23:14:52Z",
+   "read_utc": "2026-12-21T23:16:47Z",
    "computed": false,
    "computed_from": null,
    "release_id": 53,
@@ -109,77 +114,45 @@
   {
    "date": "2026-12-25",
    "time_et": "3:00 AM ET",
-   "title": "Deribit Bitcoin monthly options expiry, open interest 209,951 BTC",
+   "title": "Deribit Bitcoin monthly and quarterly options expiry, open interest 205,125 BTC",
    "kind": "expiry",
    "source": {
     "name": "Deribit public API",
     "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=BTC&kind=option"
    },
-   "read_utc": "2026-12-20T23:14:53Z",
+   "read_utc": "2026-12-21T23:16:48Z",
    "computed": false,
    "computed_from": null,
-   "open_interest": 209951.5,
+   "open_interest": 205124.8,
    "unit": "BTC",
    "fields_read": "get_instruments: instrument_name, expiration_timestamp; get_book_summary_by_currency: instrument_name, open_interest"
   },
   {
    "date": "2026-12-25",
    "time_et": "3:00 AM ET",
-   "title": "Deribit Bitcoin quarterly options expiry, open interest 209,951 BTC",
-   "kind": "expiry",
-   "source": {
-    "name": "Deribit public API",
-    "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=BTC&kind=option"
-   },
-   "read_utc": "2026-12-20T23:14:53Z",
-   "computed": false,
-   "computed_from": null,
-   "open_interest": 209951.5,
-   "unit": "BTC",
-   "fields_read": "get_instruments: instrument_name, expiration_timestamp; get_book_summary_by_currency: instrument_name, open_interest"
-  },
-  {
-   "date": "2026-12-25",
-   "time_et": "3:00 AM ET",
-   "title": "Deribit Ether monthly options expiry, open interest 866,568 ETH",
+   "title": "Deribit Ether monthly and quarterly options expiry, open interest 875,873 ETH",
    "kind": "expiry",
    "source": {
     "name": "Deribit public API",
     "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=ETH&kind=option"
    },
-   "read_utc": "2026-12-20T23:14:53Z",
+   "read_utc": "2026-12-21T23:16:48Z",
    "computed": false,
    "computed_from": null,
-   "open_interest": 866568.0,
-   "unit": "ETH",
-   "fields_read": "get_instruments: instrument_name, expiration_timestamp; get_book_summary_by_currency: instrument_name, open_interest"
-  },
-  {
-   "date": "2026-12-25",
-   "time_et": "3:00 AM ET",
-   "title": "Deribit Ether quarterly options expiry, open interest 866,568 ETH",
-   "kind": "expiry",
-   "source": {
-    "name": "Deribit public API",
-    "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=ETH&kind=option"
-   },
-   "read_utc": "2026-12-20T23:14:53Z",
-   "computed": false,
-   "computed_from": null,
-   "open_interest": 866568.0,
+   "open_interest": 875873.0,
    "unit": "ETH",
    "fields_read": "get_instruments: instrument_name, expiration_timestamp; get_book_summary_by_currency: instrument_name, open_interest"
   },
   {
    "date": "2026-12-26",
-   "time_et": "11:55 AM ET",
-   "title": "Bitcoin difficulty adjustment, estimated -2.71%, 803 blocks to go",
+   "time_et": "5:25 PM ET",
+   "title": "Bitcoin difficulty adjustment, estimated -4.24%, 684 blocks to go",
    "kind": "difficulty",
    "source": {
     "name": "mempool.space",
     "url": "https://mempool.space/api/v1/difficulty-adjustment"
    },
-   "read_utc": "2026-12-20T23:14:54Z",
+   "read_utc": "2026-12-21T23:16:53Z",
    "computed": true,
    "computed_from": "mempool.space's estimate (estimatedRetargetDate, difficultyChange, remainingBlocks)",
    "next_retarget_height": 981792
@@ -194,6 +167,45 @@
     "url": "https://www.nyse.com/trade/hours-calendars"
    },
    "read_utc": "2026-10-06",
+   "computed": false,
+   "computed_from": null
+  },
+  {
+   "date": "2027-01-08",
+   "time_et": "8:30 AM ET",
+   "title": "Jobs report: Employment Situation",
+   "kind": "macro",
+   "source": {
+    "name": "Bureau of Labor Statistics, release schedule",
+    "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+   },
+   "read_utc": "2026-12-15",
+   "computed": false,
+   "computed_from": null
+  },
+  {
+   "date": "2027-01-13",
+   "time_et": "8:30 AM ET",
+   "title": "CPI: Consumer Price Index",
+   "kind": "macro",
+   "source": {
+    "name": "Bureau of Labor Statistics, release schedule",
+    "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+   },
+   "read_utc": "2026-12-15",
+   "computed": false,
+   "computed_from": null
+  },
+  {
+   "date": "2027-01-15",
+   "time_et": "8:30 AM ET",
+   "title": "Retail sales: Advance Monthly Sales for Retail and Food Services",
+   "kind": "macro",
+   "source": {
+    "name": "Census Bureau, retail release schedule",
+    "url": "https://www.census.gov/retail/release_schedule.html"
+   },
+   "read_utc": "2026-12-15",
    "computed": false,
    "computed_from": null
   },
@@ -225,7 +237,7 @@
   },
   {
    "date": "2027-01-27",
-   "time_et": null,
+   "time_et": "2:00 PM ET",
    "title": "FOMC meeting concludes",
    "kind": "fomc",
    "source": {
@@ -233,6 +245,58 @@
     "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
    },
    "read_utc": "2026-10-06",
+   "computed": false,
+   "computed_from": null
+  },
+  {
+   "date": "2027-01-28",
+   "time_et": "8:30 AM ET",
+   "title": "GDP: Gross Domestic Product",
+   "kind": "macro",
+   "source": {
+    "name": "Bureau of Economic Analysis, release schedule",
+    "url": "https://www.bea.gov/news/schedule"
+   },
+   "read_utc": "2026-12-15",
+   "computed": false,
+   "computed_from": null
+  },
+  {
+   "date": "2027-01-28",
+   "time_et": "8:30 AM ET",
+   "title": "PCE: Personal Income and Outlays",
+   "kind": "macro",
+   "source": {
+    "name": "Bureau of Economic Analysis, release schedule",
+    "url": "https://www.bea.gov/news/schedule"
+   },
+   "read_utc": "2026-12-15",
+   "computed": false,
+   "computed_from": null
+  },
+  {
+   "date": "2027-02-05",
+   "time_et": "8:30 AM ET",
+   "title": "Jobs report: Employment Situation",
+   "kind": "macro",
+   "source": {
+    "name": "Bureau of Labor Statistics, release schedule",
+    "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+   },
+   "read_utc": "2026-12-15",
+   "computed": false,
+   "computed_from": null
+  },
+  {
+   "date": "2027-02-11",
+   "time_et": "8:30 AM ET",
+   "title": "CPI: Consumer Price Index",
+   "kind": "macro",
+   "source": {
+    "name": "Bureau of Labor Statistics, release schedule",
+    "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+   },
+   "read_utc": "2026-12-15",
    "computed": false,
    "computed_from": null
   },
@@ -250,6 +314,71 @@
    "computed_from": null
   },
   {
+   "date": "2027-02-17",
+   "time_et": "8:30 AM ET",
+   "title": "Retail sales: Advance Monthly Sales for Retail and Food Services",
+   "kind": "macro",
+   "source": {
+    "name": "Census Bureau, retail release schedule",
+    "url": "https://www.census.gov/retail/release_schedule.html"
+   },
+   "read_utc": "2026-12-15",
+   "computed": false,
+   "computed_from": null
+  },
+  {
+   "date": "2027-02-25",
+   "time_et": "8:30 AM ET",
+   "title": "GDP: Gross Domestic Product",
+   "kind": "macro",
+   "source": {
+    "name": "Bureau of Economic Analysis, release schedule",
+    "url": "https://www.bea.gov/news/schedule"
+   },
+   "read_utc": "2026-12-15",
+   "computed": false,
+   "computed_from": null
+  },
+  {
+   "date": "2027-02-25",
+   "time_et": "8:30 AM ET",
+   "title": "PCE: Personal Income and Outlays",
+   "kind": "macro",
+   "source": {
+    "name": "Bureau of Economic Analysis, release schedule",
+    "url": "https://www.bea.gov/news/schedule"
+   },
+   "read_utc": "2026-12-15",
+   "computed": false,
+   "computed_from": null
+  },
+  {
+   "date": "2027-03-05",
+   "time_et": "8:30 AM ET",
+   "title": "Jobs report: Employment Situation",
+   "kind": "macro",
+   "source": {
+    "name": "Bureau of Labor Statistics, release schedule",
+    "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+   },
+   "read_utc": "2026-12-15",
+   "computed": false,
+   "computed_from": null
+  },
+  {
+   "date": "2027-03-10",
+   "time_et": "8:30 AM ET",
+   "title": "CPI: Consumer Price Index",
+   "kind": "macro",
+   "source": {
+    "name": "Bureau of Labor Statistics, release schedule",
+    "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+   },
+   "read_utc": "2026-12-15",
+   "computed": false,
+   "computed_from": null
+  },
+  {
    "date": "2027-03-16",
    "time_et": null,
    "title": "FOMC meeting begins (March 16-17)",
@@ -263,8 +392,21 @@
    "computed_from": null
   },
   {
+   "date": "2027-03-16",
+   "time_et": "8:30 AM ET",
+   "title": "Retail sales: Advance Monthly Sales for Retail and Food Services",
+   "kind": "macro",
+   "source": {
+    "name": "Census Bureau, retail release schedule",
+    "url": "https://www.census.gov/retail/release_schedule.html"
+   },
+   "read_utc": "2026-12-15",
+   "computed": false,
+   "computed_from": null
+  },
+  {
    "date": "2027-03-17",
-   "time_et": null,
+   "time_et": "2:00 PM ET",
    "title": "FOMC meeting concludes, with a Summary of Economic Projections",
    "kind": "fomc",
    "source": {
@@ -287,6 +429,156 @@
    "read_utc": "2026-10-06",
    "computed": false,
    "computed_from": null
+  },
+  {
+   "date": "2027-03-31",
+   "time_et": "8:30 AM ET",
+   "title": "GDP: Gross Domestic Product",
+   "kind": "macro",
+   "source": {
+    "name": "Bureau of Economic Analysis, release schedule",
+    "url": "https://www.bea.gov/news/schedule"
+   },
+   "read_utc": "2026-12-15",
+   "computed": false,
+   "computed_from": null
+  },
+  {
+   "date": "2027-03-31",
+   "time_et": "8:30 AM ET",
+   "title": "PCE: Personal Income and Outlays",
+   "kind": "macro",
+   "source": {
+    "name": "Bureau of Economic Analysis, release schedule",
+    "url": "https://www.bea.gov/news/schedule"
+   },
+   "read_utc": "2026-12-15",
+   "computed": false,
+   "computed_from": null
+  },
+  {
+   "date": "2027-04-02",
+   "time_et": "8:30 AM ET",
+   "title": "Jobs report: Employment Situation",
+   "kind": "macro",
+   "source": {
+    "name": "Bureau of Labor Statistics, release schedule",
+    "url": "https://www.bls.gov/schedule/news_release/empsit.htm"
+   },
+   "read_utc": "2026-12-15",
+   "computed": false,
+   "computed_from": null
+  },
+  {
+   "date": "2027-04-13",
+   "time_et": "8:30 AM ET",
+   "title": "CPI: Consumer Price Index",
+   "kind": "macro",
+   "source": {
+    "name": "Bureau of Labor Statistics, release schedule",
+    "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+   },
+   "read_utc": "2026-12-15",
+   "computed": false,
+   "computed_from": null
+  },
+  {
+   "date": "2027-04-16",
+   "time_et": "8:30 AM ET",
+   "title": "Retail sales: Advance Monthly Sales for Retail and Food Services",
+   "kind": "macro",
+   "source": {
+    "name": "Census Bureau, retail release schedule",
+    "url": "https://www.census.gov/retail/release_schedule.html"
+   },
+   "read_utc": "2026-12-15",
+   "computed": false,
+   "computed_from": null
   }
- ]
+ ],
+ "macro": {
+  "what": "the Fed, inflation and jobs from the agencies' own pages, and the wider market's closes (macro.py)",
+  "read_utc": "2026-12-21T23:16:56Z",
+  "not_read": [],
+  "fed": {
+   "action": "raised",
+   "by": 0.25,
+   "low": 4.0,
+   "high": 4.25,
+   "vote": "12 to 0",
+   "date": "2026-12-09",
+   "source": {
+    "name": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+   },
+   "read_utc": "2026-12-21T23:16:56Z"
+  },
+  "cpi": {
+   "date": "2026-12-10",
+   "month": "November",
+   "month_pct": -0.1,
+   "year_pct": 3.7,
+   "core_year_pct": 2.9,
+   "source": {
+    "name": "Bureau of Labor Statistics",
+    "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
+   },
+   "read_utc": "2026-12-21T23:16:56Z"
+  },
+  "jobs": {
+   "date": "2026-12-04",
+   "month": "November",
+   "change": -6000,
+   "unemployment_pct": 4.0,
+   "source": {
+    "name": "Bureau of Labor Statistics",
+    "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
+   },
+   "read_utc": "2026-12-21T23:16:56Z"
+  },
+  "markets": [
+   {
+    "name": "S&P 500",
+    "unit": "pct",
+    "date": "2026-12-21",
+    "close": 7349.16,
+    "chg": 0.66,
+    "chg5": 5.22,
+    "from5": "2026-12-14",
+    "source": {
+     "name": "Yahoo Finance daily closes",
+     "url": "https://finance.yahoo.com/quote/%5EGSPC"
+    },
+    "read_utc": "2026-12-21T23:16:56Z"
+   },
+   {
+    "name": "Nasdaq",
+    "unit": "pct",
+    "date": "2026-12-21",
+    "close": 25017.283,
+    "chg": 0.52,
+    "chg5": 7.33,
+    "from5": "2026-12-14",
+    "source": {
+     "name": "Yahoo Finance daily closes",
+     "url": "https://finance.yahoo.com/quote/%5EIXIC"
+    },
+    "read_utc": "2026-12-21T23:16:56Z"
+   },
+   {
+    "name": "10-year Treasury yield",
+    "unit": "points",
+    "date": "2026-12-21",
+    "close": 5.01,
+    "chg": 0.03,
+    "chg5": 0.15,
+    "from5": "2026-12-14",
+    "source": {
+     "name": "Yahoo Finance daily closes",
+     "url": "https://finance.yahoo.com/quote/%5ETNX"
+    },
+    "read_utc": "2026-12-21T23:16:56Z"
+   }
+  ]
+ }
 }
