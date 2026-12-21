@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-15T23:18:47Z",
+ "checked_utc": "2026-12-20T23:14:51Z",
  "sources": [
   {
    "name": "SEC Press Releases",
@@ -30,7 +30,7 @@
    "tier": "major",
    "state": "OK",
    "detail": "HTTP 200",
-   "items": 25,
+   "items": 15,
    "newest_age_h": null,
    "lane_state": "OK"
   },
@@ -206,7 +206,7 @@
    "tier": "mixed",
    "state": "OK",
    "detail": "HTTP 200",
-   "items": 97,
+   "items": 96,
    "newest_age_h": null,
    "lane_state": "OK"
   },
@@ -226,11 +226,11 @@
    "kind": "rss",
    "url": "https://cryptobriefing.com/feed/",
    "tier": "mixed",
-   "state": "OK",
-   "detail": "HTTP 200",
-   "items": 30,
+   "state": "EMPTY",
+   "detail": "HTTP 200, 0 items",
+   "items": 0,
    "newest_age_h": null,
-   "lane_state": "OK"
+   "lane_state": "EMPTY"
   }
  ]
 }

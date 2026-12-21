@@ -1,0 +1,219 @@
+{
+ "what": "Big movers, checked: the gate on the Board's top 100 (AUDIT.md 3.1 and 3.2), and for each coin past it the evidence by 9.2's rules with the coin's own candidates. Measured by code.",
+ "window": {
+  "start_utc": "2026-12-16T13:16:56Z",
+  "end_utc": "2026-12-17T13:16:56Z",
+  "hours": 24
+ },
+ "made_utc": "2026-12-17T13:19:22Z",
+ "gate": {
+  "rule": {
+   "version": "2026-10-19",
+   "source": "AUDIT.md section 3.1, the row 'Any top-100 coin', and section 3.2",
+   "move_min_pct": 10.0,
+   "vol_multiple_min": 2.5,
+   "excess_min_pts": 6.0,
+   "history_days": 30,
+   "per_slot": 8,
+   "per_day": 10
+  },
+  "board_utc": "2026-12-17T13:16:56Z",
+  "before_day": "2026-12-16",
+  "btc_24h_pct": 3.92,
+  "passed": [],
+  "over_cap": [],
+  "failed": [
+   {
+    "sym": "LIT",
+    "name": "Lighter",
+    "gecko_id": "lighter",
+    "rank": 82,
+    "pos": 63,
+    "move_pct": 15.11,
+    "vol_pct": 6.22,
+    "multiple": 2.43,
+    "beta": 0.815,
+    "btc_pct": 3.92,
+    "predicted_pct": 3.19,
+    "excess_pts": 11.92,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-14",
+     "through": "2026-12-14"
+    }
+   },
+   {
+    "sym": "ADA",
+    "name": "Cardano",
+    "gecko_id": "cardano",
+    "rank": 18,
+    "pos": 15,
+    "move_pct": 8.57,
+    "vol_pct": 3.49,
+    "multiple": 2.46,
+    "beta": 0.644,
+    "btc_pct": 3.92,
+    "predicted_pct": 2.52,
+    "excess_pts": 6.05,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-15",
+     "through": "2026-12-15"
+    }
+   },
+   {
+    "sym": "ALGO",
+    "name": "Algorand",
+    "gecko_id": "algorand",
+    "rank": 67,
+    "pos": 52,
+    "move_pct": 7.76,
+    "vol_pct": 7.57,
+    "multiple": 1.02,
+    "beta": -0.942,
+    "btc_pct": 3.92,
+    "predicted_pct": -3.69,
+    "excess_pts": 11.45,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-14",
+     "through": "2026-12-14"
+    }
+   },
+   {
+    "sym": "M",
+    "name": "MemeCore",
+    "gecko_id": "memecore",
+    "rank": 60,
+    "pos": 45,
+    "move_pct": -7.23,
+    "vol_pct": 8.28,
+    "multiple": 0.87,
+    "beta": 0.802,
+    "btc_pct": 3.92,
+    "predicted_pct": 3.14,
+    "excess_pts": -10.37,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-15",
+     "through": "2026-12-15"
+    }
+   },
+   {
+    "sym": "STRK",
+    "name": "Starknet",
+    "gecko_id": "starknet",
+    "rank": 109,
+    "pos": 82,
+    "move_pct": 3.89,
+    "vol_pct": 20.27,
+    "multiple": 0.19,
+    "beta": -1.622,
+    "btc_pct": 3.92,
+    "predicted_pct": -6.36,
+    "excess_pts": 10.25,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-15",
+     "through": "2026-12-15"
+    }
+   }
+  ],
+  "left_out": [
+   {
+    "sym": "ENA",
+    "name": "Ethena",
+    "gecko_id": "ethena",
+    "rank": 49,
+    "pos": 41,
+    "move_pct": 12.31,
+    "why": "the stored closes end 2026-12-07, more than two days before 2026-12-16"
+   },
+   {
+    "sym": "VVV",
+    "name": "Venice Token",
+    "gecko_id": "venice-token",
+    "rank": 55,
+    "pos": 43,
+    "move_pct": 10.16,
+    "why": "the stored closes end 2026-12-02, more than two days before 2026-12-16"
+   },
+   {
+    "sym": "PIEVERSE",
+    "name": "Pieverse",
+    "gecko_id": "pieverse",
+    "rank": 61,
+    "pos": 46,
+    "move_pct": -11.7,
+    "why": "the stored closes end 2026-12-12, more than two days before 2026-12-16"
+   },
+   {
+    "sym": "WLD",
+    "name": "Worldcoin",
+    "gecko_id": "worldcoin-wld",
+    "rank": 71,
+    "pos": 56,
+    "move_pct": 13.11,
+    "why": "the stored closes end 2026-10-19, more than two days before 2026-12-16"
+   },
+   {
+    "sym": "RAY",
+    "name": "Raydium",
+    "gecko_id": "raydium",
+    "rank": 114,
+    "pos": 86,
+    "move_pct": 10.27,
+    "why": "the stored closes end 2026-12-05, more than two days before 2026-12-16"
+   }
+  ],
+  "own_card": [],
+  "log": [
+   "movers: left out ENA +12.31%: the stored closes end 2026-12-07, more than two days before 2026-12-16; never estimated",
+   "movers: left out VVV +10.16%: the stored closes end 2026-12-02, more than two days before 2026-12-16; never estimated",
+   "movers: left out PIEVERSE -11.70%: the stored closes end 2026-12-12, more than two days before 2026-12-16; never estimated",
+   "movers: left out WLD +13.11%: the stored closes end 2026-10-19, more than two days before 2026-12-16; never estimated",
+   "movers: left out RAY +10.27%: the stored closes end 2026-12-05, more than two days before 2026-12-16; never estimated",
+   "movers: 5 coin(s) passed one leg and failed another (the per-coin log ran through 2026-11-02)",
+   "movers: no top-100 coin passed the gate (9 measured, 5 left out for history)"
+  ],
+  "crash": {
+   "day": false,
+   "why": [],
+   "btc_pct": 3.92,
+   "market_pct": 3.33,
+   "past_move": 6,
+   "measured_past_move": 1,
+   "with_market": 0
+  },
+  "used_today": 0
+ },
+ "coins": {},
+ "shared": {},
+ "date_et": "2026-12-17",
+ "slot": "morning"
+}

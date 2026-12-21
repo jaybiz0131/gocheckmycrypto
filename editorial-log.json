@@ -5,53 +5,6 @@
   "rejected": [
    {
     "id": "c009",
-    "headline": "Bitcoin Declines as Major Outflows Resume",
-    "category": "accuracy",
-    "reasons": [
-     "No research brief was provided for this story. The instruction states: 'no fact exists outside the brief.' Without a brief to validate against, every factual claim in the draft must be independently verifiable from the cited sources. The draft cites 'desk_boards (2026-07-29)' and a CoinDesk article, but desk boards are internal tools, not third-party sources that can be independently verified by readers or the desk's liability review. The protocol requires facts to trace to research briefs, and when no brief exists, the draft cannot be approved without external sourcing for each claim.",
-     "The specific price points, percentages, and liquidation figures (Bitcoin $63,653.85, Whale Watch outflows of $197.95M, Kraken outflows of $116.6M and $81.3M, OKX open interest $1.98B, 969 liquidations totaling $11.3M, Ethereum $1,904.72, Solana $73.25, Fear and Greed Index at 29, Bitcoin volatility 31.5%, RSI 47.4) cannot be verified as accurate without a brief or independent third-party attribution in the body of the story. Attribution to internal desk boards is not sufficient for publication."
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-08-24",
-  "approved": 0,
-  "rejected": [
-   {
-    "id": "c009",
-    "headline": "Whale outflows and positive funding signal modest institutional engagement in crypto markets",
-    "category": "accuracy",
-    "reasons": [
-     "No research brief exists for this story. The instruction is explicit: 'no fact exists outside the brief.' With no brief, every factual claim must be directly verifiable from the cited sources. The draft cites 'desk_boards (data_date: 2026-07-29)' as a source for whale flows, funding rates, ETF flows, and Fear/Greed Index data, but desk_boards is an internal tool, not a publishable source attribution. The CoinDesk URL provided does not match the content described (it is dated 2026-08-24, after the data_date of 2026-07-29, and its headline does not match the claims in the draft). Without a brief to establish what the desk verified, and without proper external source attribution for the core numerical claims, the entire draft is unsourced.",
-     "The draft attributes market drivers ('Treasury buybacks, ETF inflows, and dollar weakness') to CoinDesk but then immediately undermines that attribution ('independent confirmation of the specific scale and timing of those moves is not available from the desk's current data'), which signals the desk did not verify the claim against its own sources and is instead paraphrasing a third-party report without confirmation\u2014a violation of the no-fact-outside-brief rule when no brief exists to authorize it.",
-     "The specific data points (whale outflows of $197.9M, $116.6M, $81.3M; funding rates of 0.0047%, 0.0011%, -2.5%; Bitcoin long-to-short ratio of 1.85:1; open interest of $1.98B; ETF flows of $5.1M, $11.7M, $402.6M, $77.5M; Fear/Greed Index of 29; drawdowns of 49%, 60.6%, 70.4%, 67.7%) have no cited source except 'desk_boards,' which is not a publishable attribution."
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-08-24",
-  "approved": 0,
-  "rejected": [
-   {
-    "id": "c009",
-    "headline": "CoinDesk reports Bitcoin rally; desk data shows week ending in retreat",
-    "category": "accuracy",
-    "reasons": [
-     "The draft cites a CoinDesk article dated August 24, 2026, but no research brief was provided. The approval protocol requires every fact to trace to a data_point in the brief. Without a brief, the desk has no way to verify that CoinDesk reported what the draft attributes to it, that the specific figures (24% surge, Treasury buybacks, ETF inflows, weaker dollar) are accurately paraphrased from that source, or that the source even exists. The draft's core structure\u2014'CoinDesk reported X; desk data shows Y'\u2014cannot be validated.",
-     "The draft also contains internal logical problems: it states the desk's data cutoff is July 29, yet the article discusses events attributed to August 24 (26 days later). The draft acknowledges a 'gap in the timeline' but frames this as normal market volatility rather than a potential data verification failure. Without the brief, there is no way to confirm whether the CoinDesk article is real, whether its claims are accurately represented, or whether the temporal mismatch reflects an error in sourcing.",
-     "The draft references six internal desk data sources (Market Pulse, Whale Watch, Leverage board, ETF Flows board, Fear and Greed Index) but provides no brief to validate that these figures were drawn correctly from those systems or that the figures themselves are accurate."
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-08-24",
-  "approved": 0,
-  "rejected": [
-   {
-    "id": "c009",
     "headline": "Story c009 cannot be drafted without research brief",
     "category": "accuracy",
     "reasons": [
@@ -5078,6 +5031,53 @@
      "The draft states 'roughly five weeks to file before a January 18, 2027 deadline' and 'The compressed timeline coincides with regulatory authority shifting, creating urgency for issuers to secure federal licensing before the January deadline takes effect.' Neither the brief nor its data_points mention 'regulatory authority shifting,' and the brief's open_questions ask what the GENIUS Act is and how it relates to the OCC's authority. The draft presents a causal mechanism (authority shift creating urgency) that is not in the brief. This is smuggled context.",
      "The draft's framing that Tether operates under regulatory authority constraint ('secure federal licensing before the January deadline takes effect') is speculative and goes beyond the brief's claim that the OCC 'intends to meet a January deadline.' The brief says the OCC is 'urging rapid action' and there is a deadline, but does not confirm that missing it creates a legal constraint or that authority shifts on that date.",
      "The brief explicitly labels this as 'thin' (true) with only two data_points and 323 source_chars. The draft uses those two facts but adds causal narrative (authority shift, urgency tied to it) not in the research."
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "approved": 2,
+  "rejected": [
+   {
+    "id": "c039",
+    "headline": "Bank of England finalizes stablecoin framework with \u00a340 billion cap",
+    "category": "accuracy",
+    "reasons": [
+     "The draft states facts that cannot be traced to the brief's data_points. The brief explicitly notes in open_questions that 'The primary source URL returned a 403 error; only a secondary Cointelegraph summary is available, which does not detail the specific reserve requirements, redemption mechanics, or other substantive framework provisions beyond the cap.' The draft presents the framework as 'finalized' with confidence, but the brief's confidence label is 'reported' on a secondary source that did not access the primary BoE document. The draft's framing of specificity ('retaining a \u00a340 billion issuance cap alongside stringent reserve requirements and redemption obligations') overstates what the available source actually confirms. The brief's data_points say the reserve requirements and redemption obligations are 'stringent' but do not detail them; the draft should reflect that these specifics remain unconfirmed from the primary source."
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-17",
+  "approved": 1,
+  "rejected": [
+   {
+    "id": "c120",
+    "headline": "Chainalysis: over 350 crypto service hacks recorded in 2026 as North Korea dominated theft",
+    "category": "accuracy",
+    "reasons": [
+     "The brief contains a critical open_question: 'What is the total crypto theft figure for 2026 (the headline states $10B but sources only confirm Chainalysis recorded 350+ hacks)?' The brief's own data_points do not establish a total theft figure; they confirm '350+ hacks' and '$8 billion' attributed to North Korean hackers specifically, but no figure for total crypto theft is in the brief.",
+     "The story does not explicitly state total theft but the bottom_line reference to 'majority of 2026 crypto theft' and the implicit framing could mislead readers into inferring a total. The brief's thin status (thin=true) and sparse data_points suggest the writer has insufficient sourcing for broader claims.",
+     "The story conflates two separate claims without clarity: (1) 350+ hacks recorded, (2) $8 billion stolen by North Korean actors. Neither the brief nor the story establishes what percentage of the 350 hacks the $8 billion represents, or whether there are other theft figures the Cointelegraph source contains but the brief did not extract.",
+     "The open_questions flag that attribution methodology and breakdown by attack vector 'remain unclear from available reporting'\u2014the writer should not have published these claims as settled."
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "approved": 3,
+  "rejected": [
+   {
+    "id": "c025",
+    "headline": "Chainalysis reports $10 billion in crypto theft in 2026, with North Korea attributed to majority",
+    "category": "accuracy",
+    "reasons": [
+     "The draft presents three factual claims from the brief but omits critical bear_case and open_questions material that directly undercuts the story's credibility. The brief explicitly flags that 'No detailed methodology from Chainalysis is provided in the available source text' and that attribution confidence is 'unverified.' The draft presents the 86% North Korea figure as a fact without indicating this methodological gap.",
+     "The bottom_line correctly identifies the missing methodology, but the body narrates the claim as settled ('North Korea is attributed to roughly 86 percent of the thefts') without qualification. This violates the rule: confidence labels must survive. A brief claim marked 'reported' (not verified independently) presented as bare fact is an accuracy failure when the source itself is thin and attribution is unconfirmed.",
+     "The draft states 'The concentration of theft among state-sponsored actors reflects a shift in the threat landscape' and 'organized attackers with significant resources are targeting crypto firms with increasingly sophisticated methods'\u2014but the brief contains no data_point supporting either claim about 'shift' or 'sophisticated methods.' The brief lists only 'Attackers are increasingly hunting the richest wallets' as a data point. The draft has smuggled interpretive framing beyond the brief."
     ]
    }
   ]

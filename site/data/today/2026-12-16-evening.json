@@ -1,0 +1,159 @@
+{
+ "date_et": "2026-12-16",
+ "slot": "evening",
+ "published_utc": "2026-12-16T23:15:33Z",
+ "first_utc": "2026-12-16T23:15:33Z",
+ "direction": "down",
+ "direction_basis": "et_day",
+ "title": "Why is crypto down today? Wednesday, December 16, 2026",
+ "h1": "Why is crypto down today? Wednesday, December 16, 2026",
+ "stamp_label": "Evening Brief, 6:15 PM ET",
+ "composed_utc": "2026-12-16T23:16:12Z",
+ "board_stamp_et": "6:13 PM ET on Dec 16",
+ "answer": [
+  "Crypto markets close Wednesday in deep retreat, with Bitcoin down 2.07% over 24 hours and down 32.24% over thirty days, fear-and-greed at extreme (6), and all major assets trading well below 200-day moving averages.",
+  "The desk's Whale Watch board shows $286.4 million in bitcoin moving off exchanges in 24 hours, part of a $22.8 billion weekly move off-exchange, while spot Bitcoin ETF outflows of $250.8M on the day and $600.7M over the week signal institutional withdrawal and a split-conviction market.",
+  "Long liquidations are accelerating on leverage venues, though funding rates remain calm.",
+  "The regulatory calendar includes checkpoints on the CLARITY Act and Executive Order timelines in early 2027; no immediate vote or filing date is set for this week."
+ ],
+ "answer_by": "evening",
+ "fallback": false,
+ "btc": {
+  "price": 43936,
+  "chg": -2.07,
+  "chg_day": -1.93
+ },
+ "eth": {
+  "price": 1355.12,
+  "chg": -3.05
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "chg": 7.19,
+   "slug": "pieverse"
+  },
+  {
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "chg": 6.34,
+   "slug": "vvv"
+  },
+  {
+   "symbol": "ZRO",
+   "name": "LayerZero",
+   "chg": 5.8,
+   "slug": "zro"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "NIGHT",
+   "name": "Midnight",
+   "chg": -8.09,
+   "slug": "night"
+  },
+  {
+   "symbol": "M",
+   "name": "MemeCore",
+   "chg": -5.9,
+   "slug": "m"
+  },
+  {
+   "symbol": "ICP",
+   "name": "Internet Computer",
+   "chg": -5.85,
+   "slug": "icp"
+  }
+ ],
+ "reported": [
+  {
+   "line": "Ukraine sold $7.7 million in seized crypto to fund defense and compensate victims of a hacking group that caused over $100 million in losses.",
+   "time": "12:53 PM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/16/ukraine-raises-usd7-7-million-for-war-effort-with-first-ever-sale-of-seized-crypto"
+    }
+   ]
+  },
+  {
+   "line": "Sen. Sherrod Brown, a known crypto critic, was elected to chair the Senate Agriculture Committee, which oversees CFTC and crypto/prediction market regulation.",
+   "time": "1:50 PM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/policy/2026/12/15/u-s-senator-sherrod-brown-wins-leadership-of-senate-panel-overseeing-cftc"
+    },
+    {
+     "outlet": "bitcoinmagazine.com",
+     "url": "https://bitcoinmagazine.com/news/senate-democrats-elect-sherrod-brown"
+    }
+   ]
+  },
+  {
+   "line": "Initia blockchain suffered its third exploit in nine weeks, losing $3.5 million, bringing total losses to roughly $6.8 million and forcing network halt.",
+   "time": "11:07 AM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Block",
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821"
+    },
+    {
+     "outlet": "protos.com",
+     "url": "https://protos.com/initia-hacked-for-third-time-in-three-months-losses-approach-7m/"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -250.8,
+   "window": "one trading day, 15 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:13 PM ET on Dec 16",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 327684,
+   "shorts": 58803,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Dec 16",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0082,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Dec 16",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 6,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:13 PM ET on Dec 16",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}

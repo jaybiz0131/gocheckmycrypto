@@ -1,0 +1,144 @@
+{
+ "what": "Big movers, checked: the gate on the Board's top 100 (AUDIT.md 3.1 and 3.2), and for each coin past it the evidence by 9.2's rules with the coin's own candidates. Measured by code.",
+ "window": {
+  "start_utc": "2026-12-17T23:12:56Z",
+  "end_utc": "2026-12-18T23:12:56Z",
+  "hours": 24
+ },
+ "made_utc": "2026-12-18T23:16:48Z",
+ "gate": {
+  "rule": {
+   "version": "2026-10-19",
+   "source": "AUDIT.md section 3.1, the row 'Any top-100 coin', and section 3.2",
+   "move_min_pct": 10.0,
+   "vol_multiple_min": 2.5,
+   "excess_min_pts": 6.0,
+   "history_days": 30,
+   "per_slot": 8,
+   "per_day": 10
+  },
+  "board_utc": "2026-12-18T23:12:56Z",
+  "before_day": "2026-12-17",
+  "btc_24h_pct": 0.53,
+  "passed": [],
+  "over_cap": [],
+  "failed": [
+   {
+    "sym": "STX",
+    "name": "Stacks",
+    "gecko_id": "blockstack",
+    "rank": 105,
+    "pos": 79,
+    "move_pct": 11.53,
+    "vol_pct": 5.26,
+    "multiple": 2.19,
+    "beta": 1.014,
+    "btc_pct": 0.53,
+    "predicted_pct": 0.54,
+    "excess_pts": 10.99,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-16",
+     "through": "2026-12-16"
+    }
+   },
+   {
+    "sym": "MON",
+    "name": "Monad",
+    "gecko_id": "monad",
+    "rank": 130,
+    "pos": 94,
+    "move_pct": 11.32,
+    "vol_pct": 6.83,
+    "multiple": 1.66,
+    "beta": 0.52,
+    "btc_pct": 0.53,
+    "predicted_pct": 0.28,
+    "excess_pts": 11.04,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-16",
+     "through": "2026-12-16"
+    }
+   },
+   {
+    "sym": "FIL",
+    "name": "Filecoin",
+    "gecko_id": "filecoin",
+    "rank": 101,
+    "pos": 77,
+    "move_pct": 7.57,
+    "vol_pct": 4.91,
+    "multiple": 1.54,
+    "beta": 0.817,
+    "btc_pct": 0.53,
+    "predicted_pct": 0.43,
+    "excess_pts": 7.14,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-16",
+     "through": "2026-12-16"
+    }
+   },
+   {
+    "sym": "STRK",
+    "name": "Starknet",
+    "gecko_id": "starknet",
+    "rank": 109,
+    "pos": 82,
+    "move_pct": 7.23,
+    "vol_pct": 20.27,
+    "multiple": 0.36,
+    "beta": -1.622,
+    "btc_pct": 0.53,
+    "predicted_pct": -0.86,
+    "excess_pts": 8.09,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-15",
+     "through": "2026-12-15"
+    }
+   }
+  ],
+  "left_out": [],
+  "own_card": [],
+  "log": [
+   "movers: 4 coin(s) passed one leg and failed another (the per-coin log ran through 2026-11-02)",
+   "movers: no top-100 coin passed the gate (16 measured, 0 left out for history)"
+  ],
+  "crash": {
+   "day": false,
+   "why": [],
+   "btc_pct": 0.53,
+   "market_pct": 0.86,
+   "past_move": 2,
+   "measured_past_move": 2,
+   "with_market": 0
+  },
+  "used_today": 0
+ },
+ "coins": {},
+ "shared": {},
+ "date_et": "2026-12-18",
+ "slot": "evening"
+}

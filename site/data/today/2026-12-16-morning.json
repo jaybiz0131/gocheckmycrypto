@@ -1,0 +1,114 @@
+{
+ "date_et": "2026-12-16",
+ "slot": "morning",
+ "published_utc": "2026-12-16T13:18:37Z",
+ "first_utc": "2026-12-16T13:18:37Z",
+ "direction": "down",
+ "direction_basis": "et_day",
+ "title": "Why is crypto down today? Wednesday, December 16, 2026",
+ "h1": "Why is crypto down today? Wednesday, December 16, 2026",
+ "stamp_label": "Morning Brief, 8:18 AM ET",
+ "composed_utc": "2026-12-16T13:18:39Z",
+ "board_stamp_et": "8:16 AM ET on Dec 16",
+ "answer": [
+  "On Wednesday, December 16, Bitcoin was down 2.00% since midnight ET, to $43,901.",
+  "Over the last 24 hours it was down 4.15%.",
+  "Ether was down 2.11% over the same 24 hours.",
+  "Among the Top 100, VVV gained 8.82% and M lost 10.58% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 43901,
+  "chg": -4.15,
+  "chg_day": -2.0
+ },
+ "eth": {
+  "price": 1371.65,
+  "chg": -2.11
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "chg": 8.82,
+   "slug": "vvv"
+  },
+  {
+   "symbol": "LIT",
+   "name": "Lighter",
+   "chg": 6.62,
+   "slug": "lit"
+  },
+  {
+   "symbol": "CC",
+   "name": "Canton",
+   "chg": 4.85,
+   "slug": "cc"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "M",
+   "name": "MemeCore",
+   "chg": -10.58,
+   "slug": "m"
+  },
+  {
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "chg": -6.85,
+   "slug": "algo"
+  },
+  {
+   "symbol": "NIGHT",
+   "name": "Midnight",
+   "chg": -6.51,
+   "slug": "night"
+  }
+ ],
+ "reported": [],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -250.8,
+   "window": "one trading day, 15 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "8:16 AM ET on Dec 16",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 493602,
+   "shorts": 88766,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "8:16 AM ET on Dec 16",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0047,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "8:16 AM ET on Dec 16",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 6,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "8:16 AM ET on Dec 16",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Evening Brief, tonight at 6:08 PM ET",
+ "corrections": []
+}

@@ -1,0 +1,147 @@
+{
+ "what": "Big movers, checked: the gate on the Board's top 100 (AUDIT.md 3.1 and 3.2), and for each coin past it the evidence by 9.2's rules with the coin's own candidates. Measured by code.",
+ "window": {
+  "start_utc": "2026-12-15T18:03:07Z",
+  "end_utc": "2026-12-16T18:03:07Z",
+  "hours": 24
+ },
+ "made_utc": "2026-12-16T18:07:39Z",
+ "gate": {
+  "rule": {
+   "version": "2026-10-19",
+   "source": "AUDIT.md section 3.1, the row 'Any top-100 coin', and section 3.2",
+   "move_min_pct": 10.0,
+   "vol_multiple_min": 2.5,
+   "excess_min_pts": 6.0,
+   "history_days": 30,
+   "per_slot": 8,
+   "per_day": 10
+  },
+  "board_utc": "2026-12-16T18:03:07Z",
+  "before_day": "2026-12-15",
+  "btc_24h_pct": -5.46,
+  "passed": [],
+  "over_cap": [],
+  "failed": [
+   {
+    "sym": "STRK",
+    "name": "Starknet",
+    "gecko_id": "starknet",
+    "rank": 112,
+    "pos": 84,
+    "move_pct": -12.89,
+    "vol_pct": 20.27,
+    "multiple": 0.64,
+    "beta": -1.591,
+    "btc_pct": -5.46,
+    "predicted_pct": 8.69,
+    "excess_pts": -21.58,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-14",
+     "through": "2026-12-14"
+    }
+   },
+   {
+    "sym": "M",
+    "name": "MemeCore",
+    "gecko_id": "memecore",
+    "rank": 60,
+    "pos": 46,
+    "move_pct": -12.75,
+    "vol_pct": 8.26,
+    "multiple": 1.54,
+    "beta": 0.8,
+    "btc_pct": -5.46,
+    "predicted_pct": -4.37,
+    "excess_pts": -8.38,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-14",
+     "through": "2026-12-14"
+    }
+   },
+   {
+    "sym": "ALGO",
+    "name": "Algorand",
+    "gecko_id": "algorand",
+    "rank": 67,
+    "pos": 52,
+    "move_pct": -5.38,
+    "vol_pct": 7.57,
+    "multiple": 0.71,
+    "beta": -0.942,
+    "btc_pct": -5.46,
+    "predicted_pct": 5.14,
+    "excess_pts": -10.52,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-14",
+     "through": "2026-12-14"
+    }
+   },
+   {
+    "sym": "TRUMP",
+    "name": "Official Trump",
+    "gecko_id": "official-trump",
+    "rank": 120,
+    "pos": 89,
+    "move_pct": 3.97,
+    "vol_pct": 6.26,
+    "multiple": 0.63,
+    "beta": 0.533,
+    "btc_pct": -5.46,
+    "predicted_pct": -2.91,
+    "excess_pts": 6.88,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-13",
+     "through": "2026-12-13"
+    }
+   }
+  ],
+  "left_out": [],
+  "own_card": [],
+  "log": [
+   "movers: a crash day by the audit's numbers (Bitcoin -5.46%): 0 of the 2 measured coins past 10% moved with the market",
+   "movers: 4 coin(s) passed one leg and failed another (the per-coin log ran through 2026-11-02)",
+   "movers: no top-100 coin passed the gate (11 measured, 0 left out for history)"
+  ],
+  "crash": {
+   "day": true,
+   "why": [
+    "Bitcoin -5.46%"
+   ],
+   "btc_pct": -5.46,
+   "market_pct": -4.15,
+   "past_move": 2,
+   "measured_past_move": 2,
+   "with_market": 0
+  },
+  "used_today": 0
+ },
+ "coins": {},
+ "shared": {},
+ "date_et": "2026-12-16",
+ "slot": "breaking-1807"
+}

@@ -1,0 +1,68 @@
+{
+  "id": "c008",
+  "slug": "sec-staff-clarifies-permissionless-onchain-lending-pools-may-fall-outside-securities-registration",
+  "kind": "brief",
+  "title": "SEC staff clarifies permissionless onchain lending pools may fall outside securities registration",
+  "dek": "The SEC's Division of Corporation Finance issued non-binding guidance stating that permissionless onchain lending pools for non-security crypto assets do not involve securities offers, provided smart contracts remain immutable and no one can change returns. The statement applies only to pools with fixed parameters and no governance control over interest rates or asset listings, leaving most major DeFi protocols outside the safe harbor.",
+  "date": "2026-12-17",
+  "published_utc": "2026-12-17T15:04:20Z",
+  "category": "news",
+  "verdict": "VERIFIED",
+  "rank": 3,
+  "author": "GoCheckMyCrypto",
+  "key_fact": "SEC Division of Corporation Finance stated that supplying and borrowing through permissionless onchain lending pools does not trigger securities registration, if the smart contract is immutable and no one can change the terms that decide what lenders earn.",
+  "bottom_line": "The SEC staff's guidance on permissionless lending applies only to pools with immutable smart contracts and fixed parameters, a narrow safe harbor that leaves governance-controlled DeFi protocols like Aave outside the stated boundaries. The key open question is how the staff will treat time locks and DAO voting as more protocols seek clarification.",
+  "human_take": "",
+  "body": [
+    "The SEC's Division of Corporation Finance issued guidance this week stating that supplying and borrowing through permissionless onchain lending pools does not involve the offer and sale of securities, provided no one can change the terms that decide what lenders earn.",
+    "The statement covers pools that use fixed smart contracts no one can modify after deployment and whose access controls prevent anyone from changing interest rates, asset listings, loan-to-value ratios, the fees the protocol takes, or moving assets to another pool. Maintenance tasks like security patches, bug fixes, oracle updates, and interface changes count as administrative rather than managerial under the staff's analysis and do not disqualify a pool.",
+    "The guidance applies to pools that lend non-security crypto assets and to suppliers and borrowers who face no approval requirements or identity checks. Under the staff's reasoning, a supplier's share of a covered pool is a pro rata ownership interest in the pool's assets rather than a debt instrument, and the staff applied the Howey test, which asks whether investors expect profits from the essential managerial efforts of others.",
+    "The statement is non-binding staff guidance with no legal force or effect and does not settle the status of any specific pool, because the analysis depends on the facts of each case. The staff's view does not address pools that lend tokenized securities, pools that accept securities as collateral, pool tokens that give suppliers other rights, the Investment Company Act, or the Investment Advisers Act.",
+    "Aave founder Stani Kulechov called it a \"big win for DeFi\" and said the statement distinguishes permissionless lending from centralized lending because suppliers hold a share of the pool's assets rather than a debt claim against a counterparty. Prior SEC enforcement actions targeted centralized lending products: the SEC charged BlockFi with failing to register its retail lending product and secured $100 million in penalties in February 2022, and charged Genesis and Gemini over the Gemini Earn program in January 2023.",
+    "However, Aave's chief strategy and business officer, Luigi D'Onorio DeMeo, said that on a first read, most major DeFi lending protocols, including Aave and Morpho, sit outside the covered category because admin roles can change rates, asset listings, or fees. Morpho General Counsel Christopher Robins said the control test was \"the right lens\" and that Morpho's markets use immutable contracts with parameters fixed at creation, while CEO Paul Frambot welcomed the staff's recognition of immutability. a16z crypto's Miles Jennings argued in an X post that a DAO that sets parameters through public votes after notice and behind a time lock \"is not the person the statement describes,\" suggesting the staff may need to clarify how governance delays affect the analysis.",
+    "Bitcoin reaches most DeFi lending markets through wrapped versions held on other networks, and the statement does not mention wrapped bitcoin, so whether such a token qualifies as a non-security crypto asset depends on the facts of that token."
+  ],
+  "sources": [
+    {
+      "title": "https://bitcoinmagazine.com/news/sec-staff-says-permissionless-lending",
+      "url": "https://bitcoinmagazine.com/news/sec-staff-says-permissionless-lending"
+    },
+    {
+      "title": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+      "url": "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866"
+    }
+  ],
+  "board_snapshot": {
+    "as_of": "2026-12-17T15:03:20Z",
+    "assets": [
+      {
+        "symbol": "BTC",
+        "price": 46088,
+        "chg_24h_pct": 6.56
+      },
+      {
+        "symbol": "ETH",
+        "price": 1486.3,
+        "chg_24h_pct": 11.64
+      }
+    ],
+    "fng": {
+      "value": 8,
+      "label": "Extreme Fear"
+    },
+    "leverage": {
+      "funding_annual_pct": 7.4,
+      "open_interest_usd": 1445717989
+    },
+    "flows": {
+      "window_hours": 48,
+      "net_usd": 149950175,
+      "direction": "off exchanges"
+    }
+  },
+  "also_reported_by": [
+    "Bitcoin Magazine"
+  ],
+  "developing": false,
+  "breaking": true
+}
