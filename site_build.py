@@ -6632,7 +6632,7 @@ def render_privacy(dateline):
 
   <h2>Changes</h2>
   <p>This policy changes only when the site's behavior changes, and the date below moves when it
-     does. Last updated December 16, 2026.</p>
+     does. Last updated December 21, 2026.</p>
 </section></main>"""
     return shell(f"Privacy - {NAME}",
                  "What GoCheckMyCrypto collects and where it goes: cookieless Cloudflare analytics, "
