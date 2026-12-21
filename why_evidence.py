@@ -77,6 +77,33 @@ TIMING_TEST = {"version": "2026-10-20",
                "lead_min": LEAD_MIN, "done_max_pct": 25.0, "share_min_pct": 40.0}
 SECTION_TITLE = "What lined up with the move"
 
+# December 21, 2026 (Jack's ruling, docs/RULINGS.md): a scheduled release is credited as a cause only when it is one of the
+# market's major ones. Any 8:30 AM release passes the timing test on a run that starts at 8:30, and on the 24 hours of
+# December 3 "GDP by County and Personal Income by County" would have been named for a 15% fall. The others stay in the
+# list beside the move, marked secondary with MINOR_WHY, and are never graded.
+MAJOR_RELEASE = re.compile(
+    r"^(the )?(employment situation|consumer price index|producer price index|personal income and outlays|"
+    r"gross domestic product|gdp\b(?! by)|(advance |prelim(inary)? |final )gdp\b|fomc|federal funds rate|"
+    r"non-?farm|(core )?(cpi|ppi|pce)\b)", re.I)
+# no subject word in it (inflation, jobs, Fed): a card's name must find one listed item, and this note is listed
+MINOR_WHY = "a minor scheduled figure, listed but never graded"
+
+
+def mark_minor(cands):
+    """Marks each minor scheduled release secondary, with MINOR_WHY: the list still shows it beside the move."""
+    for c in cands or []:
+        if minor_release(c) and not c.get("secondary"):
+            c.update(secondary=True, secondary_why=MINOR_WHY)
+    return cands
+
+
+def minor_release(c):
+    """True for a scheduled data release that is not one of MAJOR_RELEASE: it is listed beside the move and never graded.
+    A reported item (the wire, a press release, a hack) and any other scheduled event (a token unlock) is never minor."""
+    if not (c or {}).get("scheduled") or c.get("kind") != "release":
+        return False
+    return not MAJOR_RELEASE.match(str(c.get("release_name") or c.get("line") or "").strip())
+
 COINS = {
     "BTC": {"name": "Bitcoin", "gecko": "bitcoin", "okx": "BTC-USDT",
             "kraken": "XBTUSD", "binance": "BTCUSDT", "gate": "BTC_USDT", "swap": "BTC-USDT-SWAP", "ccy": "BTC", "history": "bitcoin"},
@@ -816,6 +843,7 @@ def candidates(start, end, wire, fetch, ledger, fomc_path=FOMC, cuts=None):
             c.update(report_utc=first["report_utc"], report_line=first["line"],
                      report_links=first["links"], source_count=first["source_count"],
                      report_wire_id=first.get("wire_id"))
+    mark_minor(prim)
     rest = [w for w in wires if w["id"] not in folded]
     return prim + rest
 

@@ -170,6 +170,15 @@ def timing_pass(r):
     return None
 
 
+def grade_day(pulse, date_et):
+    """The window the run grades on: None, which grade() reads as the evidence record's own 24 hours, the window its
+    page lists and charts. Jack's ruling of December 21, 2026 (docs/RULINGS.md): the verdict counts the full 24 hours
+    the page lists, so a cause reported before 11 PM ET is graded; only news from 11 PM onward counted before, and 59
+    of the 60 verdicts of December 6 to 21 were Unclear. The page's headline keeps its own window (since midnight ET)
+    and the card names its own (over the last 24 hours). day_moves() stays for the pages that read the ET day."""
+    return None
+
+
 def day_moves(pulse, date_et):
     """The window /today/ uses, from the Board: {basis, date, BTC, ETH}. The ET day (price over open_et,
     rounded as the snapshot rounds it) when the Board carries Bitcoin's open_et for `date_et`; else the
@@ -451,6 +460,17 @@ def _mech_phrase(coin, labels=None, hour="onset"):
 
 # ---- the grade ------------------------------------------------------------------------------------------------
 
+def _one_per_name(xs, nm):
+    """The candidates in order, each name once: two items printed under the same name are one event on a card."""
+    seen, out = set(), []
+    for x in xs:
+        k = ((nm.get(x["c"]["id"]) or {}).get("text") or x["c"]["id"]).lower()
+        if k not in seen:
+            seen.add(k)
+            out.append(x)
+    return out
+
+
 def grade(rec, sym, day=None):
     """The computed verdict for one coin: {sym, name, kind, grade, basis, window_words, cand, refs, dir,
     reasons, phrases, phrases_sec, line, required, readings}. kind is graded, flat, with_btc, no_verdict or
@@ -505,7 +525,9 @@ def grade(rec, sym, day=None):
     ww = WINDOW_WORDS[basis]
     out.update(dir=run["dir"])
     tests = {t["id"]: t for t in coin.get("tests") or []}
-    cands = [c for c in rec.get("candidates") or [] if not c.get("secondary")]
+    # a minor scheduled release is listed, never graded (December 21, 2026): records written before the evidence
+    # step marked it are read the same way
+    cands = [c for c in rec.get("candidates") or [] if not c.get("secondary") and not we.minor_release(c)]
     xs = []
     for i, c in enumerate(cands):
         tst = tests.get(c["id"]) or {}
@@ -530,7 +552,9 @@ def grade(rec, sym, day=None):
         return out
     named_xs = [x for x in xs if x["stated"]]
     named_fail = sorted([x for x in named_xs if not x["path"] and x["measured"]], key=lambda x: (x["t"] or 0, x["i"]))
-    nm = {x["c"]["id"]: named(x["c"], cands) for x in xs}
+    # a name must find one listed item, and a minor release is still listed: names are made against it too
+    pool = [c for c in rec.get("candidates") or [] if not c.get("secondary") or c.get("secondary_why") == we.MINOR_WHY]
+    nm = {x["c"]["id"]: named(x["c"], pool) for x in xs}
     full = lambda x: _ref_full(x["c"], x["t"], w1, nm[x["c"]["id"]])
     sec = lambda x: nm[x["c"]["id"]]["text"]
     if named_fail and any(p is not named_fail[0] for p in passing):
@@ -573,6 +597,9 @@ def grade(rec, sym, day=None):
             # Confirmed names the one event a primary source states; Likely names every event that passes
             # with the readings agreeing (October 20, J-8: the 14 October pair of 8:30 AM releases)
             g, grp = ("Confirmed", [prim[0]]) if prim else ("Likely", agree)
+            # one name once: the Fed's statement and its implementation note come at the same minute under one name
+            # (December 21, 2026: the 24 hours of December 10 named "the Fed decision" twice)
+            grp = _one_per_name(grp, nm)
             x = grp[0]
             out["readings"] = _readings(coin, x["c"], x["t"], sym)
             shut_b = (out["readings"] or {}).get("shut", False)
@@ -602,6 +629,7 @@ def grade(rec, sym, day=None):
             # October 20, J-8 (a) and J-9 item 3: an event lines up in time and nothing supports it. Unclear, with
             # its own line, and the event named: no cause is claimed, and the page is not silent on a move it
             # has evidence on.
+            passing = _one_per_name(passing, nm)
             x = passing[0]
             other_way = all(p in against for p in passing)
             top = OTHER_WAY if other_way else READINGS_MISMATCH
@@ -1198,6 +1226,15 @@ def card_html(vrec, sym, where="today", live=False, corrections=None, link=True,
         return ""
 
 
+def _card_ref(vrec, now=None):
+    """The moment a card is read at, for naming a day on its times: the record's window end, else now, else None
+    (then every time carries its day)."""
+    w = _parse(((vrec or {}).get("window") or {}).get("end_utc"))
+    if w is not None:
+        return int(w.timestamp())
+    return int(now.timestamp()) if isinstance(now, _dt.datetime) else None
+
+
 def _card(vrec, sym, where, live, corrections, link, with_section=False, now=None):
     we = _we()
     v = ((vrec or {}).get("coins") or {}).get(sym)
@@ -1256,7 +1293,8 @@ def _card(vrec, sym, where, live, corrections, link, with_section=False, now=Non
         body = (f'<p class="vd-grade"><span class="vd-badge vd-{cls}">Checked: <b>{_e(g)}</b></span> '
                 f'<span class="vd-def">{_e(DEFINITIONS[g])}</span></p>'
                 + (f'<p class="vd-line">{line_html}</p>' if text else "")
-                + _readings_html(v.get("readings"), text, rows=(where != "home"), with_section=with_section))
+                + _readings_html(v.get("readings"), text, rows=(where != "home"), with_section=with_section,
+                                 ref=_card_ref(vrec, now)))
     corr, seen = "", set()
     for c in list(v.get("corrections") or []) + list(corrections or []):
         t = str((c or {}).get("text") or "").strip()
@@ -1275,7 +1313,7 @@ def _card(vrec, sym, where, live, corrections, link, with_section=False, now=Non
             f'<h2 class="vd-h">Why {_e(name)} moved</h2>{win}{body}{corr}{more}</aside>')
 
 
-def _readings_html(rd, text, rows=True, with_section=False):
+def _readings_html(rd, text, rows=True, with_section=False, ref=None):
     """THE READINGS BEHIND THE GRADE (review 1; AUDIT.md 3.1: the page shows the reader the test). The
     hour the grade read, named with its own times, its figures (off the home), and its pattern unless
     the card's sentences already say it. The coin's own hour figure is not repeated here."""
@@ -1294,8 +1332,10 @@ def _readings_html(rd, text, rows=True, with_section=False):
     if with_section:
         out = '<p class="vd-rh">The readings behind this grade: the hour after it, from its time in the list below.</p>'
     else:
+        # the hour carries its day when it is not the card's own (December 21, 2026: at 8:20 AM the home printed
+        # "8:35 AM ET to 9:35 AM ET" for the morning before)
         out = (f'<p class="vd-rh">The readings behind this grade: {_e(label)}, '
-               f'{_e(we.clock(int(a.timestamp())))} to {_e(we.clock(int(b.timestamp())))}.</p>')
+               f'{_e(we.day_clock(int(a.timestamp()), ref))} to {_e(we.day_clock(int(b.timestamp()), int(a.timestamp())))}.</p>')
     shown = rd.get("rows") or []
     if with_section:
         # a row the section's onset hour prints with the same figure is the section's to print
@@ -1458,8 +1498,8 @@ def main():
             print(f"verdict: {date}-{slot}.json already stored; a stored verdict is frozen")
             return 0
         pulse, flows = sb.load_pulse(), sb.load_flows()
-        day = day_moves(pulse, date)
-        print(f"verdict: the page's window is {(day or {}).get('basis') or 'the series'}")
+        day = grade_day(pulse, date)
+        print("verdict: the grade reads " + ((day or {}).get("basis") or "the evidence record's 24 hours"))
         gate = twins_gate.Gate(_s.build(pulse, flows), log_path="", quiet=True)
         try:
             write_run(ev, date, slot, gate=gate, now=now, day=day)

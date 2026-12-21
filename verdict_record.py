@@ -754,6 +754,9 @@ def render(v, dateline):
         read, and a check that did not run.</li>
     <li><b>Until December 21, 2026,</b> the day's move on a verdict was counted from 10 PM Eastern the evening before, not
         from midnight. The grades stand as they were given.</li>
+    <li><b>From December 21, 2026,</b> a verdict reads the 24 hours its page lists, and only the major scheduled releases
+        (the Fed, inflation, jobs and GDP) can be named, besides reported news. Before, only news from 11 PM Eastern onward
+        counted, and almost every verdict was Unclear. The grades given before stand as they were.</li>
   </ul>
   <p>Each graded verdict is listed newest first, one per read; when a read was rewritten, its last stored grade. Each
      verdict is stored once and never rewritten. Its outcome is stored the same way, except that a later outcome supersedes an

@@ -6140,8 +6140,9 @@ def render_method(items, dateline):
     <li><b>Timing check.</b> Automated. For a large move in Bitcoin, Ether or a coin on Big movers, the
         desk lists what was reported in the 24 hours and tests each event against the price: an event
         reported after much of the move had already happened does not line up with it, and one reported
-        before the move, with the move following within the hour, may. The times, the readings and the
-        events are shown beside the verdict.</li>
+        before the move, with the move following within the hour, may. Of the scheduled data releases,
+        only the major ones can be named as a cause: the Fed, inflation, jobs and GDP. The times, the
+        readings and the events are shown beside the verdict.</li>
     <li><b>Review.</b> {esc(EDITOR)} is the desk's editor. The editor sets the rules the checks run by,
         reviews what they produce, and can hold or remove anything.</li>
   </ul>
