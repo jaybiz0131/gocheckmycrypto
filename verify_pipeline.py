@@ -2987,6 +2987,21 @@ def _home_budget_canary(out, index_html):
     return fails
 
 
+def _why24_canary():
+    """WHY IT MOVED READS ITS 24 HOURS (Jack's ruling of December 21, 2026). 59 of the 60 verdicts of December 6 to 21
+    were Unclear: only news from 11 PM ET onward counted. The grade now reads the evidence record's 24 hours, and of the
+    scheduled releases only the major ones can be named (December 3's 15% fall is not put on GDP by County). Its own
+    process: scripts/why24_test.py, on three real records of December 2026."""
+    import subprocess as _sp
+    fails = []
+    r = _sp.run([sys.executable, os.path.join(HERE, "scripts", "why24_test.py")], cwd=HERE,
+                capture_output=True, text=True, timeout=300)
+    bad = [ln.strip() for ln in r.stdout.splitlines() if ln.startswith("FAIL")]
+    _check(r.returncode == 0, fails, f"why it moved, 24 hours: {'; '.join(bad[:4]) or r.stderr[-300:]}")
+    print("why24 canary: the grade reads its 24 hours, major releases only, each event named once, the hour with its day")
+    return fails
+
+
 def _sprint73_canary():
     """PROGRAM 7, SPRINT 7.3 (13 October 2026): the twins gate stops cutting true sentences, the
     clause table pairs a direction with a driver only when its sign supports it, and a
@@ -4442,6 +4457,7 @@ def _layer1_canary_body():
     fails.extend(_checkin_canary())
     fails.extend(_macro_canary())
     fails.extend(_calendar_duty_canary())
+    fails.extend(_why24_canary())
 
     # full offline replay end-to-end over the fixture
     e2e_fails = _replay_e2e()

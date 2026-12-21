@@ -811,16 +811,17 @@ def rulings_cases(fails):
     guarded(fails, "J-8: Likely's printed definition is exactly the strategist's words",
             lambda: verdict.DEFINITIONS["Likely"] == LIKELY_DEF)
     g = verdict.grade(t93.rec(t93.D14()), "BTC", d14)
-    guarded(fails, "J-8: 14 October (real), two 8:30 AM releases pass: one Likely naming both (CPI and Real Earnings)",
-            lambda: g["grade"] == "Likely" and {r["id"] for r in g["refs"]} == {
-                "bls-20261014-consumer-price-index", "bls-20261014-real-earnings"}
-            and all(any(r["text"] in ph for ph in g["phrases"][:1]) for r in g["refs"]))
+    # December 21, 2026 (Jack's ruling): only the major releases are named, so of the two 8:30 AM releases that pass,
+    # the Consumer Price Index is named and Real Earnings is listed beside it as a minor one
+    guarded(fails, "J-8 as ruled December 21: 14 October (real), two 8:30 AM releases pass: one Likely naming the CPI alone, Real Earnings minor",
+            lambda: g["grade"] == "Likely" and {r["id"] for r in g["refs"]} == {"bls-20261014-consumer-price-index"}
+            and all(any(r["text"] in ph for ph in g["phrases"][:1]) for r in g["refs"]) and "Real Earnings" not in g["phrases"][0])
     vrec = verdict.record_from(t93.rec(t93.D14()), "2026-10-14", "evening", day=d14)
     card = verdict.card_html(vrec, "BTC", "today", with_section=True)
-    guarded(fails, "J-8: 14 October on a page with the list: the card carries one pointer per named event, each to a different item",
-            lambda: len(re.findall(r'data-vd-ref="', card)) == 2
-            and len(set(re.findall(r'data-vd-ref="([^"]+)"', card))) == 2
-            and sorted(verdict.marks(vrec, "BTC")) == ["bls-20261014-consumer-price-index", "bls-20261014-real-earnings"])
+    guarded(fails, "J-8: 14 October on a page with the list: the card carries one pointer per named event (one, the CPI), to its own item",
+            lambda: len(re.findall(r'data-vd-ref="', card)) == 1
+            and set(re.findall(r'data-vd-ref="([^"]+)"', card)) == {"bls-20261014-consumer-price-index"}
+            and sorted(verdict.marks(vrec, "BTC")) == ["bls-20261014-consumer-price-index"])
     r = synth_events([("syn-a", "wire", "Alpha Labs announced a partnership with Beta Corp", 30, "agree"),
                       ("syn-b", "wire", "Gamma Inc launched a custody service for institutions", 20, "agree")])
     g = verdict.grade(r, "BTC", d14)

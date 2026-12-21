@@ -136,10 +136,11 @@ def card_cases(fails):
     s = spec_of("likely")
     guarded(fails, "14 October Bitcoin (real): the card exists and carries the verdict's own grade, Likely",
             lambda: s and s["grade"] == "Likely" and "Checked: Likely" in words_of(s))
-    guarded(fails, "14 October (real): the card names BOTH 8:30 AM releases, the Consumer Price Index and the Real Earnings "
-                   "release, each with its time and its source (the BLS release schedule)",
-            lambda: len(s["events"]) == 2 and "Consumer Price Index release" in words_of(s)
-            and "Real Earnings release" in words_of(s)
+    # December 21, 2026 (Jack's ruling): only the major releases are named; Real Earnings is a minor one
+    guarded(fails, "14 October (real), as ruled December 21: the card names the Consumer Price Index release alone, with its "
+                   "time and its source (the BLS release schedule); Real Earnings, a minor release, is not named",
+            lambda: len(s["events"]) == 1 and "Consumer Price Index release" in words_of(s)
+            and "Real Earnings" not in words_of(s)
             and all("8:30 AM ET" in " ".join(e["facts"]) and "BLS release schedule" in " ".join(e["facts"]) for e in s["events"]))
     guarded(fails, "14 October (real): the window is named on the card, 'Over the last 24 hours', to its time and day",
             lambda: "Over the last 24 hours" in words_of(s) and "Wednesday, October 14, 2026" in words_of(s)
@@ -147,13 +148,10 @@ def card_cases(fails):
     guarded(fails, "14 October (real): the heading is 'Why Bitcoin moved' and the card is the verdict's, not the Brief's "
                    "(no Brief, no Evening Edition, no morning read on it)",
             lambda: s["heading"] == "Why Bitcoin moved" and not re.search(r"\bBrief\b|Edition|morning read", words_of(s)))
-    guarded(fails, "14 October (real): both 8:30 AM events share the hour after, so its figure prints ONCE and names both events "
-                   "(not once per event), with the price source named once ('Prices: OKX 5-minute candles')",
+    guarded(fails, "14 October (real): the hour after prints its figure ONCE, on the one event named, with the price source "
+                   "named once ('Prices: OKX 5-minute candles')",
             lambda: [f["text"] for f in s["figures"]] == ["1.43%"] and sum(1 for w in s["words"] if "1.43%" in w) == 1
-            and len(s["shared"]) == 1 and len(s["shared"][0]["names"]) == 2
-            and any("the Real Earnings release" in n for n in s["shared"][0]["names"])
-            and any("the Consumer Price Index release" in n for n in s["shared"][0]["names"])
-            and all(e["figure"] is None for e in s["events"])
+            and s["shared"] == [] and (s["events"][0]["figure"] or {}).get("text") == "1.43%"
             and sum(1 for w in s["words"] if w.startswith("Prices: OKX 5-minute candles")) == 1)
     d0 = spec_of("disputed")
     guarded(fails, "SYNTHETIC Disputed: two events at different hours keep their own figure each (nothing is merged that is not the same hour)",
