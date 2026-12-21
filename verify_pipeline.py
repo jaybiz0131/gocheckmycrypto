@@ -625,14 +625,18 @@ def _live_layer_canary():
         _check('data-live="stamp"' not in html, fails,
                f"live layer: {path} carries a browser-filled 'updated' stamp")
 
-    # 2. The tape's own stamp says live, with its zone.
+    # 2. The tape's own stamp says when the price is from, with its zone.
     # SPRINT 9.1: the tape claims only what moved: "price live", with the build's stamp for the rest
-    _check("st.textContent='price live \\u00b7 '+etClock()" in strip, fails,
-           "live layer: the ticker's stamp no longer reads 'price live \u00b7 <time>'")
-    _check(bool(_r.search(r"function etClock\(\)\{.*?\+' ET';", strip, _r.S)), fails,
+    # 16 December 2026: the family's route answers with a price that can be minutes old, so that price prints its own time
+    # ("price as of 9:21 AM ET"), and "live" with the reader's clock is left to the reader's own read of CoinGecko
+    _check("st.textContent=VIA?'price as of '+clockOf(VIA.asOf):'price live \\u00b7 '+etClock();" in strip, fails,
+           "live layer: the ticker's stamp no longer reads 'price as of <the price's time>' or 'price live \u00b7 <time>'")
+    _check(bool(_r.search(r"function etClock\(\)\{.*?\+' ET';", strip, _r.S))
+           and bool(_r.search(r"function clockOf\(t\)\{[^\n]*timeZone:'America/New_York'[^\n]*\+' ET';\}", strip)), fails,
            "live layer: the ticker's live clock carries no zone")
     # "live" only after an OK answer that carried a price: a 429 is JSON too.
-    _pf = _r.search(r"/simple/price[^']*'\)\s*\.then\(function\(r\)\{if\(!r\.ok\)throw", strip)
+    # (15 December 2026: the request names the ids on the page, so the address is two strings around them)
+    _pf = _r.search(r"/simple/price\?ids='\+encodeURIComponent\(IDS\)\+'[^']*'\)\s*\.then\(function\(r\)\{if\(!r\.ok\)throw", strip)
     _check(bool(_pf) and "if(!landed)return;" in strip
            and strip.find("if(!landed)return;") < strip.find("'price live \\u00b7 '"), fails,
            "live layer: the ticker can say 'live' without a price having landed (a 429 or "
@@ -973,26 +977,49 @@ def _week_movers_canary():
     btc = next(c for c in fx if c["id"] == "bitcoin")
     sp = btc["sparkline_in_7d"]["price"]
 
-    # 1. Seven closes on UTC day boundaries. last_updated 11:39:30Z, so the 168th point is
-    # today 11:39 and today holds twelve points (00:39 to 11:39): index 155 is 23:39 on
-    # October 5, that day's close, and index 11 is 23:39 on September 29.
+    # 1. THE SPARKLINE'S CLOCK (16 December 2026). The seven closes below are the stored series' (market_chart, which
+    # stamps every point), so the case holds the code to the real closes. Until December 16 it asked for the points two
+    # hours earlier ("index 155 is 23:39 on October 5"), the code's own clock, and passed for ten weeks while every
+    # close on the site was the price at 22:00 UTC and "midnight Eastern" was 10 PM the evening before. The points stand
+    # on the hour and the last is the hour before the last full hour: read at 11:39Z, index 167 is 10:00Z and index 157
+    # is 00:00Z, October 5's close.
+    REAL = {"2026-09-29": 83640.10, "2026-09-30": 83576.13, "2026-10-01": 84841.67, "2026-10-02": 84506.47,
+            "2026-10-03": 84742.79, "2026-10-04": 86489.73, "2026-10-05": 85770.87}
     w = _mp.week_closes(sp, btc["last_updated"])
-    days = sorted(w.get("closes7d") or {})
-    _check(days == ["2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03",
-                    "2026-10-04", "2026-10-05"], fails,
-           f"week: the seven closes are not the seven completed UTC days: {days}")
-    _check(w.get("closes7d", {}).get("2026-10-05") == round(sp[155], 2)
-           and w.get("closes7d", {}).get("2026-09-29") == round(sp[11], 2), fails,
-           "week: a close is not the last hourly price of its UTC day")
-    # a point stamped exactly midnight closes the day before it
-    w0 = _mp.week_closes(list(range(1, 49)), "2026-10-06T00:00:00Z")
-    _check(w0.get("closes7d", {}).get("2026-10-05") == 48
-           and "2026-10-06" not in w0.get("closes7d", {}), fails,
-           f"week: the midnight point does not close the day before it: {w0}")
-    # 1b. THE 23:00 UTC HOUR (7 October 2026). A read at 23:12Z, the Edition's own hour:
-    # 168 hourly points start at 00:12 six days back, so the sparkline holds six completed
-    # days, not seven. The day it lacks comes from the stored series (same UTC-close rule),
-    # and a day the sparkline has is never replaced by the series.
+    _check(w.get("closes7d") == REAL, fails,
+           f"week: the seven closes are not the real ones: {w.get('closes7d')}")
+    _bad = []
+    for c in fx:
+        real = _mp.stored_closes(c["id"])
+        got = _mp.week_closes(c["sparkline_in_7d"]["price"], c.get("last_updated")).get("closes7d") or {}
+        _as = lambda v: round(v, 2) if v >= 1 else float(f"{v:.6g}")      # the printed rounding, cents from a dollar up
+        if real and any(d in real and v != _as(real[d]) for d, v in got.items()):
+            _bad.append(c["id"])
+    _check(not _bad, fails, f"week: {len(_bad)} coins' closes are not their stored closes: {_bad[:5]}")
+    _o = _mp.et_open(sp, btc["last_updated"])
+    _check(_o == {"open_et": round(sp[161], 2), "open_et_day": "2026-10-06"}, fails,
+           f"week: the ET day's open is not the price at 04:00 UTC, midnight Eastern: {_o}")
+    # the line ends before midnight for the first hour of the day: no open, never the evening's last price
+    _check(_mp.et_open(sp, "2026-10-07T04:47:00Z") == {} and
+           _mp.et_open(sp, "2026-10-07T05:02:00Z") == {"open_et": round(sp[167], 2), "open_et_day": "2026-10-07"}, fails,
+           "week: a read before the line reaches midnight prints an open, or one after it does not")
+    # the clock is proved on every read against the stored closes, and a line that fits no clock is not read for one
+    _check(_mp.spark_behind(fx) == 1, fails, f"week: the clock is not proved on the captured read ({_mp.spark_behind(fx)})")
+    _late = [dict(c, sparkline_in_7d={"price": c["sparkline_in_7d"]["price"][:-2]}) for c in fx]
+    _check(_mp.spark_behind(_late) == 3, fails, "week: SYNTHETIC, a line that stops two hours sooner is not found out")
+    _off = [dict(c, sparkline_in_7d={"price": [v * (1 + 0.004 * (i % 5 - 2)) for i, v in enumerate(c["sparkline_in_7d"]["price"])]}) for c in fx]
+    _check(_mp.spark_behind(_off) is None, fails, "week: SYNTHETIC, a line that fits no clock is given one")
+    _w = _mp.week_closes(sp, btc["last_updated"], stored=_mp.stored_closes("bitcoin"), behind=None)
+    _check(_w.get("closes7d") == REAL and _mp.week_closes(sp, btc["last_updated"], behind=None).get("closes7d") in (None, {})
+           and _mp.et_open(sp, btc["last_updated"], behind=None) == {}, fails,
+           "week: with no clock the closes are not the stored series' alone, or an open is printed")
+    # a missing point leaves a gap; it never moves the others by an hour
+    _gap = list(sp)
+    _gap[100] = None
+    _check(_mp.week_closes(_gap, btc["last_updated"]).get("closes7d") == REAL, fails, "week: one missing point moves the closes")
+    # 1b. THE 23:00 UTC HOUR (7 October 2026), the Edition's own. A read at 23:12Z ends at 22:00Z: 168 points start at
+    # 23:00 seven days back, so the line holds the midnights of six days and of the seventh. A day it lacks comes from
+    # the stored series (same UTC-close rule), and a day it has is never replaced by the series.
     pts = [float(i + 1) for i in range(168)]
     stored = {f"2026-09-{d:02d}": 9000.0 + d for d in range(20, 31)}
     stored.update({f"2026-10-0{d}": 9100.0 + d for d in range(1, 7)})
@@ -1001,10 +1028,13 @@ def _week_movers_canary():
     _check(d23 == ["2026-09-29", "2026-09-30", "2026-10-01", "2026-10-02", "2026-10-03",
                    "2026-10-04", "2026-10-05"], fails,
            f"week: a read at 23:12 UTC does not give the seven completed days: {d23}")
-    _check(w23.get("closes7d", {}).get("2026-09-29") == 9029.0
-           and w23.get("closes7d", {}).get("2026-10-05") == 144.0
-           and w23.get("closes7d", {}).get("2026-09-30") == 24.0, fails,
-           f"week: the 23:12 read's days are not the sparkline's, gap from the series: {w23}")
+    _check(w23.get("closes7d", {}).get("2026-10-05") == 146.0 and w23.get("closes7d", {}).get("2026-09-29") == 2.0, fails,
+           f"week: the 23:12 read's days are not the line's own midnights: {w23}")
+    # 1c. JUST AFTER MIDNIGHT UTC: the day is over and the line has not reached its end, so the stored close is used, or none
+    w0 = _mp.week_closes(pts, "2026-10-07T00:20:00Z", stored=stored)
+    w0n = _mp.week_closes(pts, "2026-10-07T00:20:00Z")
+    _check(w0.get("closes7d", {}).get("2026-10-06") == 9106.0 and "2026-10-06" not in w0n.get("closes7d", {}), fails,
+           f"week: at 00:20 UTC the day just ended prints the price at 23:00 as its close: {w0} {w0n}")
     _check(len(_mp.stored_closes("bitcoin")) >= 7 and _mp.stored_closes("no-such-coin") == {},
            fails, "week: the stored series is not read for the gap, or a coin without one "
                   "invents closes")
@@ -2578,17 +2608,18 @@ def _home_canary(index_html=None):
     full = page()
     # 1. the order of the blocks as rendered, and nothing above the fold section 2 omits
     order = _re.findall(r'data-block="([a-z]+)"', full)
-    _check(tuple(order) == _h.ABOVE_FOLD, fails,
+    _check(tuple(order) == _h.drawn(full), fails,
            f"home canary: the blocks render as {order}, not section 2's order "
-           f"{list(_h.ABOVE_FOLD)}")
-    _check(full.count("<section") == len(_h.ABOVE_FOLD), fails,
+           f"{list(_h.drawn(full))}")
+    _check(full.count("<section") == len(_h.drawn(full)), fails,
            f"home canary: {full.count('<section')} sections above the fold; section 2 names "
-           f"{len(_h.ABOVE_FOLD)}")
+           f"{len(_h.drawn(full))}")
 
     # 2. every tape field from the snapshot fixture. SPRINT 9.5: the tape is Bitcoin's one line (price, change, stamp);
     # the card that used to open the page (the week's chart, the 24-hour range, the other coins) sits under
-    # "Where Bitcoin stands", so the fields are read from the two blocks together.
-    t = blk(full, "tape") + blk(full, "since")
+    # "Where Bitcoin stands", so the fields are read from the two blocks together. 15 December 2026: the other coins are
+    # the Top coins block, under the tape (scripts/macro_test.py holds all twelve).
+    t = blk(full, "tape") + blk(full, "since") + blk(full, "top")
     _check("<svg" not in blk(full, "tape") and 'class="h-bline' in blk(full, "tape"), fails,
            "home canary: Bitcoin is not one line in the tape block")
     btc = _s.coin(snap, "BTC")
@@ -2764,44 +2795,35 @@ def _home_canary(index_html=None):
            "home canary: with no wire.json the block does not say the wire arrives with the "
            "Edition, and the time")
 
-    # 6. the movers, the standouts line, and "none today"
+    # 6. Moving today, and a quiet day. 15 December 2026: the biggest coins carry their change on their tiles (Top
+    # coins), so the rows are the Top 100's moves beyond 5% either way, the six biggest, in the movers board's order (the
+    # size of the 24-hour move, then rank), each with its price; the rest are counted and linked.
     mv = _s.value(snap, "movers")
     mb = blk(full, "movers")
-    rows = _re.findall(r'<span class="h-mr">#(\d+)</span>', mb)
-    # SPRINT A, A4: the same coins, printed in the movers board's order (size of the 24-hour move, then rank)
-    _mvr = list(mv["top20_rises"]) + ([mv["top20_fall"]] if mv.get("top20_fall") else [])
-    _mvr.sort(key=lambda c: (-abs(c.get("chg_24h_pct") or 0), c.get("rank") or 0))
-    want = [str(c["rank"]) for c in _mvr]
-    _check(rows == want, fails, f"home canary: the movers show ranks {rows}, the snapshot "
-                                f"{want}")
-    # C-DONE (26 November 2026): the home names the six biggest standouts and counts the rest with a link to the Big
-    # movers page, which lists every one. This check held every standout on the home; on a day with 34 of them that was
-    # eleven lines on a phone. A coin already in the rows above is not named twice (merge 11).
-    _std = [c for c in mv["standouts"] if _hx(c["symbol"]) not in _re.findall(r'<a href="/coins/[a-z0-9]+">([^<]+)</a>', mb)]
-    _std.sort(key=lambda c: (-abs(c.get("chg_24h_pct") or 0), c.get("rank") or 0))
-    _sline = _re.search(r'<p class="h-stand">(.*?)</p>', mb, _re.S)
-    _sline = _sline.group(1) if _sline else ""
+    _tiles = {"BTC"} | {sym for sym, _c in _h.top_coins(snap)}
+    _std = sorted((c for c in mv["standouts"] if c["symbol"] not in _tiles),
+                  key=lambda c: (-abs(c.get("chg_24h_pct") or 0), c.get("rank") or 0))
+    rows = _re.findall(r'<a href="/coins/[a-z0-9-]+">([^<]+)</a>', mb)
+    _check(rows == [_hx(c["symbol"]) for c in _std[:_h.HOME_STANDOUTS]], fails,
+           f"home canary: the movers show {rows}, the snapshot {[c['symbol'] for c in _std[:_h.HOME_STANDOUTS]]}")
     _rest = len(_std) - _h.HOME_STANDOUTS
-    _check(all(_hx(c["symbol"]) + " <span" in _sline for c in _std[:_h.HOME_STANDOUTS])
-           and (f'<a href="/pulse/movers">{_rest} more</a>' in _sline if _rest > 0 else "more</a>" not in _sline), fails,
-           "home canary: the standouts line does not name the six biggest standouts and count the rest")
+    _check((f'<a href="/pulse/movers">{_rest} more</a>' in mb) if _rest > 0 else ("more</a>" not in mb), fails,
+           "home canary: the movers do not count the ones left out and link them")
     _sn = _cp.deepcopy(snap)
     _sn["fields"]["movers"]["value"].update(standouts=[], standouts_line="none today")
-    _check("beyond 5% either way: none today" in blk(page(snap=_sn), "movers"), fails,
-           "home canary: with no standouts the line does not say none today")
+    _check("None of the rest has moved 5% either way" in blk(page(snap=_sn), "movers"), fails,
+           "home canary: with no standouts the block does not say so")
 
-    # 7. the calendar line, and nothing scheduled
+    # 7. COMING UP (Jack, 15 December 2026: "things that are coming up to be aware of that could affect the market"). It was
+    # the day's events, or one next date. Every dated event of the next ten days still to come, each with its day and its
+    # time when the source gives one; nothing already past; no empty day (C-DONE, 24 November 2026).
     cb = blk(full, "today")
-    _check("8:30 AM ET" in cb and "FRED release dates" in cb and "time not published" in cb
-           and "another day" not in cb, fails,
-           "home canary: today's calendar line does not list today's events with time and "
-           "source, and only today's")
-    # C-DONE (Jack, 24 November 2026): a day with no events names the NEXT dated event, or draws no block when the
-    # calendar holds none ahead; it never prints an empty day (was: "Nothing scheduled")
-    _p0 = page(now=now + _d.timedelta(days=1))
-    cb0 = blk(_p0, "today") if 'data-block="today"' in _p0 else ""
-    _check("othing scheduled" not in _p0 and (cb0 == "" or "Next date: " in cb0), fails,
-           "home canary: a day with no events prints an empty day instead of the next dated event (or no block)")
+    _check("Fixture: an event with no published time" in cb and "Fixture: another day" in cb and "2:00 PM" in cb
+           and "FRED" in cb and "Fixture: CPI release" not in cb, fails,
+           "home canary: Coming up does not list what is still ahead with its day, time and source, or lists an event already past")
+    _p0 = page(now=now + _d.timedelta(days=9))
+    _check("othing scheduled" not in _p0 and 'data-block="today"' not in _p0, fails,
+           "home canary: with nothing dated ahead the home prints an empty day instead of no block")
 
     # 7b. one stamp for the Board (Jack, 7 October): every tile carries the snapshot's
     # Program 7: the money cards carry one line, so the Board's one stamp is the tape's line
@@ -2879,13 +2901,13 @@ def _color_truth_canary(built_pages=None):
 
 
 HOME_BUDGET_BYTES = 300 * 1024      # Program 5 section 7: the home page under 300 KB
-HOME_HOSTS = ("api.coingecko.com",   # the tape's live read; everything else is this site
+HOME_HOSTS = ("api.coingecko.com",   # the tape's read when the route does not answer; everything else is this site
               "static.cloudflareinsights.com")  # the analytics beacon, named by the ruling of 12 October 2026
 
 
 def home_hosts(live_url=None):
-    """The hosts the home page may request: HOME_HOSTS, and, once Jack has deployed the Worker's live-price route and the
-    build names it (site_build.LIVE_PRICE_URL, Sprint 9.7), that one host and no other. `live_url` None reads the build's."""
+    """The hosts the home page may request: HOME_HOSTS, and the live-price route the build names (site_build.LIVE_PRICE_URL),
+    that one host and no other. `live_url` None reads the build's."""
     if live_url is None:
         try:
             import site_build as _sbh
@@ -3457,7 +3479,7 @@ def _sprint96w_canary(out):
 def _sprint97_canary(out):
     """PROGRAM 9, SPRINT 9.7 (21 October 2026): app-ready feeds and the search pass. scripts/sprint97_test.py holds the cases:
     the one stale rule, each feed's shape and every shown figure on its page, the events from stored records, the backfill
-    refusing an unstored day, the Worker route's own cases, the fallback, the titles and the coin h1, the watchlist's
+    refusing an unstored day, the live-price route's client, the fallback, the titles and the coin h1, the watchlist's
     script (no request, no cookie), and on the tree this build wrote, every feed read against its page. The browser half
     (the watchlist with no network and no cookie, the live route absent, present, stale and failing, CLS) is
     scripts/sprint97_browser.mjs, run by the tree cases when node and playwright are here. The helpers are taken out of
@@ -3504,7 +3526,7 @@ def _fold_expected(got):
     the dated block ("today") when the calendar holds no date ahead. This check reads the built home, so it reads the
     day's stored data: on the morning of November 25 it failed on main because the day's line was drawn."""
     import home as _h
-    want = [b for b in _h.ABOVE_FOLD if b != "today" or "today" in got]
+    want = [b for b in _h.ABOVE_FOLD if b not in _h.OPTIONAL or b in got]
     if "lead" in got:
         want.insert(want.index("tape") + 1, "lead")
     return tuple(want)
@@ -4418,6 +4440,7 @@ def _layer1_canary_body():
     fails.extend(_merge_state_canary())
     fails.extend(_edition_repair_canary())
     fails.extend(_checkin_canary())
+    fails.extend(_macro_canary())
     fails.extend(_calendar_duty_canary())
 
     # full offline replay end-to-end over the fixture
@@ -5373,6 +5396,27 @@ def _checkin_canary():
     return fails
 
 
+def _macro_canary():
+    """What moves crypto from outside it (Jack, 15 December 2026): scripts/macro_test.py. The Fed raised its rate on
+    December 9 and no Brief that week said so; the records are the agencies' own pages and the two wire lines the desk
+    lost. The helpers are taken out of sys.modules again (U-11)."""
+    import sys as _sys
+    _sd = os.path.join(os.path.dirname(os.path.abspath(__file__)), "scripts")
+    _was = set(_sys.modules)
+    _sys.path.insert(0, _sd)
+    try:
+        import macro_test as _m
+        fails = ["macro: " + f for f in _m.unit()]
+    finally:
+        for m in ("macro_test", "sprint95b_test", "sprint95b_fixture", "sprint95_test", "sprint94_test", "sprint93_test",
+                  "sprint92_test"):
+            if m not in _was:
+                _sys.modules.pop(m, None)
+        if _sd in _sys.path:
+            _sys.path.remove(_sd)
+    return fails
+
+
 def _edition_repair_canary():
     """The edition floor (family audit 2026-09-02): sentence-grain cuts of what the
     trace checker flagged, belt repairs at the same grain, and the digest built only
@@ -5595,6 +5639,46 @@ def _consistency_gate_canary():
     _check(cg.is_blocking(_c, None, _paths), fails,
            "consistency gate: with git unavailable every conflict must block")
 
+    # A BRIEF LOSES THE SENTENCE, NOT THE EVENING (15 December 2026). Sunday, December 13 had no Brief: a whale sentence
+    # collided with the board and the whole Brief was withheld. The Brief here is the one published December 12, which makes
+    # the same claim in its key fact, beside a board reading the other way over two days.
+    import shutil
+    import tempfile
+    real = json.load(open(os.path.join(HERE, "site", "content", "2026-12-12-evening-brief.json"), encoding="utf-8"))
+
+    def gate(**changes):
+        """(the Brief left on disk or None, withheld, still blocking) after the gate runs on it and that board."""
+        tmp = tempfile.mkdtemp()
+        was = cg.HERE, cg.CONTENT, cg.DATA, cg._snapshot_dir
+        try:
+            cg.HERE, cg.CONTENT, cg.DATA = tmp, os.path.join(tmp, "site", "content"), os.path.join(tmp, "site", "data")
+            cg._snapshot_dir = lambda *a, **k: None
+            os.makedirs(cg.CONTENT)
+            os.makedirs(cg.DATA)
+            fp = os.path.join(cg.CONTENT, "2026-12-12-evening-brief.json")
+            json.dump(dict(real, published_utc=today, **changes), open(fp, "w", encoding="utf-8"), indent=2)
+            json.dump({"volatile": {"direction": "onto exchanges"}, "window_hours": 48}, open(os.path.join(cg.DATA, "flows.json"), "w"))
+            mine, paths = {"site/content/2026-12-12-evening-brief.json"}, cg.surface_paths()
+            left, out = cg._quarantine(cg._blocking_now(mine, paths), mine, paths)
+            return (json.load(open(fp, encoding="utf-8")) if os.path.exists(fp) else None), out, left
+        finally:
+            cg.HERE, cg.CONTENT, cg.DATA, cg._snapshot_dir = was
+            shutil.rmtree(tmp, ignore_errors=True)
+    got, out, left = gate()
+    _check(got and not out and not left and "off exchanges" not in got["key_fact"], fails,
+           "consistency gate: one whale sentence still costs the evening its Brief")
+    _check(got and got["bottom_line"] == real["bottom_line"] and got["body"] == real["body"] and got["title"] == real["title"],
+           fails, "consistency gate: cutting one sentence changed another part of the Brief")
+    claim = "Whales moved $22.9 billion in bitcoin off exchanges."
+    got, out, left = gate(bottom_line=claim, key_fact="")
+    _check(got is None and out == ["story:evening-brief-2026-12-12"] and not left, fails,
+           "consistency gate: a Brief whose whole Bottom Line is the claim must be withheld, not emptied")
+    got, out, left = gate(title=claim, key_fact="")
+    _check(got is None and out and not left, fails, "consistency gate: a claim in the title cannot be cut around")
+    got, out, left = gate(dek=claim, key_fact="", bottom_line="Extreme Fear dominates the market. Funding is negative.")
+    _check(got and got["dek"] == "Extreme Fear dominates the market.", fails,
+           "consistency gate: a dek that was only the claim is left empty")
+
     return fails
 
 
@@ -5726,6 +5810,58 @@ def _whale_flow_canary():
     _check(btc and btc["net_usd"] < 0, fails, "whale canary: BTC should be net onto exchanges (negative)")
     _check(all(a["symbol"] not in whale_flows.STABLES for a in r["by_asset"]), fails,
            "whale canary: a stablecoin leaked into the volatile by_asset chart")
+    # WHOSE WALLET IT WAS (15 December 2026): the archive's own alerts from the week the board drew as $22.79 billion leaving
+    # exchanges. Seventeen are an exchange's own two wallets by the labels inside them, eleven run between an exchange's cold
+    # storage and a wallet with no name, and ten are money crossing an exchange's door. The totals were worked out twice, here
+    # and by a separate program in a browser over the whole archive, and agree.
+    import collections
+    import datetime as _dt
+    alerts = json.load(open(os.path.join(HERE, "fixtures", "whales", "alerts_2026-12.json"), encoding="utf-8"))["alerts"]
+
+    def read(rows):
+        tx = [t for a in rows for t in common._whale_alert_to_txns(a)]
+        return tx, whale_flows.analyze(tx, 168), collections.Counter(whale_flows.classify(t) for t in tx)
+    tx, r, kinds = read(alerts)
+    _check(kinds == {"internal": 17, "reserve": 11, "outflow": 5, "inflow": 5}, fails,
+           f"whale canary: the December week's 38 alerts are sorted as {dict(kinds)}, not 17 own, 11 reserve, 5 out and 5 in")
+    _check(r["volatile"]["net_usd"] == 60244168 and r["txn_count"] == 10, fails,
+           f"whale canary: the December week nets {r['volatile']['net_usd']} over {r['txn_count']} moves, not 60244168 over 10")
+    _check((r["set_apart"]["usd"], r["set_apart"]["count"]) == (12369352717, 11), fails,
+           f"whale canary: set apart {r['set_apart']['usd']} in {r['set_apart']['count']}, not 12369352717 in 11")
+    wk = whale_flows.weekly_history(tx, now=_dt.datetime(2026, 12, 15, 23, tzinfo=_dt.timezone.utc).timestamp())[-2]
+    _check(wk == {"week_ending": "Dec 12", "net_usd": 60244168, "moves": 10, "set_apart_usd": 12369352717}, fails,
+           f"whale canary: the week's bar is {wk}")
+    _check(not any(m["from"] == "Binance" for m in r["top_outflows"]), fails,
+           "whale canary: Binance's move to its own cold wallets is listed as a withdrawal")
+    _tx, bare, _k = read([dict(a, transaction={}) for a in alerts])
+    _check(bare["volatile"]["net_usd"] == 23701351387 and not bare["set_apart"]["count"], fails,
+           "whale canary: an alert with no addresses inside it is no longer read by its headline names")
+    # SYNTHETIC: one transfer whose labels place 600 of 1,000 coins on Coinbase counts the 600
+    part = {"timestamp": 1, "from": "unknown wallet", "to": "unknown wallet", "amounts": [{"symbol": "BTC", "amount": 1000, "value_usd": 100}],
+            "transaction": {"sub_transactions": [{"symbol": "BTC", "inputs": [{"amount": "1000"}], "outputs": [
+                {"amount": "600", "owner": "coinbase", "owner_type": "exchange"}, {"amount": "400"}]}]}}
+    _tx, half, _k = read([part])
+    _check(half["volatile"]["inflow_usd"] == 60, fails,
+           f"whale canary: 600 of 1,000 coins reached Coinbase and the board counts {half['volatile']['inflow_usd']} of 100")
+    # SYNTHETIC: coins one exchange sent to another keep both names, so the news desk's line about them is right
+    cross = dict(part, **{"from": "kraken"}, transaction={"sub_transactions": [{"symbol": "BTC", "inputs": [
+        {"amount": "1000", "owner": "kraken", "owner_type": "exchange"}], "outputs": [
+        {"amount": "1000", "owner": "binance", "owner_type": "exchange"}]}]})
+    t2 = common._whale_alert_to_txns(cross)[0]
+    _check((t2["from"]["owner"], t2["to"]["owner"], whale_flows.classify(t2)) == ("kraken", "binance", "internal"), fails,
+           f"whale canary: coins sent from Kraken to Binance read as {t2['from']['owner']} to {t2['to']['owner']}")
+    _tx, usds, _k = read([dict(part, amounts=[{"symbol": "USDS", "amount": 1000, "value_usd": 100}], to="binance", transaction={})])
+    _check(usds["volatile"]["inflow_usd"] == 0, fails, "whale canary: USDS, a dollar stablecoin, counts as a volatile coin")
+    # what the page says it leaves out comes from the file's own weeks, and a file from before the rule says nothing
+    import site_build as _sb
+    _check(_sb.left_out_words([{"week_ending": "Dec 12", "net_usd": 22789767848, "moves": 98}]) == "", fails,
+           "whale canary: weeks counted the old way are described as leaving an exchange's own moves out")
+    said = _sb.left_out_words([{"week_ending": "Dec 05", "set_apart_usd": 431406244}, wk])
+    _check("$12.37B in the week ending Dec 12" in said, fails, f"whale canary: the page says {said!r}")
+    with_rows = _sb.render_flows(dict(r, history=[wk]), "x")
+    without = _sb.render_flows(dict(r, history=[wk], set_apart={"usd": 0, "count": 0, "moves": []}), "x")
+    _check("Listed, not counted" in with_rows and "Listed, not counted" not in without, fails,
+           "whale canary: the moves set apart are not listed, or the heading stands over nothing")
     return fails
 
 

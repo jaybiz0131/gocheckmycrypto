@@ -660,7 +660,10 @@ def backfill_cases(fails):
     info(f"on the real stored data the backfill reads {len(real['days'])} stored day(s) and produces {len(real['pages'])} page(s) "
          f"(no graded verdict is stored yet: {[d['day'] + ': ' + d['why'] for d in real['days'] if not d['ok']][:3]})")
     guarded(fails, "on the real data every stored day is accounted for and no page is invented",
-            lambda: all(d["ok"] or d["why"] for d in real["days"]) and len(real["pages"]) == sum(1 for d in real["days"] if d["ok"]))
+            # a day can grade Bitcoin and Ether (first on 8 November), so the pages are the days' own, not one a day
+            lambda: all((d["ok"] and d["pages"]) or d["why"] for d in real["days"])
+            and sorted(real["pages"]) == sorted(p for d in real["days"] if d["ok"] for p in d["pages"])
+            and all(p.startswith(f"/why/{d['day']}-") for d in real["days"] if d["ok"] for p in d["pages"]))
 
 
 def events_cases(fails):
@@ -844,47 +847,44 @@ def title_cases(fails):
 
 
 def live_cases(fails):
-    print("12. the Worker live-price route and its client")
+    print("12. the live-price route's client")
     sb = sb_mod()
-    root = os.path.join(HERE, "worker")
-    guarded(fails, "the route file, its test and the patch for the Worker repository exist",
-            lambda: all(os.path.exists(os.path.join(root, n)) for n in ("live-prices.mjs", "live-prices.test.mjs", "gcm-newsroom-live-prices.patch")))
-    node = shutil.which("node")
-    if node and os.path.exists(os.path.join(root, "live-prices.test.mjs")):
-        r = subprocess.run([node, os.path.join(root, "live-prices.test.mjs")], capture_output=True, text=True, timeout=120)
-        for ln in r.stdout.splitlines():
-            if ln.startswith("  FAIL"):
-                print(ln)
-        guarded(fails, "the route's own cases pass (shape, the 60-second cache, last good served flagged stale, refusals, CORS)",
-                lambda: r.returncode == 0)
-    else:
-        info("node is not here, so the route's own cases were not run by this process (the suite runs them)")
-    # the client
-    guarded(fails, "with no route configured no page carries a route address (no meta in the head: today's head, byte for byte)",
-            lambda: sb.LIVE_PRICE_URL == "" and '<meta name="gcm-live-prices"' not in sb.shell("T", "d", "The Board", "<main></main>", "T"))
+    META = '<meta name="gcm-live-prices"'
+    guarded(fails, "the build names one route, the family's own API over https, and every page's head carries it once",
+            lambda: sb.LIVE_PRICE_URL == "https://api.gocheckmy.com/v1/crypto-prices"
+            and sb.shell("T", "d", "The Board", "<main></main>", "T").count(f'{META} content="https://api.gocheckmy.com/v1/crypto-prices">') == 1)
     old = sb.LIVE_PRICE_URL
-    sb.LIVE_PRICE_URL = "https://gcm-slot-trigger.gocheckmybrands.workers.dev/live/prices"
+    sb.LIVE_PRICE_URL = ""
     try:
         head = sb.shell("T", "d", "The Board", "<main></main>", "T")
     finally:
         sb.LIVE_PRICE_URL = old
-    guarded(fails, "configured, the head carries one meta with the route address", lambda: head.count('<meta name="gcm-live-prices"') == 1
-            and "workers.dev/live/prices" in head)
+    guarded(fails, "with no route configured no page carries a route address", lambda: META not in head)
+    with open(os.path.join(HERE, "site_build.py"), encoding="utf-8") as fh:
+        priv = re.search(r"<h2>Live prices</h2>(.*?)<h2>", fh.read(), re.S).group(1)
+    guarded(fails, "the privacy page names every host a live price can come from, and whose it is",
+            lambda: all(w in priv for w in ("api.gocheckmy.com", "CoinMarketCap", "api.coingecko.com")))
     import home
     guarded(fails, "the home tape tries the route first and keeps the CoinGecko read as the fallback",
             lambda: "gcm-live-prices" in home.HOME_JS and "api.coingecko.com/api/v3/simple/price" in home.HOME_JS and "cg()" in home.HOME_JS)
     guarded(fails, "the CoinGecko fallback is the answer when the route gives none (an absent or failed route is today's read)",
-            lambda: "return d?d.simple:cg();" in home.HOME_JS and "(LIVE?viaRoute()" in home.HOME_JS and ":cg())" in home.HOME_JS)
-    guarded(fails, "the route is only ever read when it answers fresh: stale, malformed and slow answers fall back",
-            lambda: "d.stale===false" in home.HOME_JS and "setTimeout" in home.HOME_JS and "typeof d.simple.bitcoin.usd==='number'" in home.HOME_JS)
+            lambda: "return x?x.prices:cg();" in home.HOME_JS and "(LIVE?viaRoute()" in home.HOME_JS and ":cg())" in home.HOME_JS)
+    guarded(fails, "the route is only ever read when it answers fresh: stale, undated, malformed and slow answers fall back",
+            lambda: "r.stale===false" in home.HOME_JS and "setTimeout" in home.HOME_JS and "typeof p.bitcoin.usd==='number'&&clockOf(x.asOf)" in home.HOME_JS)
     guarded(fails, "the home is the only page that reads a live price, so it is the only client changed (no page renders the ticker strip)",
             lambda: "simple/price" not in open(os.path.join(HERE, "site", "assets", "coinchart.js"), encoding="utf-8").read())
     guarded(fails, "the canary's host list takes the configured route host and no other",
-            lambda: __import__("verify_pipeline").home_hosts("https://x.workers.dev/live/prices")[-1] == "x.workers.dev"
-            and __import__("verify_pipeline").home_hosts("")[-1] != "x.workers.dev")
+            lambda: __import__("verify_pipeline").home_hosts("https://x.example/live/prices")[-1] == "x.example"
+            and __import__("verify_pipeline").home_hosts("")[-1] != "x.example"
+            and "api.gocheckmy.com" in __import__("verify_pipeline").home_hosts())
 
 
-HOME_JS_97_BLOCK_SHA256 = "ea3baeea2494e8f62f1b6bc2bf6b27db0b17214fd8233b7114172c8a75bfd0e5"
+# 15 December 2026 (Jack: "all the correct pricing top coins"): both reads ask for the ids on the page instead of four fixed ones;
+# nothing else in the block changed (was ea3baeea2494e8f6...)
+# 16 December 2026 (Jack: "whatever the best feed is, get this data in there"): the route is the family's own API, which answers
+# with the prices, their time and the source's credit (was 5c37ae5d20179f05...); the stamp that prints them is a second block
+HOME_JS_97_BLOCK_SHA256 = "ca1d07df858a97fa19d31176e05d1ebcbfb693c1e62488def297d2cbf06a54c7"
+HOME_JS_STAMP_BLOCK_SHA256 = "c02c6d4ed7fa170dced10e7b5a69bbce368b785c797fabf90c4adb4b35d40e61"
 
 
 def home_block_cases(fails):
@@ -892,12 +892,15 @@ def home_block_cases(fails):
     import hashlib
     import home
     js = home.HOME_JS
-    a = js.index("  // ===== Sprint 9.7: the Worker route")
+    a = js.index("  // ===== Sprint 9.7: the live-price route")
     e = "  // ===== end Sprint 9.7 =====\n"
     block = js[a:js.index(e) + len(e)]
     guarded(fails, "the marked block hashes to the reviewed text", lambda: hashlib.sha256(block.encode()).hexdigest() == HOME_JS_97_BLOCK_SHA256)
-    guarded(fails, "there is exactly one such block and the text outside it is Sprint 9.5's (sprint95b's hash)",
-            lambda: js.count("// ===== Sprint 9.7") == 1)
+    a, e = js.index("    // ===== 16 December 2026: whose price it is"), "    // ===== end 16 December 2026 =====\n"
+    stamp = js[a:js.index(e) + len(e)]
+    guarded(fails, "so does the stamp's", lambda: hashlib.sha256(stamp.encode()).hexdigest() == HOME_JS_STAMP_BLOCK_SHA256)
+    guarded(fails, "there is exactly one of each and the text outside them is Sprint 9.5's (sprint95b's hash)",
+            lambda: js.count("// ===== Sprint 9.7") == 1 and js.count("// ===== 16 December 2026") == 1)
 
 
 def watchlist_cases(fails):
@@ -966,7 +969,7 @@ def wiring_cases(fails):
     guarded(fails, "the suite runs this test", lambda: "sprint97_test.py" in suite)
     vp = open(os.path.join(HERE, "verify_pipeline.py"), encoding="utf-8").read()
     guarded(fails, "the canary calls this test's unit and tree cases", lambda: "_sprint97_canary" in vp and "sprint97_test" in vp)
-    for name in ("api_feeds.py", "worker/live-prices.mjs", "worker/live-prices.test.mjs", "scripts/sprint97_browser.mjs"):
+    for name in ("api_feeds.py", "scripts/sprint97_browser.mjs"):
         p = os.path.join(HERE, name)
         guarded(fails, f"{name}: exists, no dash, US spelling of the house words",
                 lambda p=p: os.path.exists(p) and not DASH.search(open(p, encoding="utf-8").read()))

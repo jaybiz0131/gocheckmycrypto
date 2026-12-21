@@ -8,7 +8,9 @@ THE FOUR PARTS, each from a named source, each source that cannot be read left o
 
   the intraday series   Bitcoin and Ether over the 24 hours ending at the Board's reading.
                         CoinGecko market_chart?days=1 (5-minute points, the last 24 hours only)
-                        first; Coinbase, OKX and Kraken 5-minute candles in that order after it.
+                        first; OKX, Binance and Kraken 5-minute candles in that order after it.
+                        Coinbase's candles were read until December 21, 2026: its market data terms
+                        (updated August 7, 2026) bar them from a public site without its consent.
                         The first that answers is the series; the next that answers is a second
                         read, kept to show whether the venues agree.
   the candidates        the wire's clusters (site/data/wire.json: outlets counted, primary flag,
@@ -76,9 +78,9 @@ TIMING_TEST = {"version": "2026-10-20",
 SECTION_TITLE = "What lined up with the move"
 
 COINS = {
-    "BTC": {"name": "Bitcoin", "gecko": "bitcoin", "coinbase": "BTC-USD", "okx": "BTC-USDT",
+    "BTC": {"name": "Bitcoin", "gecko": "bitcoin", "okx": "BTC-USDT",
             "kraken": "XBTUSD", "binance": "BTCUSDT", "gate": "BTC_USDT", "swap": "BTC-USDT-SWAP", "ccy": "BTC", "history": "bitcoin"},
-    "ETH": {"name": "Ether", "gecko": "ethereum", "coinbase": "ETH-USD", "okx": "ETH-USDT",
+    "ETH": {"name": "Ether", "gecko": "ethereum", "okx": "ETH-USDT",
             "kraken": "ETHUSD", "binance": "ETHUSDT", "gate": "ETH_USDT", "swap": "ETH-USDT-SWAP", "ccy": "ETH", "history": "ethereum"},
 }
 
@@ -338,11 +340,6 @@ def _pts_coingecko(body, bar):
             if isinstance(p, list) and len(p) >= 2 and p[1] is not None]
 
 
-def _pts_coinbase(body, bar):
-    # [time (bucket open), low, high, open, close, volume]; the close stands at the bucket's end
-    return [(int(r[0]) + bar, float(r[4])) for r in body or [] if isinstance(r, list) and len(r) >= 5]
-
-
 def _pts_okx(body, bar):
     # [ts ms (bar open), open, high, low, close, ...]
     return [(int(r[0]) // 1000 + bar, float(r[4])) for r in (body or {}).get("data") or []
@@ -373,9 +370,6 @@ def price_sources(sym, start, end, now):
     else:
         out.append(("CoinGecko 5-minute prices", "", None, 0,
                     "days=1 reaches only the 24 hours before now; this window ended earlier"))
-    out.append(("Coinbase 5-minute candles",
-                f"https://api.exchange.coinbase.com/products/{c['coinbase']}/candles?granularity=300"
-                f"&start={_iso(start)}&end={_iso(end)}", _pts_coinbase, 300, None))
     out.append(("OKX 5-minute candles",
                 f"https://www.okx.com/api/v5/market/history-candles?instId={c['okx']}&bar=5m"
                 f"&after={end * 1000}&limit=300", _pts_okx, 300, None))
@@ -1372,7 +1366,7 @@ def register_coin(sym, gecko_id, name):
     agrees with the Board's. Bitcoin and Ether keep their own entries."""
     if sym in ("BTC", "ETH"):
         return COINS[sym]
-    COINS[sym] = {"name": name, "gecko": gecko_id, "coinbase": f"{sym}-USD", "okx": f"{sym}-USDT",
+    COINS[sym] = {"name": name, "gecko": gecko_id, "okx": f"{sym}-USDT",
                   "kraken": f"{sym}USD", "binance": f"{sym}USDT", "gate": f"{sym}_USDT",
                   "swap": f"{sym}-USDT-SWAP", "ccy": sym, "history": gecko_id, "mover": True}
     return COINS[sym]
@@ -1637,6 +1631,11 @@ def resolve_window(rec, window=None):
     return {"basis": None if window is None else "rolling_24h", "rec": rec}
 
 
+def _venue(source):
+    """'OKX 5-minute candles' is OKX; 'Binance 5-minute klines (data-api.binance.vision)' is Binance."""
+    return re.split(r" \d+-minute ", str(source or ""))[0]
+
+
 def section_html(rec, sym, live=True, skip_wire_ids=(), corrections=None, graded=None, marks=(), window=None, note=None):
     """The section for one coin, or '' (fail open) when the record has no series for it. `live`
     marks the window's stamp for the stale state (asof.js); a dated page passes False. Wire items
@@ -1680,11 +1679,15 @@ def _section(rec, sym, live, skip, quoted=(), graded=None, marks=frozenset(), re
     wattr = f' data-ev-window="{res["basis"]}"' if res else ""
     win = f'the 24 hours to {clock(w1)}, {long_day(w1)}'
     seconds = coin.get("seconds") or ([coin["second"]] if coin.get("second") else [])
-    src = f'{_e(coin["series"]["source"])}'
-    for o in seconds:
-        src += (f'; beside it, {_e(o["source"])} '
-                + ("agrees within 0.1 point" if o["gap_pts"] <= 0.1
-                   else f'differs by {o["gap_pts"]:.2f} points over the window'))
+    # one clause, where it was one per exchange (15 December 2026): who the price was checked against, and the widest gap
+    src = _e(_venue(coin["series"]["source"]))
+    if seconds:
+        names = [_venue(o["source"]) for o in seconds]
+        gap = max(o["gap_pts"] for o in seconds)
+        who = ", ".join(names[:-1]) + (" and " if len(names) > 1 else "") + names[-1]
+        src += (f', checked against {_e(who)}: '
+                + ("all within 0.1 point" if gap <= 0.1 and len(names) > 1 else "within 0.1 point" if gap <= 0.1
+                   else f"at most {gap:.2f} points apart over the window"))
     head = (f'<p class="ev-win"{asof}>{_e(name)}, {_e(win)}. Prices: {src}.</p>')
     runp = ""
     if run:
@@ -1790,7 +1793,8 @@ def _section(rec, sym, live, skip, quoted=(), graded=None, marks=frozenset(), re
     for u in unread:
         if u["name"] not in seen:
             seen.add(u["name"])
-            names.append(_renamed(f'{u["name"]} ({u["why"]})'))
+            # the name, not the reason: why a page refused is the desk's business and is in the record (15 December 2026)
+            names.append(_renamed(u["name"]))
     srcs_html = (f'<p class="ev-src">Not read, so not shown: {_e("; ".join(names))}.</p>' if names else "")
     day = rec.get("day") or {}
     daily = [x for x, ok in (("Farside spot ETF flows (daily; on Markets)", day.get("etf_btc")),

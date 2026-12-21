@@ -16,6 +16,9 @@ env (repo Variables in CI):
      cluster (last WATCH_FRESH_MIN minutes, default 90) carried by at least
      WATCH_MIN_SOURCES (default 4) INDEPENDENT sources.
 
+  3. RELEASE (16 December 2026): a Fed decision, jobs report or inflation report came out since
+     the last run. Once each, about 32 a year; see THE RELEASE RUN below.
+
 On trigger it emits trigger=true to GITHUB_OUTPUT; watcher.yml then calls the full brief
 workflow with breaking=true (Haiku pipeline + the additive two-source breaking gate).
 COOLDOWN: if the desk already published within WATCH_COOLDOWN_MIN (default 120) minutes,
@@ -272,6 +275,84 @@ def _get_json(url):
 # INSIDE THE CAGE: it is checked after the PAUSE file, the cooldown and the two-a-day cap, so a capped day
 # costs no read at all, and a fire is a breaking run that counts against the two like any other. The old
 # price triggers (any major, 5% an hour, 4% a day) stay off: they are not this rule.
+# THE RELEASE RUN (Jack, 16 December 2026: "crypto should run an extra brief after each Fed, jobs and inflation report ...
+# Absolutely"; about 32 runs a year, about $9). On December 9 the Fed raised its rate at 2:00 PM. This watcher looked at
+# 2:30, 3:00 and 3:30 and stayed quiet, because the Fed is in none of the earning categories, and the site said nothing
+# until the evening. The dates are the agencies' own, from the calendar the site prints (desk_calendar.with_schedules), so
+# a date an agency moves is moved here too. The Worker looks on the hour and the half hour, so a run starts half an hour
+# after the release, when the agency's page is up and the market has answered.
+#
+# It stands outside the cooldown and the day's two breaking runs: he approved one for EACH release, and the days with two
+# market runs behind them are the days it matters. It counts in the ledger like any breaking run, so it uses one of the two.
+RELEASE_TRIGGER = (os.environ.get("WATCH_RELEASE_TRIGGER") or "1") == "1"
+RELEASES = _re.compile(r"^(?:FOMC meeting concludes|CPI\b|Jobs report\b)")
+RELEASE_FROM_MIN, RELEASE_TO_MIN = 10, 100       # the page is up; after that it is the evening Brief's
+RELEASE_FIRST_MIN = 40                           # with no ledger to ask, only the first look after a release may start one
+
+
+def release_due(now, cal, runs):
+    """The reason a release run is due at `now`, or None. `cal` is the merged calendar, `runs` the ledger's rows (None: it
+    could not be read). One run per release: a breaking run since it that spent a call or pushed is that run; one that did
+    neither may be tried again (slot_guard's rule)."""
+    from zoneinfo import ZoneInfo
+    import macro
+    et, due = ZoneInfo("America/New_York"), []
+    for e in (cal or {}).get("entries") or []:
+        title, clock = str(e.get("title") or ""), _re.match(r"(\d{1,2}):(\d\d) (AM|PM)", str(e.get("time_et") or ""))
+        if not RELEASES.match(title) or not clock:
+            continue
+        try:
+            day = datetime.date.fromisoformat(str(e.get("date")))
+        except ValueError:
+            continue
+        h = int(clock.group(1)) % 12 + (12 if clock.group(3) == "PM" else 0)
+        out = datetime.datetime(day.year, day.month, day.day, h, int(clock.group(2)), tzinfo=et)
+        since = (now - out).total_seconds() / 60
+        if not RELEASE_FROM_MIN <= since <= (RELEASE_TO_MIN if runs is not None else RELEASE_FIRST_MIN):
+            continue
+        served = False
+        for r in runs or []:
+            try:
+                t = datetime.datetime.strptime(str(r.get("t")), "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc)
+            except ValueError:
+                continue
+            # a run takes a quarter of an hour, so one that ended five minutes after the release or later read its page
+            served = served or bool(r.get("breaking") and (r.get("tokens") or r.get("pushed"))
+                                    and t >= out + datetime.timedelta(minutes=5))
+        if not served:
+            due.append(f"{macro.plain_event(e)} at {clock.group(0)} ET")
+    return f"RELEASE: {' and '.join(due)}; no run has started since" if due else None
+
+
+def release_calendar(stored, today):
+    """The stored calendar with every date the agencies have already given the desk: the yearly release file and the Fed's
+    meetings. The stored file is rewritten by the evening run; a night it fails must not cost a release its Brief."""
+    import desk_calendar
+    cal = desk_calendar.with_schedules(stored, today)
+    have = {(e.get("title"), e.get("date")) for e in cal["entries"]}
+    return dict(cal, entries=cal["entries"] + [e for e in desk_calendar.fomc_entries(today) if (e["title"], e["date"]) not in have])
+
+
+def release_now():
+    """release_due() on the stored calendar and ledger. A calendar that cannot be built starts nothing."""
+    from zoneinfo import ZoneInfo
+    now = datetime.datetime.now(datetime.timezone.utc)
+
+    def stored(*path):
+        try:
+            with open(os.path.join(HERE, *path), encoding="utf-8") as fh:
+                return json.load(fh)
+        except Exception:
+            return None
+    try:
+        cal = release_calendar(stored("site", "data", "calendar.json") or {},
+                               now.astimezone(ZoneInfo("America/New_York")).date().isoformat())
+    except Exception as e:
+        print(f"::warning::watcher: the release dates could not be read ({type(e).__name__}: {e}); no release run")
+        return None
+    return release_due(now, cal, (stored("ledger.json") or {}).get("runs"))
+
+
 MARKET_TRIGGER = (os.environ.get("WATCH_MARKET_TRIGGER") or "1") == "1"
 MARKET_1H_PCT = float(os.environ.get("WATCH_MARKET_1H_PCT") or "3.0")
 MARKET_24H_PCT = float(os.environ.get("WATCH_MARKET_24H_PCT") or "5.0")
@@ -407,6 +488,11 @@ def main():
         emit(True, f"SLOT RECOVERY: {slug} deadline passed with no edition published "
                    f"(cron drifted or the run failed); re-firing the pipeline",
              breaking=False, slot=slug)
+        return 0
+    # THE RELEASE RUN: a Fed decision, jobs report or inflation report that came out since the last run
+    due = release_now() if RELEASE_TRIGGER else None
+    if due:
+        emit(True, due)
         return 0
     if desk_published_recently():
         emit(False, f"desk published within the last {COOLDOWN_MIN}m; coverage is fresh")

@@ -752,6 +752,8 @@ def render(v, dateline):
         <a href="/method.html">how we check</a>.</li>
     <li><b>Not graded, not counted:</b> a move under the threshold, Ether moving with Bitcoin, a move held for the next
         read, and a check that did not run.</li>
+    <li><b>Until December 21, 2026,</b> the day's move on a verdict was counted from 10 PM Eastern the evening before, not
+        from midnight. The grades stand as they were given.</li>
   </ul>
   <p>Each graded verdict is listed newest first, one per read; when a read was rewritten, its last stored grade. Each
      verdict is stored once and never rewritten. Its outcome is stored the same way, except that a later outcome supersedes an

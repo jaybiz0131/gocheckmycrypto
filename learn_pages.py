@@ -92,7 +92,15 @@ def onchain_flows_body():
     <li><strong>An exchange sending to a private wallet counts as an outflow.</strong>
         Money leaving into self-custody.</li>
     <li><strong>Exchange to exchange is ignored.</strong> That is housekeeping between
-        venues, not a directional signal, and counting it would double the noise.</li>
+        venues, not a directional signal, and counting it would double the noise. Most of it
+        is one exchange moving coins between wallets of its own. An alert often says
+        "unknown wallet" for those, so the board reads the label on every address inside the
+        transfer instead.</li>
+    <li><strong>An exchange's cold storage, to or from a wallet with no name, is listed and
+        not counted.</strong> Customers are paid from an exchange's working wallets and pay
+        into deposit addresses. Cold storage is the exchange's own reserve. On December 6,
+        2026, Binance moved about $15.7 billion of its own bitcoin to new cold wallets, and
+        this board first counted it as money leaving.</li>
     <li><strong>Wallet to wallet is ignored.</strong> No exchange is involved, so there is
         nothing to read.</li>
   </ul>
@@ -141,7 +149,8 @@ def onchain_flows_body():
      recognizing an address as belonging to an exchange, from a list of a few dozen known
      names. An exchange wallet nobody has labeled is counted as self-custody, which would
      read an internal transfer as accumulation. The direction of that error is knowable
-     and its size is not.</p>
+     and its size is not. Labels are added after the fact, so the board recounts its
+     {f['history_weeks']} weeks at every refresh and a late label corrects an old bar.</p>
   <p><strong>It is a sample of a sample.</strong> Only the largest transfers, only where
      both ends can be classified, only on the chains the feed covers. A net figure is an
      accurate statement about what the board saw, not about the whole market.</p>

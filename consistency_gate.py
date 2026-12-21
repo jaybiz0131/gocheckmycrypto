@@ -358,15 +358,15 @@ def announce_edition_withheld(withheld, paths, summary_path=None):
     """ONE VISIBLE LINE when the Edition is the surface withheld (Sprint 9.1, 8.3 item 5). On 15
     October the first evening run withheld the Edition, published the rest and went green with
     nothing at the top; the 30-minute recovery run that followed looked like a duplicate. The line
-    names the slot, says it is still open and that the recovery is expected, on the run's log and
-    its summary. A warning, not an error: the gate did what it is for. Returns the lines."""
+    names the slot, says it is still open and that nothing will fill it (slot_guard.py, Jack's ruling of 16
+    October), on the run's log and its summary. A warning, not an error: the gate did what it is for. Returns the lines."""
     out = []
     for victim in withheld or []:
         m = _EDITION_FILE.search(str((paths or {}).get(victim) or ""))
         if m:
             out.append(f"Edition withheld, slot still open: the {m.group(2)} Edition for {m.group(1)} "
                        f"collided with another surface and was not published; the rest of the run "
-                       f"was. The slot's recovery run is expected.")
+                       f"was. One Edition serves an evening, so no later run will replace it.")
     summary_path = summary_path or os.environ.get("GITHUB_STEP_SUMMARY")
     for ln in out:
         print(f"::warning::consistency gate: {ln}")
@@ -457,6 +457,35 @@ def _victim_rank(surface, scope, paths, changed):
 BOARD_SURFACES = ("whale-board",)
 
 
+CUT_FIELDS = ("dek", "key_fact", "bottom_line")      # what surfaces() reads of a Brief, less its title
+
+
+def _cut_claim(path, metric, direction):
+    """THE PART IS NOT THE WHOLE, at the last gate too (15 December 2026). On Sunday, December 13, one whale sentence in the
+    evening Brief collided with the board. The gate withheld the whole Brief, and since one Edition serves an evening, no
+    later run replaced it: the day had none. This drops the sentences of a Brief that assert `direction` for `metric` and
+    returns how many went: 0, and the file left alone, when there is none to cut or The Bottom Line would be empty. A claim in
+    the title still collides on the next look, and withholding stands behind this."""
+    import edition_repair
+    m = METRICS.get(metric)
+    full = os.path.join(HERE, path)
+    try:
+        d = json.load(open(full, encoding="utf-8"))
+    except Exception:
+        return 0
+
+    def claims(text):
+        return m and any(direction in dirs for dirs in directions(text, m).values())
+    kept = {k: [x for x in edition_repair.sentences(d.get(k)) if not claims(x)] for k in CUT_FIELDS}
+    cut = sum(len(edition_repair.sentences(d.get(k))) - len(kept[k]) for k in CUT_FIELDS)
+    if not cut or not kept["bottom_line"]:
+        return 0
+    d.update({k: " ".join(v) for k, v in kept.items()})
+    d["dek"] = d["dek"] or kept["bottom_line"][0]
+    json.dump(d, open(full, "w", encoding="utf-8"), indent=2)
+    return cut
+
+
 def _quarantine(blocking, changed, paths):
     """Withhold the single surface most responsible for a blocking conflict.
 
@@ -471,24 +500,30 @@ def _quarantine(blocking, changed, paths):
 
     So the gate now withholds ONE surface, rechecks, and repeats up to three times.
     Nothing is rewritten (a withheld file returns to its committed state, or is
-    removed when this run created it), so this can never invent or alter a claim; it
+    removed when this run created it, and a Brief first has the colliding sentences
+    dropped whole: _cut_claim), so this can never invent or alter a claim; it
     only declines to publish the piece that collides. A conflict it cannot resolve
     that way still fails the run, fail-closed, exactly as before."""
     withheld = []
-    for _ in range(3):
-        if not blocking:
-            break
+    while blocking and len(withheld) < 3:
         cands = []
         for c in blocking:
-            for side, scope in ((c["a"], c.get("a_scope")), (c["b"], c.get("b_scope"))):
-                rank = _victim_rank(side, scope, paths, changed)
+            for x in ("a", "b"):
+                rank = _victim_rank(c[x], c.get(f"{x}_scope"), paths, changed)
                 if rank is not None:
-                    cands.append((rank, side))
+                    cands.append((rank, c[x], c["metric"], c.get(f"{x}_dir")))
         cands = [c for c in cands if c[1] not in withheld]
         if not cands:
             break
-        victim = min(cands)[1]
+        _rank, victim, metric, says = min(cands)
         path = paths.get(victim)
+        # a Brief loses the sentence first, and is withheld only when there is none left to cut
+        n = _cut_claim(path, metric, says) if path and path.endswith("-brief.json") else 0
+        if n:
+            print(f"::warning::consistency gate: cut {n} sentence(s) on {metric} from {victim} ({path}); the rest of the "
+                  f"Brief publishes.")
+            blocking = _blocking_now(changed, paths)
+            continue
         if not path or not _revert(path):
             break
         withheld.append(victim)

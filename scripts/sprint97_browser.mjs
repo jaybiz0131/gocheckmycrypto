@@ -3,7 +3,7 @@
 //
 // Program 9, Sprint 9.7 (21 October 2026): the browser half of scripts/sprint97_test.py. It serves a built tree from a local
 // port and answers every other host from a stub: CoinGecko (the page's own price read, SYNTHETIC numbers a stub of its
-// shape: 11,111.11), the Worker route (a stub of the shape worker/live-prices.mjs returns: 22,222.22), and nothing else (every
+// shape: 11,111.11), the live-price route (a stub of the shape gocheckmy-api returns: 22,222.22), and nothing else (every
 // other host is refused, which is how "no network" is made). It prints one line per check:
 //
 //     PASS <name>
@@ -59,7 +59,7 @@ const server = http.createServer((req, res) => {
 await new Promise(r => server.listen(0, "127.0.0.1", r));
 const base = `http://127.0.0.1:${server.address().port}`;
 const BASE_HOST = new URL(base).host;
-const WORKER = "https://worker.test/live/prices";
+const WORKER = "https://worker.test/live/prices";          // stands for api.gocheckmy.com/v1/crypto-prices
 
 const results = [];
 const check = (name, ok, detail = "") => { results.push([name, ok, detail]); console.log(ok ? `PASS ${name}` : `FAIL ${name}: ${detail}`); };
@@ -71,9 +71,10 @@ const CG_SIMPLE = { bitcoin: { usd: 11111.11, usd_24h_change: 1.5 }, ethereum: {
 const CG_GLOBAL = { data: { total_market_cap: { usd: 2.5e12 }, market_cap_change_percentage_24h_usd: 1.1, market_cap_percentage: { btc: 58.3 } } };
 const RT_SIMPLE = { bitcoin: { usd: 22222.22, usd_24h_change: -2.5 }, ethereum: { usd: 3333.33, usd_24h_change: -1.5 },
   solana: { usd: 222.22, usd_24h_change: -1.0 }, ripple: { usd: 2.2222, usd_24h_change: -0.2 } };
-const RT_GLOBAL = { data: { total_market_cap: { usd: 3e12 }, market_cap_change_percentage_24h_usd: -2.0, market_cap_percentage: { btc: 61.2 } } };
-const ROUTE_BODY = { schema: "gocheckmycrypto.com/live-prices/1", as_of_utc: "2026-10-21T05:00:00Z", stale: false, cache_seconds: 60,
-  source: "SYNTHETIC stub of the route's shape", simple: RT_SIMPLE, global: RT_GLOBAL };
+// SYNTHETIC prices in the shape gocheckmy-api's lib/cryptoprices.js returns; the credit text is CoinMarketCap's own wording
+const CMC_CREDIT = { text: "Data provided by CoinMarketCap.com", url: "https://coinmarketcap.com/" };
+const ROUTE_DATA = { by: "CoinMarketCap", credit: CMC_CREDIT, asOf: "2026-10-21T05:00:00Z", prices: RT_SIMPLE };
+const ROUTE_BODY = { ok: true, source: "CoinMarketCap", stale: false, data: ROUTE_DATA, notes: [], error: null };
 const CORS = { "access-control-allow-origin": "*" };
 
 function recorded(id, days) {
@@ -81,18 +82,19 @@ function recorded(id, days) {
   return JSON.parse(fs.readFileSync(fs.existsSync(f(id)) ? f(id) : f("bitcoin"), "utf8"));
 }
 
-// opts.meta: add the route address to the page's head (the build does this only after Jack deploys the route)
-// opts.worker: ok | 404 | 500 | refused | malformed | stale | nobtc | noglobal | hang
+// opts.meta: the route address in the page's head is this test's; without it the head names none (the build names the family's API)
+// opts.worker: ok | 404 | 500 | refused | malformed | stale | nobtc | notime | notok | hang
 // log: { reqs: [{host, path, type}], cg: {simple, global}, worker: n }
 async function route(ctx, opts, log) {
   await ctx.route(/^https?:/, async r => {
     const rq = r.request(), u = new URL(rq.url());
     log.reqs.push({ host: u.host, path: u.pathname, type: rq.resourceType() });
     if (u.host === BASE_HOST) {
-      if (opts.meta && rq.resourceType() === "document") {
+      if (rq.resourceType() === "document") {
         const resp = await r.fetch();
         let body = await resp.text();
-        body = body.replace("<title>", `<meta name="gcm-live-prices" content="${WORKER}">\n<title>`);
+        body = body.replace(/<meta name="gcm-live-prices"[^>]*>\n?/g, "");
+        if (opts.meta) body = body.replace("<title>", `<meta name="gcm-live-prices" content="${WORKER}">\n<title>`);
         return r.fulfill({ response: resp, body });
       }
       return r.continue();
@@ -117,8 +119,9 @@ async function route(ctx, opts, log) {
       if (w === "refused") return r.abort();
       if (w === "malformed") return r.fulfill({ status: 200, contentType: "application/json", headers: CORS, body: "not json {" });
       if (w === "stale") return j({ ...ROUTE_BODY, stale: true });
-      if (w === "nobtc") return j({ ...ROUTE_BODY, simple: {} });
-      if (w === "noglobal") return j({ ...ROUTE_BODY, global: undefined });
+      if (w === "nobtc") return j({ ...ROUTE_BODY, data: { ...ROUTE_DATA, prices: {} } });
+      if (w === "notime") return j({ ...ROUTE_BODY, data: { ...ROUTE_DATA, asOf: null } });
+      if (w === "notok") return j({ ...ROUTE_BODY, ok: false });
       if (w === "hang") { await sleep(6000); return r.abort().catch(() => {}); }
     }
     return r.abort();                                          // every other host: no network
@@ -313,7 +316,8 @@ try {
     { name: "present, malformed", opts: { meta: true, worker: "malformed" }, route: false },
     { name: "present, stale: true", opts: { meta: true, worker: "stale" }, route: false },
     { name: "present, no Bitcoin price", opts: { meta: true, worker: "nobtc" }, route: false },
-    { name: "present, no global answer", opts: { meta: true, worker: "noglobal" }, route: false },
+    { name: "present, prices with no time", opts: { meta: true, worker: "notime" }, route: false },
+    { name: "present, ok: false", opts: { meta: true, worker: "notok" }, route: false },
     { name: "present, hung past 3 seconds", opts: { meta: true, worker: "hang" }, route: false },
   ];
   for (const c of cases) {
@@ -329,13 +333,23 @@ try {
       if (c.route) check(`live route ${c.name}: ${where}: CoinGecko is not asked at all`, t.log.cg.simple === 0 && t.log.cg.global === 0, JSON.stringify(t.log.cg));
       else check(`live route ${c.name}: ${where}: CoinGecko is asked for the prices`, t.log.cg.simple >= 1, JSON.stringify(t.log.cg));
       const lab = await t.page.evaluate(() => (document.getElementById("tapeLive") || {}).textContent || "");
-      check(`live route ${c.name}: the tape's line says the price is live, with the build's range stamp kept`, /^price live/.test(lab) && /range and chart as of/.test(lab), lab);
+      const cr = await t.page.evaluate(() => [...document.querySelectorAll("#tapeLive a")].map(a => [a.textContent, a.href]));
+      const eth = await t.page.evaluate(() => (document.querySelector("[data-eth-line] .h-w") || {}).textContent || "");
+      if (c.route) {
+        check(`live route ${c.name}: the line prints the price's own time (1:00 AM ET), not the reader's clock, and keeps the build's range stamp`,
+          /^price as of 1:00 AM ET · /.test(lab) && /range and chart as of/.test(lab) && !/price live/.test(lab), lab);
+        check(`live route ${c.name}: one credit, in CoinMarketCap's words, with its link`, JSON.stringify(cr) === JSON.stringify([[CMC_CREDIT.text, CMC_CREDIT.url]]), JSON.stringify(cr));
+        check(`live route ${c.name}: Ether's line no longer names CoinGecko: its source is the credit right under it`, eth === "24h", eth);
+      } else {
+        check(`live route ${c.name}: the tape's line says the price is live, with the build's range stamp kept`, /^price live/.test(lab) && /range and chart as of/.test(lab), lab);
+        check(`live route ${c.name}: no credit to a source whose price is not shown`, cr.length === 0 && !/CoinMarketCap/.test(lab + eth) && eth === "24h \u00b7 CoinGecko", JSON.stringify(cr) + eth);
+      }
       const bad = t.log.reqs.filter(r => ![BASE_HOST, "api.coingecko.com", "static.cloudflareinsights.com", "worker.test"].includes(r.host));
       check(`live route ${c.name}: ${where}: no host but the site, CoinGecko, the beacon and (only when named) the route`, bad.length === 0, JSON.stringify(bad.slice(0, 3)));
       await t.ctx.close();
     }
   }
-  for (const w of [375, 1440]) for (const opts of [{ meta: false }, { meta: true, worker: "ok" }]) {
+  for (const w of [320, 375, 390, 430, 521, 640, 740, 768, 1024, 1100, 1200, 1280, 1440]) for (const opts of [{ meta: false }, { meta: true, worker: "ok" }]) {
     const t = await mk(w, opts);
     await t.page.goto(base + "/index.html", { waitUntil: "load" });
     await price(t.page, '.h-px[data-tape="bitcoin"]', opts.meta ? "$22,222.22" : "$11,111.11"); await sleep(1200);

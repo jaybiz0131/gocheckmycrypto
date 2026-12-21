@@ -78,7 +78,7 @@ sys.path.insert(0, os.path.join(HERE, "scripts"))
 SYSTEM_CSS = os.path.join(HERE, "site", "assets", "system.css")
 
 # the blocks home.py can put in the left column, in the order it writes them (home.LEFT, with "lead" after the Brief card)
-LEFT_ORDER = ("tape", "lead", "narrative", "since", "why", "wire")
+LEFT_ORDER = ("tape", "lead", "top", "narrative", "since", "why", "wire")      # "top", the top coins: 15 December 2026
 FIRST_COLUMN = ("narrative", "why", "wire")
 
 
@@ -486,13 +486,17 @@ def answer_first_cases(fails):
             lambda: "vd-lead" not in above and "took a net" not in above and "Bitcoin is at $" not in above
             and "Bitcoin is down 0.54% since midnight ET" in blk("lead")
             and above.index('data-block="tape"') < above.index('data-block="lead"') < above.index('data-block="narrative"'))
-    guarded(fails, "nothing today: the block is 'Next date', it names Monday, October 19 and both of that day's entries, and says nothing about an empty day",
-            lambda: ">Next date: Mon, Oct 19<" in above and "CPI: Consumer Price Index" in blk("today") and "8:30 AM ET" in blk("today")
-            and "Retail sales" in blk("today") and "A later date" not in blk("today") and "othing scheduled" not in above
+    # 15 December 2026 (Jack: "be aware of things that are coming up"): the block was one next date; it is every dated event of the
+    # next ten days, each with its own day (scripts/macro_test.py holds the rest). What C-DONE ruled stands: never an empty day.
+    guarded(fails, "nothing today: the block is 'Coming up', it names Monday, October 19 and both of that day's entries, then the later date, and says "
+                   "nothing about an empty day",
+            lambda: ">Coming up<" in above and "Inflation report (CPI)" in blk("today") and "8:30 AM" in blk("today") and "Retail sales" in blk("today")
+            and blk("today").count("Mon, Oct 19") == 2 and "Wed, Oct 21" in blk("today") and "othing scheduled" not in above
             and "time not published" not in blk("today"))
-    today_cal = {"entries": [{"date": "2026-10-16", "time_et": "8:30 AM ET", "title": "Today's print", "source": {"name": "FRED"}}] + cal["entries"]}
-    guarded(fails, "an entry today: the block is 'Today' and lists today's only",
-            lambda: (lambda b: ">Today<" in b and "Today's print" in b and "CPI" not in b)(home.today(today_cal, now)))
+    today_cal = {"entries": [{"date": "2026-10-16", "time_et": "10:30 AM ET", "title": "Today's print", "source": {"name": "FRED"}},
+                             {"date": "2026-10-16", "time_et": "8:30 AM ET", "title": "This morning's print", "source": {"name": "FRED"}}] + cal["entries"]}
+    guarded(fails, "an entry later today leads the list under its own date; one whose time has passed is not coming up",
+            lambda: (lambda b: "Today's print" in b and "This morning's print" not in b and b.index("Fri, Oct 16") < b.index("Mon, Oct 19"))(home.today(today_cal, now)))
     guarded(fails, "no dated entry ahead: no block at all, never an empty one",
             lambda: home.today({"entries": [{"date": "2026-10-01", "title": "past", "source": {}}]}, now) == "" and home.today({}, now) == "")
     order = {}
@@ -500,17 +504,18 @@ def answer_first_cases(fails):
         m, o = re.search(r'\.h-[lr]>(?:\[data-block="([a-z]+)"\]|aside\.(vd))', sel), re.search(r"(?<![a-z-])order:\s*(\d+)", body)
         if m and o:
             order[m.group(1) or m.group(2)] = int(o.group(1))
-    guarded(fails, "at 375 the stylesheet orders the blocks: the tape, the day's line, the Brief card, the movers, the next date, then the rest",
-            lambda: [k for k, _v in sorted(order.items(), key=lambda kv: kv[1])][:5] == ["tape", "lead", "narrative", "movers", "today"]
+    guarded(fails, "at 375 the stylesheet orders the blocks: the tape, the day's line, the top coins, the Brief card, outside crypto, coming up, the movers, "
+                   "then the rest (the two new ones and the order: Jack, 15 December 2026)",
+            lambda: [k for k, _v in sorted(order.items(), key=lambda kv: kv[1])][:7] == ["tape", "lead", "top", "narrative", "outside", "today", "movers"]
             and len(set(order.values())) == len(order) and {"vd", "since", "why", "wire", "money", "mood", "mine"} <= set(order))
     phone = dict(_css_rules("max-width:1099.98px"))
     guarded(fails, "the two columns give their blocks to one column at 375 (display:contents inside a flex column), so the order can cross them",
             lambda: any(".h-cols" in s and "flex-direction:column" in b.replace(" ", "") for s, b in phone.items())
             and any(".h-l" in s and ".h-r" in s and "display:contents" in b.replace(" ", "") for s, b in phone.items()))
     cells = left_cells(read(SYSTEM_CSS))
-    guarded(fails, "from 1280 the tape is the first row and the day's line the second, both full width; the verdict card follows",
-            lambda: cells["tape"][:2] == ("1 / -1", 1) and cells["lead"][:2] == ("1 / -1", 2)
-            and any("aside.vd" in s and re.search(r"grid-row:\s*3", b) for s, b in _css_rules("min-width:1280px")))
+    guarded(fails, "from 1280 the tape is the first row, the day's line the second and the top coins the third, all full width; the verdict card follows",
+            lambda: cells["tape"][:2] == ("1 / -1", 1) and cells["lead"][:2] == ("1 / -1", 2) and cells["top"][:2] == ("1 / -1", 3)
+            and any("aside.vd" in s and re.search(r"grid-row:\s*4", b) for s, b in _css_rules("min-width:1280px")))
     guarded(fails, "an empty watchlist draws no block (the block is hidden while it holds only its empty line)",
             lambda: re.search(r'\[data-block="mine"\]:has\(\.h-mine-empty\)\{display:none\}', re.sub(r"\s+", "", read(SYSTEM_CSS))))
 
@@ -732,15 +737,14 @@ def polish_cases(fails):
     import home
     import snapshot
     snap = snapshot.build(_fx("pulse_2026-10-16T1216Z.json"), _fx("flows_2026-10-16T1216Z.json"))
+    # 15 December 2026: the top coins carry their own change on their tiles, so the block's rows are the standouts themselves
     blk = home.movers(snap)
-    rows = re.findall(r'<a href="/coins/[a-z0-9]+">([A-Z0-9]+)</a>', blk)
-    stand = re.search(r'<p class="h-stand">(.*?)</p>', blk, re.S).group(1)
-    guarded(fails, "the fixture's top 20 rows are NEAR, ZEC and LINK, and its standouts hold ZEC and NEAR too",
-            lambda: set(rows) == {"NEAR", "ZEC", "LINK"} and {"ZEC", "NEAR"} <= {c["symbol"] for c in snapshot.value(snap, "movers")["standouts"]})
-    # C-DONE, 26 November: the line names the six biggest now, so "the others" are the fixture's biggest (TIA, INJ); a row
-    # coin that would have led the line is tried in group 16.
-    guarded(fails, "a coin printed in the top 20 rows is not printed again in the standouts line; the others are",
-            lambda: not re.search(r"\b(ZEC|NEAR|LINK)\b", stand) and "TIA" in stand and "INJ" in stand)
+    rows = re.findall(r'<a href="/coins/[a-z0-9-]+">([A-Z0-9]+)</a>', blk)
+    tiles = {s for s, _c in home.top_coins(snap)}
+    stands = {c["symbol"] for c in snapshot.value(snap, "movers")["standouts"]}
+    guarded(fails, "the fixture's standouts hold ZEC, a top coin, and TIA and INJ, which are not", lambda: {"ZEC", "TIA", "INJ"} <= stands and "ZEC" in tiles)
+    guarded(fails, "a coin a tile prints is not printed again under Moving today; the others are",
+            lambda: not set(rows) & tiles and "TIA" in rows and "INJ" in rows)
     js = home.HOME_JS
     guarded(fails, "a live price under a dollar prints four decimals like the build's, two from a dollar, six under a cent",
             lambda: "n>=1?2:(n>=0.01?4:6)" in js and js.count("n>=1?2:(n>=0.01?4:6)") == 2 and "n>=1?2:6" not in js)
@@ -929,36 +933,31 @@ def standouts_cases(fails):
     import snapshot
     base = snapshot.build(_fx("pulse_2026-10-16T1216Z.json"), _fx("flows_2026-10-16T1216Z.json"))
 
-    def line(moves):
-        """The home's standouts line for a snapshot whose standouts are `moves` [(symbol, pct)], in the order given."""
+    def block(moves):
+        """(the symbols in the order printed, the foot line, the whole block) for a snapshot whose standouts are `moves` [(symbol, pct)]."""
         snap = copy.deepcopy(base)
         mv = snap["fields"]["movers"]["value"]
         mv["standouts"] = [{"symbol": s, "name": s.title(), "rank": 30 + i, "chg_24h_pct": pct} for i, (s, pct) in enumerate(moves)]
-        return re.search(r'<p class="h-stand">(.*?)</p>', home.movers(snap), re.S).group(1)
+        h = home.movers(snap)
+        return re.findall(r'<a href="/coins/[a-z0-9-]+">([A-Z0-9]+)</a>', h), re.search(r'<p class="h-stand">(.*?)</p>', h, re.S).group(1), h
 
-    def syms(html):
-        return re.findall(r"\b([A-Z]{3,5}[0-9]?)\b(?= <span)", html)
-
+    # 15 December 2026: a row each with its price, where it was one sentence of six names
     big = [("AAA", 5.9), ("BBB", 6.5), ("CCC", 10.1), ("DDD", -12.4), ("EEE", 5.7), ("FFF", 5.2), ("GGG", 31.1), ("HHH", 17.8),
            ("III", 8.6), ("JJJ", -9.9), ("KKK", 7.7), ("LLL", 5.1)]
-    many = line(big)
-    guarded(fails, "twelve standouts: the home names six, the biggest by the size of the move, largest first, a fall among them",
-            lambda: syms(many) == ["GGG", "HHH", "DDD", "CCC", "JJJ", "III"])
+    many, foot, html = block(big)
+    guarded(fails, "twelve standouts: the home lists six, the biggest by the size of the move, largest first, a fall among them",
+            lambda: many == ["GGG", "HHH", "DDD", "CCC", "JJJ", "III"])
     guarded(fails, "and then says how many more there are, linked to the Big movers page",
-            lambda: many.rstrip().endswith('and <a href="/pulse/movers">6 more</a>') and many.count("more</a>") == 1)
-    seven = line(big[:7])
+            lambda: foot.rstrip().endswith('<a href="/pulse/movers">6 more</a>') and foot.count("more</a>") == 1)
     guarded(fails, "seven standouts: six and '1 more'",
-            lambda: len(syms(seven)) == 6 and seven.rstrip().endswith('and <a href="/pulse/movers">1 more</a>'))
-    six = line(big[:6])
+            lambda: (lambda r: len(r[0]) == 6 and r[1].rstrip().endswith('<a href="/pulse/movers">1 more</a>'))(block(big[:7])))
     guarded(fails, "six standouts: all six, largest first, and no 'more'",
-            lambda: syms(six) == ["DDD", "CCC", "BBB", "AAA", "EEE", "FFF"] and "more" not in six)
-    guarded(fails, "each standout still carries its own figure in its own color",
-            lambda: 'GGG <span class="h-mc up">' in many and 'DDD <span class="h-mc down">' in many)
-    twice = line([("NEAR", 40.0)] + big)
-    guarded(fails, "a coin in the top 20 rows above is not named again, even when its move would lead the line",
-            lambda: "NEAR" not in twice and syms(twice)[0] == "GGG" and twice.rstrip().endswith('">6 more</a>'))
-    none = line([])
-    guarded(fails, "no standouts still reads 'none today'", lambda: none.strip() == "Top 100 beyond 5% either way: none today")
+            lambda: (lambda r: r[0] == ["DDD", "CCC", "BBB", "AAA", "EEE", "FFF"] and "more" not in r[1])(block(big[:6])))
+    guarded(fails, "each standout carries its own figure in its own color",
+            lambda: re.search(r'GGG</a>.*?<span class="h-mc up">\+31\.10%', html) and re.search(r'DDD</a>.*?<span class="h-mc down">-12\.40%', html))
+    guarded(fails, "a coin a tile above prints is not listed again, even when its move would lead the list",
+            lambda: (lambda r: "ZEC" not in r[0] and r[0][0] == "GGG" and r[1].rstrip().endswith('">6 more</a>'))(block([("ZEC", 40.0)] + big)))
+    guarded(fails, "no standouts: the block says so in words", lambda: "None of the rest has moved 5% either way" in block([])[1])
 
 
 def coin_slug_cases(fails):
