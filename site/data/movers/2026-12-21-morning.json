@@ -1,0 +1,2167 @@
+{
+ "what": "Big movers, checked: the gate on the Board's top 100 (AUDIT.md 3.1 and 3.2), and for each coin past it the evidence by 9.2's rules with the coin's own candidates. Measured by code.",
+ "window": {
+  "start_utc": "2026-12-20T13:16:36Z",
+  "end_utc": "2026-12-21T13:16:36Z",
+  "hours": 24
+ },
+ "made_utc": "2026-12-21T13:20:00Z",
+ "gate": {
+  "rule": {
+   "version": "2026-10-19",
+   "source": "AUDIT.md section 3.1, the row 'Any top-100 coin', and section 3.2",
+   "move_min_pct": 10.0,
+   "vol_multiple_min": 2.5,
+   "excess_min_pts": 6.0,
+   "history_days": 30,
+   "per_slot": 8,
+   "per_day": 10
+  },
+  "board_utc": "2026-12-21T13:16:36Z",
+  "before_day": "2026-12-20",
+  "btc_24h_pct": -4.26,
+  "passed": [
+   {
+    "sym": "ONDO",
+    "name": "Ondo",
+    "gecko_id": "ondo-finance",
+    "rank": 69,
+    "pos": 54,
+    "move_pct": -20.46,
+    "vol_pct": 3.81,
+    "multiple": 5.37,
+    "beta": 0.717,
+    "btc_pct": -4.26,
+    "predicted_pct": -3.05,
+    "excess_pts": -17.41,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": true
+    },
+    "pass": true,
+    "history": {
+     "from": "2026-11-19",
+     "through": "2026-12-19"
+    }
+   }
+  ],
+  "over_cap": [],
+  "failed": [],
+  "left_out": [],
+  "own_card": [],
+  "log": [
+   "movers: gate PASS ONDO -20.46%, 5.37x its 30-day daily volatility of 3.81%, -17.41 points beyond its Bitcoin beta of 0.717 (Bitcoin -4.26%)",
+   "movers: 0 coin(s) passed one leg and failed another (the per-coin log ran through 2026-11-02)"
+  ],
+  "crash": {
+   "day": false,
+   "why": [],
+   "btc_pct": -4.26,
+   "market_pct": -3.62,
+   "past_move": 1,
+   "measured_past_move": 1,
+   "with_market": 0
+  },
+  "used_today": 0
+ },
+ "coins": {
+  "ONDO": {
+   "gate": {
+    "sym": "ONDO",
+    "name": "Ondo",
+    "gecko_id": "ondo-finance",
+    "rank": 69,
+    "pos": 54,
+    "move_pct": -20.46,
+    "vol_pct": 3.81,
+    "multiple": 5.37,
+    "beta": 0.717,
+    "btc_pct": -4.26,
+    "predicted_pct": -3.05,
+    "excess_pts": -17.41,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": true
+    },
+    "pass": true,
+    "history": {
+     "from": "2026-11-19",
+     "through": "2026-12-19"
+    }
+   },
+   "gecko_id": "ondo-finance",
+   "name": "Ondo",
+   "rank": 69,
+   "pos": 54,
+   "slug": "ondo-finance",
+   "volume_vs_7d": {
+    "ratio": 3.91,
+    "avg_usd": 56218766
+   },
+   "evidence": {
+    "what": "The evidence for a Big mover, by 9.2's rules (why_evidence.py): the coin's series, its own candidates (the wire items, listing and delisting notices, unlocks and hacks that name it), the timing test and the onset hour's readings. Measured by code; no model call; no grade.",
+    "window": {
+     "start_utc": "2026-12-20T13:16:36Z",
+     "end_utc": "2026-12-21T13:16:36Z",
+     "hours": 24
+    },
+    "made_utc": "2026-12-21T13:20:00Z",
+    "candidates": [
+     {
+      "id": "wire-c001",
+      "kind": "wire",
+      "line": "Delaware court ruled in favor of late Ondo founder's mother in control dispute; token fell 14% as market processed leadership transition.",
+      "titles": [
+       "ONDO drops 14% as late founder\u2019s mother wins Delaware ruling in fight for control of tokenization firm: WSJ"
+      ],
+      "event_utc": null,
+      "event_basis": null,
+      "scheduled": false,
+      "report_utc": "2026-12-20T21:48:21Z",
+      "source_count": 3,
+      "primary": false,
+      "links": [
+       {
+        "outlet": "The Block",
+        "url": "https://www.theblock.co/news/ecosystems/2026-12-20-late-ondo-founders-mother-wins-delaware-ruling-in-fight-for-control-of-tokenization-firm-wsj-456249"
+       },
+       {
+        "outlet": "Cointelegraph",
+        "url": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+       },
+       {
+        "outlet": "BeInCrypto",
+        "url": "https://beincrypto.com/ondo-founder-mother-wins-court-ruling/"
+       }
+      ],
+      "secondary": false,
+      "secondary_why": "",
+      "wire_id": "c001"
+     }
+    ],
+    "source_cuts": [],
+    "coins": {
+     "ONDO": {
+      "series": {
+       "source": "CoinGecko 5-minute prices",
+       "url": "https://api.coingecko.com/api/v3/coins/ondo-finance/market_chart?vs_currency=usd&days=1",
+       "bar_min": 5,
+       "points": [
+        [
+         1797772800,
+         0.22053204
+        ],
+        [
+         1797773100,
+         0.22076713
+        ],
+        [
+         1797773400,
+         0.22194139
+        ],
+        [
+         1797773700,
+         0.22301917
+        ],
+        [
+         1797774000,
+         0.22227548
+        ],
+        [
+         1797774300,
+         0.22214393
+        ],
+        [
+         1797774600,
+         0.22302688
+        ],
+        [
+         1797774900,
+         0.2228191
+        ],
+        [
+         1797775200,
+         0.22246339
+        ],
+        [
+         1797775500,
+         0.2199217
+        ],
+        [
+         1797775800,
+         0.21927338
+        ],
+        [
+         1797776100,
+         0.21509055
+        ],
+        [
+         1797776400,
+         0.21578188
+        ],
+        [
+         1797776700,
+         0.21242206
+        ],
+        [
+         1797777000,
+         0.21317576
+        ],
+        [
+         1797777300,
+         0.21193394
+        ],
+        [
+         1797777600,
+         0.21116217
+        ],
+        [
+         1797777900,
+         0.20704122
+        ],
+        [
+         1797778200,
+         0.20601406
+        ],
+        [
+         1797778500,
+         0.20454359
+        ],
+        [
+         1797778800,
+         0.20692657
+        ],
+        [
+         1797779100,
+         0.20788035
+        ],
+        [
+         1797779400,
+         0.20724778
+        ],
+        [
+         1797779700,
+         0.20525956
+        ],
+        [
+         1797780000,
+         0.20496165
+        ],
+        [
+         1797780300,
+         0.20227203
+        ],
+        [
+         1797780600,
+         0.20386716
+        ],
+        [
+         1797780900,
+         0.20471321
+        ],
+        [
+         1797781200,
+         0.20528723
+        ],
+        [
+         1797781500,
+         0.20438205
+        ],
+        [
+         1797781800,
+         0.20557653
+        ],
+        [
+         1797782100,
+         0.20439495
+        ],
+        [
+         1797782400,
+         0.20399961
+        ],
+        [
+         1797782700,
+         0.20179184
+        ],
+        [
+         1797783000,
+         0.20163552
+        ],
+        [
+         1797783300,
+         0.20239646
+        ],
+        [
+         1797783600,
+         0.20107882
+        ],
+        [
+         1797783900,
+         0.20042424
+        ],
+        [
+         1797784200,
+         0.20145782
+        ],
+        [
+         1797784500,
+         0.20228682
+        ],
+        [
+         1797784800,
+         0.20206648
+        ],
+        [
+         1797785100,
+         0.20232241
+        ],
+        [
+         1797785400,
+         0.20118958
+        ],
+        [
+         1797785700,
+         0.20074487
+        ],
+        [
+         1797786000,
+         0.20114324
+        ],
+        [
+         1797786300,
+         0.20163509
+        ],
+        [
+         1797786600,
+         0.20038394
+        ],
+        [
+         1797786900,
+         0.20050609
+        ],
+        [
+         1797787200,
+         0.2002631
+        ],
+        [
+         1797787500,
+         0.20093685
+        ],
+        [
+         1797787800,
+         0.20141335
+        ],
+        [
+         1797788100,
+         0.20110634
+        ],
+        [
+         1797788400,
+         0.20042994
+        ],
+        [
+         1797788700,
+         0.20025626
+        ],
+        [
+         1797789000,
+         0.19905385
+        ],
+        [
+         1797789300,
+         0.19963495
+        ],
+        [
+         1797789600,
+         0.19880465
+        ],
+        [
+         1797789900,
+         0.19849844
+        ],
+        [
+         1797790200,
+         0.19793154
+        ],
+        [
+         1797790500,
+         0.19949358
+        ],
+        [
+         1797790800,
+         0.20064694
+        ],
+        [
+         1797791100,
+         0.20159992
+        ],
+        [
+         1797791400,
+         0.20181892
+        ],
+        [
+         1797791700,
+         0.20132465
+        ],
+        [
+         1797792000,
+         0.20166513
+        ],
+        [
+         1797792300,
+         0.20156325
+        ],
+        [
+         1797792600,
+         0.20192281
+        ],
+        [
+         1797792900,
+         0.20094897
+        ],
+        [
+         1797793200,
+         0.20034566
+        ],
+        [
+         1797793500,
+         0.20067107
+        ],
+        [
+         1797793800,
+         0.20072681
+        ],
+        [
+         1797794100,
+         0.19953963
+        ],
+        [
+         1797794400,
+         0.19763045
+        ],
+        [
+         1797794700,
+         0.19701383
+        ],
+        [
+         1797795000,
+         0.19430651
+        ],
+        [
+         1797795300,
+         0.19547919
+        ],
+        [
+         1797795600,
+         0.19560206
+        ],
+        [
+         1797795900,
+         0.19696828
+        ],
+        [
+         1797796200,
+         0.19631037
+        ],
+        [
+         1797796500,
+         0.19562809
+        ],
+        [
+         1797796800,
+         0.19509749
+        ],
+        [
+         1797797100,
+         0.19566208
+        ],
+        [
+         1797797400,
+         0.19585799
+        ],
+        [
+         1797797700,
+         0.19709986
+        ],
+        [
+         1797798000,
+         0.1959263
+        ],
+        [
+         1797798300,
+         0.19513258
+        ],
+        [
+         1797798600,
+         0.19567921
+        ],
+        [
+         1797798900,
+         0.19534698
+        ],
+        [
+         1797799200,
+         0.19549526
+        ],
+        [
+         1797799500,
+         0.19588314
+        ],
+        [
+         1797799800,
+         0.19515239
+        ],
+        [
+         1797800100,
+         0.19472208
+        ],
+        [
+         1797800400,
+         0.19276708
+        ],
+        [
+         1797800700,
+         0.19249731
+        ],
+        [
+         1797801000,
+         0.19247095
+        ],
+        [
+         1797801300,
+         0.19195589
+        ],
+        [
+         1797801600,
+         0.19073381
+        ],
+        [
+         1797801900,
+         0.19225697
+        ],
+        [
+         1797802200,
+         0.19319509
+        ],
+        [
+         1797802500,
+         0.19336719
+        ],
+        [
+         1797802800,
+         0.19117162
+        ],
+        [
+         1797803100,
+         0.19190257
+        ],
+        [
+         1797803400,
+         0.19164353
+        ],
+        [
+         1797803700,
+         0.19055037
+        ],
+        [
+         1797804000,
+         0.19007139
+        ],
+        [
+         1797804300,
+         0.18960151
+        ],
+        [
+         1797804600,
+         0.18955129
+        ],
+        [
+         1797804900,
+         0.18937578
+        ],
+        [
+         1797805200,
+         0.1891595
+        ],
+        [
+         1797805500,
+         0.18931199
+        ],
+        [
+         1797805800,
+         0.18985684
+        ],
+        [
+         1797806100,
+         0.18809571
+        ],
+        [
+         1797806400,
+         0.1896729
+        ],
+        [
+         1797806700,
+         0.18939604
+        ],
+        [
+         1797807000,
+         0.18839065
+        ],
+        [
+         1797807300,
+         0.18922431
+        ],
+        [
+         1797807600,
+         0.18849111
+        ],
+        [
+         1797807900,
+         0.19009066
+        ],
+        [
+         1797808200,
+         0.19186995
+        ],
+        [
+         1797808500,
+         0.19123356
+        ],
+        [
+         1797808800,
+         0.18992191
+        ],
+        [
+         1797809100,
+         0.19084851
+        ],
+        [
+         1797809400,
+         0.19016402
+        ],
+        [
+         1797809700,
+         0.19059127
+        ],
+        [
+         1797810000,
+         0.18998852
+        ],
+        [
+         1797810300,
+         0.18984226
+        ],
+        [
+         1797810600,
+         0.18796253
+        ],
+        [
+         1797810900,
+         0.1884119
+        ],
+        [
+         1797811200,
+         0.18824663
+        ],
+        [
+         1797811500,
+         0.18829747
+        ],
+        [
+         1797811800,
+         0.18739834
+        ],
+        [
+         1797812100,
+         0.18534458
+        ],
+        [
+         1797812400,
+         0.18554579
+        ],
+        [
+         1797812700,
+         0.18648604
+        ],
+        [
+         1797813000,
+         0.18685871
+        ],
+        [
+         1797813300,
+         0.18723221
+        ],
+        [
+         1797813600,
+         0.18652757
+        ],
+        [
+         1797813900,
+         0.1851153
+        ],
+        [
+         1797814200,
+         0.18455722
+        ],
+        [
+         1797814500,
+         0.18458991
+        ],
+        [
+         1797814800,
+         0.18449279
+        ],
+        [
+         1797815100,
+         0.18227607
+        ],
+        [
+         1797815400,
+         0.18279408
+        ],
+        [
+         1797815700,
+         0.18315604
+        ],
+        [
+         1797816000,
+         0.18281668
+        ],
+        [
+         1797816300,
+         0.18329155
+        ],
+        [
+         1797816600,
+         0.18342638
+        ],
+        [
+         1797816900,
+         0.1828688
+        ],
+        [
+         1797817200,
+         0.18307512
+        ],
+        [
+         1797817500,
+         0.18291883
+        ],
+        [
+         1797817800,
+         0.182755
+        ],
+        [
+         1797818100,
+         0.18242321
+        ],
+        [
+         1797818400,
+         0.18297131
+        ],
+        [
+         1797818700,
+         0.18381148
+        ],
+        [
+         1797819000,
+         0.18476175
+        ],
+        [
+         1797819300,
+         0.18634211
+        ],
+        [
+         1797819600,
+         0.18674662
+        ],
+        [
+         1797819900,
+         0.18715079
+        ],
+        [
+         1797820200,
+         0.18665342
+        ],
+        [
+         1797820500,
+         0.18666031
+        ],
+        [
+         1797820800,
+         0.18702247
+        ],
+        [
+         1797821100,
+         0.18650296
+        ],
+        [
+         1797821400,
+         0.18792642
+        ],
+        [
+         1797821700,
+         0.18896023
+        ],
+        [
+         1797822000,
+         0.19000478
+        ],
+        [
+         1797822300,
+         0.19153501
+        ],
+        [
+         1797822600,
+         0.19131754
+        ],
+        [
+         1797822900,
+         0.19236446
+        ],
+        [
+         1797823200,
+         0.19133548
+        ],
+        [
+         1797823500,
+         0.19181368
+        ],
+        [
+         1797823800,
+         0.19128472
+        ],
+        [
+         1797824100,
+         0.19145152
+        ],
+        [
+         1797824400,
+         0.19122804
+        ],
+        [
+         1797824700,
+         0.19039225
+        ],
+        [
+         1797825000,
+         0.19014404
+        ],
+        [
+         1797825300,
+         0.18917044
+        ],
+        [
+         1797825600,
+         0.18868945
+        ],
+        [
+         1797825900,
+         0.18876545
+        ],
+        [
+         1797826200,
+         0.18891318
+        ],
+        [
+         1797826500,
+         0.18843743
+        ],
+        [
+         1797826800,
+         0.18852031
+        ],
+        [
+         1797827100,
+         0.18797263
+        ],
+        [
+         1797827400,
+         0.18851514
+        ],
+        [
+         1797827700,
+         0.18942962
+        ],
+        [
+         1797828000,
+         0.18973192
+        ],
+        [
+         1797828300,
+         0.18858835
+        ],
+        [
+         1797828600,
+         0.1887758
+        ],
+        [
+         1797828900,
+         0.18852768
+        ],
+        [
+         1797829200,
+         0.18862029
+        ],
+        [
+         1797829500,
+         0.18823901
+        ],
+        [
+         1797829800,
+         0.18788814
+        ],
+        [
+         1797830100,
+         0.18738281
+        ],
+        [
+         1797830400,
+         0.18764568
+        ],
+        [
+         1797830700,
+         0.18811321
+        ],
+        [
+         1797831000,
+         0.18871113
+        ],
+        [
+         1797831300,
+         0.18673944
+        ],
+        [
+         1797831600,
+         0.18577604
+        ],
+        [
+         1797831900,
+         0.18613151
+        ],
+        [
+         1797832200,
+         0.18683472
+        ],
+        [
+         1797832500,
+         0.18649732
+        ],
+        [
+         1797832800,
+         0.18599178
+        ],
+        [
+         1797833100,
+         0.18598497
+        ],
+        [
+         1797833400,
+         0.18647425
+        ],
+        [
+         1797833700,
+         0.18603019
+        ],
+        [
+         1797834000,
+         0.18637844
+        ],
+        [
+         1797834300,
+         0.18684828
+        ],
+        [
+         1797834600,
+         0.18638659
+        ],
+        [
+         1797834900,
+         0.18704587
+        ],
+        [
+         1797835200,
+         0.18634853
+        ],
+        [
+         1797835500,
+         0.18590515
+        ],
+        [
+         1797835800,
+         0.18549585
+        ],
+        [
+         1797836100,
+         0.18533051
+        ],
+        [
+         1797836400,
+         0.18539873
+        ],
+        [
+         1797836700,
+         0.18474393
+        ],
+        [
+         1797837000,
+         0.18460693
+        ],
+        [
+         1797837300,
+         0.18489329
+        ],
+        [
+         1797837600,
+         0.18515386
+        ],
+        [
+         1797837900,
+         0.18558495
+        ],
+        [
+         1797838200,
+         0.18573689
+        ],
+        [
+         1797838500,
+         0.18506661
+        ],
+        [
+         1797838800,
+         0.18484148
+        ],
+        [
+         1797839100,
+         0.18458454
+        ],
+        [
+         1797839400,
+         0.1845938
+        ],
+        [
+         1797839700,
+         0.18421105
+        ],
+        [
+         1797840000,
+         0.18405732
+        ],
+        [
+         1797840300,
+         0.18543871
+        ],
+        [
+         1797840600,
+         0.18579818
+        ],
+        [
+         1797840900,
+         0.18523427
+        ],
+        [
+         1797841200,
+         0.18462961
+        ],
+        [
+         1797841500,
+         0.18438823
+        ],
+        [
+         1797841800,
+         0.18525075
+        ],
+        [
+         1797842100,
+         0.18581346
+        ],
+        [
+         1797842400,
+         0.18487816
+        ],
+        [
+         1797842700,
+         0.18492142
+        ],
+        [
+         1797843000,
+         0.18382673
+        ],
+        [
+         1797843300,
+         0.18342187
+        ],
+        [
+         1797843600,
+         0.18343658
+        ],
+        [
+         1797843900,
+         0.18355754
+        ],
+        [
+         1797844200,
+         0.18388028
+        ],
+        [
+         1797844500,
+         0.18357441
+        ],
+        [
+         1797844800,
+         0.18345593
+        ],
+        [
+         1797845100,
+         0.18323451
+        ],
+        [
+         1797845400,
+         0.18205518
+        ],
+        [
+         1797845700,
+         0.18163335
+        ],
+        [
+         1797846000,
+         0.18132896
+        ],
+        [
+         1797846300,
+         0.18162084
+        ],
+        [
+         1797846600,
+         0.18125548
+        ],
+        [
+         1797846900,
+         0.18084459
+        ],
+        [
+         1797847200,
+         0.1798781
+        ],
+        [
+         1797847500,
+         0.17999548
+        ],
+        [
+         1797847800,
+         0.17820289
+        ],
+        [
+         1797848100,
+         0.17929083
+        ],
+        [
+         1797848400,
+         0.17942171
+        ],
+        [
+         1797848700,
+         0.17915888
+        ],
+        [
+         1797849000,
+         0.17903376
+        ],
+        [
+         1797849300,
+         0.17929
+        ],
+        [
+         1797849600,
+         0.17957567
+        ],
+        [
+         1797849900,
+         0.17874599
+        ],
+        [
+         1797850200,
+         0.17891373
+        ],
+        [
+         1797850500,
+         0.17791054
+        ],
+        [
+         1797850800,
+         0.17767074
+        ],
+        [
+         1797851100,
+         0.17732241
+        ],
+        [
+         1797851400,
+         0.17811072
+        ],
+        [
+         1797851700,
+         0.1777588
+        ],
+        [
+         1797852000,
+         0.17738329
+        ],
+        [
+         1797852300,
+         0.17812461
+        ],
+        [
+         1797852600,
+         0.17670782
+        ],
+        [
+         1797852900,
+         0.17696395
+        ],
+        [
+         1797853200,
+         0.17748566
+        ],
+        [
+         1797853500,
+         0.17736583
+        ],
+        [
+         1797853800,
+         0.17673579
+        ],
+        [
+         1797854100,
+         0.17729923
+        ],
+        [
+         1797854400,
+         0.17606477
+        ],
+        [
+         1797854700,
+         0.17567621
+        ],
+        [
+         1797855000,
+         0.1755119
+        ],
+        [
+         1797855300,
+         0.17670274
+        ],
+        [
+         1797855600,
+         0.17640428
+        ],
+        [
+         1797855900,
+         0.17665109
+        ],
+        [
+         1797856200,
+         0.17696751
+        ],
+        [
+         1797856500,
+         0.17795473
+        ],
+        [
+         1797856800,
+         0.17879245
+        ],
+        [
+         1797857100,
+         0.17807386
+        ],
+        [
+         1797857400,
+         0.17650957
+        ],
+        [
+         1797857700,
+         0.17428161
+        ],
+        [
+         1797858000,
+         0.1751501
+        ],
+        [
+         1797858300,
+         0.17627593
+        ],
+        [
+         1797858600,
+         0.17623106
+        ],
+        [
+         1797858900,
+         0.17533544
+        ]
+       ]
+      },
+      "second": {
+       "source": "OKX 5-minute candles",
+       "url": "https://www.okx.com/api/v5/market/history-candles?instId=ONDO-USDT&bar=5m&after=1797858996000&limit=300",
+       "gap_pts": 0.04
+      },
+      "seconds": [
+       {
+        "source": "OKX 5-minute candles",
+        "url": "https://www.okx.com/api/v5/market/history-candles?instId=ONDO-USDT&bar=5m&after=1797858996000&limit=300",
+        "gap_pts": 0.04
+       },
+       {
+        "source": "Binance 5-minute klines (data-api.binance.vision)",
+        "url": "https://data-api.binance.vision/api/v3/klines?symbol=ONDOUSDT&interval=5m&startTime=1797772296000&endTime=1797858996000&limit=300",
+        "gap_pts": 0.04
+       },
+       {
+        "source": "Kraken 5-minute candles",
+        "url": "https://api.kraken.com/0/public/OHLC?pair=ONDOUSD&interval=5&since=1797772296",
+        "gap_pts": 0.04
+       }
+      ],
+      "run": {
+       "dir": "down",
+       "start_t": 1797774600,
+       "start_p": 0.22302688,
+       "end_t": 1797857700,
+       "end_p": 0.17428161,
+       "pct": -21.856
+      },
+      "tests": [
+       {
+        "id": "wire-c001",
+        "t_utc": "2026-12-20T21:48:21Z",
+        "basis": "first report",
+        "result": {
+         "lead_min": -478.4,
+         "before_onset": false,
+         "after_pct": -1.31,
+         "share_pct": 5.5,
+         "share_partial": false,
+         "in_window": true,
+         "done_pct": 63.9,
+         "moved_first": true
+        }
+       }
+      ],
+      "mechanics": {
+       "hour_start_utc": "2026-12-20T13:50:00Z",
+       "hour_end_utc": "2026-12-20T14:50:00Z",
+       "rows": [
+        {
+         "key": "ONDO",
+         "label": "Ondo",
+         "value": -7.63,
+         "unit": "pct"
+        },
+        {
+         "key": "BTC",
+         "label": "Bitcoin",
+         "value": -2.14,
+         "unit": "pct"
+        },
+        {
+         "key": "ES=F",
+         "label": "S&P 500 futures",
+         "value": null,
+         "unit": "pct"
+        },
+        {
+         "key": "NQ=F",
+         "label": "Nasdaq 100 futures",
+         "value": null,
+         "unit": "pct"
+        },
+        {
+         "key": "DX-Y.NYB",
+         "label": "Dollar index",
+         "value": null,
+         "unit": "pct"
+        },
+        {
+         "key": "^TNX",
+         "label": "10-year Treasury yield",
+         "value": null,
+         "unit": "bp"
+        },
+        {
+         "key": "ZT=F",
+         "label": "2-year Treasury note futures",
+         "value": null,
+         "unit": "pct"
+        },
+        {
+         "key": "GC=F",
+         "label": "Gold futures",
+         "value": null,
+         "unit": "pct"
+        },
+        {
+         "key": "CL=F",
+         "label": "Oil futures (WTI)",
+         "value": null,
+         "unit": "pct"
+        },
+        {
+         "key": "^VIX",
+         "label": "VIX",
+         "value": null,
+         "unit": "pct"
+        },
+        {
+         "key": "IBIT",
+         "label": "IBIT volume (iShares Bitcoin Trust)",
+         "value": null,
+         "unit": "shares"
+        },
+        {
+         "key": "FBTC",
+         "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+         "value": null,
+         "unit": "shares"
+        },
+        {
+         "key": "oi",
+         "label": "Open interest, OKX",
+         "value": -6.06,
+         "unit": "pct"
+        },
+        {
+         "key": "liq",
+         "label": "Liquidations, OKX",
+         "unread": true,
+         "why": "OKX keeps its latest 100 orders, back to Dec 20, 9:08 PM ET"
+        },
+        {
+         "key": "taker",
+         "label": "Taker flow, OKX ONDO-USDT-SWAP (the hour from 8:00 AM ET, in USDT)",
+         "hour_utc": "2026-12-20T13:00:00Z",
+         "sell_usd": 526857,
+         "buy_usd": 536428
+        },
+        {
+         "key": "liq-gate",
+         "label": "Liquidations, Gate",
+         "longs_usd": 3002,
+         "shorts_usd": 0,
+         "orders": 6,
+         "capped": false
+        },
+        {
+         "key": "funding",
+         "label": "Funding, OKX (the 8-hour period that settled 11:00 AM ET)",
+         "value": -0.0061,
+         "unit": "rate"
+        }
+       ],
+       "beta": 0.717,
+       "excess_pts": -6.1,
+       "patterns": [
+        {
+         "label": "leverage flush",
+         "rule": "open interest down 5% or more with 70% or more of liquidations on one side, at the venues read (Gate)"
+        },
+        {
+         "label": "coin-specific",
+         "rule": "Ondo moved 1.0 point or more beyond what its 30-day Bitcoin beta (0.717) gives, and that is over half its move"
+        }
+       ]
+      },
+      "event_hours": {
+       "wire-c001": {
+        "hour_start_utc": "2026-12-20T21:48:21Z",
+        "hour_end_utc": "2026-12-20T22:48:21Z",
+        "rows": [
+         {
+          "key": "ONDO",
+          "label": "Ondo",
+          "value": -1.31,
+          "unit": "pct"
+         },
+         {
+          "key": "BTC",
+          "label": "Bitcoin",
+          "value": -0.44,
+          "unit": "pct"
+         },
+         {
+          "key": "ES=F",
+          "label": "S&P 500 futures",
+          "value": null,
+          "unit": "pct"
+         },
+         {
+          "key": "NQ=F",
+          "label": "Nasdaq 100 futures",
+          "value": null,
+          "unit": "pct"
+         },
+         {
+          "key": "DX-Y.NYB",
+          "label": "Dollar index",
+          "value": null,
+          "unit": "pct"
+         },
+         {
+          "key": "^TNX",
+          "label": "10-year Treasury yield",
+          "value": null,
+          "unit": "bp"
+         },
+         {
+          "key": "ZT=F",
+          "label": "2-year Treasury note futures",
+          "value": null,
+          "unit": "pct"
+         },
+         {
+          "key": "GC=F",
+          "label": "Gold futures",
+          "value": null,
+          "unit": "pct"
+         },
+         {
+          "key": "CL=F",
+          "label": "Oil futures (WTI)",
+          "value": null,
+          "unit": "pct"
+         },
+         {
+          "key": "^VIX",
+          "label": "VIX",
+          "value": null,
+          "unit": "pct"
+         },
+         {
+          "key": "IBIT",
+          "label": "IBIT volume (iShares Bitcoin Trust)",
+          "value": null,
+          "unit": "shares"
+         },
+         {
+          "key": "FBTC",
+          "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+          "value": null,
+          "unit": "shares"
+         }
+        ],
+        "patterns": []
+       }
+      }
+     }
+    },
+    "subject": {
+     "sym": "ONDO",
+     "name": "Ondo",
+     "gecko_id": "ondo-finance"
+    },
+    "day": {
+     "stablecoins": null,
+     "etf_btc": null
+    },
+    "read": [
+     {
+      "name": "Bitcoin prices: CoinGecko 5-minute prices",
+      "url": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=1",
+      "note": ""
+     },
+     {
+      "name": "Bitcoin prices: OKX 5-minute candles",
+      "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT&bar=5m&after=1797858996000&limit=300",
+      "note": ""
+     },
+     {
+      "name": "Bitcoin prices: Binance 5-minute klines (data-api.binance.vision)",
+      "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=5m&startTime=1797772296000&endTime=1797858996000&limit=300",
+      "note": ""
+     },
+     {
+      "name": "Bitcoin prices: Kraken 5-minute candles",
+      "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=5&since=1797772296",
+      "note": ""
+     },
+     {
+      "name": "Binance new listings",
+      "url": "https://www.binance.com/bapi/composite/v1/public/cms/article/list/query?type=1&catalogId=48&pageNo=1&pageSize=20",
+      "note": "20 notice(s) in its answer"
+     },
+     {
+      "name": "Binance delistings",
+      "url": "https://www.binance.com/bapi/composite/v1/public/cms/article/list/query?type=1&catalogId=161&pageNo=1&pageSize=20",
+      "note": "20 notice(s) in its answer"
+     },
+     {
+      "name": "OKX new listings",
+      "url": "https://www.okx.com/api/v5/support/announcements?annType=announcements-new-listings",
+      "note": "20 notice(s) in its answer"
+     },
+     {
+      "name": "OKX delistings",
+      "url": "https://www.okx.com/api/v5/support/announcements?annType=announcements-delistings",
+      "note": "20 notice(s) in its answer"
+     },
+     {
+      "name": "KuCoin new listings",
+      "url": "https://api.kucoin.com/api/v3/announcements?annType=new-listings&pageSize=50",
+      "note": "16 notice(s) in its answer"
+     },
+     {
+      "name": "KuCoin delistings",
+      "url": "https://api.kucoin.com/api/v3/announcements?annType=delistings&pageSize=50",
+      "note": "7 notice(s) in its answer"
+     },
+     {
+      "name": "Bitget listings",
+      "url": "https://api.bitget.com/api/v2/public/annoucements?language=en_US&annType=coin_listings",
+      "note": "10 notice(s) in its answer"
+     },
+     {
+      "name": "Kraken blog (listings)",
+      "url": "https://blog.kraken.com/feed",
+      "note": "4 notice(s) in its answer"
+     },
+     {
+      "name": "Coinbase status notices",
+      "url": "https://status.exchange.coinbase.com/history.rss",
+      "note": "13 notice(s) in its answer"
+     },
+     {
+      "name": "DefiLlama hacks",
+      "url": "https://api.llama.fi/hacks",
+      "note": ""
+     },
+     {
+      "name": "Yahoo 5-minute bars, S&P 500 futures",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?interval=5m&period1=1797772596&period2=1797858996",
+      "note": ""
+     },
+     {
+      "name": "Yahoo 5-minute bars, Nasdaq 100 futures",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=5m&period1=1797772596&period2=1797858996",
+      "note": ""
+     },
+     {
+      "name": "Yahoo 5-minute bars, Dollar index",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&period1=1797772596&period2=1797858996",
+      "note": ""
+     },
+     {
+      "name": "Yahoo 5-minute bars, 10-year Treasury yield",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=5m&period1=1797772596&period2=1797858996",
+      "note": ""
+     },
+     {
+      "name": "Yahoo 5-minute bars, 2-year Treasury note futures",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZT=F?interval=5m&period1=1797772596&period2=1797858996",
+      "note": ""
+     },
+     {
+      "name": "Yahoo 5-minute bars, Gold futures",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?interval=5m&period1=1797772596&period2=1797858996",
+      "note": ""
+     },
+     {
+      "name": "Yahoo 5-minute bars, Oil futures (WTI)",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL=F?interval=5m&period1=1797772596&period2=1797858996",
+      "note": ""
+     },
+     {
+      "name": "Yahoo 5-minute bars, VIX",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=5m&period1=1797772596&period2=1797858996",
+      "note": ""
+     },
+     {
+      "name": "Yahoo 5-minute bars, IBIT volume (iShares Bitcoin Trust)",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IBIT?interval=5m&period1=1797772596&period2=1797858996",
+      "note": ""
+     },
+     {
+      "name": "Yahoo 5-minute bars, FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/FBTC?interval=5m&period1=1797772596&period2=1797858996",
+      "note": ""
+     },
+     {
+      "name": "Ondo prices: CoinGecko 5-minute prices",
+      "url": "https://api.coingecko.com/api/v3/coins/ondo-finance/market_chart?vs_currency=usd&days=1",
+      "note": ""
+     },
+     {
+      "name": "Ondo prices: OKX 5-minute candles",
+      "url": "https://www.okx.com/api/v5/market/history-candles?instId=ONDO-USDT&bar=5m&after=1797858996000&limit=300",
+      "note": ""
+     },
+     {
+      "name": "Ondo prices: Binance 5-minute klines (data-api.binance.vision)",
+      "url": "https://data-api.binance.vision/api/v3/klines?symbol=ONDOUSDT&interval=5m&startTime=1797772296000&endTime=1797858996000&limit=300",
+      "note": ""
+     },
+     {
+      "name": "Ondo prices: Kraken 5-minute candles",
+      "url": "https://api.kraken.com/0/public/OHLC?pair=ONDOUSD&interval=5&since=1797772296",
+      "note": ""
+     },
+     {
+      "name": "Wire sources (the linked reports, for 9.1's source check)",
+      "url": "",
+      "note": "1 report(s) read"
+     },
+     {
+      "name": "CoinMarketCap token unlocks, Ondo",
+      "url": "https://api.coinmarketcap.com/data-api/v3/token-unlock/event?cryptoId=21159&type=past",
+      "note": ""
+     },
+     {
+      "name": "OKX open interest, Ondo (5-minute)",
+      "url": "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-volume?ccy=ONDO&period=5m",
+      "note": ""
+     },
+     {
+      "name": "OKX liquidations, Ondo",
+      "url": "https://www.okx.com/api/v5/public/liquidation-orders?instType=SWAP&state=filled&uly=ONDO-USDT&limit=100",
+      "note": ""
+     },
+     {
+      "name": "OKX funding, Ondo",
+      "url": "https://www.okx.com/api/v5/public/funding-rate-history?instId=ONDO-USDT-SWAP&limit=100",
+      "note": ""
+     },
+     {
+      "name": "OKX taker flow, Ondo (hourly)",
+      "url": "https://www.okx.com/api/v5/rubik/stat/taker-volume-contract?instId=ONDO-USDT-SWAP&period=1H&unit=2&begin=1797768000000&end=1797775200000",
+      "note": ""
+     },
+     {
+      "name": "Gate liquidations, Ondo",
+      "url": "https://api.gateio.ws/api/v4/futures/usdt/liq_orders?contract=ONDO_USDT&from=1797774600&to=1797778200&limit=1000",
+      "note": ""
+     },
+     {
+      "name": "CoinGecko daily volumes",
+      "url": "https://api.coingecko.com/api/v3/coins/ondo-finance/market_chart?vs_currency=usd&days=8&interval=daily",
+      "note": ""
+     }
+    ],
+    "unread": [
+     {
+      "name": "Upbit listing notices",
+      "why": "not read: its announcements API answered 403 to the desk on October 19, 2026",
+      "url": ""
+     },
+     {
+      "name": "Bybit listing notices",
+      "why": "not read: its announcements API answered 403 (blocked by country) to the desk on October 19, 2026",
+      "url": ""
+     },
+     {
+      "name": "Protocol upgrades and governance votes",
+      "why": "not read: not wired in this step; Snapshot's public hub (hub.snapshot.org) answered the desk on October 19, 2026 with off-chain votes and is not read yet, and the desk has found no free feed for on-chain votes; a wire item that names the coin is read",
+      "url": ""
+     },
+     {
+      "name": "Wire sources, some linked reports",
+      "why": "not read: The Block (HTTP 403)",
+      "url": ""
+     }
+    ]
+   },
+   "verdict": {
+    "what": "The verdict under 'Why it moved': the grade computed by code from the evidence record (why_evidence.py) on the page's window, the graded line built from phrases, and the model's two checked sentences when they passed every check.",
+    "date_et": "2026-12-21",
+    "slot": "morning",
+    "window": {
+     "start_utc": "2026-12-20T13:16:36Z",
+     "end_utc": "2026-12-21T13:16:36Z",
+     "hours": 24
+    },
+    "evidence_made_utc": "2026-12-21T13:20:00Z",
+    "made_utc": "2026-12-21T13:20:00Z",
+    "timing_rule": {
+     "version": "2026-10-20",
+     "source": "AUDIT.md section 3.1; strategist's rulings of October 19, 2026 and October 20, 2026 (J-8)",
+     "lead_min": 60,
+     "done_max_pct": 25.0,
+     "share_min_pct": 40.0
+    },
+    "day": {
+     "basis": "rolling_24h",
+     "BTC": -4.26,
+     "ONDO": -20.46
+    },
+    "coins": {
+     "ONDO": {
+      "sym": "ONDO",
+      "name": "Ondo",
+      "kind": "graded",
+      "grade": "Unclear",
+      "cand": null,
+      "refs": [],
+      "dir": "down",
+      "reasons": [
+       "no candidate passes the timing test"
+      ],
+      "phrases": [
+       "No reported event lines up with this move.",
+       "In the hour the run began, the market readings show leverage flush and coin-specific."
+      ],
+      "phrases_sec": [
+       "No reported event lines up with this move.",
+       ""
+      ],
+      "line": [
+       "No reported event lines up with this move.",
+       "In the hour the run began, the market readings show leverage flush and coin-specific."
+      ],
+      "required": [
+       0
+      ],
+      "readings": {
+       "hour": "onset",
+       "start_utc": "2026-12-20T13:50:00Z",
+       "end_utc": "2026-12-20T14:50:00Z",
+       "rows": [
+        {
+         "key": "BTC",
+         "label": "Bitcoin",
+         "value": -2.14,
+         "unit": "pct"
+        },
+        {
+         "key": "ES=F",
+         "label": "S&P 500 futures",
+         "value": null,
+         "unit": "pct"
+        },
+        {
+         "key": "NQ=F",
+         "label": "Nasdaq 100 futures",
+         "value": null,
+         "unit": "pct"
+        },
+        {
+         "key": "DX-Y.NYB",
+         "label": "Dollar index",
+         "value": null,
+         "unit": "pct"
+        },
+        {
+         "key": "^TNX",
+         "label": "10-year Treasury yield",
+         "value": null,
+         "unit": "bp"
+        },
+        {
+         "key": "ZT=F",
+         "label": "2-year Treasury note futures",
+         "value": null,
+         "unit": "pct"
+        },
+        {
+         "key": "GC=F",
+         "label": "Gold futures",
+         "value": null,
+         "unit": "pct"
+        },
+        {
+         "key": "CL=F",
+         "label": "Oil futures (WTI)",
+         "value": null,
+         "unit": "pct"
+        },
+        {
+         "key": "^VIX",
+         "label": "VIX",
+         "value": null,
+         "unit": "pct"
+        }
+       ],
+       "patterns": [
+        "leverage flush",
+        "coin-specific"
+       ],
+       "shut": false,
+       "onset_rows": [
+        [
+         "ONDO",
+         -7.63
+        ],
+        [
+         "BTC",
+         -2.14
+        ],
+        [
+         "ES=F",
+         null
+        ],
+        [
+         "NQ=F",
+         null
+        ],
+        [
+         "DX-Y.NYB",
+         null
+        ],
+        [
+         "^TNX",
+         null
+        ],
+        [
+         "ZT=F",
+         null
+        ],
+        [
+         "GC=F",
+         null
+        ],
+        [
+         "CL=F",
+         null
+        ],
+        [
+         "^VIX",
+         null
+        ],
+        [
+         "IBIT",
+         null
+        ],
+        [
+         "FBTC",
+         null
+        ],
+        [
+         "oi",
+         -6.06
+        ],
+        [
+         "liq",
+         null
+        ],
+        [
+         "taker",
+         null
+        ],
+        [
+         "liq-gate",
+         null
+        ],
+        [
+         "funding",
+         -0.0061
+        ]
+       ],
+       "onset_patterns": [
+        "leverage flush",
+        "coin-specific"
+       ],
+       "onset_shut": false
+      },
+      "basis": "rolling_24h",
+      "window_words": "over the last 24 hours",
+      "move_pct": -20.46,
+      "text": [
+       "No reported event lines up with this move.",
+       "In the hour the run began, the market readings show leverage flush and coin-specific."
+      ],
+      "by": "model",
+      "fail_reason": null,
+      "corrections": [],
+      "url": "/why/2026-12-21-ondo-finance",
+      "check": [
+       {
+        "sentence": 1,
+        "claim": "No reported event lines up with this move.",
+        "why": "The first phrase says exactly this, word for word, so the claim matches the phrases with nothing added or changed.",
+        "stands": true
+       },
+       {
+        "sentence": 2,
+        "claim": "In the hour the run began, the market readings show leverage flush",
+        "why": "The second phrase states that in the hour the run began, the market readings show leverage flush. The time and the finding both match, and nothing is added.",
+        "stands": true
+       },
+       {
+        "sentence": 2,
+        "claim": "In the hour the run began, the market readings show the move was coin-specific",
+        "why": "The phrase says the readings show leverage flush and coin-specific in the hour the run began. The sentence reproduces this with the same time frame and no extra cause or prediction.",
+        "stands": true
+       }
+      ]
+     }
+    },
+    "spend": {
+     "kind": "run",
+     "date": "2026-12-21",
+     "slot": "morning",
+     "t": "2026-12-21T13:20:00Z",
+     "calls": 2,
+     "tokens": 1225,
+     "usd": 0.003579,
+     "by_stage": {
+      "verdict_draft": 0.000147,
+      "verdict_check": 0.003432
+     },
+     "models": {
+      "verdict_draft": "claude-haiku-5-5",
+      "verdict_check": "claude-sonnet-5-5"
+     },
+     "day_usd": 0.006382,
+     "cap_usd": 1.5,
+     "coins": {
+      "ONDO": "Unclear (model)"
+     }
+    }
+   }
+  }
+ },
+ "shared": {
+  "read": [
+   {
+    "name": "Bitcoin prices: CoinGecko 5-minute prices",
+    "url": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=1",
+    "note": ""
+   },
+   {
+    "name": "Bitcoin prices: OKX 5-minute candles",
+    "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT&bar=5m&after=1797858996000&limit=300",
+    "note": ""
+   },
+   {
+    "name": "Bitcoin prices: Binance 5-minute klines (data-api.binance.vision)",
+    "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=5m&startTime=1797772296000&endTime=1797858996000&limit=300",
+    "note": ""
+   },
+   {
+    "name": "Bitcoin prices: Kraken 5-minute candles",
+    "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=5&since=1797772296",
+    "note": ""
+   },
+   {
+    "name": "Binance new listings",
+    "url": "https://www.binance.com/bapi/composite/v1/public/cms/article/list/query?type=1&catalogId=48&pageNo=1&pageSize=20",
+    "note": "20 notice(s) in its answer"
+   },
+   {
+    "name": "Binance delistings",
+    "url": "https://www.binance.com/bapi/composite/v1/public/cms/article/list/query?type=1&catalogId=161&pageNo=1&pageSize=20",
+    "note": "20 notice(s) in its answer"
+   },
+   {
+    "name": "OKX new listings",
+    "url": "https://www.okx.com/api/v5/support/announcements?annType=announcements-new-listings",
+    "note": "20 notice(s) in its answer"
+   },
+   {
+    "name": "OKX delistings",
+    "url": "https://www.okx.com/api/v5/support/announcements?annType=announcements-delistings",
+    "note": "20 notice(s) in its answer"
+   },
+   {
+    "name": "KuCoin new listings",
+    "url": "https://api.kucoin.com/api/v3/announcements?annType=new-listings&pageSize=50",
+    "note": "16 notice(s) in its answer"
+   },
+   {
+    "name": "KuCoin delistings",
+    "url": "https://api.kucoin.com/api/v3/announcements?annType=delistings&pageSize=50",
+    "note": "7 notice(s) in its answer"
+   },
+   {
+    "name": "Bitget listings",
+    "url": "https://api.bitget.com/api/v2/public/annoucements?language=en_US&annType=coin_listings",
+    "note": "10 notice(s) in its answer"
+   },
+   {
+    "name": "Kraken blog (listings)",
+    "url": "https://blog.kraken.com/feed",
+    "note": "4 notice(s) in its answer"
+   },
+   {
+    "name": "Coinbase status notices",
+    "url": "https://status.exchange.coinbase.com/history.rss",
+    "note": "13 notice(s) in its answer"
+   },
+   {
+    "name": "DefiLlama hacks",
+    "url": "https://api.llama.fi/hacks",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, S&P 500 futures",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?interval=5m&period1=1797772596&period2=1797858996",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, Nasdaq 100 futures",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=5m&period1=1797772596&period2=1797858996",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, Dollar index",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&period1=1797772596&period2=1797858996",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, 10-year Treasury yield",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=5m&period1=1797772596&period2=1797858996",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, 2-year Treasury note futures",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZT=F?interval=5m&period1=1797772596&period2=1797858996",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, Gold futures",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?interval=5m&period1=1797772596&period2=1797858996",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, Oil futures (WTI)",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL=F?interval=5m&period1=1797772596&period2=1797858996",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, VIX",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=5m&period1=1797772596&period2=1797858996",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, IBIT volume (iShares Bitcoin Trust)",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/IBIT?interval=5m&period1=1797772596&period2=1797858996",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/FBTC?interval=5m&period1=1797772596&period2=1797858996",
+    "note": ""
+   }
+  ],
+  "unread": [
+   {
+    "name": "Upbit listing notices",
+    "why": "not read: its announcements API answered 403 to the desk on October 19, 2026",
+    "url": ""
+   },
+   {
+    "name": "Bybit listing notices",
+    "why": "not read: its announcements API answered 403 (blocked by country) to the desk on October 19, 2026",
+    "url": ""
+   },
+   {
+    "name": "Protocol upgrades and governance votes",
+    "why": "not read: not wired in this step; Snapshot's public hub (hub.snapshot.org) answered the desk on October 19, 2026 with off-chain votes and is not read yet, and the desk has found no free feed for on-chain votes; a wire item that names the coin is read",
+    "url": ""
+   }
+  ],
+  "notices": 8,
+  "hacks": 0
+ },
+ "date_et": "2026-12-21",
+ "slot": "morning"
+}
