@@ -1,0 +1,117 @@
+{
+ "date_et": "2026-12-22",
+ "slot": "morning",
+ "published_utc": "2026-12-22T13:18:28Z",
+ "first_utc": "2026-12-22T13:18:28Z",
+ "direction": "down",
+ "direction_basis": "et_day",
+ "title": "Why is crypto down today? Tuesday, December 22, 2026",
+ "h1": "Why is crypto down today? Tuesday, December 22, 2026",
+ "stamp_label": "Numbers as of 8:16 AM ET",
+ "composed_utc": "2026-12-22T13:18:28Z",
+ "board_stamp_et": "8:16 AM ET on Dec 22",
+ "answer": [
+  "As of 8:16 AM ET on Tuesday, December 22, Bitcoin is at $45,161, down 0.91% since midnight ET and up 0.12% over 24 hours.",
+  "Spot Bitcoin ETFs took a net outflow of $216.6M on Dec 21.",
+  "Whales moved a net $179.6M off exchanges over 24 hours.",
+  "Funding is calm at +0.01% per 8 hours.",
+  "Fear and Greed reads 12 (Extreme fear), from 14 yesterday.",
+  "The top 20's biggest mover is ZEC, down 5.43%.",
+  "10 top 100 coins moved more than 5%, led by ONDO, down 13.29%."
+ ],
+ "answer_by": "lead",
+ "fallback": true,
+ "btc": {
+  "price": 45161,
+  "chg": 0.12,
+  "chg_day": -0.91
+ },
+ "eth": {
+  "price": 1463.22,
+  "chg": -1.63
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "CC",
+   "name": "Canton",
+   "chg": 8.05,
+   "slug": "cc"
+  },
+  {
+   "symbol": "WLD",
+   "name": "Worldcoin",
+   "chg": 3.97,
+   "slug": "wld"
+  },
+  {
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "chg": 3.06,
+   "slug": "algo"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "ONDO",
+   "name": "Ondo",
+   "chg": -13.29,
+   "slug": "ondo"
+  },
+  {
+   "symbol": "MORPHO",
+   "name": "Morpho",
+   "chg": -8.16,
+   "slug": "morpho"
+  },
+  {
+   "symbol": "LIT",
+   "name": "Lighter",
+   "chg": -7.55,
+   "slug": "lit"
+  }
+ ],
+ "reported": [],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -216.6,
+   "window": "one trading day, 21 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "8:16 AM ET on Dec 22",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 476640,
+   "shorts": 22166,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "8:16 AM ET on Dec 22",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0068,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "8:16 AM ET on Dec 22",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 12,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "8:16 AM ET on Dec 22",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Evening Brief, tonight at 6:08 PM ET",
+ "corrections": []
+}
