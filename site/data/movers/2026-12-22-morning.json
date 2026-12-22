@@ -1,11 +1,11 @@
 {
  "what": "Big movers, checked: the gate on the Board's top 100 (AUDIT.md 3.1 and 3.2), and for each coin past it the evidence by 9.2's rules with the coin's own candidates. Measured by code.",
  "window": {
-  "start_utc": "2026-12-21T13:16:44Z",
-  "end_utc": "2026-12-22T13:16:44Z",
+  "start_utc": "2026-12-21T13:47:03Z",
+  "end_utc": "2026-12-22T13:47:03Z",
   "hours": 24
  },
- "made_utc": "2026-12-22T13:19:06Z",
+ "made_utc": "2026-12-22T13:47:26Z",
  "gate": {
   "rule": {
    "version": "2026-10-19",
@@ -17,9 +17,9 @@
    "per_slot": 8,
    "per_day": 10
   },
-  "board_utc": "2026-12-22T13:16:44Z",
+  "board_utc": "2026-12-22T13:47:03Z",
   "before_day": "2026-12-21",
-  "btc_24h_pct": 0.12,
+  "btc_24h_pct": 0.28,
   "passed": [
    {
     "sym": "ONDO",
@@ -27,13 +27,13 @@
     "gecko_id": "ondo-finance",
     "rank": 73,
     "pos": 58,
-    "move_pct": -13.29,
+    "move_pct": -10.17,
     "vol_pct": 3.81,
-    "multiple": 3.49,
+    "multiple": 2.67,
     "beta": 0.717,
-    "btc_pct": 0.12,
-    "predicted_pct": 0.09,
-    "excess_pts": -13.38,
+    "btc_pct": 0.28,
+    "predicted_pct": 0.2,
+    "excess_pts": -10.37,
     "legs": {
      "move": true,
      "multiple": true,
@@ -54,13 +54,13 @@
     "gecko_id": "starknet",
     "rank": 104,
     "pos": 79,
-    "move_pct": -9.62,
+    "move_pct": -8.42,
     "vol_pct": 20.39,
-    "multiple": 0.47,
+    "multiple": 0.41,
     "beta": -1.533,
-    "btc_pct": 0.12,
-    "predicted_pct": -0.18,
-    "excess_pts": -9.44,
+    "btc_pct": 0.28,
+    "predicted_pct": -0.43,
+    "excess_pts": -7.99,
     "legs": {
      "move": false,
      "multiple": false,
@@ -76,19 +76,19 @@
   "left_out": [],
   "own_card": [],
   "log": [
-   "movers: gate PASS ONDO -13.29%, 3.49x its 30-day daily volatility of 3.81%, -13.38 points beyond its Bitcoin beta of 0.717 (Bitcoin +0.12%)",
+   "movers: gate PASS ONDO -10.17%, 2.67x its 30-day daily volatility of 3.81%, -10.37 points beyond its Bitcoin beta of 0.717 (Bitcoin +0.28%)",
    "movers: 1 coin(s) passed one leg and failed another (the per-coin log ran through 2026-11-02)"
   ],
   "crash": {
    "day": false,
    "why": [],
-   "btc_pct": 0.12,
-   "market_pct": -0.32,
+   "btc_pct": 0.28,
+   "market_pct": -0.13,
    "past_move": 1,
    "measured_past_move": 1,
    "with_market": 0
   },
-  "used_today": 0
+  "used_today": 1
  },
  "coins": {
   "ONDO": {
@@ -98,13 +98,13 @@
     "gecko_id": "ondo-finance",
     "rank": 73,
     "pos": 58,
-    "move_pct": -13.29,
+    "move_pct": -10.17,
     "vol_pct": 3.81,
-    "multiple": 3.49,
+    "multiple": 2.67,
     "beta": 0.717,
-    "btc_pct": 0.12,
-    "predicted_pct": 0.09,
-    "excess_pts": -13.38,
+    "btc_pct": 0.28,
+    "predicted_pct": 0.2,
+    "excess_pts": -10.37,
     "legs": {
      "move": true,
      "multiple": true,
@@ -122,17 +122,17 @@
    "pos": 58,
    "slug": "ondo-finance",
    "volume_vs_7d": {
-    "ratio": 3.51,
+    "ratio": 3.48,
     "avg_usd": 71659042
    },
    "evidence": {
     "what": "The evidence for a Big mover, by 9.2's rules (why_evidence.py): the coin's series, its own candidates (the wire items, listing and delisting notices, unlocks and hacks that name it), the timing test and the onset hour's readings. Measured by code; no model call; no grade.",
     "window": {
-     "start_utc": "2026-12-21T13:16:44Z",
-     "end_utc": "2026-12-22T13:16:44Z",
+     "start_utc": "2026-12-21T13:47:03Z",
+     "end_utc": "2026-12-22T13:47:03Z",
      "hours": 24
     },
-    "made_utc": "2026-12-22T13:19:06Z",
+    "made_utc": "2026-12-22T13:47:26Z",
     "candidates": [],
     "source_cuts": [],
     "coins": {
@@ -142,30 +142,6 @@
        "url": "https://api.coingecko.com/api/v3/coins/ondo-finance/market_chart?vs_currency=usd&days=1",
        "bar_min": 5,
        "points": [
-        [
-         1797859200,
-         0.17467844
-        ],
-        [
-         1797859500,
-         0.17471084
-        ],
-        [
-         1797859800,
-         0.17316966
-        ],
-        [
-         1797860100,
-         0.17275693
-        ],
-        [
-         1797860400,
-         0.17046432
-        ],
-        [
-         1797860700,
-         0.16985404
-        ],
         [
          1797861000,
          0.16976259
@@ -1293,120 +1269,148 @@
         [
          1797945300,
          0.15157912
+        ],
+        [
+         1797945600,
+         0.15156151
+        ],
+        [
+         1797945900,
+         0.15286053
+        ],
+        [
+         1797946200,
+         0.15257798
+        ],
+        [
+         1797946500,
+         0.15329499
+        ],
+        [
+         1797946800,
+         0.15266246
+        ],
+        [
+         1797947100,
+         0.15282269
+        ],
+        [
+         1797947180,
+         0.15280052
         ]
        ]
       },
       "second": {
        "source": "OKX 5-minute candles",
-       "url": "https://www.okx.com/api/v5/market/history-candles?instId=ONDO-USDT&bar=5m&after=1797945404000&limit=300",
-       "gap_pts": 0.06
+       "url": "https://www.okx.com/api/v5/market/history-candles?instId=ONDO-USDT&bar=5m&after=1797947223000&limit=300",
+       "gap_pts": 0.07
       },
       "seconds": [
        {
         "source": "OKX 5-minute candles",
-        "url": "https://www.okx.com/api/v5/market/history-candles?instId=ONDO-USDT&bar=5m&after=1797945404000&limit=300",
-        "gap_pts": 0.06
+        "url": "https://www.okx.com/api/v5/market/history-candles?instId=ONDO-USDT&bar=5m&after=1797947223000&limit=300",
+        "gap_pts": 0.07
        },
        {
         "source": "Binance 5-minute klines (data-api.binance.vision)",
-        "url": "https://data-api.binance.vision/api/v3/klines?symbol=ONDOUSDT&interval=5m&startTime=1797858704000&endTime=1797945404000&limit=300",
-        "gap_pts": 0.04
+        "url": "https://data-api.binance.vision/api/v3/klines?symbol=ONDOUSDT&interval=5m&startTime=1797860523000&endTime=1797947223000&limit=300",
+        "gap_pts": 0.07
        },
        {
         "source": "Kraken 5-minute candles",
-        "url": "https://api.kraken.com/0/public/OHLC?pair=ONDOUSD&interval=5&since=1797858704",
+        "url": "https://api.kraken.com/0/public/OHLC?pair=ONDOUSD&interval=5&since=1797860523",
         "gap_pts": 0.06
        }
       ],
       "run": {
        "dir": "down",
-       "start_t": 1797859500,
-       "start_p": 0.17471084,
+       "start_t": 1797861000,
+       "start_p": 0.16976259,
        "end_t": 1797898500,
        "end_p": 0.14110642,
-       "pct": -19.234
+       "pct": -16.88
       },
       "tests": [],
       "mechanics": {
-       "hour_start_utc": "2026-12-21T13:25:00Z",
-       "hour_end_utc": "2026-12-21T14:25:00Z",
+       "hour_start_utc": "2026-12-21T13:50:00Z",
+       "hour_end_utc": "2026-12-21T14:50:00Z",
        "rows": [
         {
          "key": "ONDO",
          "label": "Ondo",
-         "value": -8.23,
+         "value": -6.2,
          "unit": "pct"
         },
         {
          "key": "BTC",
          "label": "Bitcoin",
-         "value": 0.13,
+         "value": -0.75,
          "unit": "pct"
         },
         {
          "key": "ES=F",
          "label": "S&P 500 futures",
-         "value": 0.04,
+         "value": -0.09,
          "unit": "pct"
         },
         {
          "key": "NQ=F",
          "label": "Nasdaq 100 futures",
-         "value": 0.1,
+         "value": -0.47,
          "unit": "pct"
         },
         {
          "key": "DX-Y.NYB",
          "label": "Dollar index",
-         "value": -0.03,
+         "value": -0.08,
          "unit": "pct"
         },
         {
          "key": "^TNX",
          "label": "10-year Treasury yield",
-         "value": 2.3,
+         "value": 1.3,
          "unit": "bp"
         },
         {
          "key": "ZT=F",
          "label": "2-year Treasury note futures",
-         "value": -0.04,
+         "value": -0.02,
          "unit": "pct"
         },
         {
          "key": "GC=F",
          "label": "Gold futures",
-         "value": -0.61,
+         "value": 0.18,
          "unit": "pct"
         },
         {
          "key": "CL=F",
          "label": "Oil futures (WTI)",
-         "value": 0.6,
+         "value": -0.16,
          "unit": "pct"
         },
         {
          "key": "^VIX",
          "label": "VIX",
-         "value": -0.12,
+         "value": 0.8,
          "unit": "pct"
         },
         {
          "key": "IBIT",
          "label": "IBIT volume (iShares Bitcoin Trust)",
-         "value": null,
+         "value": 19560625,
          "unit": "shares"
         },
         {
          "key": "FBTC",
          "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
-         "value": null,
+         "value": 1208211,
          "unit": "shares"
         },
         {
          "key": "oi",
          "label": "Open interest, OKX",
-         "value": -0.17,
+         "value": 0.31,
          "unit": "pct"
         },
         {
@@ -1425,9 +1429,9 @@
         {
          "key": "liq-gate",
          "label": "Liquidations, Gate",
-         "longs_usd": 59777,
+         "longs_usd": 50610,
          "shorts_usd": 144,
-         "orders": 45,
+         "orders": 27,
          "capped": false
         },
         {
@@ -1438,8 +1442,12 @@
         }
        ],
        "beta": 0.717,
-       "excess_pts": -8.32,
+       "excess_pts": -5.66,
        "patterns": [
+        {
+         "label": "risk-off across assets",
+         "rule": "crypto moved 0.3% or more and stock futures 0.2% or more the same way in the onset hour"
+        },
         {
          "label": "coin-specific",
          "rule": "Ondo moved 1.0 point or more beyond what its 30-day Bitcoin beta (0.717) gives, and that is over half its move"
@@ -1466,17 +1474,17 @@
      },
      {
       "name": "Bitcoin prices: OKX 5-minute candles",
-      "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT&bar=5m&after=1797945404000&limit=300",
+      "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT&bar=5m&after=1797947223000&limit=300",
       "note": ""
      },
      {
       "name": "Bitcoin prices: Binance 5-minute klines (data-api.binance.vision)",
-      "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=5m&startTime=1797858704000&endTime=1797945404000&limit=300",
+      "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=5m&startTime=1797860523000&endTime=1797947223000&limit=300",
       "note": ""
      },
      {
       "name": "Bitcoin prices: Kraken 5-minute candles",
-      "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=5&since=1797858704",
+      "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=5&since=1797860523",
       "note": ""
      },
      {
@@ -1531,52 +1539,52 @@
      },
      {
       "name": "Yahoo 5-minute bars, S&P 500 futures",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?interval=5m&period1=1797859004&period2=1797945404",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?interval=5m&period1=1797860823&period2=1797947223",
       "note": ""
      },
      {
       "name": "Yahoo 5-minute bars, Nasdaq 100 futures",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=5m&period1=1797859004&period2=1797945404",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=5m&period1=1797860823&period2=1797947223",
       "note": ""
      },
      {
       "name": "Yahoo 5-minute bars, Dollar index",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&period1=1797859004&period2=1797945404",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&period1=1797860823&period2=1797947223",
       "note": ""
      },
      {
       "name": "Yahoo 5-minute bars, 10-year Treasury yield",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=5m&period1=1797859004&period2=1797945404",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=5m&period1=1797860823&period2=1797947223",
       "note": ""
      },
      {
       "name": "Yahoo 5-minute bars, 2-year Treasury note futures",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZT=F?interval=5m&period1=1797859004&period2=1797945404",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZT=F?interval=5m&period1=1797860823&period2=1797947223",
       "note": ""
      },
      {
       "name": "Yahoo 5-minute bars, Gold futures",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?interval=5m&period1=1797859004&period2=1797945404",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?interval=5m&period1=1797860823&period2=1797947223",
       "note": ""
      },
      {
       "name": "Yahoo 5-minute bars, Oil futures (WTI)",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL=F?interval=5m&period1=1797859004&period2=1797945404",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL=F?interval=5m&period1=1797860823&period2=1797947223",
       "note": ""
      },
      {
       "name": "Yahoo 5-minute bars, VIX",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=5m&period1=1797859004&period2=1797945404",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=5m&period1=1797860823&period2=1797947223",
       "note": ""
      },
      {
       "name": "Yahoo 5-minute bars, IBIT volume (iShares Bitcoin Trust)",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IBIT?interval=5m&period1=1797859004&period2=1797945404",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IBIT?interval=5m&period1=1797860823&period2=1797947223",
       "note": ""
      },
      {
       "name": "Yahoo 5-minute bars, FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
-      "url": "https://query1.finance.yahoo.com/v8/finance/chart/FBTC?interval=5m&period1=1797859004&period2=1797945404",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/FBTC?interval=5m&period1=1797860823&period2=1797947223",
       "note": ""
      },
      {
@@ -1586,17 +1594,17 @@
      },
      {
       "name": "Ondo prices: OKX 5-minute candles",
-      "url": "https://www.okx.com/api/v5/market/history-candles?instId=ONDO-USDT&bar=5m&after=1797945404000&limit=300",
+      "url": "https://www.okx.com/api/v5/market/history-candles?instId=ONDO-USDT&bar=5m&after=1797947223000&limit=300",
       "note": ""
      },
      {
       "name": "Ondo prices: Binance 5-minute klines (data-api.binance.vision)",
-      "url": "https://data-api.binance.vision/api/v3/klines?symbol=ONDOUSDT&interval=5m&startTime=1797858704000&endTime=1797945404000&limit=300",
+      "url": "https://data-api.binance.vision/api/v3/klines?symbol=ONDOUSDT&interval=5m&startTime=1797860523000&endTime=1797947223000&limit=300",
       "note": ""
      },
      {
       "name": "Ondo prices: Kraken 5-minute candles",
-      "url": "https://api.kraken.com/0/public/OHLC?pair=ONDOUSD&interval=5&since=1797858704",
+      "url": "https://api.kraken.com/0/public/OHLC?pair=ONDOUSD&interval=5&since=1797860523",
       "note": ""
      },
      {
@@ -1626,7 +1634,7 @@
      },
      {
       "name": "Gate liquidations, Ondo",
-      "url": "https://api.gateio.ws/api/v4/futures/usdt/liq_orders?contract=ONDO_USDT&from=1797859500&to=1797863100&limit=1000",
+      "url": "https://api.gateio.ws/api/v4/futures/usdt/liq_orders?contract=ONDO_USDT&from=1797861000&to=1797864600&limit=1000",
       "note": ""
      },
      {
@@ -1658,12 +1666,12 @@
     "date_et": "2026-12-22",
     "slot": "morning",
     "window": {
-     "start_utc": "2026-12-21T13:16:44Z",
-     "end_utc": "2026-12-22T13:16:44Z",
+     "start_utc": "2026-12-21T13:47:03Z",
+     "end_utc": "2026-12-22T13:47:03Z",
      "hours": 24
     },
-    "evidence_made_utc": "2026-12-22T13:19:06Z",
-    "made_utc": "2026-12-22T13:19:06Z",
+    "evidence_made_utc": "2026-12-22T13:47:26Z",
+    "made_utc": "2026-12-22T13:47:26Z",
     "timing_rule": {
      "version": "2026-10-20",
      "source": "AUDIT.md section 3.1; strategist's rulings of October 19, 2026 and October 20, 2026 (J-8)",
@@ -1673,8 +1681,8 @@
     },
     "day": {
      "basis": "rolling_24h",
-     "BTC": 0.12,
-     "ONDO": -13.29
+     "BTC": 0.28,
+     "ONDO": -10.17
     },
     "coins": {
      "ONDO": {
@@ -1690,7 +1698,7 @@
       ],
       "phrases": [
        "No reported event lines up with this move.",
-       "In the hour the run began, the market readings show coin-specific."
+       "In the hour the run began, the market readings show risk-off across assets and coin-specific."
       ],
       "phrases_sec": [
        "No reported event lines up with this move.",
@@ -1698,127 +1706,128 @@
       ],
       "line": [
        "No reported event lines up with this move.",
-       "In the hour the run began, the market readings show coin-specific."
+       "In the hour the run began, the market readings show risk-off across assets and coin-specific."
       ],
       "required": [
        0
       ],
       "readings": {
        "hour": "onset",
-       "start_utc": "2026-12-21T13:25:00Z",
-       "end_utc": "2026-12-21T14:25:00Z",
+       "start_utc": "2026-12-21T13:50:00Z",
+       "end_utc": "2026-12-21T14:50:00Z",
        "rows": [
         {
          "key": "BTC",
          "label": "Bitcoin",
-         "value": 0.13,
+         "value": -0.75,
          "unit": "pct"
         },
         {
          "key": "ES=F",
          "label": "S&P 500 futures",
-         "value": 0.04,
+         "value": -0.09,
          "unit": "pct"
         },
         {
          "key": "NQ=F",
          "label": "Nasdaq 100 futures",
-         "value": 0.1,
+         "value": -0.47,
          "unit": "pct"
         },
         {
          "key": "DX-Y.NYB",
          "label": "Dollar index",
-         "value": -0.03,
+         "value": -0.08,
          "unit": "pct"
         },
         {
          "key": "^TNX",
          "label": "10-year Treasury yield",
-         "value": 2.3,
+         "value": 1.3,
          "unit": "bp"
         },
         {
          "key": "ZT=F",
          "label": "2-year Treasury note futures",
-         "value": -0.04,
+         "value": -0.02,
          "unit": "pct"
         },
         {
          "key": "GC=F",
          "label": "Gold futures",
-         "value": -0.61,
+         "value": 0.18,
          "unit": "pct"
         },
         {
          "key": "CL=F",
          "label": "Oil futures (WTI)",
-         "value": 0.6,
+         "value": -0.16,
          "unit": "pct"
         },
         {
          "key": "^VIX",
          "label": "VIX",
-         "value": -0.12,
+         "value": 0.8,
          "unit": "pct"
         }
        ],
        "patterns": [
+        "risk-off across assets",
         "coin-specific"
        ],
        "shut": false,
        "onset_rows": [
         [
          "ONDO",
-         -8.23
+         -6.2
         ],
         [
          "BTC",
-         0.13
+         -0.75
         ],
         [
          "ES=F",
-         0.04
+         -0.09
         ],
         [
          "NQ=F",
-         0.1
+         -0.47
         ],
         [
          "DX-Y.NYB",
-         -0.03
+         -0.08
         ],
         [
          "^TNX",
-         2.3
+         1.3
         ],
         [
          "ZT=F",
-         -0.04
+         -0.02
         ],
         [
          "GC=F",
-         -0.61
+         0.18
         ],
         [
          "CL=F",
-         0.6
+         -0.16
         ],
         [
          "^VIX",
-         -0.12
+         0.8
         ],
         [
          "IBIT",
-         null
+         19560625
         ],
         [
          "FBTC",
-         null
+         1208211
         ],
         [
          "oi",
-         -0.17
+         0.31
         ],
         [
          "liq",
@@ -1838,16 +1847,17 @@
         ]
        ],
        "onset_patterns": [
+        "risk-off across assets",
         "coin-specific"
        ],
        "onset_shut": false
       },
       "basis": "rolling_24h",
       "window_words": "over the last 24 hours",
-      "move_pct": -13.29,
+      "move_pct": -10.17,
       "text": [
        "No reported event lines up with this move.",
-       "In the hour the run began, the market readings show coin-specific."
+       "In the hour the run began, the market readings show risk-off across assets and coin-specific."
       ],
       "by": "model",
       "fail_reason": null,
@@ -1857,13 +1867,19 @@
        {
         "sentence": 1,
         "claim": "No reported event lines up with this move.",
-        "why": "The first phrase says exactly this, word for word. Nothing is added, changed or strengthened.",
+        "why": "The first phrase says exactly this, with the same wording and no additions. The sentence matches the phrase.",
         "stands": true
        },
        {
         "sentence": 2,
-        "claim": "In the hour the run began, the market readings show coin-specific.",
-        "why": "The second phrase carries this wording exactly: the same hour (the one in which the run began) and the same finding that the market readings show coin-specific. No cause, figure, direction or prediction is added.",
+        "claim": "In the hour the run began, the market readings show risk-off across assets",
+        "why": "The second phrase states that in the hour the run began, the market readings show risk-off across assets. The time and the cross-asset risk-off reading are carried exactly.",
+        "stands": true
+       },
+       {
+        "sentence": 2,
+        "claim": "In the hour the run began, the market readings show risk-off coin-specific",
+        "why": "The phrase says the readings show risk-off both across assets and coin-specific, in the hour the run began. The sentence repeats this with no added cause, figure, or prediction.",
         "stands": true
        }
       ]
@@ -1873,19 +1889,19 @@
      "kind": "run",
      "date": "2026-12-22",
      "slot": "morning",
-     "t": "2026-12-22T13:19:06Z",
+     "t": "2026-12-22T13:47:26Z",
      "calls": 2,
-     "tokens": 1189,
-     "usd": 0.002718,
+     "tokens": 1348,
+     "usd": 0.003731,
      "by_stage": {
-      "verdict_draft": 0.00018,
-      "verdict_check": 0.002538
+      "verdict_draft": 0.000201,
+      "verdict_check": 0.00353
      },
      "models": {
       "verdict_draft": "claude-haiku-5-5",
       "verdict_check": "claude-sonnet-5-5"
      },
-     "day_usd": 0.002718,
+     "day_usd": 0.006449,
      "cap_usd": 1.5,
      "coins": {
       "ONDO": "Unclear (model)"
@@ -1903,17 +1919,17 @@
    },
    {
     "name": "Bitcoin prices: OKX 5-minute candles",
-    "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT&bar=5m&after=1797945404000&limit=300",
+    "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT&bar=5m&after=1797947223000&limit=300",
     "note": ""
    },
    {
     "name": "Bitcoin prices: Binance 5-minute klines (data-api.binance.vision)",
-    "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=5m&startTime=1797858704000&endTime=1797945404000&limit=300",
+    "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=5m&startTime=1797860523000&endTime=1797947223000&limit=300",
     "note": ""
    },
    {
     "name": "Bitcoin prices: Kraken 5-minute candles",
-    "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=5&since=1797858704",
+    "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=5&since=1797860523",
     "note": ""
    },
    {
@@ -1968,52 +1984,52 @@
    },
    {
     "name": "Yahoo 5-minute bars, S&P 500 futures",
-    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?interval=5m&period1=1797859004&period2=1797945404",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?interval=5m&period1=1797860823&period2=1797947223",
     "note": ""
    },
    {
     "name": "Yahoo 5-minute bars, Nasdaq 100 futures",
-    "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=5m&period1=1797859004&period2=1797945404",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=5m&period1=1797860823&period2=1797947223",
     "note": ""
    },
    {
     "name": "Yahoo 5-minute bars, Dollar index",
-    "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&period1=1797859004&period2=1797945404",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&period1=1797860823&period2=1797947223",
     "note": ""
    },
    {
     "name": "Yahoo 5-minute bars, 10-year Treasury yield",
-    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=5m&period1=1797859004&period2=1797945404",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=5m&period1=1797860823&period2=1797947223",
     "note": ""
    },
    {
     "name": "Yahoo 5-minute bars, 2-year Treasury note futures",
-    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZT=F?interval=5m&period1=1797859004&period2=1797945404",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZT=F?interval=5m&period1=1797860823&period2=1797947223",
     "note": ""
    },
    {
     "name": "Yahoo 5-minute bars, Gold futures",
-    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?interval=5m&period1=1797859004&period2=1797945404",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?interval=5m&period1=1797860823&period2=1797947223",
     "note": ""
    },
    {
     "name": "Yahoo 5-minute bars, Oil futures (WTI)",
-    "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL=F?interval=5m&period1=1797859004&period2=1797945404",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL=F?interval=5m&period1=1797860823&period2=1797947223",
     "note": ""
    },
    {
     "name": "Yahoo 5-minute bars, VIX",
-    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=5m&period1=1797859004&period2=1797945404",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=5m&period1=1797860823&period2=1797947223",
     "note": ""
    },
    {
     "name": "Yahoo 5-minute bars, IBIT volume (iShares Bitcoin Trust)",
-    "url": "https://query1.finance.yahoo.com/v8/finance/chart/IBIT?interval=5m&period1=1797859004&period2=1797945404",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/IBIT?interval=5m&period1=1797860823&period2=1797947223",
     "note": ""
    },
    {
     "name": "Yahoo 5-minute bars, FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
-    "url": "https://query1.finance.yahoo.com/v8/finance/chart/FBTC?interval=5m&period1=1797859004&period2=1797945404",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/FBTC?interval=5m&period1=1797860823&period2=1797947223",
     "note": ""
    }
   ],
