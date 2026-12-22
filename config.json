@@ -203,13 +203,9 @@
     "name": "The Daily Hodl",
     "tier": "mixed",
     "url": "https://dailyhodl.com/feed/"
-   },
-   {
-    "name": "Crypto Briefing",
-    "tier": "mixed",
-    "url": "https://cryptobriefing.com/feed/"
    }
   ],
+  "retired_feeds_note": "Crypto Briefing retired 2026-12-22 (Jack, in chat). https://cryptobriefing.com/feed/ has served an empty RSS channel since at least December 21, whose description says the feed has moved to the Crypto Briefing News API; Layer 2 read zero items on every check. The News API is not wired in: its terms were not read. site_build.py keeps cryptobriefing.com among its outlet names, so a story that cites one of its articles still names it.",
   "keywords_note": "Optional per-feed 'keywords' gate: broad official/markets feeds (all of DOJ, all top business stories) keep only items matching a keyword in headline+snippet, so they cannot flood the editor with irrelevant news. Items matching a 'narratives' watchlist entry always pass the gate.",
   "cryptopanic": {
    "enabled_if_env": "CRYPTOPANIC_TOKEN",
