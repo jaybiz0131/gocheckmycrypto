@@ -1,0 +1,127 @@
+{
+ "date_et": "2026-12-23",
+ "slot": "evening",
+ "published_utc": "2026-12-23T23:17:47Z",
+ "first_utc": "2026-12-23T23:17:47Z",
+ "direction": "flat",
+ "direction_basis": "et_day",
+ "title": "Crypto today: flat. Wednesday, December 23, 2026",
+ "h1": "Crypto today: flat. Wednesday, December 23, 2026",
+ "stamp_label": "Evening Brief, 6:17 PM ET",
+ "composed_utc": "2026-12-23T23:18:50Z",
+ "board_stamp_et": "6:15 PM ET on Dec 23",
+ "answer": [
+  "On Wednesday, December 23, Bitcoin was flat since midnight ET, at $47,032, a change of -0.34%.",
+  "Over the last 24 hours it was down 2.88%.",
+  "Ether was down 2.36% over the same 24 hours.",
+  "Among the Top 100, VVV gained 6.98% and ZEC lost 10.28% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 47032,
+  "chg": -2.88,
+  "chg_day": -0.34
+ },
+ "eth": {
+  "price": 1521.05,
+  "chg": -2.36
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "chg": 6.98,
+   "slug": "vvv"
+  },
+  {
+   "symbol": "PUMP",
+   "name": "Pump.fun",
+   "chg": 4.01,
+   "slug": "pump"
+  },
+  {
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "chg": 2.69,
+   "slug": "pieverse"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "chg": -10.28,
+   "slug": "zec"
+  },
+  {
+   "symbol": "NIGHT",
+   "name": "Midnight",
+   "chg": -8.47,
+   "slug": "night"
+  },
+  {
+   "symbol": "CC",
+   "name": "Canton",
+   "chg": -6.07,
+   "slug": "cc"
+  }
+ ],
+ "reported": [
+  {
+   "line": "Bitcoin fell from near $48,000 to $46,073 on November PCE inflation report beating forecasts, lifting market probability of a January Fed rate hike.",
+   "time": "11:46 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "Bitcoin Magazine",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -77.3,
+   "window": "one trading day, 22 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:15 PM ET on Dec 23",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 379856,
+   "shorts": 550800,
+   "window": "last 2 hours",
+   "source": "OKX",
+   "stamp": "6:15 PM ET on Dec 23",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0072,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:15 PM ET on Dec 23",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 10,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:15 PM ET on Dec 23",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}

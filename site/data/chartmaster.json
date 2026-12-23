@@ -1,15 +1,60 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "generated_by": "chartmaster.py (auto, from the live boards)",
   "mode": "live",
-  "path": "cut",
-  "headline": "Every major below its 200-day line, momentum turning up into extreme fear, but long leverage crowded and ETF outflow accelerating",
-  "paragraphs": [
-    "All seven majors sit below the 200-day moving average, with no golden crosses anywhere on the board. Bitcoin sits 31% below its 200-day line at 47,318, Ethereum 25.2% below, and the spread ranges down to Cardano at 29.4% below. This is a bear regime by the textbook definition: when every asset in the peer set trades below its long-term trend line, the structure is in. That said, the picture is not static. Bitcoin is up 5.6% on the day and 8.5% on the week, Ethereum up 3.1% and 12.1%, and Dogecoin up 5.7% and 16.1% respectively. Over 30 days, however, Bitcoin has fallen 21.5%, Ethereum 10.2%, and Solana 14.5%. The contradiction is real and worth naming: short-term momentum is positive across the board while the monthly trend remains down. This is a rally inside a drawdown, the shape of a bottoming process if it holds.",
-    "Momentum indicators show MACD above signal line on all seven majors, which aligns with the recent up-tick on the day and week. RSI-14, however, tells a more cautious story. Bitcoin sits at 41.9 (below 50, still in bearish territory), Ethereum at 47.7, and Solana at 43.2. None are overbought; most cluster in the 40s range. The ensemble reading is that buyers have stepped in and prices have responded, but the move has not yet overextended. This is early-stage momentum, not a fully formed rally. The monthly declines across the board mean the recent uptick is fighting an entrenched downtrend; that tension between the weekly up and monthly down is exactly the kind of divergence a technician watches for reversal clues.",
-    "Leverage positioning on OKX shows long dominance. Bitcoin's long-to-short ratio sits at 2.06, Ethereum at 2.31, and Solana at 3.24. Liquidations in the most recent window show heavy long purges. Bitcoin saw 1.23 million in long liquidations versus 111 thousand in short liquidations over one hour; Ethereum saw 1.95 million in long liquidations versus 15 thousand in shorts over the same frame. This is the tape of longs being tested and failing, not a broad capitulation.",
-    "Stablecoin supply sits at 278.5 billion dollars, down 1.18% over 30 days, which signals mild deflation on the sidelines. The reserve is not drying up; it is flat and lean. Bitcoin ETF flows are the more urgent signal: on December 22, 81.6 million dollars flowed out, and over the last five sessions the cumulative outflow reached 656.6 million. Whale flows tell the competing story: over the last 48 hours, 179.5 million dollars in Bitcoin moved off exchanges from Kraken, the largest single move in that direction. Last week (ending December 19), 774 million moved off exchanges; the week ending December 26 added another 180 million. The two weeks prior both saw money flow onto exchanges (697 million and 851 million respectively). The pivot is recent and ongoing.",
-    "Fear and Greed sits at 10, extreme fear, within a 30-day range that bottomed at 5 and has not risen above 19. The gauge reflects capitulation sentiment, yet the tape shows selective recovery: short-term prices up, long-term down, longs crowded but liquidating, big money removing Bitcoin from exchange wallets, and Ethereum seeing steady inflows. This is the textbook disagreement between how the crowd feels and what money is doing.",
-    "Watch for three conditions that would signal the picture is changing. First, if Bitcoin reclaims the 200-day moving average (currently around 68,500), the regime shifts from bear to recovery in structure terms. Second, if Bitcoin ETF outflows reverse to inflows over a five-session window, traditional finance is stepping in after weeks of redemption. Third, if long liquidations persist and short liquidations remain trivial, the crowded long leverage is unwinding; that cascade could accelerate downside if momentum breaks. For now, the tape shows a bottoming process under construction, not a completed one."
+  "path": "data-only",
+  "headline": "Chart data card: levels, 50-day and 200-day lines, RSI",
+  "paragraphs": [],
+  "data_only": true,
+  "levels": [
+    {
+      "symbol": "BTC",
+      "price": 47032,
+      "sma50": 57770.43,
+      "sma200": 68590.85,
+      "rsi14": 41.3
+    },
+    {
+      "symbol": "ETH",
+      "price": 1521.05,
+      "sma50": 1693.32,
+      "sma200": 2036.57,
+      "rsi14": 47.6
+    },
+    {
+      "symbol": "SOL",
+      "price": 58.97,
+      "sma50": 69.04,
+      "sma200": 85.02,
+      "rsi14": 43.0
+    },
+    {
+      "symbol": "XRP",
+      "price": 0.772903,
+      "sma50": 0.91,
+      "sma200": 1.16,
+      "rsi14": 40.7
+    },
+    {
+      "symbol": "BNB",
+      "price": 452.91,
+      "sma50": 538.87,
+      "sma200": 629.93,
+      "rsi14": 41.0
+    },
+    {
+      "symbol": "DOGE",
+      "price": 0.04956736,
+      "sma50": 0.06,
+      "sma200": 0.07,
+      "rsi14": 47.0
+    },
+    {
+      "symbol": "ADA",
+      "price": 0.127186,
+      "sma50": 0.15,
+      "sma200": 0.18,
+      "rsi14": 43.1
+    }
   ]
 }

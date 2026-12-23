@@ -1,9 +1,9 @@
 {
- "generated_utc": "2026-12-23T01:43:08Z",
- "stamp_et": "8:43 PM ET on Dec 22",
+ "generated_utc": "2026-12-23T23:18:42Z",
+ "stamp_et": "6:18 PM ET on Dec 23",
  "window": {
-  "from": "2026-12-22",
-  "to": "2027-04-21"
+  "from": "2026-12-23",
+  "to": "2027-04-22"
  },
  "sources": [
   {
@@ -50,9 +50,40 @@
  "placeholders": [],
  "dropped_without_source": 0,
  "today": {
-  "date": "2026-12-22",
-  "entries": [],
-  "line": "nothing scheduled"
+  "date": "2026-12-23",
+  "entries": [
+   {
+    "date": "2026-12-23",
+    "time_et": "8:30 AM ET",
+    "title": "PCE: Personal Income and Outlays",
+    "kind": "macro",
+    "source": {
+     "name": "FRED release dates",
+     "url": "https://fred.stlouisfed.org/releases/calendar?rid=54"
+    },
+    "read_utc": "2026-12-23T23:18:42Z",
+    "computed": false,
+    "computed_from": null,
+    "release_id": 54,
+    "release_page": "https://fred.stlouisfed.org/release?rid=54"
+   },
+   {
+    "date": "2026-12-23",
+    "time_et": "8:30 AM ET",
+    "title": "GDP: Gross Domestic Product",
+    "kind": "macro",
+    "source": {
+     "name": "FRED release dates",
+     "url": "https://fred.stlouisfed.org/releases/calendar?rid=53"
+    },
+    "read_utc": "2026-12-23T23:18:43Z",
+    "computed": false,
+    "computed_from": null,
+    "release_id": 53,
+    "release_page": "https://fred.stlouisfed.org/release?rid=53"
+   }
+  ],
+  "line": ""
  },
  "entries": [
   {
@@ -64,7 +95,7 @@
     "name": "FRED release dates",
     "url": "https://fred.stlouisfed.org/releases/calendar?rid=54"
    },
-   "read_utc": "2026-12-23T01:43:08Z",
+   "read_utc": "2026-12-23T23:18:42Z",
    "computed": false,
    "computed_from": null,
    "release_id": 54,
@@ -79,7 +110,7 @@
     "name": "FRED release dates",
     "url": "https://fred.stlouisfed.org/releases/calendar?rid=53"
    },
-   "read_utc": "2026-12-23T01:43:08Z",
+   "read_utc": "2026-12-23T23:18:43Z",
    "computed": false,
    "computed_from": null,
    "release_id": 53,
@@ -114,45 +145,45 @@
   {
    "date": "2026-12-25",
    "time_et": "3:00 AM ET",
-   "title": "Deribit Bitcoin monthly and quarterly options expiry, open interest 195,132 BTC",
+   "title": "Deribit Bitcoin monthly and quarterly options expiry, open interest 195,524 BTC",
    "kind": "expiry",
    "source": {
     "name": "Deribit public API",
     "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=BTC&kind=option"
    },
-   "read_utc": "2026-12-23T01:43:09Z",
+   "read_utc": "2026-12-23T23:18:43Z",
    "computed": false,
    "computed_from": null,
-   "open_interest": 195132.0,
+   "open_interest": 195524.3,
    "unit": "BTC",
    "fields_read": "get_instruments: instrument_name, expiration_timestamp; get_book_summary_by_currency: instrument_name, open_interest"
   },
   {
    "date": "2026-12-25",
    "time_et": "3:00 AM ET",
-   "title": "Deribit Ether monthly and quarterly options expiry, open interest 870,846 ETH",
+   "title": "Deribit Ether monthly and quarterly options expiry, open interest 869,682 ETH",
    "kind": "expiry",
    "source": {
     "name": "Deribit public API",
     "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=ETH&kind=option"
    },
-   "read_utc": "2026-12-23T01:43:09Z",
+   "read_utc": "2026-12-23T23:18:44Z",
    "computed": false,
    "computed_from": null,
-   "open_interest": 870846.0,
+   "open_interest": 869682.0,
    "unit": "ETH",
    "fields_read": "get_instruments: instrument_name, expiration_timestamp; get_book_summary_by_currency: instrument_name, open_interest"
   },
   {
    "date": "2026-12-26",
-   "time_et": "6:04 PM ET",
-   "title": "Bitcoin difficulty adjustment, estimated -4.43%, 535 blocks to go",
+   "time_et": "11:08 PM ET",
+   "title": "Bitcoin difficulty adjustment, estimated -5.79%, 434 blocks to go",
    "kind": "difficulty",
    "source": {
     "name": "mempool.space",
     "url": "https://mempool.space/api/v1/difficulty-adjustment"
    },
-   "read_utc": "2026-12-23T01:43:10Z",
+   "read_utc": "2026-12-23T23:18:44Z",
    "computed": true,
    "computed_from": "mempool.space's estimate (estimatedRetargetDate, difficultyChange, remainingBlocks)",
    "next_retarget_height": 981792
@@ -498,7 +529,7 @@
  ],
  "macro": {
   "what": "the Fed, inflation and jobs from the agencies' own pages, and the wider market's closes (macro.py)",
-  "read_utc": "2026-12-23T01:43:10Z",
+  "read_utc": "2026-12-23T23:18:46Z",
   "not_read": [],
   "fed": {
    "action": "raised",
@@ -511,7 +542,7 @@
     "name": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
    },
-   "read_utc": "2026-12-23T01:43:10Z"
+   "read_utc": "2026-12-23T23:18:46Z"
   },
   "cpi": {
    "date": "2026-12-10",
@@ -523,7 +554,7 @@
     "name": "Bureau of Labor Statistics",
     "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
    },
-   "read_utc": "2026-12-23T01:43:10Z"
+   "read_utc": "2026-12-23T23:18:46Z"
   },
   "jobs": {
    "date": "2026-12-04",
@@ -534,50 +565,50 @@
     "name": "Bureau of Labor Statistics",
     "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
    },
-   "read_utc": "2026-12-23T01:43:10Z"
+   "read_utc": "2026-12-23T23:18:46Z"
   },
   "markets": [
    {
     "name": "S&P 500",
     "unit": "pct",
-    "date": "2026-12-22",
-    "close": 7318.07,
-    "chg": -0.42,
-    "chg5": 6.16,
+    "date": "2026-12-23",
+    "close": 7378.44,
+    "chg": 0.4,
+    "chg5": 7.04,
     "from5": "2026-12-15",
     "source": {
      "name": "Yahoo Finance daily closes",
      "url": "https://finance.yahoo.com/quote/%5EGSPC"
     },
-    "read_utc": "2026-12-23T01:43:10Z"
+    "read_utc": "2026-12-23T23:18:46Z"
    },
    {
     "name": "Nasdaq",
     "unit": "pct",
-    "date": "2026-12-22",
-    "close": 24745.98,
-    "chg": -1.08,
-    "chg5": 7.1,
+    "date": "2026-12-23",
+    "close": 25028.963,
+    "chg": 0.05,
+    "chg5": 8.32,
     "from5": "2026-12-15",
     "source": {
      "name": "Yahoo Finance daily closes",
      "url": "https://finance.yahoo.com/quote/%5EIXIC"
     },
-    "read_utc": "2026-12-23T01:43:10Z"
+    "read_utc": "2026-12-23T23:18:46Z"
    },
    {
     "name": "10-year Treasury yield",
     "unit": "points",
-    "date": "2026-12-22",
-    "close": 5.011,
-    "chg": 0.0,
-    "chg5": 0.17,
+    "date": "2026-12-23",
+    "close": 5.028,
+    "chg": 0.02,
+    "chg5": 0.19,
     "from5": "2026-12-15",
     "source": {
      "name": "Yahoo Finance daily closes",
      "url": "https://finance.yahoo.com/quote/%5ETNX"
     },
-    "read_utc": "2026-12-23T01:43:10Z"
+    "read_utc": "2026-12-23T23:18:46Z"
    }
   ]
  }

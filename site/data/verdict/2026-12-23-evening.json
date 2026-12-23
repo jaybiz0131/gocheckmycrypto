@@ -1,0 +1,310 @@
+{
+ "what": "The verdict under 'Why it moved': the grade computed by code from the evidence record (why_evidence.py) on the page's window, the graded line built from phrases, and the model's two checked sentences when they passed every check.",
+ "date_et": "2026-12-23",
+ "slot": "evening",
+ "window": {
+  "start_utc": "2026-12-22T23:15:46Z",
+  "end_utc": "2026-12-23T23:15:46Z",
+  "hours": 24
+ },
+ "evidence_made_utc": "2026-12-23T23:18:51Z",
+ "made_utc": "2026-12-23T23:19:25Z",
+ "timing_rule": {
+  "version": "2026-10-20",
+  "source": "AUDIT.md section 3.1; strategist's rulings of October 19, 2026 and October 20, 2026 (J-8)",
+  "lead_min": 60,
+  "done_max_pct": 25.0,
+  "share_min_pct": 40.0
+ },
+ "day": null,
+ "coins": {
+  "BTC": {
+   "sym": "BTC",
+   "name": "Bitcoin",
+   "kind": "graded",
+   "grade": "Disputed",
+   "cand": {
+    "id": "wire-c135",
+    "kind": "wire",
+    "line": "Ethereum Foundation released EthBench, a benchmark testing how well AI coding agents can implement Ethereum protocol specifications across five major clients.",
+    "t_utc": "2026-12-23T00:00:00Z",
+    "timing": "share",
+    "stated": false,
+    "outlets": 2,
+    "primary": false,
+    "readings": "agree",
+    "readings_hour": "after",
+    "patterns": [
+     "crypto only"
+    ]
+   },
+   "refs": [
+    {
+     "id": "bea-20261223-personal-income-and-outlays",
+     "text": "the Personal Income and Outlays release",
+     "key": [
+      "Personal Income and Outlays"
+     ]
+    },
+    {
+     "id": "wire-c135",
+     "text": "the Ethereum Foundation release",
+     "key": [
+      "Ethereum Foundation"
+     ]
+    }
+   ],
+   "dir": "down",
+   "reasons": [
+    "a named cause fails the timing test while another event passes it"
+   ],
+   "phrases": [
+    "One outlet named the Personal Income and Outlays release (8:30 AM ET) as the cause, but it fails the timing test.",
+    "The Ethereum Foundation release (reported Tue 7:00 PM ET) passes the timing test.",
+    "A quarter or more of the run was done before it."
+   ],
+   "phrases_sec": [
+    "One outlet named the Personal Income and Outlays release as the cause, but it fails the timing test.",
+    "The Ethereum Foundation release passes the timing test.",
+    "A quarter or more of the run was done before it."
+   ],
+   "line": [
+    "One outlet named the Personal Income and Outlays release (8:30 AM ET) as the cause, but it fails the timing test.",
+    "The Ethereum Foundation release (reported Tue 7:00 PM ET) passes the timing test."
+   ],
+   "required": [
+    0,
+    1
+   ],
+   "readings": {
+    "hour": "after",
+    "start_utc": "2026-12-23T00:00:00Z",
+    "end_utc": "2026-12-23T01:00:00Z",
+    "rows": [
+     {
+      "key": "ETH",
+      "label": "Ether",
+      "value": -1.23,
+      "unit": "pct"
+     },
+     {
+      "key": "ES=F",
+      "label": "S&P 500 futures",
+      "value": -0.01,
+      "unit": "pct"
+     },
+     {
+      "key": "NQ=F",
+      "label": "Nasdaq 100 futures",
+      "value": 0.0,
+      "unit": "pct"
+     },
+     {
+      "key": "DX-Y.NYB",
+      "label": "Dollar index",
+      "value": null,
+      "unit": "pct"
+     },
+     {
+      "key": "^TNX",
+      "label": "10-year Treasury yield",
+      "value": null,
+      "unit": "bp"
+     },
+     {
+      "key": "ZT=F",
+      "label": "2-year Treasury note futures",
+      "value": -0.01,
+      "unit": "pct"
+     },
+     {
+      "key": "GC=F",
+      "label": "Gold futures",
+      "value": -0.04,
+      "unit": "pct"
+     },
+     {
+      "key": "CL=F",
+      "label": "Oil futures (WTI)",
+      "value": 0.05,
+      "unit": "pct"
+     },
+     {
+      "key": "^VIX",
+      "label": "VIX",
+      "value": null,
+      "unit": "pct"
+     }
+    ],
+    "patterns": [
+     "crypto only"
+    ],
+    "shut": false,
+    "onset_rows": [
+     [
+      "BTC",
+      -1.42
+     ],
+     [
+      "ETH",
+      -1.33
+     ],
+     [
+      "ES=F",
+      -0.11
+     ],
+     [
+      "NQ=F",
+      -0.18
+     ],
+     [
+      "DX-Y.NYB",
+      null
+     ],
+     [
+      "^TNX",
+      null
+     ],
+     [
+      "ZT=F",
+      -0.01
+     ],
+     [
+      "GC=F",
+      -0.07
+     ],
+     [
+      "CL=F",
+      0.06
+     ],
+     [
+      "^VIX",
+      null
+     ],
+     [
+      "IBIT",
+      null
+     ],
+     [
+      "FBTC",
+      null
+     ],
+     [
+      "oi",
+      -1.18
+     ],
+     [
+      "liq",
+      null
+     ],
+     [
+      "taker",
+      null
+     ],
+     [
+      "liq-gate",
+      null
+     ],
+     [
+      "kalshi-KXFED-27JAN-T4.25",
+      null
+     ],
+     [
+      "funding",
+      0.01
+     ]
+    ],
+    "onset_patterns": [],
+    "onset_shut": false
+   },
+   "basis": "rolling_24h",
+   "window_words": "over the last 24 hours",
+   "move_pct": -2.8038628787245057,
+   "text": [
+    "One outlet named the Personal Income and Outlays release (8:30 AM ET) as the cause, but it fails the timing test.",
+    "The Ethereum Foundation release (reported Tue 7:00 PM ET) passes the timing test."
+   ],
+   "by": "model",
+   "fail_reason": null,
+   "corrections": [],
+   "url": "/why/2026-12-23-bitcoin",
+   "check": [
+    {
+     "sentence": 1,
+     "claim": "One outlet named the Personal Income and Outlays release (8:30 AM ET) as the cause",
+     "why": "The first phrase says exactly this: one outlet named the Personal Income and Outlays release at 8:30 AM ET as the cause. The outlet, the release, the time and the attribution all match.",
+     "stands": true
+    },
+    {
+     "sentence": 1,
+     "claim": "the Personal Income and Outlays release fails the timing test",
+     "why": "The first phrase states that the attribution 'fails the timing test'. The sentence repeats this with no added cause, time or figure.",
+     "stands": true
+    },
+    {
+     "sentence": 2,
+     "claim": "The Ethereum Foundation release was reported Tue 7:00 PM ET",
+     "why": "The second phrase gives the Ethereum Foundation release with the report time Tue 7:00 PM ET. The sentence repeats the event and the time exactly.",
+     "stands": true
+    },
+    {
+     "sentence": 2,
+     "claim": "The Ethereum Foundation release passes the timing test",
+     "why": "The second phrase says the Ethereum Foundation release 'passes the timing test'. The sentence matches it without adding anything.",
+     "stands": true
+    }
+   ]
+  },
+  "ETH": {
+   "sym": "ETH",
+   "name": "Ether",
+   "kind": "with_btc",
+   "grade": null,
+   "cand": null,
+   "refs": [],
+   "dir": null,
+   "reasons": [
+    "within 2 points of Bitcoin over the last 24 hours"
+   ],
+   "phrases": [],
+   "phrases_sec": [],
+   "line": [
+    "Ether moved with Bitcoin."
+   ],
+   "required": [],
+   "readings": null,
+   "basis": "rolling_24h",
+   "window_words": "over the last 24 hours",
+   "text": [
+    "Ether moved with Bitcoin."
+   ],
+   "by": "phrases",
+   "fail_reason": null,
+   "corrections": [],
+   "url": null
+  }
+ },
+ "spend": {
+  "kind": "run",
+  "date": "2026-12-23",
+  "slot": "evening",
+  "t": "2026-12-23T23:19:25Z",
+  "calls": 2,
+  "tokens": 1579,
+  "usd": 0.004949,
+  "by_stage": {
+   "verdict_draft": 0.000169,
+   "verdict_check": 0.00478
+  },
+  "models": {
+   "verdict_draft": "claude-haiku-5-5",
+   "verdict_check": "claude-sonnet-5-5"
+  },
+  "day_usd": 0.017802,
+  "cap_usd": 1.5,
+  "coins": {
+   "BTC": "Disputed (model)",
+   "ETH": "with_btc"
+  }
+ }
+}
