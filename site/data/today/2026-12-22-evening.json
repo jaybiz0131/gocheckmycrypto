@@ -1,0 +1,113 @@
+{
+ "date_et": "2026-12-22",
+ "slot": "evening",
+ "published_utc": "2026-12-22T23:42:07Z",
+ "first_utc": "2026-12-22T23:42:07Z",
+ "direction": "up",
+ "direction_basis": "et_day",
+ "title": "Why is crypto up today? Tuesday, December 22, 2026",
+ "h1": "Why is crypto up today? Tuesday, December 22, 2026",
+ "stamp_label": "Numbers as of 8:33 PM ET \u00b7 Evening Brief, 6:42 PM ET",
+ "composed_utc": "2026-12-23T01:43:14Z",
+ "board_stamp_et": "8:33 PM ET on Dec 22",
+ "answer": [
+  "Three institutional stress points, a merger dispute that hinged on regulatory timing, a large retail Ponzi that the DOJ now treats as systematic criminal enterprise, and an exchange breach that locked in customer losses, converged on the same day crypto reached Extreme Fear readings.",
+  "The Federal Reserve's inflation gauge (PCE) and economic growth (GDP) print Wednesday at 8:30 AM ET, following a quarter-point rate hike on December 9 and CPI readings showing prices up 3.7% year-on-year.",
+  "Bitcoin's recovery to $47,318 is real but comes on outflows from spot ETFs and amid prices 62% below 12-month highs; whether Wednesday's economic data shifts the Fed's rate outlook will test the bounce."
+ ],
+ "answer_by": "evening",
+ "fallback": false,
+ "btc": {
+  "price": 47318,
+  "chg": 5.64,
+  "chg_day": 3.83
+ },
+ "eth": {
+  "price": 1522.61,
+  "chg": 3.07
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "chg": 24.17,
+   "slug": "zec"
+  },
+  {
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "chg": 14.27,
+   "slug": "algo"
+  },
+  {
+   "symbol": "STRK",
+   "name": "Starknet",
+   "chg": 13.23,
+   "slug": "strk"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "M",
+   "name": "MemeCore",
+   "chg": -6.37,
+   "slug": "m"
+  },
+  {
+   "symbol": "LIT",
+   "name": "Lighter",
+   "chg": -4.83,
+   "slug": "lit"
+  },
+  {
+   "symbol": "NIGHT",
+   "name": "Midnight",
+   "chg": -3.43,
+   "slug": "night"
+  }
+ ],
+ "reported": [],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -81.6,
+   "window": "one trading day, 22 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "8:33 PM ET on Dec 22",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 1229091,
+   "shorts": 111142,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "8:33 PM ET on Dec 22",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.01,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "8:33 PM ET on Dec 22",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 10,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "8:33 PM ET on Dec 22",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}

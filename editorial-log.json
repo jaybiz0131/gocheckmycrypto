@@ -1,11 +1,6 @@
 [
  {
   "date": "2026-08-24",
-  "approved": 1,
-  "rejected": []
- },
- {
-  "date": "2026-08-24",
   "approved": 2,
   "rejected": []
  },
@@ -5072,5 +5067,21 @@
   "date": "2026-12-22",
   "approved": 4,
   "rejected": []
+ },
+ {
+  "date": "2026-12-23",
+  "approved": 2,
+  "rejected": [
+   {
+    "id": "c016",
+    "headline": "Congress passes first U.S. prediction market bill, bans death and terrorism bets",
+    "category": "accuracy",
+    "reasons": [
+     "Draft opens with 'Congress has passed the first legislative framework targeting prediction markets in the United States' as a present-tense accomplished fact. The brief data_point states only 'The legislation is on its way to President Trump's desk'\u2014passage is confirmed in brief, but the draft's opening sentence conflates passage with signature/enactment, which is incorrect. The bill has not become law.",
+     "Draft states 'Congress has passed...and is now heading to President Trump's desk for signature' in lead, then later 'The Bottom Line' refers to 'Whether Trump signs this bill and by what date will determine when the ban takes effect'\u2014this is internally contradictory. If it has 'passed' and is 'heading to his desk,' the reader infers enactment is pending signature, but that is not the same as having 'passed' as final law. Brief supports only: passed Congress, heading to President.",
+     "Brief data_point timestamp is 2026-12-21; today is 2026-12-23. No data_point states the bill status as of 2026-12-23. Draft may be reporting stale information or assuming passage is complete when brief only confirms Congressional passage."
+    ]
+   }
+  ]
  }
 ]
