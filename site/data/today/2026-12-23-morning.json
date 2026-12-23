@@ -1,0 +1,117 @@
+{
+ "date_et": "2026-12-23",
+ "slot": "morning",
+ "published_utc": "2026-12-23T13:18:46Z",
+ "first_utc": "2026-12-23T13:18:46Z",
+ "direction": "flat",
+ "direction_basis": "et_day",
+ "title": "Crypto today: flat. Wednesday, December 23, 2026",
+ "h1": "Crypto today: flat. Wednesday, December 23, 2026",
+ "stamp_label": "Numbers as of 8:18 AM ET",
+ "composed_utc": "2026-12-23T13:18:46Z",
+ "board_stamp_et": "8:18 AM ET on Dec 23",
+ "answer": [
+  "As of 8:18 AM ET on Wednesday, December 23, Bitcoin is at $47,190, flat since midnight ET and up 4.48% over 24 hours.",
+  "Spot Bitcoin ETFs took a net outflow of $77.3M on Dec 22.",
+  "Whales moved a net $179.6M off exchanges over 2 days.",
+  "Funding is warm at +0.01% per 8 hours.",
+  "Fear and Greed reads 10 (Extreme fear), from 12 yesterday.",
+  "The top 20's biggest mover is ZEC, up 19.92%.",
+  "7 top 100 coins moved more than 5%."
+ ],
+ "answer_by": "lead",
+ "fallback": true,
+ "btc": {
+  "price": 47190,
+  "chg": 4.48,
+  "chg_day": -0.01
+ },
+ "eth": {
+  "price": 1519.56,
+  "chg": 3.87
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "chg": 19.92,
+   "slug": "zec"
+  },
+  {
+   "symbol": "STRK",
+   "name": "Starknet",
+   "chg": 16.33,
+   "slug": "strk"
+  },
+  {
+   "symbol": "\u5e01\u5b89\u4eba\u751f",
+   "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+   "chg": 8.51,
+   "slug": "story"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "XMR",
+   "name": "Monero",
+   "chg": -4.85,
+   "slug": "xmr"
+  },
+  {
+   "symbol": "M",
+   "name": "MemeCore",
+   "chg": -3.48,
+   "slug": "m"
+  },
+  {
+   "symbol": "NIGHT",
+   "name": "Midnight",
+   "chg": -2.77,
+   "slug": "night"
+  }
+ ],
+ "reported": [],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -77.3,
+   "window": "one trading day, 22 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "8:18 AM ET on Dec 23",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 294245,
+   "shorts": 52376,
+   "window": "last 4 hours",
+   "source": "OKX",
+   "stamp": "8:18 AM ET on Dec 23",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.01,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "8:18 AM ET on Dec 23",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 10,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "8:18 AM ET on Dec 23",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Evening Brief, tonight at 6:08 PM ET",
+ "corrections": []
+}
