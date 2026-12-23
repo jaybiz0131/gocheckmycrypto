@@ -1,12 +1,92 @@
 {
  "what": "The evidence under 'What lined up with the move': the intraday series, the candidate events with their event and first-report times, the timing test and the onset hour's mechanics. Measured by code; no model call; no grade.",
  "window": {
-  "start_utc": "2026-12-22T13:18:23Z",
-  "end_utc": "2026-12-23T13:18:23Z",
+  "start_utc": "2026-12-22T13:48:19Z",
+  "end_utc": "2026-12-23T13:48:19Z",
   "hours": 24
  },
- "made_utc": "2026-12-23T13:18:46Z",
+ "made_utc": "2026-12-23T13:48:42Z",
  "candidates": [
+  {
+   "id": "bea-20261223-gross-domestic-product",
+   "kind": "release",
+   "line": "Gross Domestic Product (Bureau of Economic Analysis)",
+   "release_name": "Gross Domestic Product",
+   "event_utc": "2026-12-23T13:30:00Z",
+   "event_basis": "BEA release dates",
+   "scheduled": true,
+   "report_utc": null,
+   "source_count": 0,
+   "primary": true,
+   "links": [
+    {
+     "outlet": "BEA",
+     "url": "https://www.bea.gov/news/schedule"
+    }
+   ],
+   "secondary": false,
+   "secondary_why": ""
+  },
+  {
+   "id": "bea-20261223-personal-income-and-outlays",
+   "kind": "release",
+   "line": "Personal Income and Outlays (Bureau of Economic Analysis)",
+   "release_name": "Personal Income and Outlays",
+   "event_utc": "2026-12-23T13:30:00Z",
+   "event_basis": "BEA release dates",
+   "scheduled": true,
+   "report_utc": null,
+   "source_count": 0,
+   "primary": true,
+   "links": [
+    {
+     "outlet": "BEA",
+     "url": "https://www.bea.gov/news/schedule"
+    }
+   ],
+   "secondary": false,
+   "secondary_why": ""
+  },
+  {
+   "id": "bea-20261223-gross-domestic-product-by-state-and-personal-income-by-state",
+   "kind": "release",
+   "line": "Gross Domestic Product by State and Personal Income by State (Bureau of Economic Analysis)",
+   "release_name": "Gross Domestic Product by State and Personal Income by State",
+   "event_utc": "2026-12-23T13:30:00Z",
+   "event_basis": "BEA release dates",
+   "scheduled": true,
+   "report_utc": null,
+   "source_count": 0,
+   "primary": true,
+   "links": [
+    {
+     "outlet": "BEA",
+     "url": "https://www.bea.gov/news/schedule"
+    }
+   ],
+   "secondary": false,
+   "secondary_why": ""
+  },
+  {
+   "id": "bea-20261223-corporate-profits",
+   "kind": "release",
+   "line": "Corporate Profits (Bureau of Economic Analysis)",
+   "release_name": "Corporate Profits",
+   "event_utc": "2026-12-23T13:30:00Z",
+   "event_basis": "BEA release dates",
+   "scheduled": true,
+   "report_utc": null,
+   "source_count": 0,
+   "primary": true,
+   "links": [
+    {
+     "outlet": "BEA",
+     "url": "https://www.bea.gov/news/schedule"
+    }
+   ],
+   "secondary": true,
+   "secondary_why": "a minor scheduled figure, listed but never graded"
+  },
   {
    "id": "ff-1797951600-cb-consumer-confidence",
    "kind": "release",
@@ -36,30 +116,6 @@
     "url": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=1",
     "bar_min": 5,
     "points": [
-     [
-      1797945600,
-      45179.634634
-     ],
-     [
-      1797945900,
-      45150.990493
-     ],
-     [
-      1797946200,
-      45201.879689
-     ],
-     [
-      1797946500,
-      45163.491778
-     ],
-     [
-      1797946800,
-      45167.456139
-     ],
-     [
-      1797947100,
-      45148.554084
-     ],
      [
       1797947400,
       45125.418176
@@ -1189,31 +1245,55 @@
       47228.144531
      ],
      [
-      1798031830,
-      47181.524071
+      1798032000,
+      47199.710803
+     ],
+     [
+      1798032300,
+      47207.523146
+     ],
+     [
+      1798032600,
+      47239.603934
+     ],
+     [
+      1798032900,
+      46925.450838
+     ],
+     [
+      1798033200,
+      46965.157497
+     ],
+     [
+      1798033500,
+      46851.638663
+     ],
+     [
+      1798033640,
+      46841.436219
      ]
     ]
    },
    "second": {
     "source": "OKX 5-minute candles",
-    "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT&bar=5m&after=1798031903000&limit=300",
-    "gap_pts": 0.14
+    "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT&bar=5m&after=1798033699000&limit=300",
+    "gap_pts": 0.03
    },
    "seconds": [
     {
      "source": "OKX 5-minute candles",
-     "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT&bar=5m&after=1798031903000&limit=300",
-     "gap_pts": 0.14
+     "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT&bar=5m&after=1798033699000&limit=300",
+     "gap_pts": 0.03
     },
     {
      "source": "Binance 5-minute klines (data-api.binance.vision)",
-     "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=5m&startTime=1797945203000&endTime=1798031903000&limit=300",
-     "gap_pts": 0.14
+     "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=5m&startTime=1797946999000&endTime=1798033699000&limit=300",
+     "gap_pts": 0.03
     },
     {
      "source": "Kraken 5-minute candles",
-     "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=5&since=1797945203",
-     "gap_pts": 0.15
+     "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=5&since=1797946999",
+     "gap_pts": 0.0
     }
    ],
    "run": {
@@ -1226,6 +1306,66 @@
    },
    "tests": [
     {
+     "id": "bea-20261223-gross-domestic-product",
+     "t_utc": "2026-12-23T13:30:00Z",
+     "basis": "event",
+     "result": {
+      "lead_min": -1200.0,
+      "before_onset": false,
+      "after_pct": -0.84,
+      "share_pct": -23.2,
+      "share_partial": true,
+      "in_window": true,
+      "done_pct": 100.0,
+      "moved_first": true
+     }
+    },
+    {
+     "id": "bea-20261223-personal-income-and-outlays",
+     "t_utc": "2026-12-23T13:30:00Z",
+     "basis": "event",
+     "result": {
+      "lead_min": -1200.0,
+      "before_onset": false,
+      "after_pct": -0.84,
+      "share_pct": -23.2,
+      "share_partial": true,
+      "in_window": true,
+      "done_pct": 100.0,
+      "moved_first": true
+     }
+    },
+    {
+     "id": "bea-20261223-gross-domestic-product-by-state-and-personal-income-by-state",
+     "t_utc": "2026-12-23T13:30:00Z",
+     "basis": "event",
+     "result": {
+      "lead_min": -1200.0,
+      "before_onset": false,
+      "after_pct": -0.84,
+      "share_pct": -23.2,
+      "share_partial": true,
+      "in_window": true,
+      "done_pct": 100.0,
+      "moved_first": true
+     }
+    },
+    {
+     "id": "bea-20261223-corporate-profits",
+     "t_utc": "2026-12-23T13:30:00Z",
+     "basis": "event",
+     "result": {
+      "lead_min": -1200.0,
+      "before_onset": false,
+      "after_pct": -0.84,
+      "share_pct": -23.2,
+      "share_partial": true,
+      "in_window": true,
+      "done_pct": 100.0,
+      "moved_first": true
+     }
+    },
+    {
      "id": "ff-1797951600-cb-consumer-confidence",
      "t_utc": "2026-12-22T15:00:00Z",
      "basis": "event",
@@ -1233,7 +1373,7 @@
       "lead_min": 150.0,
       "before_onset": false,
       "after_pct": 0.22,
-      "share_pct": 5.1,
+      "share_pct": 5.9,
       "share_partial": false,
       "in_window": true,
       "done_pct": 0.0,
@@ -1290,7 +1430,7 @@
      {
       "key": "GC=F",
       "label": "Gold futures",
-      "value": 0.1,
+      "value": 0.11,
       "unit": "pct"
      },
      {
@@ -1327,7 +1467,7 @@
       "key": "liq",
       "label": "Liquidations, OKX",
       "unread": true,
-      "why": "OKX keeps its latest 100 orders, back to Dec 23, 4:28 AM ET"
+      "why": "OKX keeps its latest 100 orders, back to Dec 23, 8:32 AM ET"
      },
      {
       "key": "taker",
@@ -1370,6 +1510,322 @@
     ]
    },
    "event_hours": {
+    "bea-20261223-gross-domestic-product": {
+     "hour_start_utc": "2026-12-23T13:30:00Z",
+     "hour_end_utc": "2026-12-23T14:30:00Z",
+     "rows": [
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.84,
+       "unit": "pct"
+      },
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": -0.78,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.12,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.2,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": 0.35,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": 0.4,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": -0.25,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 0.29,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": null,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": null,
+       "unit": "shares"
+      }
+     ],
+     "patterns": []
+    },
+    "bea-20261223-personal-income-and-outlays": {
+     "hour_start_utc": "2026-12-23T13:30:00Z",
+     "hour_end_utc": "2026-12-23T14:30:00Z",
+     "rows": [
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.84,
+       "unit": "pct"
+      },
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": -0.78,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.12,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.2,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": 0.35,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": 0.4,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": -0.25,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 0.29,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": null,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": null,
+       "unit": "shares"
+      }
+     ],
+     "patterns": []
+    },
+    "bea-20261223-gross-domestic-product-by-state-and-personal-income-by-state": {
+     "hour_start_utc": "2026-12-23T13:30:00Z",
+     "hour_end_utc": "2026-12-23T14:30:00Z",
+     "rows": [
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.84,
+       "unit": "pct"
+      },
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": -0.78,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.12,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.2,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": 0.35,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": 0.4,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": -0.25,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 0.29,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": null,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": null,
+       "unit": "shares"
+      }
+     ],
+     "patterns": []
+    },
+    "bea-20261223-corporate-profits": {
+     "hour_start_utc": "2026-12-23T13:30:00Z",
+     "hour_end_utc": "2026-12-23T14:30:00Z",
+     "rows": [
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.84,
+       "unit": "pct"
+      },
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": -0.78,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.12,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.2,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": 0.35,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": 0.4,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": -0.25,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 0.29,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": null,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": null,
+       "unit": "shares"
+      }
+     ],
+     "patterns": []
+    },
     "ff-1797951600-cb-consumer-confidence": {
      "hour_start_utc": "2026-12-22T15:00:00Z",
      "hour_end_utc": "2026-12-22T16:00:00Z",
@@ -1395,7 +1851,7 @@
       {
        "key": "NQ=F",
        "label": "Nasdaq 100 futures",
-       "value": -0.15,
+       "value": -0.16,
        "unit": "pct"
       },
       {
@@ -1425,7 +1881,7 @@
       {
        "key": "CL=F",
        "label": "Oil futures (WTI)",
-       "value": 0.32,
+       "value": 0.35,
        "unit": "pct"
       },
       {
@@ -1457,30 +1913,6 @@
     "url": "https://api.coingecko.com/api/v3/coins/ethereum/market_chart?vs_currency=usd&days=1",
     "bar_min": 5,
     "points": [
-     [
-      1797945600,
-      1464.248165
-     ],
-     [
-      1797945900,
-      1464.707762
-     ],
-     [
-      1797946200,
-      1467.778672
-     ],
-     [
-      1797946500,
-      1464.426717
-     ],
-     [
-      1797946800,
-      1466.659316
-     ],
-     [
-      1797947100,
-      1464.80662
-     ],
      [
       1797947400,
       1464.118505
@@ -2610,30 +3042,54 @@
       1519.777456
      ],
      [
-      1798031840,
-      1519.108557
+      1798032000,
+      1519.753218
+     ],
+     [
+      1798032300,
+      1516.987865
+     ],
+     [
+      1798032600,
+      1517.639528
+     ],
+     [
+      1798032900,
+      1509.225882
+     ],
+     [
+      1798033200,
+      1509.229662
+     ],
+     [
+      1798033500,
+      1505.381021
+     ],
+     [
+      1798033640,
+      1505.797727
      ]
     ]
    },
    "second": {
     "source": "OKX 5-minute candles",
-    "url": "https://www.okx.com/api/v5/market/history-candles?instId=ETH-USDT&bar=5m&after=1798031903000&limit=300",
-    "gap_pts": 0.06
+    "url": "https://www.okx.com/api/v5/market/history-candles?instId=ETH-USDT&bar=5m&after=1798033699000&limit=300",
+    "gap_pts": 0.01
    },
    "seconds": [
     {
      "source": "OKX 5-minute candles",
-     "url": "https://www.okx.com/api/v5/market/history-candles?instId=ETH-USDT&bar=5m&after=1798031903000&limit=300",
-     "gap_pts": 0.06
+     "url": "https://www.okx.com/api/v5/market/history-candles?instId=ETH-USDT&bar=5m&after=1798033699000&limit=300",
+     "gap_pts": 0.01
     },
     {
      "source": "Binance 5-minute klines (data-api.binance.vision)",
-     "url": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&interval=5m&startTime=1797945203000&endTime=1798031903000&limit=300",
-     "gap_pts": 0.06
+     "url": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&interval=5m&startTime=1797946999000&endTime=1798033699000&limit=300",
+     "gap_pts": 0.01
     },
     {
      "source": "Kraken 5-minute candles",
-     "url": "https://api.kraken.com/0/public/OHLC?pair=ETHUSD&interval=5&since=1797945203",
+     "url": "https://api.kraken.com/0/public/OHLC?pair=ETHUSD&interval=5&since=1797946999",
      "gap_pts": 0.05
     }
    ],
@@ -2647,6 +3103,66 @@
    },
    "tests": [
     {
+     "id": "bea-20261223-gross-domestic-product",
+     "t_utc": "2026-12-23T13:30:00Z",
+     "basis": "event",
+     "result": {
+      "lead_min": -1200.0,
+      "before_onset": false,
+      "after_pct": -0.78,
+      "share_pct": -28.4,
+      "share_partial": true,
+      "in_window": true,
+      "done_pct": 100.0,
+      "moved_first": true
+     }
+    },
+    {
+     "id": "bea-20261223-personal-income-and-outlays",
+     "t_utc": "2026-12-23T13:30:00Z",
+     "basis": "event",
+     "result": {
+      "lead_min": -1200.0,
+      "before_onset": false,
+      "after_pct": -0.78,
+      "share_pct": -28.4,
+      "share_partial": true,
+      "in_window": true,
+      "done_pct": 100.0,
+      "moved_first": true
+     }
+    },
+    {
+     "id": "bea-20261223-gross-domestic-product-by-state-and-personal-income-by-state",
+     "t_utc": "2026-12-23T13:30:00Z",
+     "basis": "event",
+     "result": {
+      "lead_min": -1200.0,
+      "before_onset": false,
+      "after_pct": -0.78,
+      "share_pct": -28.4,
+      "share_partial": true,
+      "in_window": true,
+      "done_pct": 100.0,
+      "moved_first": true
+     }
+    },
+    {
+     "id": "bea-20261223-corporate-profits",
+     "t_utc": "2026-12-23T13:30:00Z",
+     "basis": "event",
+     "result": {
+      "lead_min": -1200.0,
+      "before_onset": false,
+      "after_pct": -0.78,
+      "share_pct": -28.4,
+      "share_partial": true,
+      "in_window": true,
+      "done_pct": 100.0,
+      "moved_first": true
+     }
+    },
+    {
      "id": "ff-1797951600-cb-consumer-confidence",
      "t_utc": "2026-12-22T15:00:00Z",
      "basis": "event",
@@ -2654,7 +3170,7 @@
       "lead_min": 150.0,
       "before_onset": false,
       "after_pct": 0.17,
-      "share_pct": 4.6,
+      "share_pct": 6.1,
       "share_partial": false,
       "in_window": true,
       "done_pct": 0.0,
@@ -2711,7 +3227,7 @@
      {
       "key": "GC=F",
       "label": "Gold futures",
-      "value": 0.1,
+      "value": 0.11,
       "unit": "pct"
      },
      {
@@ -2748,7 +3264,7 @@
       "key": "liq",
       "label": "Liquidations, OKX",
       "unread": true,
-      "why": "OKX keeps its latest 100 orders, back to Dec 23, 3:22 AM ET"
+      "why": "OKX keeps its latest 100 orders, back to Dec 23, 8:20 AM ET"
      },
      {
       "key": "taker",
@@ -2791,6 +3307,322 @@
     ]
    },
    "event_hours": {
+    "bea-20261223-gross-domestic-product": {
+     "hour_start_utc": "2026-12-23T13:30:00Z",
+     "hour_end_utc": "2026-12-23T14:30:00Z",
+     "rows": [
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": -0.78,
+       "unit": "pct"
+      },
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.84,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.12,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.2,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": 0.35,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": 0.4,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": -0.25,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 0.29,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": null,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": null,
+       "unit": "shares"
+      }
+     ],
+     "patterns": []
+    },
+    "bea-20261223-personal-income-and-outlays": {
+     "hour_start_utc": "2026-12-23T13:30:00Z",
+     "hour_end_utc": "2026-12-23T14:30:00Z",
+     "rows": [
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": -0.78,
+       "unit": "pct"
+      },
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.84,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.12,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.2,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": 0.35,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": 0.4,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": -0.25,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 0.29,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": null,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": null,
+       "unit": "shares"
+      }
+     ],
+     "patterns": []
+    },
+    "bea-20261223-gross-domestic-product-by-state-and-personal-income-by-state": {
+     "hour_start_utc": "2026-12-23T13:30:00Z",
+     "hour_end_utc": "2026-12-23T14:30:00Z",
+     "rows": [
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": -0.78,
+       "unit": "pct"
+      },
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.84,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.12,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.2,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": 0.35,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": 0.4,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": -0.25,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 0.29,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": null,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": null,
+       "unit": "shares"
+      }
+     ],
+     "patterns": []
+    },
+    "bea-20261223-corporate-profits": {
+     "hour_start_utc": "2026-12-23T13:30:00Z",
+     "hour_end_utc": "2026-12-23T14:30:00Z",
+     "rows": [
+      {
+       "key": "ETH",
+       "label": "Ether",
+       "value": -0.78,
+       "unit": "pct"
+      },
+      {
+       "key": "BTC",
+       "label": "Bitcoin",
+       "value": -0.84,
+       "unit": "pct"
+      },
+      {
+       "key": "ES=F",
+       "label": "S&P 500 futures",
+       "value": -0.12,
+       "unit": "pct"
+      },
+      {
+       "key": "NQ=F",
+       "label": "Nasdaq 100 futures",
+       "value": -0.2,
+       "unit": "pct"
+      },
+      {
+       "key": "DX-Y.NYB",
+       "label": "Dollar index",
+       "value": 0.35,
+       "unit": "pct"
+      },
+      {
+       "key": "^TNX",
+       "label": "10-year Treasury yield",
+       "value": 0.4,
+       "unit": "bp"
+      },
+      {
+       "key": "ZT=F",
+       "label": "2-year Treasury note futures",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "GC=F",
+       "label": "Gold futures",
+       "value": -0.25,
+       "unit": "pct"
+      },
+      {
+       "key": "CL=F",
+       "label": "Oil futures (WTI)",
+       "value": 0.0,
+       "unit": "pct"
+      },
+      {
+       "key": "^VIX",
+       "label": "VIX",
+       "value": 0.29,
+       "unit": "pct"
+      },
+      {
+       "key": "IBIT",
+       "label": "IBIT volume (iShares Bitcoin Trust)",
+       "value": null,
+       "unit": "shares"
+      },
+      {
+       "key": "FBTC",
+       "label": "FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+       "value": null,
+       "unit": "shares"
+      }
+     ],
+     "patterns": []
+    },
     "ff-1797951600-cb-consumer-confidence": {
      "hour_start_utc": "2026-12-22T15:00:00Z",
      "hour_end_utc": "2026-12-22T16:00:00Z",
@@ -2816,7 +3648,7 @@
       {
        "key": "NQ=F",
        "label": "Nasdaq 100 futures",
-       "value": -0.15,
+       "value": -0.16,
        "unit": "pct"
       },
       {
@@ -2846,7 +3678,7 @@
       {
        "key": "CL=F",
        "label": "Oil futures (WTI)",
-       "value": 0.32,
+       "value": 0.35,
        "unit": "pct"
       },
       {
@@ -2893,17 +3725,17 @@
   },
   {
    "name": "Bitcoin prices: OKX 5-minute candles",
-   "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT&bar=5m&after=1798031903000&limit=300",
+   "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT&bar=5m&after=1798033699000&limit=300",
    "note": ""
   },
   {
    "name": "Bitcoin prices: Binance 5-minute klines (data-api.binance.vision)",
-   "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=5m&startTime=1797945203000&endTime=1798031903000&limit=300",
+   "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=5m&startTime=1797946999000&endTime=1798033699000&limit=300",
    "note": ""
   },
   {
    "name": "Bitcoin prices: Kraken 5-minute candles",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=5&since=1797945203",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=5&since=1797946999",
    "note": ""
   },
   {
@@ -2913,17 +3745,17 @@
   },
   {
    "name": "Ether prices: OKX 5-minute candles",
-   "url": "https://www.okx.com/api/v5/market/history-candles?instId=ETH-USDT&bar=5m&after=1798031903000&limit=300",
+   "url": "https://www.okx.com/api/v5/market/history-candles?instId=ETH-USDT&bar=5m&after=1798033699000&limit=300",
    "note": ""
   },
   {
    "name": "Ether prices: Binance 5-minute klines (data-api.binance.vision)",
-   "url": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&interval=5m&startTime=1797945203000&endTime=1798031903000&limit=300",
+   "url": "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&interval=5m&startTime=1797946999000&endTime=1798033699000&limit=300",
    "note": ""
   },
   {
    "name": "Ether prices: Kraken 5-minute candles",
-   "url": "https://api.kraken.com/0/public/OHLC?pair=ETHUSD&interval=5&since=1797945203",
+   "url": "https://api.kraken.com/0/public/OHLC?pair=ETHUSD&interval=5&since=1797946999",
    "note": ""
   },
   {
@@ -2978,52 +3810,52 @@
   },
   {
    "name": "Yahoo 5-minute bars, S&P 500 futures",
-   "url": "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?interval=5m&period1=1797945503&period2=1798031903",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?interval=5m&period1=1797947299&period2=1798033699",
    "note": ""
   },
   {
    "name": "Yahoo 5-minute bars, Nasdaq 100 futures",
-   "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=5m&period1=1797945503&period2=1798031903",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=5m&period1=1797947299&period2=1798033699",
    "note": ""
   },
   {
    "name": "Yahoo 5-minute bars, Dollar index",
-   "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&period1=1797945503&period2=1798031903",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&period1=1797947299&period2=1798033699",
    "note": ""
   },
   {
    "name": "Yahoo 5-minute bars, 10-year Treasury yield",
-   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=5m&period1=1797945503&period2=1798031903",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=5m&period1=1797947299&period2=1798033699",
    "note": ""
   },
   {
    "name": "Yahoo 5-minute bars, 2-year Treasury note futures",
-   "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZT=F?interval=5m&period1=1797945503&period2=1798031903",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZT=F?interval=5m&period1=1797947299&period2=1798033699",
    "note": ""
   },
   {
    "name": "Yahoo 5-minute bars, Gold futures",
-   "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?interval=5m&period1=1797945503&period2=1798031903",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?interval=5m&period1=1797947299&period2=1798033699",
    "note": ""
   },
   {
    "name": "Yahoo 5-minute bars, Oil futures (WTI)",
-   "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL=F?interval=5m&period1=1797945503&period2=1798031903",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL=F?interval=5m&period1=1797947299&period2=1798033699",
    "note": ""
   },
   {
    "name": "Yahoo 5-minute bars, VIX",
-   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=5m&period1=1797945503&period2=1798031903",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=5m&period1=1797947299&period2=1798033699",
    "note": ""
   },
   {
    "name": "Yahoo 5-minute bars, IBIT volume (iShares Bitcoin Trust)",
-   "url": "https://query1.finance.yahoo.com/v8/finance/chart/IBIT?interval=5m&period1=1797945503&period2=1798031903",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/IBIT?interval=5m&period1=1797947299&period2=1798033699",
    "note": ""
   },
   {
    "name": "Yahoo 5-minute bars, FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
-   "url": "https://query1.finance.yahoo.com/v8/finance/chart/FBTC?interval=5m&period1=1797945503&period2=1798031903",
+   "url": "https://query1.finance.yahoo.com/v8/finance/chart/FBTC?interval=5m&period1=1797947299&period2=1798033699",
    "note": ""
   },
   {
@@ -3116,5 +3948,5 @@
  ],
  "date_et": "2026-12-23",
  "slot": "morning",
- "today_composed_utc": "2026-12-23T13:18:46Z"
+ "today_composed_utc": "2026-12-23T13:48:41Z"
 }
