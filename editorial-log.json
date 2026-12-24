@@ -1,11 +1,6 @@
 [
  {
   "date": "2026-08-24",
-  "approved": 2,
-  "rejected": []
- },
- {
-  "date": "2026-08-24",
   "approved": 0,
   "rejected": [
    {
@@ -5080,6 +5075,31 @@
      "Draft opens with 'Congress has passed the first legislative framework targeting prediction markets in the United States' as a present-tense accomplished fact. The brief data_point states only 'The legislation is on its way to President Trump's desk'\u2014passage is confirmed in brief, but the draft's opening sentence conflates passage with signature/enactment, which is incorrect. The bill has not become law.",
      "Draft states 'Congress has passed...and is now heading to President Trump's desk for signature' in lead, then later 'The Bottom Line' refers to 'Whether Trump signs this bill and by what date will determine when the ban takes effect'\u2014this is internally contradictory. If it has 'passed' and is 'heading to his desk,' the reader infers enactment is pending signature, but that is not the same as having 'passed' as final law. Brief supports only: passed Congress, heading to President.",
      "Brief data_point timestamp is 2026-12-21; today is 2026-12-23. No data_point states the bill status as of 2026-12-23. Draft may be reporting stale information or assuming passage is complete when brief only confirms Congressional passage."
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "approved": 3,
+  "rejected": [
+   {
+    "id": "c117",
+    "headline": "Sberbank Launches Bitcoin and Ether Trading in Retail App",
+    "category": "accuracy",
+    "reasons": [
+     "Draft claims 'Sberbank received more than 40,000 crypto wallet applications since early December' and uses this as evidence of 'substantial retail demand.' The brief data_point is identical, but the brief's open_questions include 'What regulatory approval or framework does Sberbank operate under for crypto trading, given Russia's prior ambiguity on crypto regulation?' The draft does not acknowledge that the 40,000-application figure does not establish whether those applications converted to trades, whether demand is real or speculative, or whether the regulatory framework supports the claim of institutional acceptance.",
+     "More critically: draft states 'The launch represents a significant shift in how traditional banking infrastructure can serve as an entry point to digital assets within a sanctioned economy' and 'signals institutional acceptance.' These interpretive claims ('significant shift,' 'institutional acceptance') are inferences, not facts from the brief. The brief angle permits this framing, but only if grounded in reported facts. The brief provides only three data_points\u2014launch, 500-ruble minimum, 40,000 applications\u2014and all are thin-sourced (single secondary source, Cointelegraph). A claim that this 'signals institutional acceptance' reads as the writer's interpretation of sparse facts, not a reported finding.",
+     "The draft's second paragraph ('Prior to this, the regulatory and institutional framework for retail crypto access in Russia remained ambiguous...') invokes context not in the brief, introducing un-sourced background about prior ambiguity that the brief does not carry."
+    ]
+   },
+   {
+    "id": "c079",
+    "headline": "DTCC Tokenization Pilot Expands to Over 100 Eligible Securities",
+    "category": "balance",
+    "reasons": [
+     "Brief has empty bear_case but story contains a paragraph framing unknowns and gaps ('The specific securities now eligible for tokenization are not named...No timeline for further expansion...has been provided'). This violates the rule that the desk is forbidden from narrating absence when the brief's bear_case is empty. The brief's open_questions are substantive, but they are open questions, not bear case items. The draft has restated open_questions as a risk/limitation narrative in its own voice, which reads as the desk adopting a skeptical tone that the brief does not support with bear_case material.",
+     "The entire third paragraph functions as a risk/limitation narrative ('not named', 'not disclosed', 'has not been provided') without corresponding bear_case items in the brief to justify this framing. This creates an impression of caution or concern that exceeds the brief's own assessment."
     ]
    }
   ]
