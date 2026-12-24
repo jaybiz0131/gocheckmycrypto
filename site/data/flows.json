@@ -1,13 +1,13 @@
 {
   "example": false,
   "generated": "2026-12-24",
-  "generated_utc": "2026-12-24T17:34:22Z",
-  "window_hours": 72,
-  "txn_count": 1,
+  "generated_utc": "2026-12-24T23:13:06Z",
+  "window_hours": 24,
+  "txn_count": 4,
   "volatile": {
-    "inflow_usd": 0,
-    "outflow_usd": 179555005,
-    "net_usd": 179555005,
+    "inflow_usd": 53935064,
+    "outflow_usd": 222849086,
+    "net_usd": 168914022,
     "direction": "off exchanges"
   },
   "stablecoins": {
@@ -20,39 +20,95 @@
     {
       "symbol": "BTC",
       "inflow_usd": 0,
-      "outflow_usd": 179555005,
-      "net_usd": 179555005
+      "outflow_usd": 165834455,
+      "net_usd": 165834455
+    },
+    {
+      "symbol": "ETH",
+      "inflow_usd": 53935064,
+      "outflow_usd": 57014631,
+      "net_usd": 3079567
     }
   ],
   "by_exchange": [
     {
-      "exchange": "Kraken",
+      "exchange": "Coinbase Institutional",
+      "inflow_usd": 53935064,
+      "outflow_usd": 110546223,
+      "net_usd": 56611159
+    },
+    {
+      "exchange": "Gemini",
       "inflow_usd": 0,
-      "outflow_usd": 179555005,
-      "net_usd": 179555005
+      "outflow_usd": 112302863,
+      "net_usd": 112302863
     }
   ],
   "by_exchange_kind": [
     {
-      "exchange": "Kraken",
+      "exchange": "Coinbase Institutional",
+      "kind": "volatile",
+      "inflow_usd": 53935064,
+      "outflow_usd": 110546223,
+      "net_usd": 56611159
+    },
+    {
+      "exchange": "Gemini",
       "kind": "volatile",
       "inflow_usd": 0,
-      "outflow_usd": 179555005,
-      "net_usd": 179555005
+      "outflow_usd": 112302863,
+      "net_usd": 112302863
     }
   ],
-  "top_inflows": [],
+  "top_inflows": [
+    {
+      "symbol": "ETH",
+      "amount": 34209.0,
+      "usd": 53935064.0,
+      "to": "Coinbase Institutional",
+      "from": "Unknown wallet",
+      "blockchain": "ethereum",
+      "hash": "0xb1dd4a45b59059f2eae49abf28ad1c003dcc08a252675ff9d5c5dce2de5e6a0e",
+      "url": "",
+      "ts": 1798124351.0,
+      "stable": false
+    }
+  ],
   "top_outflows": [
     {
       "symbol": "BTC",
-      "amount": 4000.0,
-      "usd": 179555005.0,
+      "amount": 2384.0,
+      "usd": 112302863.0,
       "to": "Unknown wallet",
-      "from": "Kraken",
+      "from": "Gemini",
       "blockchain": "bitcoin",
-      "hash": "dba364e85e878682d989026253a94d47849d4e32e5030914d9f39a4ec3d679e1",
+      "hash": "a65489c0385be5a0e446299a11dd6f751e342ada09460965a32c4ec4bac902d1",
       "url": "",
-      "ts": 1797890217.0,
+      "ts": 1798072800.0,
+      "stable": false
+    },
+    {
+      "symbol": "ETH",
+      "amount": 36177.0,
+      "usd": 57014631.0,
+      "to": "Unknown wallet",
+      "from": "Coinbase Institutional",
+      "blockchain": "ethereum",
+      "hash": "0x80309f06b4665ea2f9731eedf1fd4e8d5135cab3017ab1c70d5c5429bd284263",
+      "url": "",
+      "ts": 1798124399.0,
+      "stable": false
+    },
+    {
+      "symbol": "BTC",
+      "amount": 1079.0,
+      "usd": 53531592.0,
+      "to": "Unknown wallet",
+      "from": "Coinbase Institutional",
+      "blockchain": "bitcoin",
+      "hash": "d3517d588b1741caa9f0012d332c54df2fff4591b36e5841313ccd8200fdcf1b",
+      "url": "",
+      "ts": 1798132105.0,
       "stable": false
     }
   ],
@@ -62,7 +118,6 @@
     "moves": []
   },
   "note": "Data: Whale Alert public alert archive; exchanges identified by the name on each address, and only the very large transfers Whale Alert posts (roughly $50M+) appear. An exchange moving coins between its own wallets is not counted. For volatile assets, coins moving onto exchanges can precede selling and coins moving off suggests accumulation or self-custody. Stablecoins are the opposite: onto an exchange is money staged to buy, so they are scored separately. Market data, not news, not advice.",
-  "window_widened_from": 24,
   "history": [
     {
       "week_ending": "Oct 03",
@@ -138,8 +193,8 @@
     },
     {
       "week_ending": "Dec 26",
-      "net_usd": 179555005,
-      "moves": 1,
+      "net_usd": 626462290,
+      "moves": 15,
       "set_apart_usd": 0
     }
   ],
