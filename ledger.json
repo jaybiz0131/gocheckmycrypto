@@ -5903,6 +5903,57 @@
    "wf": "Breaking-news watcher",
    "wrap": "synthesis",
    "wrap_repairs": 1
+  },
+  {
+   "breaking": false,
+   "cap_usd": 1.5,
+   "chartmaster_calls": 2,
+   "chartmaster_published": true,
+   "chartmaster_tokens": 14373,
+   "chartmaster_usd": 0.0274,
+   "coingecko_429": 0,
+   "coingecko_calls": 2,
+   "cron": "",
+   "edition_published": true,
+   "ev": "workflow_dispatch",
+   "guard": "true",
+   "outcome": "ran",
+   "path": "wire",
+   "pinged": false,
+   "pushed": true,
+   "run": "51684010284",
+   "slot": "evening-brief",
+   "slot_day": "2026-12-24",
+   "stage_tokens": {
+    "editor": 38297,
+    "verifier": 8803
+   },
+   "stage_usd": {
+    "editor": 0.0458,
+    "verifier": 0.0158
+   },
+   "stages_absent": [
+    "3.5-researcher",
+    "4-writer",
+    "4.5-approver",
+    "5-digest"
+   ],
+   "t": "2026-12-24T23:20:45Z",
+   "tokens": 47100,
+   "twins_drops": 1,
+   "twins_log": [
+    {
+     "k": "wrong",
+     "s": "the Brief's bottom line",
+     "t": "Spot Bitcoin ETF flows diverged: inflows of $19.8 million on the day were overshadowed by outflows of $350.9 million over the week.",
+     "why": "'outflows' about spot ETF net in our text while the snapshot reads BTC spot ETF net +19.8M USD (23 Dec 2026)"
+    }
+   ],
+   "twins_unparsed": 0,
+   "usd": 0.0616,
+   "wf": "Crypto Cronkite daily brief",
+   "wrap": "synthesis",
+   "wrap_repairs": 2
   }
  ],
  "since": "2026-09-16T16:27Z"
