@@ -3,32 +3,43 @@
  "what_a_wire_line_is": "Each line is the desk's own one-line summary of a story it ranked, with its sources counted and linked. It is not a story the desk wrote or checked; only the item with a badge was checked.",
  "ranked_utc": "2026-12-23T23:16:06Z",
  "ranked_et": "6:16 PM ET on Dec 23",
- "refreshed_utc": "2026-12-23T23:16:06Z",
- "refreshed_et": "6:16 PM ET on Dec 23",
- "refreshes": 0,
+ "refreshed_utc": "2026-12-24T13:18:41Z",
+ "refreshed_et": "8:18 AM ET on Dec 24",
+ "refreshes": 1,
  "snapshot_stamp_utc": "2026-12-23T23:15:46Z",
  "items": [
   {
-   "rank": 3,
-   "id": "c026",
-   "line": "Bitcoin fell from near $48,000 to $46,073 on November PCE inflation report beating forecasts, lifting market probability of a January Fed rate hike.",
+   "rank": 6,
+   "id": "c135",
+   "line": "Ethereum Foundation released EthBench, a benchmark testing how well AI coding agents can implement Ethereum protocol specifications across five major clients.",
    "titles": [
-    "Bitcoin Price Surrenders Part of Tuesday\u2019s Rally Past $48,000 After Hot November PCE Report"
+    "EthBench: how well does AI understand Ethereum?",
+    "Ethereum Foundation Launches EthBench to Test Whether AI Models Actually Understand ETH"
    ],
-   "board_reading": "Fear & Greed",
-   "source_count": 1,
-   "primary": false,
-   "standing": "single",
+   "board_reading": "Ether price",
+   "source_count": 3,
+   "primary": true,
+   "standing": "corroborated",
    "links": [
     {
-     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
-     "outlet": "Bitcoin Magazine",
+     "url": "https://blog.ethereum.org/en/2026/12/23/ethbench",
+     "outlet": "Ethereum Foundation",
+     "primary": true
+    },
+    {
+     "url": "https://u.today/ethereum-foundation-launches-ethbench-to-test-whether-ai-models-actually-understand-eth",
+     "outlet": "U.Today",
+     "primary": false
+    },
+    {
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-23-ethereum-foundation-tests-whether-ai-can-handle-networks-future-upgrades-456647",
+     "outlet": "The Block",
      "primary": false
     }
    ],
-   "reported_utc": "2026-12-23T16:46:36Z",
+   "reported_utc": "2026-12-23T00:00:00Z",
    "verdict": "VERIFIED",
-   "mark": "wire"
+   "mark": "checked"
   },
   {
    "rank": 4,
@@ -52,6 +63,11 @@
      "url": "https://cointelegraph.com/news/paribu-13-6-million-hot-wallet-theft-withdrawals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "outlet": "Cointelegraph",
      "primary": false
+    },
+    {
+     "url": "https://thedefiant.io/news/hacks/paribu-reopens-withdrawals-after-13-6-million-hack",
+     "outlet": "The Defiant",
+     "primary": false
     }
    ],
    "reported_utc": "2026-12-22T23:20:24Z",
@@ -59,32 +75,26 @@
    "mark": "wire"
   },
   {
-   "rank": 6,
-   "id": "c135",
-   "line": "Ethereum Foundation released EthBench, a benchmark testing how well AI coding agents can implement Ethereum protocol specifications across five major clients.",
+   "rank": 3,
+   "id": "c026",
+   "line": "Bitcoin fell from near $48,000 to $46,073 on November PCE inflation report beating forecasts, lifting market probability of a January Fed rate hike.",
    "titles": [
-    "EthBench: how well does AI understand Ethereum?",
-    "Ethereum Foundation Launches EthBench to Test Whether AI Models Actually Understand ETH"
+    "Bitcoin Price Surrenders Part of Tuesday\u2019s Rally Past $48,000 After Hot November PCE Report"
    ],
-   "board_reading": "Ether price",
-   "source_count": 2,
-   "primary": true,
-   "standing": "corroborated",
+   "board_reading": "Fear & Greed",
+   "source_count": 1,
+   "primary": false,
+   "standing": "single",
    "links": [
     {
-     "url": "https://blog.ethereum.org/en/2026/12/23/ethbench",
-     "outlet": "Ethereum Foundation",
-     "primary": true
-    },
-    {
-     "url": "https://u.today/ethereum-foundation-launches-ethbench-to-test-whether-ai-models-actually-understand-eth",
-     "outlet": "U.Today",
+     "url": "https://bitcoinmagazine.com/markets/bitcoin-price-surrenders-part-of-tuesdays-rally-past-48000-after-hot-november-pce-report",
+     "outlet": "Bitcoin Magazine",
      "primary": false
     }
    ],
-   "reported_utc": "2026-12-23T00:00:00Z",
+   "reported_utc": "2026-12-23T16:46:36Z",
    "verdict": "VERIFIED",
-   "mark": "checked"
+   "mark": "wire"
   }
  ],
  "checked": {

@@ -1,0 +1,114 @@
+{
+ "date_et": "2026-12-24",
+ "slot": "morning",
+ "published_utc": "2026-12-24T13:18:41Z",
+ "first_utc": "2026-12-24T13:18:41Z",
+ "direction": "up",
+ "direction_basis": "et_day",
+ "title": "Why is crypto up today? Thursday, December 24, 2026",
+ "h1": "Why is crypto up today? Thursday, December 24, 2026",
+ "stamp_label": "Morning Brief, 8:18 AM ET",
+ "composed_utc": "2026-12-24T13:18:43Z",
+ "board_stamp_et": "8:17 AM ET on Dec 24",
+ "answer": [
+  "On Thursday, December 24, Bitcoin was up 3.00% since midnight ET, to $48,569.",
+  "Over the last 24 hours it was up 2.81%.",
+  "Ether was up 3.15% over the same 24 hours.",
+  "Among the Top 100, PUMP gained 16.22% and XDC lost 3.77% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 48569,
+  "chg": 2.81,
+  "chg_day": 3.0
+ },
+ "eth": {
+  "price": 1568.61,
+  "chg": 3.15
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "PUMP",
+   "name": "Pump.fun",
+   "chg": 16.22,
+   "slug": "pump"
+  },
+  {
+   "symbol": "STRK",
+   "name": "Starknet",
+   "chg": 12.78,
+   "slug": "strk"
+  },
+  {
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "chg": 12.07,
+   "slug": "vvv"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "XDC",
+   "name": "XDC Network",
+   "chg": -3.77,
+   "slug": "xdc"
+  },
+  {
+   "symbol": "MORPHO",
+   "name": "Morpho",
+   "chg": -3.53,
+   "slug": "morpho"
+  },
+  {
+   "symbol": "LEO",
+   "name": "LEO Token",
+   "chg": -0.63,
+   "slug": "leo"
+  }
+ ],
+ "reported": [],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": 19.8,
+   "window": "one trading day, 23 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "8:17 AM ET on Dec 24",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 0,
+   "shorts": 992004,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "8:17 AM ET on Dec 24",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0076,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "8:17 AM ET on Dec 24",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 13,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "8:17 AM ET on Dec 24",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Evening Brief, tonight at 6:08 PM ET",
+ "corrections": []
+}

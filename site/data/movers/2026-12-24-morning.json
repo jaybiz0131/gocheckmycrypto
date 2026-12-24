@@ -1,0 +1,103 @@
+{
+ "what": "Big movers, checked: the gate on the Board's top 100 (AUDIT.md 3.1 and 3.2), and for each coin past it the evidence by 9.2's rules with the coin's own candidates. Measured by code.",
+ "window": {
+  "start_utc": "2026-12-23T13:17:02Z",
+  "end_utc": "2026-12-24T13:17:02Z",
+  "hours": 24
+ },
+ "made_utc": "2026-12-24T13:19:21Z",
+ "gate": {
+  "rule": {
+   "version": "2026-10-19",
+   "source": "AUDIT.md section 3.1, the row 'Any top-100 coin', and section 3.2",
+   "move_min_pct": 10.0,
+   "vol_multiple_min": 2.5,
+   "excess_min_pts": 6.0,
+   "history_days": 30,
+   "per_slot": 8,
+   "per_day": 10
+  },
+  "board_utc": "2026-12-24T13:17:02Z",
+  "before_day": "2026-12-23",
+  "btc_24h_pct": 2.81,
+  "passed": [],
+  "over_cap": [],
+  "failed": [
+   {
+    "sym": "STRK",
+    "name": "Starknet",
+    "gecko_id": "starknet",
+    "rank": 98,
+    "pos": 76,
+    "move_pct": 12.78,
+    "vol_pct": 20.9,
+    "multiple": 0.61,
+    "beta": -1.288,
+    "btc_pct": 2.81,
+    "predicted_pct": -3.62,
+    "excess_pts": 16.4,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-22",
+     "through": "2026-12-22"
+    }
+   }
+  ],
+  "left_out": [
+   {
+    "sym": "ENA",
+    "name": "Ethena",
+    "gecko_id": "ethena",
+    "rank": 42,
+    "pos": 35,
+    "move_pct": 10.46,
+    "why": "the stored closes end 2026-12-16, more than two days before 2026-12-23"
+   },
+   {
+    "sym": "VVV",
+    "name": "Venice Token",
+    "gecko_id": "venice-token",
+    "rank": 47,
+    "pos": 40,
+    "move_pct": 12.07,
+    "why": "the stored closes end 2026-12-02, more than two days before 2026-12-23"
+   },
+   {
+    "sym": "PUMP",
+    "name": "Pump.fun",
+    "gecko_id": "pump-fun",
+    "rank": 64,
+    "pos": 51,
+    "move_pct": 16.22,
+    "why": "the stored closes end 2026-11-25, more than two days before 2026-12-23"
+   }
+  ],
+  "own_card": [],
+  "log": [
+   "movers: left out ENA +10.46%: the stored closes end 2026-12-16, more than two days before 2026-12-23; never estimated",
+   "movers: left out VVV +12.07%: the stored closes end 2026-12-02, more than two days before 2026-12-23; never estimated",
+   "movers: left out PUMP +16.22%: the stored closes end 2026-11-25, more than two days before 2026-12-23; never estimated",
+   "movers: 1 coin(s) passed one leg and failed another (the per-coin log ran through 2026-11-02)",
+   "movers: no top-100 coin passed the gate (9 measured, 3 left out for history)"
+  ],
+  "crash": {
+   "day": false,
+   "why": [],
+   "btc_pct": 2.81,
+   "market_pct": 2.41,
+   "past_move": 4,
+   "measured_past_move": 1,
+   "with_market": 0
+  },
+  "used_today": 0
+ },
+ "coins": {},
+ "shared": {},
+ "date_et": "2026-12-24",
+ "slot": "morning"
+}
