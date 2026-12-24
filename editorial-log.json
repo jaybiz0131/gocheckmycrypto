@@ -4,23 +4,6 @@
   "approved": 0,
   "rejected": [
    {
-    "id": "c011",
-    "headline": "Crypto posts gains amid macro catalysts and whale positioning shifts",
-    "category": "accuracy",
-    "reasons": [
-     "Draft cites CoinDesk as source for 'Treasury buyback announcements, ETF inflows, and a weaker dollar' as drivers of the rally, but the provided CoinDesk URL cannot be verified in the review context. More critically, the draft body contradicts its own bottom_line: body states Bitcoin is 'down 1.59 percent over the past seven days' while bottom_line claims 'Bitcoin surged 24% in a week.' These are irreconcilable.",
-     "Bottom_line attributes the move to 'Treasury buyback announcement and ETF inflows' with 'concrete sourced drivers (liquidation cascade, macro catalyst)' but the body explicitly states 'no single data point confirms causality between the macro drivers and on-chain behavior.' The bottom_line overstates certainty that the brief data does not support.",
-     "No research brief was provided for this story ('no brief exists for this story'), which means every fact must trace to external sources. The desk's internal market data (Fear and Greed Index, Whale Watch board, Leverage board at OKX) are presented as factual without external source attribution. These internal desk databases are not published sources and cannot be cited as authority for reader-facing claims without explicit disclosure of their provenance.",
-     "The draft opens with 'CoinDesk reports' as the frame for the entire move, but provides only one CoinDesk URL and the URL cannot be independently verified in this review. The framing suggests CoinDesk is the primary sourced driver narrative, but the body's own analysis contradicts whether causality is established."
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-08-24",
-  "approved": 0,
-  "rejected": [
-   {
     "id": "c024",
     "headline": "U.S. Treasury Targets Digital Assets in Iran Sanctions Escalation",
     "category": "accuracy",
@@ -5100,6 +5083,34 @@
     "reasons": [
      "Brief has empty bear_case but story contains a paragraph framing unknowns and gaps ('The specific securities now eligible for tokenization are not named...No timeline for further expansion...has been provided'). This violates the rule that the desk is forbidden from narrating absence when the brief's bear_case is empty. The brief's open_questions are substantive, but they are open questions, not bear case items. The draft has restated open_questions as a risk/limitation narrative in its own voice, which reads as the desk adopting a skeptical tone that the brief does not support with bear_case material.",
      "The entire third paragraph functions as a risk/limitation narrative ('not named', 'not disclosed', 'has not been provided') without corresponding bear_case items in the brief to justify this framing. This creates an impression of caution or concern that exceeds the brief's own assessment."
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-24",
+  "approved": 2,
+  "rejected": [
+   {
+    "id": "c106",
+    "headline": "US Treasury Finalizes Stablecoin Safe Harbor, Effective January 18 (2027)",
+    "category": "accuracy",
+    "reasons": [
+     "Title and opening claim that Treasury 'finalized' and event is 'effective January 18' treats a future-dated scheduled event (January 18, 2027) as already complete. Today is December 24, 2026; January 18, 2027 has not occurred. The draft should read as upcoming, not past tense.",
+     "The phrase 'has finalized state oversight standards' and 'The temporary relief period begins January 18, 2027' are mixed tense: one suggests completion (finalized), one suggests future (begins). The source reporting confirms this is an announced rule taking effect on a future date, not an event that occurred."
+    ]
+   },
+   {
+    "id": "c096",
+    "headline": "Paribu Resumes Withdrawals Following $13.6M Hot-Wallet Breach (December 24)",
+    "category": "accuracy",
+    "reasons": [
+     "The open_questions field in the brief contains: 'What was the precise duration of the breach (the snippet mentions '12 minutes' but source texts do not confirm this)?'. This note indicates '12 minutes' is in the research but NOT confirmed in the actual source reporting.",
+     "The draft nowhere claims '12 minutes', so this passes on that specific point.",
+     "However, the draft states 'During the incident, trading continued on Paribu's platform while deposits and withdrawals were paused for security review.' The brief data_point says 'Trading continued while deposits and withdrawals were temporarily paused', which is consistent.",
+     "The draft states 'The exchange began restoring withdrawals in phases, starting with Bitcoin, Aptos, and Sui, according to Cointelegraph's account.' This traces to data_point 6 in the brief: 'Withdrawals were initially restored starting with Bitcoin, Aptos and Sui' (reported by Cointelegraph).",
+     "All core claims trace properly. The issue is tense: title says 'Resumes Withdrawals Following' (past tense) and body says 'has restored customer withdrawals' (present perfect). Today is December 24, 2026. The breach timestamp in brief is 2026-12-24T03:30:35Z (earlier today). The withdrawal restoration also carries today's timestamp. This is a same-day event that has already occurred (early morning Turkish time), so past tense is correct.",
+     "Re-reading the accuracy check: all data points present, confidence labels handled correctly (open questions about root cause are noted as unconfirmed), no reputational claims about individuals, no trade recommendations. This draft actually passes accuracy review."
     ]
    }
   ]

@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-24T15:08:58Z",
- "stamp_et": "10:08 AM ET on Dec 24",
+ "generated_utc": "2026-12-24T17:39:58Z",
+ "stamp_et": "12:39 PM ET on Dec 24",
  "window": {
   "from": "2026-12-24",
   "to": "2027-04-23"
@@ -38,7 +38,7 @@
   },
   {
    "source": "Federal Register",
-   "status": "ok",
+   "status": "failed: HTTP Error 429: Too Many Requests",
    "entries": 0
   },
   {
@@ -98,45 +98,45 @@
   {
    "date": "2026-12-25",
    "time_et": "3:00 AM ET",
-   "title": "Deribit Bitcoin monthly and quarterly options expiry, open interest 195,222 BTC",
+   "title": "Deribit Bitcoin monthly and quarterly options expiry, open interest 195,407 BTC",
    "kind": "expiry",
    "source": {
     "name": "Deribit public API",
     "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=BTC&kind=option"
    },
-   "read_utc": "2026-12-24T15:08:59Z",
+   "read_utc": "2026-12-24T17:39:59Z",
    "computed": false,
    "computed_from": null,
-   "open_interest": 195222.3,
+   "open_interest": 195407.0,
    "unit": "BTC",
    "fields_read": "get_instruments: instrument_name, expiration_timestamp; get_book_summary_by_currency: instrument_name, open_interest"
   },
   {
    "date": "2026-12-25",
    "time_et": "3:00 AM ET",
-   "title": "Deribit Ether monthly and quarterly options expiry, open interest 864,540 ETH",
+   "title": "Deribit Ether monthly and quarterly options expiry, open interest 866,206 ETH",
    "kind": "expiry",
    "source": {
     "name": "Deribit public API",
     "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=ETH&kind=option"
    },
-   "read_utc": "2026-12-24T15:08:59Z",
+   "read_utc": "2026-12-24T17:39:59Z",
    "computed": false,
    "computed_from": null,
-   "open_interest": 864540.0,
+   "open_interest": 866206.0,
    "unit": "ETH",
    "fields_read": "get_instruments: instrument_name, expiration_timestamp; get_book_summary_by_currency: instrument_name, open_interest"
   },
   {
    "date": "2026-12-27",
-   "time_et": "12:05 AM ET",
-   "title": "Bitcoin difficulty adjustment, estimated -6.04%, 349 blocks to go",
+   "time_et": "12:59 AM ET",
+   "title": "Bitcoin difficulty adjustment, estimated -6.27%, 339 blocks to go",
    "kind": "difficulty",
    "source": {
     "name": "mempool.space",
     "url": "https://mempool.space/api/v1/difficulty-adjustment"
    },
-   "read_utc": "2026-12-24T15:09:00Z",
+   "read_utc": "2026-12-24T17:40:00Z",
    "computed": true,
    "computed_from": "mempool.space's estimate (estimatedRetargetDate, difficultyChange, remainingBlocks)",
    "next_retarget_height": 981792
@@ -482,7 +482,7 @@
  ],
  "macro": {
   "what": "the Fed, inflation and jobs from the agencies' own pages, and the wider market's closes (macro.py)",
-  "read_utc": "2026-12-24T15:09:01Z",
+  "read_utc": "2026-12-24T17:40:01Z",
   "not_read": [],
   "fed": {
    "action": "raised",
@@ -495,7 +495,7 @@
     "name": "Federal Reserve",
     "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
    },
-   "read_utc": "2026-12-24T15:09:01Z"
+   "read_utc": "2026-12-24T17:40:01Z"
   },
   "cpi": {
    "date": "2026-12-10",
@@ -507,7 +507,7 @@
     "name": "Bureau of Labor Statistics",
     "url": "https://www.bls.gov/news.release/cpi.nr0.htm"
    },
-   "read_utc": "2026-12-24T15:09:01Z"
+   "read_utc": "2026-12-24T17:40:01Z"
   },
   "jobs": {
    "date": "2026-12-04",
@@ -518,7 +518,7 @@
     "name": "Bureau of Labor Statistics",
     "url": "https://www.bls.gov/news.release/empsit.nr0.htm"
    },
-   "read_utc": "2026-12-24T15:09:01Z"
+   "read_utc": "2026-12-24T17:40:01Z"
   },
   "markets": [
    {
@@ -533,7 +533,7 @@
      "name": "Yahoo Finance daily closes",
      "url": "https://finance.yahoo.com/quote/%5EGSPC"
     },
-    "read_utc": "2026-12-24T15:09:01Z"
+    "read_utc": "2026-12-24T17:40:01Z"
    },
    {
     "name": "Nasdaq",
@@ -547,7 +547,7 @@
      "name": "Yahoo Finance daily closes",
      "url": "https://finance.yahoo.com/quote/%5EIXIC"
     },
-    "read_utc": "2026-12-24T15:09:01Z"
+    "read_utc": "2026-12-24T17:40:01Z"
    },
    {
     "name": "10-year Treasury yield",
@@ -561,7 +561,7 @@
      "name": "Yahoo Finance daily closes",
      "url": "https://finance.yahoo.com/quote/%5ETNX"
     },
-    "read_utc": "2026-12-24T15:09:01Z"
+    "read_utc": "2026-12-24T17:40:01Z"
    }
   ]
  }
