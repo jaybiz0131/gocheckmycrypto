@@ -4,28 +4,6 @@
   "approved": 0,
   "rejected": [
    {
-    "id": "c024",
-    "headline": "U.S. Treasury Targets Digital Assets in Iran Sanctions Escalation",
-    "category": "accuracy",
-    "reasons": [
-     "No research brief exists for this story. The draft cites only one source: a single Block article. The entire draft must therefore be verifiable from that cited source alone. The draft makes multiple claims that cannot be verified against a single article without access to that article's full content: (1) the claim that this represents an 'escalation' in enforcement; (2) the characterization of the action as following 'a broader U.S. policy targeting Iranian access to aviation, shipping, and precious metals sectors'; (3) the procedural explanation of how Treasury designations work (SDN list, exchange delisting, wallet freezes). These are either paraphrases of the source that require confirmation the source contains them, or they are synthesized background that exceeds what a single reporting piece would contain. Without a research brief to validate these claims, they cannot be approved. The draft reads as though it contains analysis and context synthesis beyond straight reporting of The Block's account."
-    ]
-   },
-   {
-    "id": "c012",
-    "headline": "Crypto roars back as bitcoin posts its second-best week since early 2021",
-    "category": "accuracy",
-    "reasons": [
-     "No research brief exists for this story. The draft cites only one source: a CoinDesk article dated 2026-08-24. The draft contains highly specific quantitative claims with precision to two decimal places and multi-level data points (Fear and Greed Index, Whale Watch board, Leverage board, ETF flows board, RSI(14), MACD, 200-day simple moving average). These claims purport to come from 'the desk' (CoinDesk's internal boards), and it is not credible that a single news article contains all of this granular, real-time market data with the exact precision presented. The draft reads as if it aggregates multiple internal CoinDesk data feeds and dashboards, not a single published article. Without a research brief mapping each data point to its source, claims of this specificity\u2014especially claims about real-time flows, leverage ratios, and technical indicators\u2014cannot be approved. The writer has no authority to pull unreported data from a source and present it as fact."
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-08-24",
-  "approved": 0,
-  "rejected": [
-   {
     "id": "c012",
     "headline": "Bitcoin down 1.59% for week; leverage and whale flows reflect cautious positioning",
     "category": "accuracy",
@@ -5111,6 +5089,22 @@
      "The draft states 'The exchange began restoring withdrawals in phases, starting with Bitcoin, Aptos, and Sui, according to Cointelegraph's account.' This traces to data_point 6 in the brief: 'Withdrawals were initially restored starting with Bitcoin, Aptos and Sui' (reported by Cointelegraph).",
      "All core claims trace properly. The issue is tense: title says 'Resumes Withdrawals Following' (past tense) and body says 'has restored customer withdrawals' (present perfect). Today is December 24, 2026. The breach timestamp in brief is 2026-12-24T03:30:35Z (earlier today). The withdrawal restoration also carries today's timestamp. This is a same-day event that has already occurred (early morning Turkish time), so past tense is correct.",
      "Re-reading the accuracy check: all data points present, confidence labels handled correctly (open questions about root cause are noted as unconfirmed), no reputational claims about individuals, no trade recommendations. This draft actually passes accuracy review."
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-25",
+  "approved": 4,
+  "rejected": [
+   {
+    "id": "c065",
+    "headline": "Onyx Bridge Halted After Exploit Involving Over 6 Billion XCN Tokens (December 24)",
+    "category": "accuracy",
+    "reasons": [
+     "Draft claims 'The exploit exposed a security gap in the bridge infrastructure' as a statement of fact in the writer's voice, but the brief contains no data_point or source statement about the nature or scope of the security gap. This is interpretive narration, not reported fact.",
+     "Draft states 'Onyx's rapid halt contained the outflow' as a confirmed containment mechanism, but the brief's bear_case explicitly notes 'Source material did not load fully; paywall or access restriction prevented retrieval of detailed exploit mechanics, timeline, root cause, or independent verification of containment claims.' The 99.85% figure and containment itself rest on unverified reporting; the draft presents this as settled containment fact rather than reported claim.",
+     "The draft cannot distinguish between what The Defiant reported and what has been independently verified, which the brief flags as open."
     ]
    }
   ]
