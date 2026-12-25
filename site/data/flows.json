@@ -1,27 +1,27 @@
 {
   "example": false,
   "generated": "2026-12-25",
-  "generated_utc": "2026-12-25T13:16:47Z",
-  "window_hours": 24,
-  "txn_count": 3,
+  "generated_utc": "2026-12-25T23:13:40Z",
+  "window_hours": 48,
+  "txn_count": 5,
   "volatile": {
     "inflow_usd": 53935064,
-    "outflow_usd": 110546223,
-    "net_usd": 56611159,
+    "outflow_usd": 222849086,
+    "net_usd": 168914022,
     "direction": "off exchanges"
   },
   "stablecoins": {
-    "inflow_usd": 0,
+    "inflow_usd": 159938958,
     "outflow_usd": 0,
-    "net_buying_power_usd": 0,
-    "net_usd": 0
+    "net_buying_power_usd": 159938958,
+    "net_usd": -159938958
   },
   "by_asset": [
     {
       "symbol": "BTC",
       "inflow_usd": 0,
-      "outflow_usd": 53531592,
-      "net_usd": 53531592
+      "outflow_usd": 165834455,
+      "net_usd": 165834455
     },
     {
       "symbol": "ETH",
@@ -36,6 +36,18 @@
       "inflow_usd": 53935064,
       "outflow_usd": 110546223,
       "net_usd": 56611159
+    },
+    {
+      "exchange": "Bitfinex",
+      "inflow_usd": 159938958,
+      "outflow_usd": 0,
+      "net_usd": -159938958
+    },
+    {
+      "exchange": "Gemini",
+      "inflow_usd": 0,
+      "outflow_usd": 112302863,
+      "net_usd": 112302863
     }
   ],
   "by_exchange_kind": [
@@ -45,9 +57,35 @@
       "inflow_usd": 53935064,
       "outflow_usd": 110546223,
       "net_usd": 56611159
+    },
+    {
+      "exchange": "Bitfinex",
+      "kind": "stablecoins",
+      "inflow_usd": 159938958,
+      "outflow_usd": 0,
+      "net_usd": -159938958
+    },
+    {
+      "exchange": "Gemini",
+      "kind": "volatile",
+      "inflow_usd": 0,
+      "outflow_usd": 112302863,
+      "net_usd": 112302863
     }
   ],
   "top_inflows": [
+    {
+      "symbol": "USDT",
+      "amount": 160000000.0,
+      "usd": 159938958.0,
+      "to": "Bitfinex",
+      "from": "Tether Treasury",
+      "blockchain": "ethereum",
+      "hash": "0xf4f2ba60a147515e7a1c39382a11a89744387bf137f91e7a22a81d866da83226",
+      "url": "",
+      "ts": 1798210115.0,
+      "stable": true
+    },
     {
       "symbol": "ETH",
       "amount": 34209.0,
@@ -62,6 +100,18 @@
     }
   ],
   "top_outflows": [
+    {
+      "symbol": "BTC",
+      "amount": 2384.0,
+      "usd": 112302863.0,
+      "to": "Unknown wallet",
+      "from": "Gemini",
+      "blockchain": "bitcoin",
+      "hash": "a65489c0385be5a0e446299a11dd6f751e342ada09460965a32c4ec4bac902d1",
+      "url": "",
+      "ts": 1798072800.0,
+      "stable": false
+    },
     {
       "symbol": "ETH",
       "amount": 36177.0,
@@ -93,6 +143,7 @@
     "moves": []
   },
   "note": "Data: Whale Alert public alert archive; exchanges identified by the name on each address, and only the very large transfers Whale Alert posts (roughly $50M+) appear. An exchange moving coins between its own wallets is not counted. For volatile assets, coins moving onto exchanges can precede selling and coins moving off suggests accumulation or self-custody. Stablecoins are the opposite: onto an exchange is money staged to buy, so they are scored separately. Market data, not news, not advice.",
+  "window_widened_from": 24,
   "history": [
     {
       "week_ending": "Oct 03",
@@ -169,7 +220,7 @@
     {
       "week_ending": "Dec 26",
       "net_usd": 626462290,
-      "moves": 15,
+      "moves": 16,
       "set_apart_usd": 0
     }
   ],

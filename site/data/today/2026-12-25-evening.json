@@ -1,0 +1,179 @@
+{
+ "date_et": "2026-12-25",
+ "slot": "evening",
+ "published_utc": "2026-12-25T23:15:55Z",
+ "first_utc": "2026-12-25T23:15:55Z",
+ "direction": "up",
+ "direction_basis": "et_day",
+ "title": "Why is crypto up today? Friday, December 25, 2026",
+ "h1": "Why is crypto up today? Friday, December 25, 2026",
+ "stamp_label": "Evening Brief, 6:15 PM ET",
+ "composed_utc": "2026-12-25T23:16:39Z",
+ "board_stamp_et": "6:13 PM ET on Dec 25",
+ "answer": [
+  "On Friday, December 25, Bitcoin was up 1.43% since midnight ET, to $50,037.",
+  "Over the last 24 hours it was up 1.81%.",
+  "Ether was up 2.13% over the same 24 hours.",
+  "Among the Top 100, CC gained 9.15% and STRK lost 4.96% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 50037,
+  "chg": 1.81,
+  "chg_day": 1.43
+ },
+ "eth": {
+  "price": 1593.26,
+  "chg": 2.13
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "CC",
+   "name": "Canton",
+   "chg": 9.15,
+   "slug": "cc"
+  },
+  {
+   "symbol": "XMR",
+   "name": "Monero",
+   "chg": 7.37,
+   "slug": "xmr"
+  },
+  {
+   "symbol": "LIT",
+   "name": "Lighter",
+   "chg": 5.49,
+   "slug": "lit"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "STRK",
+   "name": "Starknet",
+   "chg": -4.96,
+   "slug": "strk"
+  },
+  {
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "chg": -3.23,
+   "slug": "algo"
+  },
+  {
+   "symbol": "ONDO",
+   "name": "Ondo",
+   "chg": -2.83,
+   "slug": "ondo"
+  }
+ ],
+ "reported": [
+  {
+   "line": "Coinbase lost $80 million in corporate funds to a deposit-processing bug; customer accounts were not compromised.",
+   "time": "9:24 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/business/2026/12/25/coinbase-exploited-for-usd80-million"
+    }
+   ]
+  },
+  {
+   "line": "Sberbank, Russia's largest bank and under Western sanctions, launched bitcoin and ether trading to all customers via mobile app and website.",
+   "time": "7:30 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients"
+    }
+   ]
+  },
+  {
+   "line": "China's draft rules would treat manufacturing, storing, and repairing bitcoin mining equipment as mining activity itself, targeting the global supply chain.",
+   "time": "1:45 AM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/tech/2026/12/25/china-moves-to-ban-building-selling-and-even-storing-bitcoin-mining-machines"
+    },
+    {
+     "outlet": "U.Today",
+     "url": "https://u.today/china-escalates-bitcoin-mining-crackdown"
+    }
+   ]
+  },
+  {
+   "line": "The SEC advanced three regulatory moves this month to ease investor trading, holding, and transfer of assets between traditional and blockchain markets.",
+   "time": "8:00 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/tokenization/2026/12/25/the-sec-is-breaking-down-the-barriers-between-wall-street-and-crypto"
+    }
+   ]
+  },
+  {
+   "line": "SBI Holdings set January 6 as launch date for Japan's first trust-based yen stablecoin on Ethereum, representing institutional adoption in a G7 market.",
+   "time": "2:16 PM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "U.Today",
+     "url": "https://u.today/ripple-partner-sbi-sets-date-for-landmark-yen-stablecoin-launch"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": 281.7,
+   "window": "one trading day, 24 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:13 PM ET on Dec 25",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 192537,
+   "shorts": 259305,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Dec 25",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0037,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Dec 25",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 15,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:13 PM ET on Dec 25",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}
