@@ -1,0 +1,151 @@
+{
+ "date_et": "2026-12-26",
+ "slot": "evening",
+ "published_utc": "2026-12-26T23:14:59Z",
+ "first_utc": "2026-12-26T23:14:59Z",
+ "direction": "flat",
+ "direction_basis": "et_day",
+ "title": "Crypto today: flat. Saturday, December 26, 2026",
+ "h1": "Crypto today: flat. Saturday, December 26, 2026",
+ "stamp_label": "Evening Brief, 6:14 PM ET",
+ "composed_utc": "2026-12-26T23:15:50Z",
+ "board_stamp_et": "6:13 PM ET on Dec 26",
+ "answer": [
+  "On Saturday, December 26, Bitcoin was flat since midnight ET, at $49,283, a change of +0.50%.",
+  "Over the last 24 hours it was down 1.41%.",
+  "Ether was down 1.05% over the same 24 hours.",
+  "Among the Top 100, PIEVERSE gained 9.33% and XMR lost 6.17% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 49283,
+  "chg": -1.41,
+  "chg_day": 0.5
+ },
+ "eth": {
+  "price": 1575.31,
+  "chg": -1.05
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "PIEVERSE",
+   "name": "Pieverse",
+   "chg": 9.33,
+   "slug": "pieverse"
+  },
+  {
+   "symbol": "TAO",
+   "name": "Bittensor",
+   "chg": 8.12,
+   "slug": "tao"
+  },
+  {
+   "symbol": "CC",
+   "name": "Canton",
+   "chg": 2.25,
+   "slug": "cc"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "XMR",
+   "name": "Monero",
+   "chg": -6.17,
+   "slug": "xmr"
+  },
+  {
+   "symbol": "ONDO",
+   "name": "Ondo",
+   "chg": -3.66,
+   "slug": "ondo"
+  },
+  {
+   "symbol": "STRK",
+   "name": "Starknet",
+   "chg": -3.58,
+   "slug": "strk"
+  }
+ ],
+ "reported": [
+  {
+   "line": "North Korean hackers breached Binance executives' computers and accessed data from Tether and other crypto firms before a separate $6.3B theft, WSJ reports.",
+   "time": "2:09 PM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856"
+    }
+   ]
+  },
+  {
+   "line": "Coinbase lost $86M in a Christmas Day hack with on-chain patterns suggesting advance rehearsal, according to blockchain analysis.",
+   "time": "1:12 PM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Block",
+     "url": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852"
+    }
+   ]
+  },
+  {
+   "line": "EU's MiCA register deteriorating with broken white papers, duplicates, and missing firms; ESMA redesigning system for 2027.",
+   "time": "7:00 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "Cointelegraph",
+     "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": 281.7,
+   "window": "one trading day, 24 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:13 PM ET on Dec 26",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 543535,
+   "shorts": 106034,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Dec 26",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.001,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Dec 26",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 15,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:13 PM ET on Dec 26",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}

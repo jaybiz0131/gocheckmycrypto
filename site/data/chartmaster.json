@@ -1,15 +1,60 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "generated_by": "chartmaster.py (auto, from the live boards)",
   "mode": "live",
-  "path": "cut",
-  "headline": "Every major below its 200-day line, momentum flat, but whales and institutions moving coin into cold storage while the crowd panics.",
-  "paragraphs": [
-    "The regime is uniform and deeply underwater. Bitcoin at $50,037 trades 26.9% below its 200-day simple moving average, Ethereum 21.7% below, and all seven majors sit beneath their respective 200-day lines with no golden crosses in sight. This is not a disagreement about direction: the structure is bearish across the board, and price remains 59.9% below Bitcoin's 12-month high of $124,739. The only wrinkle is that none of these assets are at their recent lows, the week is better than the month, and the last 90 days have enough range to show some life in a selloff.",
-    "Momentum tells a strange story against that weak trend. Bitcoin RSI sits at 49.6 (neutral, neither overbought nor oversold), Ethereum at 53.7, and across the board RSI clusters between 46 and 54: nothing is exhausted. MACD is above its signal line for all seven majors, a bullish crossover, yet price stubbornly refuses to reclaim the 200-day line. This is a classic divergence: the momentum oscillator has turned positive while trend remains in deep water. It could be a leading indicator or a false start, but the disagreement is real and worth noting. On the day, Bitcoin and Ethereum are both up 1.8% to 2.1%, but over the month Bitcoin is down 17.7% and Ethereum down 7.0%. These assets are rallying into a downtrend, not rallying out of one.",
-    "The long-to-short ratio is 1.55, tilted bullish but not extreme given the market structure. Stablecoin supply sits at $278.8 billion, down 0.98% over the month, a marginal decline that leaves dry powder largely where it was.",
-    "The tape's real message lives in whale flows and institutional moves. Over the last 48 hours, $168.9 million in net value moved off exchanges, with Bitcoin accounting for $165.8 million of that outflow and Ethereum adding another $3.1 million. The largest single move was $112.3 million in Bitcoin leaving Gemini, followed by $57 million in Ethereum exiting Coinbase Institutional. Meanwhile, $159.9 million in USDT moved onto Bitfinex and $53.9 million in Ethereum moved into Coinbase Institutional. The picture is mixed at the micro level, but the weekly trend is unambiguous: in the week ending December 19, $774 million moved off exchanges, and in the most recent week ending December 26, another $626 million followed. For four weeks prior (December 5 and 12), whales were accumulating stablecoins onto exchanges at a combined $1.5 billion. That has reversed. Bitcoin spot ETF flows show an inflow of $281.7 million on December 24 alone, with a five-session net inflow of $20.2 million. Ethereum ETF received $36.4 million on the same day, with $59.8 million inflow over five sessions. Traditional finance is adding to positions while crypto insiders move coins into self-custody.",
-    "Sentiment sits at Extreme Fear (15 on the 0-100 gauge), the lowest reading in its recent 30-day range of 5 to 19. That extreme fear is the foil here: the Fear & Greed Index has collapsed, yet the money flow data shows institutional buyers (ETFs) and whales (cold storage) both active. This is not capitulation selling where everyone panics at once. This is a bifurcation: retail fear and big players accumulating. Bitcoin dominance holds at 54.6%, stable relative to the extended selloff.",
-    "Watch for Bitcoin to reclaim and close above its 200-day simple moving average, currently around $68,000 based on the stated 26.9% discount. That would break the uniform bearish regime and validate the positive MACD divergence already in place. Watch too for a reversal in stablecoin flows: when dollars stop moving onto exchanges, the bid evaporates. The tape shows a clash between structure and positioning; the next read comes when one gives way."
+  "path": "data-only",
+  "headline": "Chart data card: levels, 50-day and 200-day lines, RSI",
+  "paragraphs": [],
+  "data_only": true,
+  "levels": [
+    {
+      "symbol": "BTC",
+      "price": 49283,
+      "sma50": 56092.34,
+      "sma200": 68392.38,
+      "rsi14": 47.7
+    },
+    {
+      "symbol": "ETH",
+      "price": 1575.31,
+      "sma50": 1649.96,
+      "sma200": 2035.12,
+      "rsi14": 52.0
+    },
+    {
+      "symbol": "SOL",
+      "price": 59.95,
+      "sma50": 67.2,
+      "sma200": 84.94,
+      "rsi14": 45.3
+    },
+    {
+      "symbol": "XRP",
+      "price": 0.80315,
+      "sma50": 0.88,
+      "sma200": 1.15,
+      "rsi14": 47.0
+    },
+    {
+      "symbol": "BNB",
+      "price": 466.0,
+      "sma50": 524.8,
+      "sma200": 627.93,
+      "rsi14": 46.1
+    },
+    {
+      "symbol": "DOGE",
+      "price": 0.04886465,
+      "sma50": 0.05,
+      "sma200": 0.07,
+      "rsi14": 45.3
+    },
+    {
+      "symbol": "ADA",
+      "price": 0.127072,
+      "sma50": 0.14,
+      "sma200": 0.18,
+      "rsi14": 43.4
+    }
   ]
 }
