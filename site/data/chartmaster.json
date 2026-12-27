@@ -1,60 +1,14 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "generated_by": "chartmaster.py (auto, from the live boards)",
   "mode": "live",
-  "path": "data-only",
-  "headline": "Chart data card: levels, 50-day and 200-day lines, RSI",
-  "paragraphs": [],
-  "data_only": true,
-  "levels": [
-    {
-      "symbol": "BTC",
-      "price": 49283,
-      "sma50": 56092.34,
-      "sma200": 68392.38,
-      "rsi14": 47.7
-    },
-    {
-      "symbol": "ETH",
-      "price": 1575.31,
-      "sma50": 1649.96,
-      "sma200": 2035.12,
-      "rsi14": 52.0
-    },
-    {
-      "symbol": "SOL",
-      "price": 59.95,
-      "sma50": 67.2,
-      "sma200": 84.94,
-      "rsi14": 45.3
-    },
-    {
-      "symbol": "XRP",
-      "price": 0.80315,
-      "sma50": 0.88,
-      "sma200": 1.15,
-      "rsi14": 47.0
-    },
-    {
-      "symbol": "BNB",
-      "price": 466.0,
-      "sma50": 524.8,
-      "sma200": 627.93,
-      "rsi14": 46.1
-    },
-    {
-      "symbol": "DOGE",
-      "price": 0.04886465,
-      "sma50": 0.05,
-      "sma200": 0.07,
-      "rsi14": 45.3
-    },
-    {
-      "symbol": "ADA",
-      "price": 0.127072,
-      "sma50": 0.14,
-      "sma200": 0.18,
-      "rsi14": 43.4
-    }
+  "path": "cut",
+  "headline": "Majors sit below their 200-day lines",
+  "paragraphs": [
+    "The entire major asset class sits below its 200-day simple moving average, with no golden crosses anywhere on the board. Bitcoin trades 28.1% beneath its 200-day line at 49,146; Ethereum 22.6% under at 1,574.85; Solana 29.6% under at 59.78; XRP 31.2% under at 0.791; BNB 26.1% under at 463.86; Doge 31.3% under at 0.048; ADA 31.0% under at 0.124. The regime is decidedly bearish on trend. That said, momentum diverges from the decline. All seven majors show MACD above signal line, which means the most recent move has at least brief upward traction. RSI readings range from 40.7 (ADA) to 52.0 (Ethereum), clustered in the low-to-mid forties, suggesting fatigue without capitulation. Bitcoin's 47.3 and Ethereum's 52.0 sit near neutral, while Solana (45.0), XRP (44.9), Doge (43.5), and ADA (40.7) hint at weakness, yet none has broken below 35. The mismatch here is real: price action over the last month is down sharply (BTC down 18.5%, SOL down 15.6%, ADA down 14.4%), but intraday and week-to-week the motion is mixed, with BTC up 4.8% over seven days and ETH up 0.9%.",
+    "Leverage positioning carries crowded long exposure at modest cost. Long-to-short account ratios paint an aggressive crowd: Bitcoin shows 1.49 longs per short, Ethereum 1.86, Solana 3.07, Doge 3.25. These are well above parity; fresh longs dominate the books. Liquidations in the last one to ten hours have been predominantly long-side across the board, with Bitcoin liquidating 715k in longs versus zero shorts, Ethereum 433k longs versus 1k shorts, and Solana 1.1 million longs versus 7.5k shorts. This is classic squeeze behavior: longs get flushed on intraday reversal.",
+    "Fear and greed has plunged to 16, labeled Extreme Fear, sitting near the low end of the 30-day range of 5 to 19. The crowd is frightened. Yet ETF flows suggest institutional capital remains engaged. Bitcoin saw an inflow of 281.7 million dollars on 24 December, with the five-session net at 20.2 million inflow and only two consecutive days in the same direction; Ethereum saw 36.4 million on the day and 59.8 million over five sessions with just one same-direction day. These flows are present but not screaming conviction. Cumulative Bitcoin ETF flows stand at 49.1 billion dollars and Ethereum at 10.6 billion, so the year's structural bid from traditional finance is real. Stablecoin supply sits at 279 billion dollars, down only 0.7% over the last 30 days, indicating dry powder is still on the sidelines despite the panic gauge.",
+    "Whale flows paint a tension worth watching. Over the last 48 hours, 58.7 million dollars in Bitcoin moved onto Binance while 139.9 million in USDT moved onto Upbit. That is deposit-side pressure: whales are moving coins and cash to exchanges. Over a weekly view the picture shifts: the week ending December 12 saw 851 million dollars move onto exchanges, but the weeks ending December 19 and 26 saw 774 million and 568 million move off exchanges respectively. The weekly net has reversed direction twice in four weeks. This chop is consistent with sideways accumulation behavior: big holders are neither fleeing nor all-in, they are testing liquidity on both sides.",
+    "Bitcoin at 49,146 is 60.6% below its 12-month high of 124,740, Ethereum 66.4% down from 4,691, Solana 74.3% down from 232.63, ADA 85.8% down from 0.874. Each asset sits in its drawdown trough, yet realized volatility remains elevated: Bitcoin at 90.5% annualized, Doge at 92.2%, Solana at 85.1%. The 90-day range for Bitcoin spans from 43,042 to 86,490, so current price sits in the lower half but not at the bottom. Network fees on Bitcoin have compressed to 1 sat per byte, difficulty is retracting (down 1.2%, with 1,906 blocks to retarget), reflecting lower hash rate pressure."
   ]
 }

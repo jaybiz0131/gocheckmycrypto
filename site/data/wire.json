@@ -1,25 +1,31 @@
 {
  "what": "the day's ranked clusters, in the desk's own one line, sources counted and linked (Jack, 5 October 2026)",
  "what_a_wire_line_is": "Each line is the desk's own one-line summary of a story it ranked, with its sources counted and linked. It is not a story the desk wrote or checked; only the item with a badge was checked.",
- "ranked_utc": "2026-12-26T23:13:32Z",
- "ranked_et": "6:13 PM ET on Dec 26",
- "refreshed_utc": "2026-12-27T13:18:22Z",
- "refreshed_et": "8:18 AM ET on Dec 27",
- "refreshes": 1,
- "snapshot_stamp_utc": "2026-12-26T23:13:11Z",
+ "ranked_utc": "2026-12-27T23:13:30Z",
+ "ranked_et": "6:13 PM ET on Dec 27",
+ "refreshed_utc": "2026-12-27T23:13:30Z",
+ "refreshed_et": "6:13 PM ET on Dec 27",
+ "refreshes": 0,
+ "snapshot_stamp_utc": "2026-12-27T23:13:11Z",
  "items": [
   {
    "rank": 1,
-   "id": "c004",
-   "line": "North Korean hackers breached Binance executives' computers and accessed data from Tether and other crypto firms before a separate $6.3B theft, WSJ reports.",
+   "id": "c005",
+   "line": "UAE investor surrenders half-stake in Trump-backed World Liberty Financial amid congressional investigation.",
    "titles": [
-    "North Korean hackers breached two Binance executives\u2019 computers before separate group stole $6.3 billion: WSJ"
+    "North Korean hackers breached two Binance executives\u2019 computers before separate group stole $6.3 billion: WSJ",
+    "WSJ: North Korean Hackers Breached Binance Staff Computers"
    ],
-   "board_reading": "Stablecoin supply",
+   "board_reading": "Whale flows",
    "source_count": 2,
    "primary": false,
-   "standing": "single",
+   "standing": "corroborated",
    "links": [
+    {
+     "url": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+     "outlet": "theblock.co",
+     "primary": false
+    },
     {
      "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
      "outlet": "The Block",
@@ -33,76 +39,12 @@
    ],
    "reported_utc": "2026-12-26T19:09:56Z",
    "verdict": "VERIFIED",
-   "mark": "wire"
-  },
-  {
-   "rank": 3,
-   "id": "c052",
-   "line": "Lido operator Launchnodes halting $289M in Ethereum validator operations after security breach.",
-   "titles": [
-    "Lido operator Launchnodes to exit Ethereum validators following security breach"
-   ],
-   "board_reading": "Ether price",
-   "source_count": 2,
-   "primary": false,
-   "standing": "single",
-   "links": [
-    {
-     "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "outlet": "Cointelegraph",
-     "primary": false
-    },
-    {
-     "url": "https://thedefiant.io/news/security/lido-begins-launchnodes-validator-exits-after-breach",
-     "outlet": "The Defiant",
-     "primary": false
-    }
-   ],
-   "reported_utc": "2026-12-25T21:50:46Z",
-   "verdict": "VERIFIED",
-   "mark": "wire"
-  },
-  {
-   "rank": 6,
-   "id": "c081",
-   "line": "SBI Holdings launches Japan's first trust-based yen stablecoin on Ethereum Jan. 6, expanding institutional stablecoin infrastructure in Asia.",
-   "titles": [
-    "Ripple Partner SBI Sets Date for Landmark Yen Stablecoin Launch"
-   ],
-   "board_reading": "Stablecoin supply",
-   "source_count": 2,
-   "primary": false,
-   "standing": "single",
-   "links": [
-    {
-     "url": "https://u.today/ripple-partner-sbi-sets-date-for-landmark-yen-stablecoin-launch",
-     "outlet": "U.Today",
-     "primary": false
-    },
-    {
-     "url": "https://thedefiant.io/converge/tradfi-and-fintech/sbi-to-open-ethereum-transfers-for-yen-stablecoin-jpysc",
-     "outlet": "The Defiant",
-     "primary": false
-    },
-    {
-     "url": "https://thedefiant.io/news/tokens/variational-sets-jan-20-launch-for-var-token-on-arc",
-     "outlet": "The Defiant",
-     "primary": false
-    },
-    {
-     "url": "https://u.today/350ms-block-times-for-xrp-ledger-ripple-partner-lead-says-it-is-achievable",
-     "outlet": "U.Today",
-     "primary": false
-    }
-   ],
-   "reported_utc": "2026-12-25T19:16:26Z",
-   "verdict": "NEEDS-HUMAN-REVIEW",
-   "mark": "wire"
+   "mark": "checked"
   },
   {
    "rank": 2,
-   "id": "c005",
-   "line": "Coinbase lost $86M in a Christmas Day hack with on-chain patterns suggesting advance rehearsal, according to blockchain analysis.",
+   "id": "c006",
+   "line": "Coinbase suffered $86 million theft on Christmas Day, loss larger than prior quarter's operating income.",
    "titles": [
     "Coinbase loses $86 million, more than last quarter\u2019s operating income, to Christmas Day hack: onchain data"
    ],
@@ -122,11 +64,61 @@
    "mark": "wire"
   },
   {
-   "rank": 5,
-   "id": "c051",
-   "line": "EU's MiCA register deteriorating with broken white papers, duplicates, and missing firms; ESMA redesigning system for 2027.",
+   "rank": 3,
+   "id": "c005",
+   "line": "North Korean hackers breached Binance executives' computers; separate attack stole $6.3B affecting Binance, Tether and other crypto firms.",
    "titles": [
-    "EU\u2019s MiCA crypto register shows cracks 2 years after rollout"
+    "North Korean hackers breached two Binance executives\u2019 computers before separate group stole $6.3 billion: WSJ",
+    "WSJ: North Korean Hackers Breached Binance Staff Computers"
+   ],
+   "board_reading": "Stablecoin supply",
+   "source_count": 2,
+   "primary": false,
+   "standing": "corroborated",
+   "links": [
+    {
+     "url": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+     "outlet": "The Block",
+     "primary": false
+    },
+    {
+     "url": "https://thedefiant.io/news/hacks/wsj-north-korean-hackers-breached-binance-staff-computers",
+     "outlet": "The Defiant",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-12-26T19:09:56Z",
+   "verdict": "VERIFIED",
+   "mark": "checked"
+  },
+  {
+   "rank": 4,
+   "id": "c002",
+   "line": "Bitcoin mining difficulty fell 5.9%, marking 2026 as first down year ever as miner revenue hits all-time low.",
+   "titles": [
+    "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever"
+   ],
+   "board_reading": "Bitcoin price",
+   "source_count": 1,
+   "primary": false,
+   "standing": "single",
+   "links": [
+    {
+     "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880",
+     "outlet": "The Block",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-12-27T21:20:35Z",
+   "verdict": "VERIFIED",
+   "mark": "wire"
+  },
+  {
+   "rank": 5,
+   "id": "c056",
+   "line": "South Korea's central bank advances Project Hangang tokenized deposits trial to 500,000 participants in February, adding cross-wallet transfers.",
+   "titles": [
+    "Bank of Korea Sets February for Bigger Deposit Token Trial"
    ],
    "board_reading": "",
    "source_count": 1,
@@ -134,23 +126,48 @@
    "standing": "single",
    "links": [
     {
-     "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "outlet": "Cointelegraph",
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/bank-of-korea-sets-february-for-bigger-deposit-token-trial",
+     "outlet": "The Defiant",
      "primary": false
     }
    ],
-   "reported_utc": "2026-12-26T12:00:00Z",
-   "verdict": "VERIFIED",
+   "reported_utc": "2026-12-27T16:14:33Z",
+   "verdict": "NEEDS-HUMAN-REVIEW",
+   "mark": "wire"
+  },
+  {
+   "rank": 6,
+   "id": "c072",
+   "line": "SBI VC Trade opens Ethereum transfers for yen stablecoin JPYSC starting Jan. 6, with withdrawal screening.",
+   "titles": [
+    "SBI to Open Ethereum Transfers for Yen Stablecoin JPYSC"
+   ],
+   "board_reading": "Stablecoin supply",
+   "source_count": 1,
+   "primary": false,
+   "standing": "single",
+   "links": [
+    {
+     "url": "https://thedefiant.io/converge/tradfi-and-fintech/sbi-to-open-ethereum-transfers-for-yen-stablecoin-jpysc",
+     "outlet": "The Defiant",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-12-27T05:41:06Z",
+   "verdict": "NEEDS-HUMAN-REVIEW",
    "mark": "wire"
   }
  ],
- "checked": null,
- "dropped": [
-  {
-   "rank": 4,
-   "id": "c050",
-   "why": "the wire line runs 162 characters, over 160"
-  }
- ],
+ "checked": {
+  "id": "c005",
+  "rank": 1,
+  "says": "The Block reports, citing Wall Street Journal investigation, that North Korean hackers compromised computers of at least five Binance employees including two executives, with a separate North Korean group known as TraderTraitor stealing $6.3 billion on Oct. 29.",
+  "unconfirmed": "Whether the earlier hacks facilitated the October theft; the source states there is no evidence of this, though an FBI official suggested groups may have shared information.",
+  "badge": "Verified",
+  "standing": "corroborated",
+  "source": "https://www.theblock.co/news/business/2026-12-26-uae-spy-sheikh-gives-up-49-stakes-in-trump-backed-world-liberty-financial-and-its-proposed-bank-reports-457863",
+  "outlet": "theblock.co"
+ },
+ "dropped": [],
  "source_cuts": []
 }
