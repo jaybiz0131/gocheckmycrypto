@@ -1,9 +1,9 @@
 {
   "example": false,
   "generated": "2026-12-28",
-  "generated_utc": "2026-12-28T13:17:02Z",
+  "generated_utc": "2026-12-28T23:13:09Z",
   "window_hours": 72,
-  "txn_count": 4,
+  "txn_count": 2,
   "volatile": {
     "inflow_usd": 58738070,
     "outflow_usd": 0,
@@ -11,10 +11,10 @@
     "direction": "onto exchanges"
   },
   "stablecoins": {
-    "inflow_usd": 299835941,
-    "outflow_usd": 208461108,
-    "net_buying_power_usd": 91374833,
-    "net_usd": -91374833
+    "inflow_usd": 139896983,
+    "outflow_usd": 0,
+    "net_buying_power_usd": 139896983,
+    "net_usd": -139896983
   },
   "by_asset": [
     {
@@ -25,12 +25,6 @@
     }
   ],
   "by_exchange": [
-    {
-      "exchange": "Bitfinex",
-      "inflow_usd": 159938958,
-      "outflow_usd": 208461108,
-      "net_usd": 48522150
-    },
     {
       "exchange": "Upbit",
       "inflow_usd": 139896983,
@@ -45,13 +39,6 @@
     }
   ],
   "by_exchange_kind": [
-    {
-      "exchange": "Bitfinex",
-      "kind": "stablecoins",
-      "inflow_usd": 159938958,
-      "outflow_usd": 208461108,
-      "net_usd": 48522150
-    },
     {
       "exchange": "Upbit",
       "kind": "stablecoins",
@@ -68,18 +55,6 @@
     }
   ],
   "top_inflows": [
-    {
-      "symbol": "USDT",
-      "amount": 160000000.0,
-      "usd": 159938958.0,
-      "to": "Bitfinex",
-      "from": "Tether Treasury",
-      "blockchain": "ethereum",
-      "hash": "0xf4f2ba60a147515e7a1c39382a11a89744387bf137f91e7a22a81d866da83226",
-      "url": "",
-      "ts": 1798210115.0,
-      "stable": true
-    },
     {
       "symbol": "USDT",
       "amount": 140000000.0,
@@ -105,20 +80,7 @@
       "stable": false
     }
   ],
-  "top_outflows": [
-    {
-      "symbol": "USDT",
-      "amount": 208592000.0,
-      "usd": 208461108.0,
-      "to": "Tether Treasury",
-      "from": "Bitfinex",
-      "blockchain": "ethereum",
-      "hash": "0xb1ae1b571cd80bc1740bf0eb0acd5fbee20fb24aee2c69754d17ab085d9d056d",
-      "url": "",
-      "ts": 1798227551.0,
-      "stable": true
-    }
-  ],
+  "top_outflows": [],
   "set_apart": {
     "usd": 0,
     "count": 0,

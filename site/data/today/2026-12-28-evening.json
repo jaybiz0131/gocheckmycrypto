@@ -1,0 +1,143 @@
+{
+ "date_et": "2026-12-28",
+ "slot": "evening",
+ "published_utc": "2026-12-28T23:15:23Z",
+ "first_utc": "2026-12-28T23:15:23Z",
+ "direction": "up",
+ "direction_basis": "et_day",
+ "title": "Why is crypto up today? Monday, December 28, 2026",
+ "h1": "Why is crypto up today? Monday, December 28, 2026",
+ "stamp_label": "Evening Brief, 6:15 PM ET",
+ "composed_utc": "2026-12-28T23:16:13Z",
+ "board_stamp_et": "6:13 PM ET on Dec 28",
+ "answer": [
+  "On Monday, December 28, Bitcoin was up 0.80% since midnight ET, to $48,698.",
+  "Over the last 24 hours it was down 0.90%.",
+  "Ether was down 0.89% over the same 24 hours.",
+  "Among the Top 100, VVV gained 12.50% and STRK lost 10.35% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 48698,
+  "chg": -0.9,
+  "chg_day": 0.8
+ },
+ "eth": {
+  "price": 1559.96,
+  "chg": -0.89
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "chg": 12.5,
+   "slug": "vvv"
+  },
+  {
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "chg": 3.75,
+   "slug": "algo"
+  },
+  {
+   "symbol": "OKB",
+   "name": "OKB",
+   "chg": 3.23,
+   "slug": "okb"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "STRK",
+   "name": "Starknet",
+   "chg": -10.35,
+   "slug": "strk"
+  },
+  {
+   "symbol": "KAS",
+   "name": "Kaspa",
+   "chg": -5.18,
+   "slug": "kas"
+  },
+  {
+   "symbol": "LTC",
+   "name": "Litecoin",
+   "chg": -4.54,
+   "slug": "ltc"
+  }
+ ],
+ "reported": [
+  {
+   "line": "Lido moved $400M in ETH after a contractor breach; Launchnodes shut down affected systems as Lido estimates losses of 421 ETH in penalties and missed rewards.",
+   "time": "5:20 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "CoinDesk",
+     "url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns"
+    }
+   ]
+  },
+  {
+   "line": "Vietnam granted its first crypto exchange license to Sacom Crypto Asset Exchange (SCEX), marking a turning point for regulatory clarity in Southeast Asia.",
+   "time": "1:45 PM ET",
+   "source_count": 2,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936"
+    },
+    {
+     "outlet": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": 281.7,
+   "window": "one trading day, 24 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:13 PM ET on Dec 28",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 31679,
+   "shorts": 184207,
+   "window": "last 2 hours",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Dec 28",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0049,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Dec 28",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 13,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:13 PM ET on Dec 28",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}
