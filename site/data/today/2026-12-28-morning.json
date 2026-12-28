@@ -1,0 +1,114 @@
+{
+ "date_et": "2026-12-28",
+ "slot": "morning",
+ "published_utc": "2026-12-28T13:31:36Z",
+ "first_utc": "2026-12-28T13:31:36Z",
+ "direction": "flat",
+ "direction_basis": "et_day",
+ "title": "Crypto today: flat. Monday, December 28, 2026",
+ "h1": "Crypto today: flat. Monday, December 28, 2026",
+ "stamp_label": "Numbers as of 6:13 PM ET \u00b7 Morning Brief, 8:31 AM ET",
+ "composed_utc": "2026-12-28T13:31:38Z",
+ "board_stamp_et": "6:13 PM ET on Dec 27",
+ "answer": [
+  "On Monday, December 28, Bitcoin was flat since midnight ET, at $48,268, a change of -0.09%.",
+  "Over the last 24 hours it was down 3.12%.",
+  "Ether was down 3.60% over the same 24 hours.",
+  "Among the Top 100, OKB gained 1.88% and STRK lost 11.02% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 48268,
+  "chg": -3.12,
+  "chg_day": -0.09
+ },
+ "eth": {
+  "price": 1535.79,
+  "chg": -3.6
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "OKB",
+   "name": "OKB",
+   "chg": 1.88,
+   "slug": "okb"
+  },
+  {
+   "symbol": "SKY",
+   "name": "Sky",
+   "chg": 1.38,
+   "slug": "sky"
+  },
+  {
+   "symbol": "LEO",
+   "name": "LEO Token",
+   "chg": 0.85,
+   "slug": "leo"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "STRK",
+   "name": "Starknet",
+   "chg": -11.02,
+   "slug": "strk"
+  },
+  {
+   "symbol": "KAS",
+   "name": "Kaspa",
+   "chg": -9.33,
+   "slug": "kas"
+  },
+  {
+   "symbol": "ARB",
+   "name": "Arbitrum",
+   "chg": -8.78,
+   "slug": "arb"
+  }
+ ],
+ "reported": [],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": 281.7,
+   "window": "one trading day, 24 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:13 PM ET on Dec 27",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 374924,
+   "shorts": 180711,
+   "window": "last 5 hours",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Dec 27",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": -0.001,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Dec 27",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 13,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:13 PM ET on Dec 27",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Evening Brief, tonight at 6:08 PM ET",
+ "corrections": []
+}
