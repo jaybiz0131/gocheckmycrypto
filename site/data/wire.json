@@ -1,20 +1,20 @@
 {
  "what": "the day's ranked clusters, in the desk's own one line, sources counted and linked (Jack, 5 October 2026)",
  "what_a_wire_line_is": "Each line is the desk's own one-line summary of a story it ranked, with its sources counted and linked. It is not a story the desk wrote or checked; only the item with a badge was checked.",
- "ranked_utc": "2026-12-28T23:13:29Z",
- "ranked_et": "6:13 PM ET on Dec 28",
- "refreshed_utc": "2026-12-29T13:19:37Z",
- "refreshed_et": "8:19 AM ET on Dec 29",
- "refreshes": 1,
- "snapshot_stamp_utc": "2026-12-28T23:13:09Z",
+ "ranked_utc": "2026-12-29T23:15:04Z",
+ "ranked_et": "6:15 PM ET on Dec 29",
+ "refreshed_utc": "2026-12-29T23:15:04Z",
+ "refreshed_et": "6:15 PM ET on Dec 29",
+ "refreshes": 0,
+ "snapshot_stamp_utc": "2026-12-29T23:14:41Z",
  "items": [
   {
-   "rank": 3,
-   "id": "c009",
-   "line": "Vietnam granted its first crypto exchange license to Sacom Crypto Asset Exchange (SCEX), marking a turning point for regulatory clarity in Southeast Asia.",
+   "rank": 4,
+   "id": "c014",
+   "line": "Vietnam granted its first crypto exchange license to SCEX, establishing a regulated market framework after a six-month transition period for domestic investors.",
    "titles": [
     "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
-    "Vietnam grants first crypto exchange license to SCEX"
+    "Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline"
    ],
    "board_reading": "Whale flows",
    "source_count": 2,
@@ -27,43 +27,21 @@
      "primary": false
     },
     {
-     "url": "https://cointelegraph.com/news/vietnam-first-crypto-exchange-license-scex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "outlet": "Cointelegraph",
+     "url": "https://bitcoinmagazine.com/news/vietnam-grants-scex-its-first-crypto-exchange-license-as-domestic-investors-face-six-month-deadline",
+     "outlet": "Bitcoin Magazine",
      "primary": false
     }
    ],
    "reported_utc": "2026-12-28T18:45:16Z",
    "verdict": "VERIFIED",
    "mark": "checked"
-  },
-  {
-   "rank": 1,
-   "id": "c001",
-   "line": "Lido moved $400M in ETH after a contractor breach; Launchnodes shut down affected systems as Lido estimates losses of 421 ETH in penalties and missed rewards.",
-   "titles": [
-    "Lido moves $400 million in ether after contractor breach cuts staking returns"
-   ],
-   "board_reading": "Ether price",
-   "source_count": 1,
-   "primary": false,
-   "standing": "single",
-   "links": [
-    {
-     "url": "https://www.coindesk.com/markets/2026/12/28/lido-moves-usd400-million-in-ether-after-contractor-breach-cuts-staking-returns",
-     "outlet": "CoinDesk",
-     "primary": false
-    }
-   ],
-   "reported_utc": "2026-12-28T10:20:49Z",
-   "verdict": "NEEDS-HUMAN-REVIEW",
-   "mark": "wire"
   }
  ],
  "checked": {
-  "id": "c009",
-  "rank": 3,
-  "says": "The Block reports Vietnam licensed SCEX as its first cryptocurrency exchange, with the company announcing the approval on Monday following the country's formal regulatory framework that took effect in January 2026.",
-  "unconfirmed": "Cointelegraph notes SCEX has not announced a trading launch date; the full scope of SCEX's operational readiness is unclear.",
+  "id": "c014",
+  "rank": 4,
+  "says": "The Block reports Vietnam has licensed Sacom Crypto Asset Exchange (SCEX) as the country's first cryptocurrency exchange, with approval granted by the State Securities Commission on Dec. 24, 2026.",
+  "unconfirmed": "The initial trading lineup of 16 assets and the Jan. 5, 2027 service launch date rest primarily on Bitcoin Magazine's reporting; The Block article excerpt does not provide those operational details.",
   "badge": "Verified",
   "standing": "corroborated",
   "source": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
@@ -71,24 +49,29 @@
  },
  "dropped": [
   {
-   "rank": 2,
+   "rank": 1,
    "id": "c002",
-   "why": "the wire line runs 189 characters, over 160"
+   "why": "the wire line runs 165 characters, over 160"
   },
   {
-   "rank": 4,
-   "id": "c006",
-   "why": "the wire line runs 166 characters, over 160"
+   "rank": 2,
+   "id": "c000",
+   "why": "the wire line runs 199 characters, over 160"
+  },
+  {
+   "rank": 3,
+   "id": "c031",
+   "why": "the wire line runs 195 characters, over 160"
   },
   {
    "rank": 5,
-   "id": "c011",
-   "why": "the wire line runs 184 characters, over 160"
+   "id": "c013",
+   "why": "the wire line runs 161 characters, over 160"
   },
   {
    "rank": 6,
-   "id": "c028",
-   "why": "the wire line runs 168 characters, over 160"
+   "id": "c010",
+   "why": "the wire line runs 163 characters, over 160"
   }
  ],
  "source_cuts": []

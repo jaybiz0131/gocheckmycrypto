@@ -1,0 +1,114 @@
+{
+ "date_et": "2026-12-29",
+ "slot": "evening",
+ "published_utc": "2026-12-29T23:16:53Z",
+ "first_utc": "2026-12-29T23:16:53Z",
+ "direction": "down",
+ "direction_basis": "et_day",
+ "title": "Why is crypto down today? Tuesday, December 29, 2026",
+ "h1": "Why is crypto down today? Tuesday, December 29, 2026",
+ "stamp_label": "Evening Brief, 6:16 PM ET",
+ "composed_utc": "2026-12-29T23:17:48Z",
+ "board_stamp_et": "6:14 PM ET on Dec 29",
+ "answer": [
+  "Crypto entered year-end in extreme fear (the Fear & Greed Index at 12), with Bitcoin down 1.19% on Tuesday but up 8.88% week-to-date, while spot Bitcoin ETF inflows of $147.8M on the day show some institutional demand persists.",
+  "The desk's Whale Watch board shows $179M in assets moved onto exchanges this week, a reversal from the prior two weeks' outflow trend, as ethereum in particular moved in size onto venues.",
+  "Equities closed lower Tuesday (S&P 500 down 0.34%), with the 10-year yield at 5.06%, as the Fed's rate holds at 4.00%-4.25%.",
+  "The coming week brings the jobs report on Friday, January 8, the inflation report on Wednesday, January 13, and the Fed's next rate decision on Wednesday, January 27."
+ ],
+ "answer_by": "evening",
+ "fallback": false,
+ "btc": {
+  "price": 48130,
+  "chg": -1.19,
+  "chg_day": -2.06
+ },
+ "eth": {
+  "price": 1537.58,
+  "chg": -1.49
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "STRK",
+   "name": "Starknet",
+   "chg": 9.17,
+   "slug": "strk"
+  },
+  {
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "chg": 7.57,
+   "slug": "zec"
+  },
+  {
+   "symbol": "\u5e01\u5b89\u4eba\u751f",
+   "name": "\u5e01\u5b89\u4eba\u751f (BinanceLife)",
+   "chg": 7.08,
+   "slug": "story"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "LIT",
+   "name": "Lighter",
+   "chg": -13.89,
+   "slug": "lit"
+  },
+  {
+   "symbol": "HYPE",
+   "name": "Hyperliquid",
+   "chg": -5.19,
+   "slug": "hype"
+  },
+  {
+   "symbol": "SKY",
+   "name": "Sky",
+   "chg": -4.77,
+   "slug": "sky"
+  }
+ ],
+ "reported": [],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": 147.8,
+   "window": "one trading day, 28 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:14 PM ET on Dec 29",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 214853,
+   "shorts": 850971,
+   "window": "last 4 hours",
+   "source": "OKX",
+   "stamp": "6:14 PM ET on Dec 29",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0074,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:14 PM ET on Dec 29",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 12,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:14 PM ET on Dec 29",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}
