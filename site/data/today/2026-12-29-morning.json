@@ -1,0 +1,114 @@
+{
+ "date_et": "2026-12-29",
+ "slot": "morning",
+ "published_utc": "2026-12-29T13:19:37Z",
+ "first_utc": "2026-12-29T13:19:37Z",
+ "direction": "down",
+ "direction_basis": "et_day",
+ "title": "Why is crypto down today? Tuesday, December 29, 2026",
+ "h1": "Why is crypto down today? Tuesday, December 29, 2026",
+ "stamp_label": "Morning Brief, 8:19 AM ET",
+ "composed_utc": "2026-12-29T13:19:39Z",
+ "board_stamp_et": "8:17 AM ET on Dec 29",
+ "answer": [
+  "On Tuesday, December 29, Bitcoin was down 1.75% since midnight ET, to $48,283.",
+  "Over the last 24 hours it was down 0.01%.",
+  "Ether was up 0.80% over the same 24 hours.",
+  "Among the Top 100, VVV gained 19.38% and SKY lost 3.12% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 48283,
+  "chg": -0.01,
+  "chg_day": -1.75
+ },
+ "eth": {
+  "price": 1548.33,
+  "chg": 0.8
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "chg": 19.38,
+   "slug": "vvv"
+  },
+  {
+   "symbol": "PUMP",
+   "name": "Pump.fun",
+   "chg": 11.01,
+   "slug": "pump"
+  },
+  {
+   "symbol": "CC",
+   "name": "Canton",
+   "chg": 10.49,
+   "slug": "cc"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "SKY",
+   "name": "Sky",
+   "chg": -3.12,
+   "slug": "sky"
+  },
+  {
+   "symbol": "LIT",
+   "name": "Lighter",
+   "chg": -2.96,
+   "slug": "lit"
+  },
+  {
+   "symbol": "DOGE",
+   "name": "Dogecoin",
+   "chg": -1.71,
+   "slug": "doge"
+  }
+ ],
+ "reported": [],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": 147.8,
+   "window": "one trading day, 28 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "8:17 AM ET on Dec 29",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 447434,
+   "shorts": 0,
+   "window": "last 3 hours",
+   "source": "OKX",
+   "stamp": "8:17 AM ET on Dec 29",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0031,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "8:17 AM ET on Dec 29",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 12,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "8:17 AM ET on Dec 29",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Evening Brief, tonight at 6:08 PM ET",
+ "corrections": []
+}
