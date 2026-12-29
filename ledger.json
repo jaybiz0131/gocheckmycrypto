@@ -6175,6 +6175,56 @@
    "wf": "Crypto Cronkite daily brief",
    "wrap": "synthesis",
    "wrap_repairs": 1
+  },
+  {
+   "breaking": false,
+   "cap_usd": 1.5,
+   "chartmaster_calls": 2,
+   "chartmaster_published": true,
+   "chartmaster_tokens": 14013,
+   "chartmaster_usd": 0.0249,
+   "coingecko_429": 0,
+   "coingecko_calls": 2,
+   "cron": "",
+   "edition_published": true,
+   "ev": "workflow_dispatch",
+   "guard": "true",
+   "outcome": "ran",
+   "path": "wire",
+   "pinged": false,
+   "pushed": true,
+   "run": "52634169549",
+   "slot": "evening-brief",
+   "slot_day": "2026-12-29",
+   "stage_tokens": {
+    "editor": 43197,
+    "verifier": 11965
+   },
+   "stage_usd": {
+    "editor": 0.0507,
+    "verifier": 0.0205
+   },
+   "stages_absent": [
+    "3.5-researcher",
+    "4-writer",
+    "4.5-approver",
+    "5-digest"
+   ],
+   "t": "2026-12-29T23:23:32Z",
+   "tokens": 55162,
+   "twins_drops": 1,
+   "twins_log": [
+    {
+     "k": "wrong",
+     "s": "the narrative line",
+     "t": "Bitcoin drifting lower on extreme fear readings and contested near-term direction, as exchange inflows reverse prior outflows and equities slip toward year-end.",
+     "why": "'outflows' about whale net in our text while the snapshot reads whale net -178,627,528 USD"
+    }
+   ],
+   "twins_unparsed": 0,
+   "usd": 0.0712,
+   "wf": "Crypto Cronkite daily brief",
+   "wrap": "synthesis"
   }
  ],
  "since": "2026-09-16T16:27Z"
