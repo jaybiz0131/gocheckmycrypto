@@ -1,92 +1,124 @@
 {
  "what": "the day's ranked clusters, in the desk's own one line, sources counted and linked (Jack, 5 October 2026)",
  "what_a_wire_line_is": "Each line is the desk's own one-line summary of a story it ranked, with its sources counted and linked. It is not a story the desk wrote or checked; only the item with a badge was checked.",
- "ranked_utc": "2026-12-29T23:15:04Z",
- "ranked_et": "6:15 PM ET on Dec 29",
- "refreshed_utc": "2026-12-30T13:20:32Z",
- "refreshed_et": "8:20 AM ET on Dec 30",
- "refreshes": 1,
- "snapshot_stamp_utc": "2026-12-29T23:14:41Z",
+ "ranked_utc": "2026-12-30T23:14:44Z",
+ "ranked_et": "6:14 PM ET on Dec 30",
+ "refreshed_utc": "2026-12-30T23:14:44Z",
+ "refreshed_et": "6:14 PM ET on Dec 30",
+ "refreshes": 0,
+ "snapshot_stamp_utc": "2026-12-30T23:14:23Z",
  "items": [
   {
-   "rank": 4,
-   "id": "c014",
-   "line": "Vietnam granted its first crypto exchange license to SCEX, establishing a regulated market framework after a six-month transition period for domestic investors.",
+   "rank": 1,
+   "id": "c003",
+   "line": "Coinbase disclosed $87.5M loss on Christmas from Solana deposit-processing bug exploited over months by attacker; no customer funds taken.",
    "titles": [
-    "Vietnam grants SCEX its first crypto exchange license as regulated market takes shape",
-    "Vietnam Grants SCEX Its First Crypto Exchange License as Domestic Investors Face Six-Month Deadline"
+    "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
+    "Coinbase Confirms Christmas Day Hack Cost It $87.5 Million, Blames It on Solana Deposit Bug in Its Software",
+    "Coinbase confirms $87.5M loss from Christmas Day exploit"
    ],
    "board_reading": "Whale flows",
-   "source_count": 4,
+   "source_count": 3,
    "primary": false,
    "standing": "corroborated",
    "links": [
     {
-     "url": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
-     "outlet": "The Block",
+     "url": "https://www.coindesk.com/business/2026/12/30/coinbase-says-solana-deposit-bug-behind-usd87-5-million-hack-of-corporate-funds",
+     "outlet": "CoinDesk",
      "primary": false
     },
     {
-     "url": "https://bitcoinmagazine.com/news/vietnam-grants-scex-its-first-crypto-exchange-license-as-domestic-investors-face-six-month-deadline",
-     "outlet": "Bitcoin Magazine",
+     "url": "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
+     "outlet": "Decrypt",
      "primary": false
     },
     {
-     "url": "https://thedefiant.io/converge/tradfi-and-fintech/vietnam-s-first-licensed-crypto-exchange-to-open-jan-5",
-     "outlet": "The Defiant",
-     "primary": false
-    },
-    {
-     "url": "https://thedefiant.io/converge/regulation/vietnam-signs-oversight-pact-for-its-crypto-market-pilot",
-     "outlet": "The Defiant",
-     "primary": false
-    },
-    {
-     "url": "https://u.today/ripple-ally-sbi-holdings-to-reward-its-investors-with-xrp",
-     "outlet": "U.Today",
+     "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "outlet": "Cointelegraph",
      "primary": false
     }
    ],
-   "reported_utc": "2026-12-28T18:45:16Z",
+   "reported_utc": "2026-12-30T15:11:40Z",
    "verdict": "VERIFIED",
-   "mark": "checked"
-  }
- ],
- "checked": {
-  "id": "c014",
-  "rank": 4,
-  "says": "The Block reports Vietnam has licensed Sacom Crypto Asset Exchange (SCEX) as the country's first cryptocurrency exchange, with approval granted by the State Securities Commission on Dec. 24, 2026.",
-  "unconfirmed": "The initial trading lineup of 16 assets and the Jan. 5, 2027 service launch date rest primarily on Bitcoin Magazine's reporting; The Block article excerpt does not provide those operational details.",
-  "badge": "Verified",
-  "standing": "corroborated",
-  "source": "https://www.theblock.co/news/regulation/2026-12-28-vietnam-grants-scex-first-crypto-exchange-license-regulated-market-takes-shape-457936",
-  "outlet": "The Block"
- },
- "dropped": [
-  {
-   "rank": 1,
-   "id": "c002",
-   "why": "the wire line runs 165 characters, over 160"
-  },
-  {
-   "rank": 2,
-   "id": "c000",
-   "why": "the wire line runs 199 characters, over 160"
+   "mark": "wire"
   },
   {
    "rank": 3,
-   "id": "c031",
-   "why": "the wire line runs 195 characters, over 160"
+   "id": "c005",
+   "line": "Bittensor co-founder Const pledged to reimburse users after roughly $36M in TAO was stolen and moved across blockchains; network block production halted.",
+   "titles": [
+    "Bittensor founder pledges to repay users after reported $36 million TAO hack",
+    "Bittensor co-founder pledges to repay users after $39M hack"
+   ],
+   "board_reading": "",
+   "source_count": 2,
+   "primary": false,
+   "standing": "corroborated",
+   "links": [
+    {
+     "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+     "outlet": "CoinDesk",
+     "primary": false
+    },
+    {
+     "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "outlet": "Cointelegraph",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-12-30T13:01:01Z",
+   "verdict": "NEEDS-HUMAN-REVIEW",
+   "mark": "wire"
   },
   {
    "rank": 5,
-   "id": "c013",
-   "why": "the wire line runs 161 characters, over 160"
+   "id": "c002",
+   "line": "New York seeks federal certification that its stablecoin issuer guidance meets GENIUS Act standards ahead of Jan. 18 federal rollout deadline.",
+   "titles": [
+    "New York says new stablecoin regime meets GENIUS Act standards"
+   ],
+   "board_reading": "Stablecoin supply",
+   "source_count": 3,
+   "primary": false,
+   "standing": "corroborated",
+   "links": [
+    {
+     "url": "https://www.coindesk.com/policy/2026/12/30/new-york-says-new-stablecoin-regime-meets-genius-act-standards",
+     "outlet": "CoinDesk",
+     "primary": false
+    },
+    {
+     "url": "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052",
+     "outlet": "theblock.co",
+     "primary": false
+    },
+    {
+     "url": "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "outlet": "cointelegraph.com",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-12-30T16:47:55Z",
+   "verdict": "VERIFIED",
+   "mark": "wire"
+  }
+ ],
+ "checked": null,
+ "dropped": [
+  {
+   "rank": 2,
+   "id": "c001",
+   "why": "the wire line runs 171 characters, over 160"
+  },
+  {
+   "rank": 4,
+   "id": "c007",
+   "why": "the wire line runs 168 characters, over 160"
   },
   {
    "rank": 6,
    "id": "c010",
-   "why": "the wire line runs 163 characters, over 160"
+   "why": "the wire line runs 162 characters, over 160"
   }
  ],
  "source_cuts": []
