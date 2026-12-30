@@ -1,0 +1,114 @@
+{
+ "date_et": "2026-12-30",
+ "slot": "morning",
+ "published_utc": "2026-12-30T13:20:33Z",
+ "first_utc": "2026-12-30T13:20:33Z",
+ "direction": "up",
+ "direction_basis": "et_day",
+ "title": "Why is crypto up today? Wednesday, December 30, 2026",
+ "h1": "Why is crypto up today? Wednesday, December 30, 2026",
+ "stamp_label": "Morning Brief, 8:20 AM ET",
+ "composed_utc": "2026-12-30T13:20:35Z",
+ "board_stamp_et": "8:18 AM ET on Dec 30",
+ "answer": [
+  "On Wednesday, December 30, Bitcoin was up 1.39% since midnight ET, to $48,565.",
+  "Over the last 24 hours it was up 0.64%.",
+  "Ether was up 1.64% over the same 24 hours.",
+  "Among the Top 100, STRK gained 19.48% and TAO lost 13.36% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 48565,
+  "chg": 0.64,
+  "chg_day": 1.39
+ },
+ "eth": {
+  "price": 1574.39,
+  "chg": 1.64
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "STRK",
+   "name": "Starknet",
+   "chg": 19.48,
+   "slug": "strk"
+  },
+  {
+   "symbol": "ZEC",
+   "name": "Zcash",
+   "chg": 16.03,
+   "slug": "zec"
+  },
+  {
+   "symbol": "NEAR",
+   "name": "NEAR Protocol",
+   "chg": 9.84,
+   "slug": "near"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "TAO",
+   "name": "Bittensor",
+   "chg": -13.36,
+   "slug": "tao"
+  },
+  {
+   "symbol": "LIT",
+   "name": "Lighter",
+   "chg": -10.8,
+   "slug": "lit"
+  },
+  {
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "chg": -5.93,
+   "slug": "vvv"
+  }
+ ],
+ "reported": [],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -12.7,
+   "window": "one trading day, 29 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "8:18 AM ET on Dec 30",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 417808,
+   "shorts": 420409,
+   "window": "last 4 hours",
+   "source": "OKX",
+   "stamp": "8:18 AM ET on Dec 30",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": 0.0023,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "8:18 AM ET on Dec 30",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 10,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "8:18 AM ET on Dec 30",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Evening Brief, tonight at 6:08 PM ET",
+ "corrections": []
+}

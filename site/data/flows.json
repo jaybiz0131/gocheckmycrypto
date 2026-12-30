@@ -1,42 +1,30 @@
 {
   "example": false,
-  "generated": "2026-12-29",
-  "generated_utc": "2026-12-29T23:14:41Z",
+  "generated": "2026-12-30",
+  "generated_utc": "2026-12-30T13:18:53Z",
   "window_hours": 48,
-  "txn_count": 11,
+  "txn_count": 6,
   "volatile": {
-    "inflow_usd": 442197707,
-    "outflow_usd": 263570179,
-    "net_usd": -178627528,
-    "direction": "onto exchanges"
+    "inflow_usd": 96282595,
+    "outflow_usd": 148391749,
+    "net_usd": 52109154,
+    "direction": "off exchanges"
   },
   "stablecoins": {
-    "inflow_usd": 699548123,
+    "inflow_usd": 499685123,
     "outflow_usd": 109957099,
-    "net_buying_power_usd": 589591024,
-    "net_usd": -589591024
+    "net_buying_power_usd": 389728024,
+    "net_usd": -389728024
   },
   "by_asset": [
     {
-      "symbol": "ETH",
-      "inflow_usd": 345915112,
-      "outflow_usd": 0,
-      "net_usd": -345915112
-    },
-    {
       "symbol": "BTC",
       "inflow_usd": 96282595,
-      "outflow_usd": 263570179,
-      "net_usd": 167287584
+      "outflow_usd": 148391749,
+      "net_usd": 52109154
     }
   ],
   "by_exchange": [
-    {
-      "exchange": "Binance",
-      "inflow_usd": 745740212,
-      "outflow_usd": 53632174,
-      "net_usd": -692108038
-    },
     {
       "exchange": "Coinbase",
       "inflow_usd": 236134304,
@@ -50,27 +38,13 @@
       "net_usd": -49914215
     },
     {
-      "exchange": "OKX",
-      "inflow_usd": 0,
-      "outflow_usd": 61546256,
-      "net_usd": 61546256
+      "exchange": "Binance",
+      "inflow_usd": 199962100,
+      "outflow_usd": 0,
+      "net_usd": -199962100
     }
   ],
   "by_exchange_kind": [
-    {
-      "exchange": "Binance",
-      "kind": "stablecoins",
-      "inflow_usd": 399825100,
-      "outflow_usd": 0,
-      "net_usd": -399825100
-    },
-    {
-      "exchange": "Binance",
-      "kind": "volatile",
-      "inflow_usd": 345915112,
-      "outflow_usd": 53632174,
-      "net_usd": -292282938
-    },
     {
       "exchange": "Bitfinex",
       "kind": "stablecoins",
@@ -86,18 +60,18 @@
       "net_usd": 52109154
     },
     {
+      "exchange": "Binance",
+      "kind": "stablecoins",
+      "inflow_usd": 199962100,
+      "outflow_usd": 0,
+      "net_usd": -199962100
+    },
+    {
       "exchange": "Coinbase",
       "kind": "stablecoins",
       "inflow_usd": 139851709,
       "outflow_usd": 0,
       "net_usd": -139851709
-    },
-    {
-      "exchange": "OKX",
-      "kind": "volatile",
-      "inflow_usd": 0,
-      "outflow_usd": 61546256,
-      "net_usd": 61546256
     }
   ],
   "top_inflows": [
@@ -115,30 +89,6 @@
     },
     {
       "symbol": "USDT",
-      "amount": 200000000.0,
-      "usd": 199863000.0,
-      "to": "Binance",
-      "from": "Tether Treasury",
-      "blockchain": "ethereum",
-      "hash": "0xfc00436afe348ac66ff0f5294b349933cebf4cae17ce672f23dd5f46c854a72c",
-      "url": "",
-      "ts": 1798456895.0,
-      "stable": true
-    },
-    {
-      "symbol": "ETH",
-      "amount": 125350.0,
-      "usd": 192413842.0,
-      "to": "Binance",
-      "from": "Unknown wallet",
-      "blockchain": "ethereum",
-      "hash": "0x1351149fb3a705fd0d035f72f72aa000eb199fd04f01fc22410a9392576b6039",
-      "url": "",
-      "ts": 1798462703.0,
-      "stable": false
-    },
-    {
-      "symbol": "USDT",
       "amount": 160000000.0,
       "usd": 159871314.0,
       "to": "Bitfinex",
@@ -148,18 +98,6 @@
       "url": "",
       "ts": 1798563551.0,
       "stable": true
-    },
-    {
-      "symbol": "ETH",
-      "amount": 100000.0,
-      "usd": 153501270.0,
-      "to": "Binance",
-      "from": "Unknown wallet",
-      "blockchain": "ethereum",
-      "hash": "0x641abe06a7396d1d4924368e13988be1eaa90f99c732ad97f546a4bccc3a5744",
-      "url": "",
-      "ts": 1798462679.0,
-      "stable": false
     },
     {
       "symbol": "USDC",
@@ -210,30 +148,6 @@
       "url": "",
       "ts": 1798563204.0,
       "stable": true
-    },
-    {
-      "symbol": "BTC",
-      "amount": 1279.0,
-      "usd": 61546256.0,
-      "to": "Unknown wallet",
-      "from": "OKX",
-      "blockchain": "bitcoin",
-      "hash": "e8713d90a8818d30e8e505731075fb9ee3e14eba0326b0d674f5345b7259fcea",
-      "url": "",
-      "ts": 1798446428.0,
-      "stable": false
-    },
-    {
-      "symbol": "BTC",
-      "amount": 1119.0,
-      "usd": 53632174.0,
-      "to": "ceffu",
-      "from": "Binance",
-      "blockchain": "bitcoin",
-      "hash": "00fc7d5af49f0dd49d655a491108097c8806a1a6163236fc040710139a4a9d8e",
-      "url": "",
-      "ts": 1798443688.0,
-      "stable": false
     }
   ],
   "set_apart": {

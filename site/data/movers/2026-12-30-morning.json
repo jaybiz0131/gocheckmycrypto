@@ -1,0 +1,151 @@
+{
+ "what": "Big movers, checked: the gate on the Board's top 100 (AUDIT.md 3.1 and 3.2), and for each coin past it the evidence by 9.2's rules with the coin's own candidates. Measured by code.",
+ "window": {
+  "start_utc": "2026-12-29T13:18:53Z",
+  "end_utc": "2026-12-30T13:18:53Z",
+  "hours": 24
+ },
+ "made_utc": "2026-12-30T13:21:14Z",
+ "gate": {
+  "rule": {
+   "version": "2026-10-19",
+   "source": "AUDIT.md section 3.1, the row 'Any top-100 coin', and section 3.2",
+   "move_min_pct": 10.0,
+   "vol_multiple_min": 2.5,
+   "excess_min_pts": 6.0,
+   "history_days": 30,
+   "per_slot": 8,
+   "per_day": 10
+  },
+  "board_utc": "2026-12-30T13:18:53Z",
+  "before_day": "2026-12-29",
+  "btc_24h_pct": 0.64,
+  "passed": [],
+  "over_cap": [],
+  "failed": [
+   {
+    "sym": "STRK",
+    "name": "Starknet",
+    "gecko_id": "starknet",
+    "rank": 90,
+    "pos": 70,
+    "move_pct": 19.48,
+    "vol_pct": 21.22,
+    "multiple": 0.92,
+    "beta": -1.121,
+    "btc_pct": 0.64,
+    "predicted_pct": -0.72,
+    "excess_pts": 20.2,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-27",
+     "through": "2026-12-27"
+    }
+   },
+   {
+    "sym": "LIT",
+    "name": "Lighter",
+    "gecko_id": "lighter",
+    "rank": 89,
+    "pos": 69,
+    "move_pct": -10.8,
+    "vol_pct": 6.26,
+    "multiple": 1.73,
+    "beta": 0.725,
+    "btc_pct": 0.64,
+    "predicted_pct": 0.46,
+    "excess_pts": -11.26,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-28",
+     "through": "2026-12-28"
+    }
+   },
+   {
+    "sym": "VVV",
+    "name": "Venice Token",
+    "gecko_id": "venice-token",
+    "rank": 42,
+    "pos": 35,
+    "move_pct": -5.93,
+    "vol_pct": 5.57,
+    "multiple": 1.06,
+    "beta": 0.349,
+    "btc_pct": 0.64,
+    "predicted_pct": 0.22,
+    "excess_pts": -6.15,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-27",
+     "through": "2026-12-27"
+    }
+   }
+  ],
+  "left_out": [
+   {
+    "sym": "ZEC",
+    "name": "Zcash",
+    "gecko_id": "zcash",
+    "rank": 10,
+    "pos": 9,
+    "move_pct": 16.03,
+    "why": "the stored closes end 2026-12-21, more than two days before 2026-12-29"
+   },
+   {
+    "sym": "TAO",
+    "name": "Bittensor",
+    "gecko_id": "bittensor",
+    "rank": 44,
+    "pos": 37,
+    "move_pct": -13.36,
+    "why": "the desk holds no stored daily closes for it"
+   },
+   {
+    "sym": "DASH",
+    "name": "Dash",
+    "gecko_id": "dash",
+    "rank": 101,
+    "pos": 78,
+    "move_pct": 15.54,
+    "why": "the stored closes end 2026-12-02, more than two days before 2026-12-29"
+   }
+  ],
+  "own_card": [],
+  "log": [
+   "movers: left out ZEC +16.03%: the stored closes end 2026-12-21, more than two days before 2026-12-29; never estimated",
+   "movers: left out TAO -13.36%: the desk holds no stored daily closes for it; never estimated",
+   "movers: left out DASH +15.54%: the stored closes end 2026-12-02, more than two days before 2026-12-29; never estimated",
+   "movers: 3 coin(s) passed one leg and failed another (the per-coin log ran through 2026-11-02)",
+   "movers: no top-100 coin passed the gate (8 measured, 3 left out for history)"
+  ],
+  "crash": {
+   "day": false,
+   "why": [],
+   "btc_pct": 0.64,
+   "market_pct": 0.73,
+   "past_move": 5,
+   "measured_past_move": 2,
+   "with_market": 0
+  },
+  "used_today": 0
+ },
+ "coins": {},
+ "shared": {},
+ "date_et": "2026-12-30",
+ "slot": "morning"
+}
