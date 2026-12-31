@@ -6268,6 +6268,54 @@
    "wf": "Crypto Cronkite daily brief",
    "wrap": "synthesis",
    "wrap_repairs": 1
+  },
+  {
+   "breaking": true,
+   "cap_usd": 1.5,
+   "chartmaster_calls": 2,
+   "chartmaster_published": true,
+   "chartmaster_tokens": 13166,
+   "chartmaster_usd": 0.0229,
+   "coingecko_429": 0,
+   "coingecko_calls": 9,
+   "cron": "",
+   "ev": "workflow_dispatch",
+   "guard": "true",
+   "outcome": "ran",
+   "path": "story",
+   "pinged": false,
+   "pushed": true,
+   "run": "52879093545",
+   "stage_tokens": {
+    "approver": 24006,
+    "editor": 45465,
+    "researcher": 26241,
+    "verifier": 11483,
+    "writer": 55043
+   },
+   "stage_usd": {
+    "approver": 0.0342,
+    "editor": 0.0532,
+    "researcher": 0.0795,
+    "verifier": 0.0182,
+    "writer": 0.0916
+   },
+   "stages_absent": [],
+   "t": "2026-12-31T01:53:33Z",
+   "tokens": 162238,
+   "twins_drops": 1,
+   "twins_log": [
+    {
+     "k": "wrong",
+     "s": "the daily answer (lifted)",
+     "t": "Crypto entered the final day of the year trading in extreme fear, with Bitcoin down nearly down 20% this month and all major assets beneath their 200-day moving averages despite modest daily gains Wednesday.",
+     "why": "BTC -20.00% on the month in our text against the snapshot series' -16.10%"
+    }
+   ],
+   "twins_unparsed": 0,
+   "usd": 0.2766,
+   "wf": "Breaking-news watcher",
+   "wrap": "synthesis"
   }
  ],
  "since": "2026-09-16T16:27Z"
