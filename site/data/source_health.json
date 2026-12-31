@@ -1,5 +1,5 @@
 {
- "checked_utc": "2026-12-31T01:47:30Z",
+ "checked_utc": "2026-12-31T23:21:48Z",
  "sources": [
   {
    "name": "SEC Press Releases",
@@ -28,11 +28,11 @@
    "kind": "rss",
    "url": "https://www.coindesk.com/arc/outboundfeeds/rss",
    "tier": "major",
-   "state": "OK",
-   "detail": "HTTP 200",
-   "items": 15,
+   "state": "CHALLENGED",
+   "detail": "HTTP 429",
+   "items": 0,
    "newest_age_h": null,
-   "lane_state": "OK"
+   "lane_state": "CHALLENGED"
   },
   {
    "name": "The Block",
@@ -50,11 +50,11 @@
    "kind": "rss",
    "url": "https://decrypt.co/feed",
    "tier": "major",
-   "state": "OK",
-   "detail": "HTTP 200",
-   "items": 33,
+   "state": "DEAD",
+   "detail": "TimeoutError",
+   "items": 0,
    "newest_age_h": null,
-   "lane_state": "OK"
+   "lane_state": "DEAD"
   },
   {
    "name": "DL News",
@@ -151,7 +151,7 @@
    "tier": "primary",
    "state": "OK",
    "detail": "HTTP 200",
-   "items": 655,
+   "items": 656,
    "newest_age_h": null,
    "lane_state": "OK"
   },
@@ -160,11 +160,11 @@
    "kind": "rss",
    "url": "https://www.justice.gov/news/rss?type=press_release&m=1",
    "tier": "primary",
-   "state": "OK",
-   "detail": "HTTP 200",
-   "items": 25,
+   "state": "CHALLENGED",
+   "detail": "HTTP 401",
+   "items": 0,
    "newest_age_h": null,
-   "lane_state": "OK"
+   "lane_state": "CHALLENGED"
   },
   {
    "name": "MarketWatch",

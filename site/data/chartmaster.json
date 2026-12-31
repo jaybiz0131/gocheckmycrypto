@@ -1,15 +1,60 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "generated_by": "chartmaster.py (auto, from the live boards)",
   "mode": "live",
-  "path": "cut",
-  "headline": "All majors below their 200-day lines, momentum positive but shallow, whales pulling coins off exchange while the crowd sits in extreme fear.",
-  "paragraphs": [
-    "The regime is uniform and weak. Bitcoin sits 25.0% below its 200-day simple moving average at 51,048, Ethereum is 19.3% below at 1,640.96, and all seven tracked assets are trading beneath their 200-day lines with no golden crosses anywhere in the set. None of them have reclaimed the 200-day threshold as a floor. The distance from 12-month highs tells the same story: Bitcoin is down 59.1% from its 124,739 peak, Ethereum down 65.0% from 4,690.84, and Solana the worst at 73.6% below 232.63. This is not a rally within a drawdown; this is a drawdown regime with no structural support below.",
-    "Momentum readings show MACD crossing above signal for all seven assets, and RSI-14 sits neutral to slightly elevated: Bitcoin at 53.4, Ethereum at 57.9, Solana at 49.8, XRP at 43.3, BNB at 49.8, Doge at 44.7, and ADA at 49.7. The momentum divergence is the content here. MACD flipping above signal in an environment this deep below 200-day lines suggests buyers are showing up into weakness, but the month-long decline persists and trend structure remains broken. This is a bounce, not a reversal.",
-    "On the derivatives desk at OKX, funding is elevated and skewed bullish, which is a warning flag in a regime this weak. Traders are paying to hold long positions, and the long-to-short ratio for Bitcoin is 1.66, for Ethereum 1.98, and for Solana a lopsided 3.38. Liquidations over the last hour show 100 Bitcoin liquidations with 458.7 million dollars of longs wiped out against zero shorts, and 100 Ethereum liquidations with 251.9 million longs and 116.3 million shorts: long-side pain is real.",
-    "Stablecoins on the sidelines total 278.69 billion dollars with a 30-day net change of minus 0.25%, a rounding error at this scale. Bitcoin ETF flows on 30 December posted an inflow of 61.9 million, and over the last five sessions the net inflow was 498.5 million, though only one day posted inflow in that window, meaning Monday's move was outsized. Ethereum ETF flows are contradictory: inflow of 4.5 million on the day but net outflow of 2.5 million over five sessions. Whale flows tell a clearer story: Bitcoin saw 97.3 million dollars move off exchanges in the last 24 hours, with the outflow routed from Kraken specifically. Over the past month, weekly net flows to storage have been consistent: week ending 19 December, 774 million off exchanges; week ending 26 December, 568 million off exchanges; week ending 2 January, 54 million off exchanges. This is a cooling trend, but the direction remains away from exchange liquidity.",
-    "The Fear and Greed Index sits at 19, labeled Extreme Fear, with a 30-day range of 5 to 19. The sentiment floor is set. When large holders accumulate while retail fear peaks, the two are not synchronous. The gap is usually meaningful.",
-    "Watch for three conditions to confirm the regime has shifted. First, a reclaim of the 200-day simple moving average on Bitcoin or Ethereum would break the uniform below-trend structure; until then, bounces are tactical, not structural. Second, a flip in OKX Bitcoin perpetual funding from positive to zero or negative would signal long-side crowding has broken; at 6.5% annualized, traders are still paying to stay long, which is expensive in a drawdown."
+  "path": "data-only",
+  "headline": "Chart data card: levels, 50-day and 200-day lines, RSI",
+  "paragraphs": [],
+  "data_only": true,
+  "levels": [
+    {
+      "symbol": "BTC",
+      "price": 49248,
+      "sma50": 53532.68,
+      "sma200": 68026.43,
+      "rsi14": 48.2
+    },
+    {
+      "symbol": "ETH",
+      "price": 1595.44,
+      "sma50": 1595.6,
+      "sma200": 2032.71,
+      "rsi14": 53.9
+    },
+    {
+      "symbol": "SOL",
+      "price": 59.75,
+      "sma50": 64.6,
+      "sma200": 84.75,
+      "rsi14": 45.5
+    },
+    {
+      "symbol": "XRP",
+      "price": 0.738091,
+      "sma50": 0.85,
+      "sma200": 1.14,
+      "rsi14": 37.0
+    },
+    {
+      "symbol": "BNB",
+      "price": 462.07,
+      "sma50": 502.41,
+      "sma200": 624.37,
+      "rsi14": 45.4
+    },
+    {
+      "symbol": "DOGE",
+      "price": 0.04610098,
+      "sma50": 0.05,
+      "sma200": 0.07,
+      "rsi14": 39.8
+    },
+    {
+      "symbol": "ADA",
+      "price": 0.124616,
+      "sma50": 0.14,
+      "sma200": 0.18,
+      "rsi14": 42.8
+    }
   ]
 }

@@ -1,131 +1,142 @@
 {
   "example": false,
   "generated": "2026-12-31",
-  "generated_utc": "2026-12-31T13:19:16Z",
-  "window_hours": 48,
+  "generated_utc": "2026-12-31T23:15:20Z",
+  "window_hours": 24,
   "txn_count": 4,
   "volatile": {
-    "inflow_usd": 0,
-    "outflow_usd": 232941285,
-    "net_usd": 232941285,
-    "direction": "off exchanges"
+    "inflow_usd": 183309996,
+    "outflow_usd": 0,
+    "net_usd": -183309996,
+    "direction": "onto exchanges"
   },
   "stablecoins": {
-    "inflow_usd": 159871314,
-    "outflow_usd": 109957099,
-    "net_buying_power_usd": 49914215,
-    "net_usd": -49914215
+    "inflow_usd": 145618602,
+    "outflow_usd": 0,
+    "net_buying_power_usd": 145618602,
+    "net_usd": -145618602
   },
   "by_asset": [
     {
+      "symbol": "ETH",
+      "inflow_usd": 131674383,
+      "outflow_usd": 0,
+      "net_usd": -131674383
+    },
+    {
       "symbol": "BTC",
-      "inflow_usd": 0,
-      "outflow_usd": 232941285,
-      "net_usd": 232941285
+      "inflow_usd": 51635613,
+      "outflow_usd": 0,
+      "net_usd": -51635613
     }
   ],
   "by_exchange": [
     {
       "exchange": "Bitfinex",
-      "inflow_usd": 159871314,
-      "outflow_usd": 109957099,
-      "net_usd": -49914215
+      "inflow_usd": 214557902,
+      "outflow_usd": 0,
+      "net_usd": -214557902
     },
     {
       "exchange": "Coinbase Institutional",
-      "inflow_usd": 0,
-      "outflow_usd": 135639518,
-      "net_usd": 135639518
+      "inflow_usd": 62735083,
+      "outflow_usd": 0,
+      "net_usd": -62735083
     },
     {
-      "exchange": "Kraken",
-      "inflow_usd": 0,
-      "outflow_usd": 97301767,
-      "net_usd": 97301767
+      "exchange": "Binance",
+      "inflow_usd": 51635613,
+      "outflow_usd": 0,
+      "net_usd": -51635613
     }
   ],
   "by_exchange_kind": [
     {
       "exchange": "Bitfinex",
       "kind": "stablecoins",
-      "inflow_usd": 159871314,
-      "outflow_usd": 109957099,
-      "net_usd": -49914215
+      "inflow_usd": 145618602,
+      "outflow_usd": 0,
+      "net_usd": -145618602
+    },
+    {
+      "exchange": "Bitfinex",
+      "kind": "volatile",
+      "inflow_usd": 68939300,
+      "outflow_usd": 0,
+      "net_usd": -68939300
     },
     {
       "exchange": "Coinbase Institutional",
       "kind": "volatile",
-      "inflow_usd": 0,
-      "outflow_usd": 135639518,
-      "net_usd": 135639518
+      "inflow_usd": 62735083,
+      "outflow_usd": 0,
+      "net_usd": -62735083
     },
     {
-      "exchange": "Kraken",
+      "exchange": "Binance",
       "kind": "volatile",
-      "inflow_usd": 0,
-      "outflow_usd": 97301767,
-      "net_usd": 97301767
+      "inflow_usd": 51635613,
+      "outflow_usd": 0,
+      "net_usd": -51635613
     }
   ],
   "top_inflows": [
     {
       "symbol": "USDT",
-      "amount": 160000000.0,
-      "usd": 159871314.0,
+      "amount": 145700000.0,
+      "usd": 145618602.0,
       "to": "Bitfinex",
-      "from": "Tether Treasury",
+      "from": "Unknown wallet",
       "blockchain": "ethereum",
-      "hash": "0x0247e73f6f42862b5ee6839d4c8e473e251dea9a98e901f7998d9211e8c7f4a0",
+      "hash": "0x484f92c17d1f9c4e3b8bc6bbd957f31e7742243c5a9600a978d5cf808b41426a",
       "url": "",
-      "ts": 1798563551.0,
-      "stable": true
-    }
-  ],
-  "top_outflows": [
-    {
-      "symbol": "BTC",
-      "amount": 2830.0,
-      "usd": 135639518.0,
-      "to": "Unknown wallet",
-      "from": "Coinbase Institutional",
-      "blockchain": "bitcoin",
-      "hash": "689f56df2c3367622bc9261146dfae9f0e5ef805a08fcb4a318c72b445cb2733",
-      "url": "",
-      "ts": 1798576010.0,
-      "stable": false
-    },
-    {
-      "symbol": "USDT",
-      "amount": 110000000.0,
-      "usd": 109957099.0,
-      "to": "Tether Treasury",
-      "from": "Bitfinex",
-      "blockchain": "tron",
-      "hash": "6aaa5f7fbb912bf9e6a61611cb33480668ff6e2eb40bc87e469fe7bc71cf8370",
-      "url": "",
-      "ts": 1798563204.0,
+      "ts": 1798740287.0,
       "stable": true
     },
     {
-      "symbol": "BTC",
-      "amount": 2000.0,
-      "usd": 97301767.0,
-      "to": "abraxas capital",
-      "from": "Kraken",
-      "blockchain": "bitcoin",
-      "hash": "9e534cd000893eca3dc6c9794610950a810ada8f68a8c94885e34c4c5cd7e9c2",
+      "symbol": "ETH",
+      "amount": 41999.0,
+      "usd": 68939300.0,
+      "to": "Bitfinex",
+      "from": "Unknown wallet",
+      "blockchain": "ethereum",
+      "hash": "0x353f5083d79371230d87f8f94b93cc1c15df7f1c92afe646b13ec71010e28926",
       "url": "",
-      "ts": 1798626395.0,
+      "ts": 1798701551.0,
+      "stable": false
+    },
+    {
+      "symbol": "ETH",
+      "amount": 39559.0,
+      "usd": 62735083.0,
+      "to": "Coinbase Institutional",
+      "from": "Unknown wallet",
+      "blockchain": "ethereum",
+      "hash": "0x00e494432c3b376301a5d9f9c814eaae4a33d39819c28d4c7e098d92f9637d3f",
+      "url": "",
+      "ts": 1798734743.0,
+      "stable": false
+    },
+    {
+      "symbol": "BTC",
+      "amount": 1015.0,
+      "usd": 51635613.0,
+      "to": "Binance",
+      "from": "Unknown wallet",
+      "blockchain": "bitcoin",
+      "hash": "b9dc8e88cafa87867b023be5e0be565944e223ecac18e410286f2bab8c12d5b4",
+      "url": "",
+      "ts": 1798725104.0,
       "stable": false
     }
   ],
+  "top_outflows": [],
   "set_apart": {
     "usd": 0,
     "count": 0,
     "moves": []
   },
   "note": "Data: Whale Alert public alert archive; exchanges identified by the name on each address, and only the very large transfers Whale Alert posts (roughly $50M+) appear. An exchange moving coins between its own wallets is not counted. For volatile assets, coins moving onto exchanges can precede selling and coins moving off suggests accumulation or self-custody. Stablecoins are the opposite: onto an exchange is money staged to buy, so they are scored separately. Market data, not news, not advice.",
-  "window_widened_from": 24,
   "history": [
     {
       "week_ending": "Oct 10",
@@ -201,9 +212,9 @@
     },
     {
       "week_ending": "Jan 02",
-      "net_usd": 54313757,
-      "moves": 13,
-      "set_apart_usd": 112239982
+      "net_usd": -225457627,
+      "moves": 18,
+      "set_apart_usd": 133523752
     }
   ],
   "weekly_median_abs_usd": 812708900
