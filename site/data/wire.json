@@ -3,9 +3,9 @@
  "what_a_wire_line_is": "Each line is the desk's own one-line summary of a story it ranked, with its sources counted and linked. It is not a story the desk wrote or checked; only the item with a badge was checked.",
  "ranked_utc": "2026-12-30T23:14:44Z",
  "ranked_et": "6:14 PM ET on Dec 30",
- "refreshed_utc": "2026-12-30T23:14:44Z",
- "refreshed_et": "6:14 PM ET on Dec 30",
- "refreshes": 0,
+ "refreshed_utc": "2026-12-31T13:19:35Z",
+ "refreshed_et": "8:19 AM ET on Dec 31",
+ "refreshes": 1,
  "snapshot_stamp_utc": "2026-12-30T23:14:23Z",
  "items": [
   {
@@ -18,7 +18,7 @@
     "Coinbase confirms $87.5M loss from Christmas Day exploit"
    ],
    "board_reading": "Whale flows",
-   "source_count": 3,
+   "source_count": 6,
    "primary": false,
    "standing": "corroborated",
    "links": [
@@ -36,38 +36,25 @@
      "url": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
      "outlet": "Cointelegraph",
      "primary": false
+    },
+    {
+     "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
+     "outlet": "Decrypt",
+     "primary": false
+    },
+    {
+     "url": "https://bitcoinmagazine.com/news/coinbase-coin-puts-christmas-exploit-loss",
+     "outlet": "Bitcoin Magazine",
+     "primary": false
+    },
+    {
+     "url": "https://blockworks-co.imgix.net/wp-content/uploads/2025/12/bw-coinbase-sol-1.png",
+     "outlet": "Blockworks",
+     "primary": false
     }
    ],
    "reported_utc": "2026-12-30T15:11:40Z",
    "verdict": "VERIFIED",
-   "mark": "wire"
-  },
-  {
-   "rank": 3,
-   "id": "c005",
-   "line": "Bittensor co-founder Const pledged to reimburse users after roughly $36M in TAO was stolen and moved across blockchains; network block production halted.",
-   "titles": [
-    "Bittensor founder pledges to repay users after reported $36 million TAO hack",
-    "Bittensor co-founder pledges to repay users after $39M hack"
-   ],
-   "board_reading": "",
-   "source_count": 2,
-   "primary": false,
-   "standing": "corroborated",
-   "links": [
-    {
-     "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
-     "outlet": "CoinDesk",
-     "primary": false
-    },
-    {
-     "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-     "outlet": "Cointelegraph",
-     "primary": false
-    }
-   ],
-   "reported_utc": "2026-12-30T13:01:01Z",
-   "verdict": "NEEDS-HUMAN-REVIEW",
    "mark": "wire"
   },
   {
@@ -100,6 +87,34 @@
    ],
    "reported_utc": "2026-12-30T16:47:55Z",
    "verdict": "VERIFIED",
+   "mark": "wire"
+  },
+  {
+   "rank": 3,
+   "id": "c005",
+   "line": "Bittensor co-founder Const pledged to reimburse users after roughly $36M in TAO was stolen and moved across blockchains; network block production halted.",
+   "titles": [
+    "Bittensor founder pledges to repay users after reported $36 million TAO hack",
+    "Bittensor co-founder pledges to repay users after $39M hack"
+   ],
+   "board_reading": "",
+   "source_count": 2,
+   "primary": false,
+   "standing": "corroborated",
+   "links": [
+    {
+     "url": "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+     "outlet": "CoinDesk",
+     "primary": false
+    },
+    {
+     "url": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+     "outlet": "Cointelegraph",
+     "primary": false
+    }
+   ],
+   "reported_utc": "2026-12-30T13:01:01Z",
+   "verdict": "NEEDS-HUMAN-REVIEW",
    "mark": "wire"
   }
  ],

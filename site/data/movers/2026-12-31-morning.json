@@ -1,0 +1,463 @@
+{
+ "what": "Big movers, checked: the gate on the Board's top 100 (AUDIT.md 3.1 and 3.2), and for each coin past it the evidence by 9.2's rules with the coin's own candidates. Measured by code.",
+ "window": {
+  "start_utc": "2026-12-30T13:19:16Z",
+  "end_utc": "2026-12-31T13:19:16Z",
+  "hours": 24
+ },
+ "made_utc": "2026-12-31T13:20:23Z",
+ "gate": {
+  "rule": {
+   "version": "2026-10-19",
+   "source": "AUDIT.md section 3.1, the row 'Any top-100 coin', and section 3.2",
+   "move_min_pct": 10.0,
+   "vol_multiple_min": 2.5,
+   "excess_min_pts": 6.0,
+   "history_days": 30,
+   "per_slot": 8,
+   "per_day": 10
+  },
+  "board_utc": "2026-12-31T13:19:16Z",
+  "before_day": "2026-12-30",
+  "btc_24h_pct": 4.85,
+  "passed": [
+   {
+    "sym": "M",
+    "name": "MemeCore",
+    "gecko_id": "memecore",
+    "rank": 66,
+    "pos": 53,
+    "move_pct": -18.7,
+    "vol_pct": 7.25,
+    "multiple": 2.58,
+    "beta": 0.725,
+    "btc_pct": 4.85,
+    "predicted_pct": 3.52,
+    "excess_pts": -22.22,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": true
+    },
+    "pass": true,
+    "history": {
+     "from": "2026-11-29",
+     "through": "2026-12-29"
+    }
+   }
+  ],
+  "over_cap": [],
+  "failed": [
+   {
+    "sym": "STRK",
+    "name": "Starknet",
+    "gecko_id": "starknet",
+    "rank": 81,
+    "pos": 63,
+    "move_pct": 22.5,
+    "vol_pct": 21.23,
+    "multiple": 1.06,
+    "beta": -1.116,
+    "btc_pct": 4.85,
+    "predicted_pct": -5.41,
+    "excess_pts": 27.91,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-29",
+     "through": "2026-12-29"
+    }
+   },
+   {
+    "sym": "PIEVERSE",
+    "name": "Pieverse",
+    "gecko_id": "pieverse",
+    "rank": 60,
+    "pos": 47,
+    "move_pct": -14.61,
+    "vol_pct": 8.82,
+    "multiple": 1.66,
+    "beta": 0.131,
+    "btc_pct": 4.85,
+    "predicted_pct": 0.64,
+    "excess_pts": -15.25,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-29",
+     "through": "2026-12-29"
+    }
+   },
+   {
+    "sym": "LIT",
+    "name": "Lighter",
+    "gecko_id": "lighter",
+    "rank": 84,
+    "pos": 65,
+    "move_pct": 13.93,
+    "vol_pct": 6.26,
+    "multiple": 2.23,
+    "beta": 0.725,
+    "btc_pct": 4.85,
+    "predicted_pct": 3.52,
+    "excess_pts": 10.41,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-28",
+     "through": "2026-12-28"
+    }
+   },
+   {
+    "sym": "ZRO",
+    "name": "LayerZero",
+    "gecko_id": "layerzero",
+    "rank": 103,
+    "pos": 79,
+    "move_pct": 12.29,
+    "vol_pct": 6.55,
+    "multiple": 1.88,
+    "beta": 1.164,
+    "btc_pct": 4.85,
+    "predicted_pct": 5.65,
+    "excess_pts": 6.64,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-29",
+     "through": "2026-12-29"
+    }
+   },
+   {
+    "sym": "ZEC",
+    "name": "Zcash",
+    "gecko_id": "zcash",
+    "rank": 10,
+    "pos": 9,
+    "move_pct": 11.37,
+    "vol_pct": 9.04,
+    "multiple": 1.26,
+    "beta": 0.433,
+    "btc_pct": 4.85,
+    "predicted_pct": 2.1,
+    "excess_pts": 9.27,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-29",
+     "through": "2026-12-29"
+    }
+   },
+   {
+    "sym": "AERO",
+    "name": "Aero",
+    "gecko_id": "aero",
+    "rank": 109,
+    "pos": 84,
+    "move_pct": 11.34,
+    "vol_pct": 5.11,
+    "multiple": 2.22,
+    "beta": 0.818,
+    "btc_pct": 4.85,
+    "predicted_pct": 3.97,
+    "excess_pts": 7.37,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-29",
+     "through": "2026-12-29"
+    }
+   },
+   {
+    "sym": "NEAR",
+    "name": "NEAR Protocol",
+    "gecko_id": "near",
+    "rank": 24,
+    "pos": 21,
+    "move_pct": 8.29,
+    "vol_pct": 4.94,
+    "multiple": 1.68,
+    "beta": 0.4,
+    "btc_pct": 4.85,
+    "predicted_pct": 1.94,
+    "excess_pts": 6.35,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-29",
+     "through": "2026-12-29"
+    }
+   }
+  ],
+  "left_out": [],
+  "own_card": [],
+  "log": [
+   "movers: gate PASS M -18.70%, 2.58x its 30-day daily volatility of 7.25%, -22.22 points beyond its Bitcoin beta of 0.725 (Bitcoin +4.85%)",
+   "movers: 7 coin(s) passed one leg and failed another (the per-coin log ran through 2026-11-02)"
+  ],
+  "crash": {
+   "day": false,
+   "why": [],
+   "btc_pct": 4.85,
+   "market_pct": 3.66,
+   "past_move": 7,
+   "measured_past_move": 7,
+   "with_market": 0
+  },
+  "used_today": 0
+ },
+ "coins": {
+  "M": {
+   "gate": {
+    "sym": "M",
+    "name": "MemeCore",
+    "gecko_id": "memecore",
+    "rank": 66,
+    "pos": 53,
+    "move_pct": -18.7,
+    "vol_pct": 7.25,
+    "multiple": 2.58,
+    "beta": 0.725,
+    "btc_pct": 4.85,
+    "predicted_pct": 3.52,
+    "excess_pts": -22.22,
+    "legs": {
+     "move": true,
+     "multiple": true,
+     "excess": true
+    },
+    "pass": true,
+    "history": {
+     "from": "2026-11-29",
+     "through": "2026-12-29"
+    }
+   },
+   "gecko_id": "memecore",
+   "name": "MemeCore",
+   "rank": 66,
+   "pos": 53,
+   "slug": "memecore",
+   "evidence": null,
+   "unread": [
+    {
+     "name": "Bitcoin prices: CoinGecko 5-minute prices",
+     "why": "HTTP 429",
+     "url": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=1"
+    },
+    {
+     "name": "Bitget listings",
+     "why": "'str' object has no attribute 'get'",
+     "url": "https://api.bitget.com/api/v2/public/annoucements?language=en_US&annType=coin_listings"
+    },
+    {
+     "name": "Upbit listing notices",
+     "why": "not read: its announcements API answered 403 to the desk on October 19, 2026",
+     "url": ""
+    },
+    {
+     "name": "Bybit listing notices",
+     "why": "not read: its announcements API answered 403 (blocked by country) to the desk on October 19, 2026",
+     "url": ""
+    },
+    {
+     "name": "Protocol upgrades and governance votes",
+     "why": "not read: not wired in this step; Snapshot's public hub (hub.snapshot.org) answered the desk on October 19, 2026 with off-chain votes and is not read yet, and the desk has found no free feed for on-chain votes; a wire item that names the coin is read",
+     "url": ""
+    },
+    {
+     "name": "MemeCore prices: CoinGecko 5-minute prices",
+     "why": "HTTP 429",
+     "url": "https://api.coingecko.com/api/v3/coins/memecore/market_chart?vs_currency=usd&days=1"
+    },
+    {
+     "name": "MemeCore prices: OKX 5-minute candles",
+     "why": "0 points for a window of 288 five-minute bars",
+     "url": "https://www.okx.com/api/v5/market/history-candles?instId=M-USDT&bar=5m&after=1798723156000&limit=300"
+    },
+    {
+     "name": "MemeCore prices: Binance 5-minute klines (data-api.binance.vision)",
+     "why": "HTTP 400",
+     "url": "https://data-api.binance.vision/api/v3/klines?symbol=MUSDT&interval=5m&startTime=1798636456000&endTime=1798723156000&limit=300"
+    },
+    {
+     "name": "MemeCore prices: Kraken 5-minute candles",
+     "why": "0 points for a window of 288 five-minute bars",
+     "url": "https://api.kraken.com/0/public/OHLC?pair=MUSD&interval=5&since=1798636456"
+    }
+   ]
+  }
+ },
+ "shared": {
+  "read": [
+   {
+    "name": "Bitcoin prices: OKX 5-minute candles",
+    "url": "https://www.okx.com/api/v5/market/history-candles?instId=BTC-USDT&bar=5m&after=1798723156000&limit=300",
+    "note": ""
+   },
+   {
+    "name": "Bitcoin prices: Binance 5-minute klines (data-api.binance.vision)",
+    "url": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=5m&startTime=1798636456000&endTime=1798723156000&limit=300",
+    "note": ""
+   },
+   {
+    "name": "Bitcoin prices: Kraken 5-minute candles",
+    "url": "https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=5&since=1798636456",
+    "note": ""
+   },
+   {
+    "name": "Binance new listings",
+    "url": "https://www.binance.com/bapi/composite/v1/public/cms/article/list/query?type=1&catalogId=48&pageNo=1&pageSize=20",
+    "note": "20 notice(s) in its answer"
+   },
+   {
+    "name": "Binance delistings",
+    "url": "https://www.binance.com/bapi/composite/v1/public/cms/article/list/query?type=1&catalogId=161&pageNo=1&pageSize=20",
+    "note": "20 notice(s) in its answer"
+   },
+   {
+    "name": "OKX new listings",
+    "url": "https://www.okx.com/api/v5/support/announcements?annType=announcements-new-listings",
+    "note": "20 notice(s) in its answer"
+   },
+   {
+    "name": "OKX delistings",
+    "url": "https://www.okx.com/api/v5/support/announcements?annType=announcements-delistings",
+    "note": "20 notice(s) in its answer"
+   },
+   {
+    "name": "KuCoin new listings",
+    "url": "https://api.kucoin.com/api/v3/announcements?annType=new-listings&pageSize=50",
+    "note": "15 notice(s) in its answer"
+   },
+   {
+    "name": "KuCoin delistings",
+    "url": "https://api.kucoin.com/api/v3/announcements?annType=delistings&pageSize=50",
+    "note": "9 notice(s) in its answer"
+   },
+   {
+    "name": "Kraken blog (listings)",
+    "url": "https://blog.kraken.com/feed",
+    "note": "7 notice(s) in its answer"
+   },
+   {
+    "name": "Coinbase status notices",
+    "url": "https://status.exchange.coinbase.com/history.rss",
+    "note": "7 notice(s) in its answer"
+   },
+   {
+    "name": "DefiLlama hacks",
+    "url": "https://api.llama.fi/hacks",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, S&P 500 futures",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ES=F?interval=5m&period1=1798636756&period2=1798723156",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, Nasdaq 100 futures",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=5m&period1=1798636756&period2=1798723156",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, Dollar index",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?interval=5m&period1=1798636756&period2=1798723156",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, 10-year Treasury yield",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ETNX?interval=5m&period1=1798636756&period2=1798723156",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, 2-year Treasury note futures",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/ZT=F?interval=5m&period1=1798636756&period2=1798723156",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, Gold futures",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC=F?interval=5m&period1=1798636756&period2=1798723156",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, Oil futures (WTI)",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL=F?interval=5m&period1=1798636756&period2=1798723156",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, VIX",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?interval=5m&period1=1798636756&period2=1798723156",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, IBIT volume (iShares Bitcoin Trust)",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/IBIT?interval=5m&period1=1798636756&period2=1798723156",
+    "note": ""
+   },
+   {
+    "name": "Yahoo 5-minute bars, FBTC volume (Fidelity Wise Origin Bitcoin Fund)",
+    "url": "https://query1.finance.yahoo.com/v8/finance/chart/FBTC?interval=5m&period1=1798636756&period2=1798723156",
+    "note": ""
+   }
+  ],
+  "unread": [
+   {
+    "name": "Bitcoin prices: CoinGecko 5-minute prices",
+    "why": "HTTP 429",
+    "url": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=1"
+   },
+   {
+    "name": "Bitget listings",
+    "why": "'str' object has no attribute 'get'",
+    "url": "https://api.bitget.com/api/v2/public/annoucements?language=en_US&annType=coin_listings"
+   },
+   {
+    "name": "Upbit listing notices",
+    "why": "not read: its announcements API answered 403 to the desk on October 19, 2026",
+    "url": ""
+   },
+   {
+    "name": "Bybit listing notices",
+    "why": "not read: its announcements API answered 403 (blocked by country) to the desk on October 19, 2026",
+    "url": ""
+   },
+   {
+    "name": "Protocol upgrades and governance votes",
+    "why": "not read: not wired in this step; Snapshot's public hub (hub.snapshot.org) answered the desk on October 19, 2026 with off-chain votes and is not read yet, and the desk has found no free feed for on-chain votes; a wire item that names the coin is read",
+    "url": ""
+   }
+  ],
+  "notices": 4,
+  "hacks": 1
+ },
+ "date_et": "2026-12-31",
+ "slot": "morning"
+}
