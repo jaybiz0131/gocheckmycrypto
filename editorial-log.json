@@ -5,33 +5,6 @@
   "rejected": [
    {
     "id": "c012",
-    "headline": "Bitcoin down 1.59% for week; leverage and whale flows reflect cautious positioning",
-    "category": "accuracy",
-    "reasons": [
-     "No research brief exists for this story. The draft cites 'desk_boards (Market Pulse, Leverage, Whale Watch)' as sources, but these are internal tools, not external verification of facts. The approval protocol requires facts to trace to either a research brief or to external third-party reporting. Internal desk boards are production tools, not sources that satisfy the liability requirement that facts be independently verifiable. Every numerical claim (Bitcoin price $63,653.85, 1.59% weekly change, $1.98B open interest, 1.85 ratio, 0.47% funding, 969 liquidations, $197.95M whale outflows, etc.) lacks external attribution and cannot be verified by readers or the desk's liability team.",
-     "The 12-month high of $124,773 is presented as fact but is not attributed to any external source, and no research brief exists to support it.",
-     "The draft violates the hard rule: 'no fact exists outside the brief.' With no brief provided, all facts must come from external, citable sources. Internal desk boards do not meet this standard."
-    ]
-   },
-   {
-    "id": "c024",
-    "headline": "U.S. Treasury targets digital assets in Iran sanctions enforcement",
-    "category": "accuracy",
-    "reasons": [
-     "No research brief exists for this story. The draft cites a single URL to The Block but provides no corroborating external sources and no research brief to verify the core claims. The critical factual assertion\u2014that the U.S. Treasury Department has designated digital assets as part of Iran sanctions enforcement\u2014is sourced only to The Block. Without a research brief or multiple independent sources, the desk cannot verify this claim meets publication standard.",
-     "The URL cited contains an apparent fabrication or error: the URL includes '2026-08-24' (a future date two years hence) in the path, which is not a credible date format for a news story published in August 2024. This suggests the URL may be fabricated or corrupted, rendering the source unverifiable.",
-     "The draft contains characterizations ('heightened sanctions campaign') and interpretations ('underscores a shift in how U.S. regulators view cryptocurrency's role') that go beyond The Block's reporting and are not attributed to any source.",
-     "No research brief exists to support the factual claims in the draft."
-    ]
-   }
-  ]
- },
- {
-  "date": "2026-08-24",
-  "approved": 0,
-  "rejected": [
-   {
-    "id": "c012",
     "headline": "Bitcoin posts second-best week since early 2021 amid Treasury buybacks and ETF inflows",
     "category": "accuracy",
     "reasons": [
@@ -5105,6 +5078,42 @@
      "Draft claims 'The exploit exposed a security gap in the bridge infrastructure' as a statement of fact in the writer's voice, but the brief contains no data_point or source statement about the nature or scope of the security gap. This is interpretive narration, not reported fact.",
      "Draft states 'Onyx's rapid halt contained the outflow' as a confirmed containment mechanism, but the brief's bear_case explicitly notes 'Source material did not load fully; paywall or access restriction prevented retrieval of detailed exploit mechanics, timeline, root cause, or independent verification of containment claims.' The 99.85% figure and containment itself rest on unverified reporting; the draft presents this as settled containment fact rather than reported claim.",
      "The draft cannot distinguish between what The Defiant reported and what has been independently verified, which the brief flags as open."
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-12-31",
+  "approved": 3,
+  "rejected": [
+   {
+    "id": "c002",
+    "headline": "New York certifies stablecoin rules aligned with federal GENIUS Act (December 30, 2026)",
+    "category": "accuracy",
+    "reasons": [
+     "The draft states 'New York State Department of Financial Services adopted updated stablecoin rules on Wednesday, December 30, 2026' but the brief data_points describe this as NYDFS having 'adopted' rules and 'submitted its certification' to the federal review committee. The draft does not distinguish between adoption and submission/certification\u2014these are separate acts. The brief says the submission will be 'reviewed quickly' but does not state the submission itself happened on December 30; it states NYDFS 'said the review would proceed quickly,' which is a commitment about future process, not a completed act on that date.",
+     "The draft claims 'As of December 30, 2026, the Office of the Comptroller of the Currency and the Federal Deposit Insurance Corporation have released final rules' but the brief data_point says 'the Office of the Comptroller of the Currency and the Federal Deposit Insurance Corporation have released final rules' without temporal qualification. The 'as of' framing implies a snapshot of status on that specific date; the brief does not confirm that status as of December 30 specifically\u2014it only reports that these agencies 'have released' final rules. This is a subtle but material claim about timing that exceeds the brief."
+    ]
+   },
+   {
+    "id": "c001",
+    "headline": "Federal Reserve minutes show hawkish stance; almost all officials backed further rate hikes in 2027",
+    "category": "accuracy",
+    "reasons": [
+     "The draft states 'almost all participants backed further rate hikes in 2027' as a direct claim, but the brief's confidence label for this data_point is 'reported' (second-hand sourcing via CoinDesk), not primary. The first data_point ('The Federal Reserve released the minutes...') is labeled 'announced-not-verified', indicating the Fed press release itself has not been independently verified by the desk.",
+     "The draft then states 'The minutes signaled a hawkish consensus even as inflation progress stalled' \u2014 but 'inflation progress stalled' does not appear in the brief's data_points. This is smuggled information not present in the research.",
+     "The draft claims 'The minutes did not specify the magnitude of proposed increases or whether any participants dissented from the hawkish majority' \u2014 this is a negative claim (absence of information) narrating what the minutes lack. Per protocol: 'a sentence that does (restating open_questions, 'the absence of', 'remains unreported') is category accuracy'. These are open_questions in the brief, not data_points, and should not appear as desk narration of what 'did not' happen in the minutes.",
+     "Brief confidence label 'announced-not-verified' for the Fed press release itself must appear in prose; the story presents the minutes as settled fact without hedging language reflecting that confidence level."
+    ]
+   },
+   {
+    "id": "c005",
+    "headline": "Bittensor founder pledges to repay users after reported $36 million TAO hack",
+    "category": "accuracy",
+    "reasons": [
+     "The draft opens with 'Bittensor co-founder Jacob Steeves pledged to reimburse users following a $36 million to $39 million hack of TAO wallets.' The brief carries two separate data_points with conflicting dollar figures: one from Cointelegraph states '$39 million' and one from CoinDesk states '$36 million' (implicit in the angle/core_claim as '$36\u2013$39 million'). The draft conflates these as if both sources reported a range, when the brief shows they reported discrete figures. The discrepancy itself is flagged as an open_question: 'What is the total value attributed to the hack: $36 million or $39 million, and does this discrepancy reflect market price movement or a counting difference?' Presenting the range as resolved ('$36 million to $39 million') smuggles a false reconciliation not established in the brief.",
+     "The draft claims 'About 159,000 TAO left the network in the attack, while approximately 91,000 TAO was recovered.' The brief's bear_case flags: 'Total TAO that left the network (159,000) significantly exceeds the amount reported recovered (91,000), leaving an unaccounted gap of approximately 68,000 TAO.' This gap and its significance is a critical bear case item. The draft states the numbers but does not surface the unaccounted 68,000 TAO gap until the bottom_line, and the balance test requires bear_case content to appear in the draft body, not deferred to the conclusion. The bear_case item about the gap was sanded down: the body should flag it as an active problem, not just cite the numbers separately.",
+     "The draft states 'The hack forced the decentralized AI network to pause operations while responding to the incident,' but the brief's corresponding data_point (c005 data point 5) says 'The decentralized AI network delays its return to normal operations' \u2014 a softer formulation than 'forced to pause.' The brief does not confirm a forced pause; it reports delay in returning to normal. The draft strengthens the claim beyond what the sources established."
     ]
    }
   ]
