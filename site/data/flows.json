@@ -1,13 +1,13 @@
 {
   "example": false,
-  "generated": "2026-12-31",
-  "generated_utc": "2026-12-31T23:15:20Z",
+  "generated": "2027-01-01",
+  "generated_utc": "2027-01-01T13:17:02Z",
   "window_hours": 24,
-  "txn_count": 4,
+  "txn_count": 3,
   "volatile": {
-    "inflow_usd": 183309996,
+    "inflow_usd": 114370696,
     "outflow_usd": 0,
-    "net_usd": -183309996,
+    "net_usd": -114370696,
     "direction": "onto exchanges"
   },
   "stablecoins": {
@@ -19,9 +19,9 @@
   "by_asset": [
     {
       "symbol": "ETH",
-      "inflow_usd": 131674383,
+      "inflow_usd": 62735083,
       "outflow_usd": 0,
-      "net_usd": -131674383
+      "net_usd": -62735083
     },
     {
       "symbol": "BTC",
@@ -33,9 +33,9 @@
   "by_exchange": [
     {
       "exchange": "Bitfinex",
-      "inflow_usd": 214557902,
+      "inflow_usd": 145618602,
       "outflow_usd": 0,
-      "net_usd": -214557902
+      "net_usd": -145618602
     },
     {
       "exchange": "Coinbase Institutional",
@@ -57,13 +57,6 @@
       "inflow_usd": 145618602,
       "outflow_usd": 0,
       "net_usd": -145618602
-    },
-    {
-      "exchange": "Bitfinex",
-      "kind": "volatile",
-      "inflow_usd": 68939300,
-      "outflow_usd": 0,
-      "net_usd": -68939300
     },
     {
       "exchange": "Coinbase Institutional",
@@ -92,18 +85,6 @@
       "url": "",
       "ts": 1798740287.0,
       "stable": true
-    },
-    {
-      "symbol": "ETH",
-      "amount": 41999.0,
-      "usd": 68939300.0,
-      "to": "Bitfinex",
-      "from": "Unknown wallet",
-      "blockchain": "ethereum",
-      "hash": "0x353f5083d79371230d87f8f94b93cc1c15df7f1c92afe646b13ec71010e28926",
-      "url": "",
-      "ts": 1798701551.0,
-      "stable": false
     },
     {
       "symbol": "ETH",
