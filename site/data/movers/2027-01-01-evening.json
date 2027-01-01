@@ -1,0 +1,96 @@
+{
+ "what": "Big movers, checked: the gate on the Board's top 100 (AUDIT.md 3.1 and 3.2), and for each coin past it the evidence by 9.2's rules with the coin's own candidates. Measured by code.",
+ "window": {
+  "start_utc": "2026-12-31T23:13:56Z",
+  "end_utc": "2027-01-01T23:13:56Z",
+  "hours": 24
+ },
+ "made_utc": "2027-01-01T23:17:21Z",
+ "gate": {
+  "rule": {
+   "version": "2026-10-19",
+   "source": "AUDIT.md section 3.1, the row 'Any top-100 coin', and section 3.2",
+   "move_min_pct": 10.0,
+   "vol_multiple_min": 2.5,
+   "excess_min_pts": 6.0,
+   "history_days": 30,
+   "per_slot": 8,
+   "per_day": 10
+  },
+  "board_utc": "2027-01-01T23:13:56Z",
+  "before_day": "2026-12-31",
+  "btc_24h_pct": -3.8,
+  "passed": [],
+  "over_cap": [],
+  "failed": [
+   {
+    "sym": "M",
+    "name": "MemeCore",
+    "gecko_id": "memecore",
+    "rank": 67,
+    "pos": 54,
+    "move_pct": 4.51,
+    "vol_pct": 7.33,
+    "multiple": 0.61,
+    "beta": 0.749,
+    "btc_pct": -3.8,
+    "predicted_pct": -2.85,
+    "excess_pts": 7.36,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-30",
+     "through": "2026-12-30"
+    }
+   },
+   {
+    "sym": "STRK",
+    "name": "Starknet",
+    "gecko_id": "starknet",
+    "rank": 84,
+    "pos": 65,
+    "move_pct": -4.5,
+    "vol_pct": 21.58,
+    "multiple": 0.21,
+    "beta": -0.928,
+    "btc_pct": -3.8,
+    "predicted_pct": 3.53,
+    "excess_pts": -8.03,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-30",
+     "through": "2026-12-30"
+    }
+   }
+  ],
+  "left_out": [],
+  "own_card": [],
+  "log": [
+   "movers: 2 coin(s) passed one leg and failed another (the per-coin log ran through 2026-11-02)",
+   "movers: no top-100 coin passed the gate (18 measured, 0 left out for history)"
+  ],
+  "crash": {
+   "day": false,
+   "why": [],
+   "btc_pct": -3.8,
+   "market_pct": -2.69,
+   "past_move": 0,
+   "measured_past_move": 0,
+   "with_market": 0
+  },
+  "used_today": 1
+ },
+ "coins": {},
+ "shared": {},
+ "date_et": "2027-01-01",
+ "slot": "evening"
+}

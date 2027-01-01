@@ -1,117 +1,61 @@
 {
   "example": false,
   "generated": "2027-01-01",
-  "generated_utc": "2027-01-01T13:17:02Z",
+  "generated_utc": "2027-01-01T23:13:56Z",
   "window_hours": 24,
-  "txn_count": 3,
+  "txn_count": 1,
   "volatile": {
-    "inflow_usd": 114370696,
-    "outflow_usd": 0,
-    "net_usd": -114370696,
-    "direction": "onto exchanges"
+    "inflow_usd": 0,
+    "outflow_usd": 100860106,
+    "net_usd": 100860106,
+    "direction": "off exchanges"
   },
   "stablecoins": {
-    "inflow_usd": 145618602,
+    "inflow_usd": 0,
     "outflow_usd": 0,
-    "net_buying_power_usd": 145618602,
-    "net_usd": -145618602
+    "net_buying_power_usd": 0,
+    "net_usd": 0
   },
   "by_asset": [
     {
-      "symbol": "ETH",
-      "inflow_usd": 62735083,
-      "outflow_usd": 0,
-      "net_usd": -62735083
-    },
-    {
       "symbol": "BTC",
-      "inflow_usd": 51635613,
-      "outflow_usd": 0,
-      "net_usd": -51635613
+      "inflow_usd": 0,
+      "outflow_usd": 100860106,
+      "net_usd": 100860106
     }
   ],
   "by_exchange": [
     {
-      "exchange": "Bitfinex",
-      "inflow_usd": 145618602,
-      "outflow_usd": 0,
-      "net_usd": -145618602
-    },
-    {
       "exchange": "Coinbase Institutional",
-      "inflow_usd": 62735083,
-      "outflow_usd": 0,
-      "net_usd": -62735083
-    },
-    {
-      "exchange": "Binance",
-      "inflow_usd": 51635613,
-      "outflow_usd": 0,
-      "net_usd": -51635613
+      "inflow_usd": 0,
+      "outflow_usd": 100860106,
+      "net_usd": 100860106
     }
   ],
   "by_exchange_kind": [
     {
-      "exchange": "Bitfinex",
-      "kind": "stablecoins",
-      "inflow_usd": 145618602,
-      "outflow_usd": 0,
-      "net_usd": -145618602
-    },
-    {
       "exchange": "Coinbase Institutional",
       "kind": "volatile",
-      "inflow_usd": 62735083,
-      "outflow_usd": 0,
-      "net_usd": -62735083
-    },
-    {
-      "exchange": "Binance",
-      "kind": "volatile",
-      "inflow_usd": 51635613,
-      "outflow_usd": 0,
-      "net_usd": -51635613
+      "inflow_usd": 0,
+      "outflow_usd": 100860106,
+      "net_usd": 100860106
     }
   ],
-  "top_inflows": [
-    {
-      "symbol": "USDT",
-      "amount": 145700000.0,
-      "usd": 145618602.0,
-      "to": "Bitfinex",
-      "from": "Unknown wallet",
-      "blockchain": "ethereum",
-      "hash": "0x484f92c17d1f9c4e3b8bc6bbd957f31e7742243c5a9600a978d5cf808b41426a",
-      "url": "",
-      "ts": 1798740287.0,
-      "stable": true
-    },
-    {
-      "symbol": "ETH",
-      "amount": 39559.0,
-      "usd": 62735083.0,
-      "to": "Coinbase Institutional",
-      "from": "Unknown wallet",
-      "blockchain": "ethereum",
-      "hash": "0x00e494432c3b376301a5d9f9c814eaae4a33d39819c28d4c7e098d92f9637d3f",
-      "url": "",
-      "ts": 1798734743.0,
-      "stable": false
-    },
+  "top_inflows": [],
+  "top_outflows": [
     {
       "symbol": "BTC",
-      "amount": 1015.0,
-      "usd": 51635613.0,
-      "to": "Binance",
-      "from": "Unknown wallet",
+      "amount": 2048.0,
+      "usd": 100860106.0,
+      "to": "Unknown wallet",
+      "from": "Coinbase Institutional",
       "blockchain": "bitcoin",
-      "hash": "b9dc8e88cafa87867b023be5e0be565944e223ecac18e410286f2bab8c12d5b4",
+      "hash": "c4c568fc74d511f43ae9bf0bcef38f2793161a21c8a9052ca4a7d58522ff20e1",
       "url": "",
-      "ts": 1798725104.0,
+      "ts": 1798825132.0,
       "stable": false
     }
   ],
-  "top_outflows": [],
   "set_apart": {
     "usd": 0,
     "count": 0,
@@ -193,8 +137,8 @@
     },
     {
       "week_ending": "Jan 02",
-      "net_usd": -225457627,
-      "moves": 18,
+      "net_usd": 78084883,
+      "moves": 24,
       "set_apart_usd": 133523752
     }
   ],

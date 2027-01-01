@@ -8863,5 +8863,52 @@
    "BTC": "Unclear (model)",
    "ETH": "with_btc"
   }
+ },
+ {
+  "kind": "call",
+  "date": "2027-01-01",
+  "slot": "evening",
+  "t": "2027-01-01T23:17:18Z",
+  "stage": "verdict_draft",
+  "model": "claude-haiku-5-5",
+  "est_usd": 0.001534,
+  "usd": 0.000158,
+  "tokens": 613,
+  "status": "settled"
+ },
+ {
+  "kind": "call",
+  "date": "2027-01-01",
+  "slot": "evening",
+  "t": "2027-01-01T23:17:19Z",
+  "stage": "verdict_check",
+  "model": "claude-sonnet-5-5",
+  "est_usd": 0.060707,
+  "usd": 0.002652,
+  "tokens": 558,
+  "status": "settled"
+ },
+ {
+  "kind": "run",
+  "date": "2027-01-01",
+  "slot": "evening",
+  "t": "2027-01-01T23:17:18Z",
+  "calls": 2,
+  "tokens": 1171,
+  "usd": 0.00281,
+  "by_stage": {
+   "verdict_draft": 0.000158,
+   "verdict_check": 0.002652
+  },
+  "models": {
+   "verdict_draft": "claude-haiku-5-5",
+   "verdict_check": "claude-sonnet-5-5"
+  },
+  "day_usd": 0.005545,
+  "cap_usd": 1.5,
+  "coins": {
+   "BTC": "Unclear (model)",
+   "ETH": "with_btc"
+  }
  }
 ]

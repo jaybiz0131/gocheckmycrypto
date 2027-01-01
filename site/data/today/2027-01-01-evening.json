@@ -1,0 +1,171 @@
+{
+ "date_et": "2027-01-01",
+ "slot": "evening",
+ "published_utc": "2027-01-01T23:15:44Z",
+ "first_utc": "2027-01-01T23:15:44Z",
+ "direction": "down",
+ "direction_basis": "et_day",
+ "title": "Why is crypto down today? Friday, January 1, 2027",
+ "h1": "Why is crypto down today? Friday, January 1, 2027",
+ "stamp_label": "Evening Brief, 6:15 PM ET",
+ "composed_utc": "2027-01-01T23:16:41Z",
+ "board_stamp_et": "6:13 PM ET on Jan 1",
+ "answer": [
+  "On Friday, January 1, Bitcoin was down 3.51% since midnight ET, to $47,375.",
+  "Over the last 24 hours it was down 3.80%.",
+  "Ether was down 2.54% over the same 24 hours.",
+  "Among the Top 100, VVV gained 5.31% and TAO lost 7.53% over 24 hours."
+ ],
+ "answer_by": "template",
+ "fallback": false,
+ "btc": {
+  "price": 47375,
+  "chg": -3.8,
+  "chg_day": -3.51
+ },
+ "eth": {
+  "price": 1555.22,
+  "chg": -2.54
+ },
+ "cap": null,
+ "gainers": [
+  {
+   "symbol": "VVV",
+   "name": "Venice Token",
+   "chg": 5.31,
+   "slug": "vvv"
+  },
+  {
+   "symbol": "QNT",
+   "name": "Quant",
+   "chg": 4.62,
+   "slug": "qnt"
+  },
+  {
+   "symbol": "M",
+   "name": "MemeCore",
+   "chg": 4.51,
+   "slug": "m"
+  }
+ ],
+ "losers": [
+  {
+   "symbol": "TAO",
+   "name": "Bittensor",
+   "chg": -7.53,
+   "slug": "tao"
+  },
+  {
+   "symbol": "PEPE",
+   "name": "Pepe",
+   "chg": -6.26,
+   "slug": "pepe"
+  },
+  {
+   "symbol": "ALGO",
+   "name": "Algorand",
+   "chg": -5.65,
+   "slug": "algo"
+  }
+ ],
+ "reported": [
+  {
+   "line": "US spot bitcoin ETFs posted their first annual net outflows in 2026, down $7.29 billion after accumulating $56 billion in their first two years.",
+   "time": "3:51 PM ET",
+   "source_count": 3,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Defiant",
+     "url": "https://thedefiant.io/news/markets/us-spot-bitcoin-etfs-post-first-year-of-net-outflows"
+    },
+    {
+     "outlet": "U.Today",
+     "url": "https://u.today/bitcoin-etfs-see-first-year-in-the-red"
+    },
+    {
+     "outlet": "Cointelegraph",
+     "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+    }
+   ]
+  },
+  {
+   "line": "China's central bank and financial regulators ordered banks and payment providers to monitor and restrict crypto transfers tied to overseas gambling.",
+   "time": "3:21 PM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Defiant",
+     "url": "https://thedefiant.io/news/regulation/china-targets-crypto-transfers-tied-to-cross-border-gambling"
+    }
+   ]
+  },
+  {
+   "line": "Cross-chain platform Relay paused and restored service after a suspected exploit involving approximately $10.9 million.",
+   "time": "3:59 AM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Defiant",
+     "url": "https://thedefiant.io/news/hacks/relay-pauses-crosschain-service-amid-suspected-exploit"
+    }
+   ]
+  },
+  {
+   "line": "South Korea's landmark crypto bill remains stalled over two major unresolved issues, with observers skeptical it will become operational in 2027.",
+   "time": "6:01 PM ET",
+   "source_count": 1,
+   "primary": false,
+   "links": [
+    {
+     "outlet": "The Block",
+     "url": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105"
+    }
+   ]
+  }
+ ],
+ "board": [
+  {
+   "key": "etf",
+   "label": "Bitcoin ETF flows",
+   "value": -32.4,
+   "window": "one trading day, 31 Dec 2026",
+   "source": "Farside Investors",
+   "stamp": "6:13 PM ET on Jan 1",
+   "directional": true
+  },
+  {
+   "key": "liq",
+   "label": "Bitcoin liquidations",
+   "longs": 1323241,
+   "shorts": 67578,
+   "window": "last 1 hour",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Jan 1",
+   "directional": false
+  },
+  {
+   "key": "funding",
+   "label": "Bitcoin funding",
+   "value": -0.003,
+   "window": "current 8-hour period",
+   "source": "OKX",
+   "stamp": "6:13 PM ET on Jan 1",
+   "directional": false
+  },
+  {
+   "key": "fng",
+   "label": "Fear & Greed",
+   "value": 19,
+   "word": "Extreme Fear",
+   "window": "today",
+   "source": "alternative.me",
+   "stamp": "6:13 PM ET on Jan 1",
+   "directional": false
+  }
+ ],
+ "next": "Next update: Morning Brief, tomorrow at 8:15 AM ET",
+ "corrections": []
+}
