@@ -1,0 +1,302 @@
+{
+ "what": "The verdict under 'Why it moved': the grade computed by code from the evidence record (why_evidence.py) on the page's window, the graded line built from phrases, and the model's two checked sentences when they passed every check.",
+ "date_et": "2027-01-02",
+ "slot": "morning",
+ "window": {
+  "start_utc": "2027-01-01T13:16:58Z",
+  "end_utc": "2027-01-02T13:16:58Z",
+  "hours": 24
+ },
+ "evidence_made_utc": "2027-01-02T13:20:58Z",
+ "made_utc": "2027-01-02T13:21:32Z",
+ "timing_rule": {
+  "version": "2026-10-20",
+  "source": "AUDIT.md section 3.1; strategist's rulings of October 19, 2026 and October 20, 2026 (J-8)",
+  "lead_min": 60,
+  "done_max_pct": 25.0,
+  "share_min_pct": 40.0
+ },
+ "day": null,
+ "coins": {
+  "BTC": {
+   "sym": "BTC",
+   "name": "Bitcoin",
+   "kind": "graded",
+   "grade": "Unclear",
+   "cand": {
+    "id": "wire-c056",
+    "kind": "wire",
+    "line": "US spot bitcoin ETFs posted their first annual net outflows in 2026, down $7.29 billion after accumulating $56 billion in their first two years.",
+    "t_utc": "2027-01-01T20:51:10Z",
+    "timing": "share",
+    "stated": false,
+    "outlets": 3,
+    "primary": false,
+    "readings": "silent",
+    "readings_hour": "after",
+    "patterns": []
+   },
+   "refs": [
+    {
+     "id": "wire-c056",
+     "text": "the US report",
+     "key": [
+      "US"
+     ]
+    },
+    {
+     "id": "wire-c057",
+     "text": "the report by China's",
+     "key": [
+      "China's"
+     ]
+    }
+   ],
+   "dir": "down",
+   "reasons": [
+    "an event passes the timing test, but the market readings do not agree with it"
+   ],
+   "phrases": [
+    "A reported event lines up in time, but the market readings do not match it.",
+    "The events: the US report (reported Fri 3:51 PM ET) and the report by China's (reported Fri 3:21 PM ET).",
+    "In the hour after it, the market readings show none of the four patterns the desk names."
+   ],
+   "phrases_sec": [
+    "A reported event lines up in time, but the market readings do not match it.",
+    "The events: the US report and the report by China's.",
+    "In the hour after it, the market readings read as they did in the hour the run began."
+   ],
+   "line": [
+    "A reported event lines up in time, but the market readings do not match it.",
+    "The events: the US report (reported Fri 3:51 PM ET) and the report by China's (reported Fri 3:21 PM ET)."
+   ],
+   "required": [
+    0,
+    1
+   ],
+   "readings": {
+    "hour": "after",
+    "start_utc": "2027-01-01T20:51:10Z",
+    "end_utc": "2027-01-01T21:51:10Z",
+    "rows": [
+     {
+      "key": "ETH",
+      "label": "Ether",
+      "value": -2.66,
+      "unit": "pct"
+     },
+     {
+      "key": "ES=F",
+      "label": "S&P 500 futures",
+      "value": null,
+      "unit": "pct"
+     },
+     {
+      "key": "NQ=F",
+      "label": "Nasdaq 100 futures",
+      "value": null,
+      "unit": "pct"
+     },
+     {
+      "key": "DX-Y.NYB",
+      "label": "Dollar index",
+      "value": null,
+      "unit": "pct"
+     },
+     {
+      "key": "^TNX",
+      "label": "10-year Treasury yield",
+      "value": null,
+      "unit": "bp"
+     },
+     {
+      "key": "ZT=F",
+      "label": "2-year Treasury note futures",
+      "value": null,
+      "unit": "pct"
+     },
+     {
+      "key": "GC=F",
+      "label": "Gold futures",
+      "value": null,
+      "unit": "pct"
+     },
+     {
+      "key": "CL=F",
+      "label": "Oil futures (WTI)",
+      "value": null,
+      "unit": "pct"
+     },
+     {
+      "key": "^VIX",
+      "label": "VIX",
+      "value": null,
+      "unit": "pct"
+     }
+    ],
+    "patterns": [],
+    "shut": false,
+    "onset_rows": [
+     [
+      "BTC",
+      -1.38
+     ],
+     [
+      "ETH",
+      -1.07
+     ],
+     [
+      "ES=F",
+      null
+     ],
+     [
+      "NQ=F",
+      null
+     ],
+     [
+      "DX-Y.NYB",
+      null
+     ],
+     [
+      "^TNX",
+      null
+     ],
+     [
+      "ZT=F",
+      null
+     ],
+     [
+      "GC=F",
+      null
+     ],
+     [
+      "CL=F",
+      null
+     ],
+     [
+      "^VIX",
+      null
+     ],
+     [
+      "IBIT",
+      null
+     ],
+     [
+      "FBTC",
+      null
+     ],
+     [
+      "oi",
+      -1.69
+     ],
+     [
+      "liq",
+      null
+     ],
+     [
+      "taker",
+      null
+     ],
+     [
+      "liq-gate",
+      null
+     ],
+     [
+      "funding",
+      0.0023
+     ]
+    ],
+    "onset_patterns": [],
+    "onset_shut": false
+   },
+   "basis": "rolling_24h",
+   "window_words": "over the last 24 hours",
+   "move_pct": -5.140655030260599,
+   "text": [
+    "A reported event lines up in time, but the market readings do not match it.",
+    "The events: the US report (reported Fri 3:51 PM ET) and the report by China's (reported Fri 3:21 PM ET)."
+   ],
+   "by": "model",
+   "fail_reason": null,
+   "corrections": [],
+   "url": "/why/2027-01-02-bitcoin",
+   "check": [
+    {
+     "sentence": 1,
+     "claim": "A reported event lines up in time",
+     "why": "The first phrase says exactly this: a reported event lines up in time. Nothing is added to it.",
+     "stands": true
+    },
+    {
+     "sentence": 1,
+     "claim": "the market readings do not match it",
+     "why": "The first phrase says the market readings do not match the event. The sentence adds no cause, figure, direction or prediction.",
+     "stands": true
+    },
+    {
+     "sentence": 2,
+     "claim": "the US report was reported Fri 3:51 PM ET",
+     "why": "The second phrase gives the US report with the time Fri 3:51 PM ET. The sentence matches it exactly.",
+     "stands": true
+    },
+    {
+     "sentence": 2,
+     "claim": "the report by China's was reported Fri 3:21 PM ET",
+     "why": "The second phrase gives the report by China's with the time Fri 3:21 PM ET. The sentence repeats it without change, including the incomplete wording.",
+     "stands": true
+    }
+   ]
+  },
+  "ETH": {
+   "sym": "ETH",
+   "name": "Ether",
+   "kind": "with_btc",
+   "grade": null,
+   "cand": null,
+   "refs": [],
+   "dir": null,
+   "reasons": [
+    "within 2 points of Bitcoin over the last 24 hours"
+   ],
+   "phrases": [],
+   "phrases_sec": [],
+   "line": [
+    "Ether moved with Bitcoin."
+   ],
+   "required": [],
+   "readings": null,
+   "basis": "rolling_24h",
+   "window_words": "over the last 24 hours",
+   "text": [
+    "Ether moved with Bitcoin."
+   ],
+   "by": "phrases",
+   "fail_reason": null,
+   "corrections": [],
+   "url": null
+  }
+ },
+ "spend": {
+  "kind": "run",
+  "date": "2027-01-02",
+  "slot": "morning",
+  "t": "2027-01-02T13:21:32Z",
+  "calls": 2,
+  "tokens": 1738,
+  "usd": 0.006489,
+  "by_stage": {
+   "verdict_draft": 0.000181,
+   "verdict_check": 0.006308
+  },
+  "models": {
+   "verdict_draft": "claude-haiku-5-5",
+   "verdict_check": "claude-sonnet-5-5"
+  },
+  "day_usd": 0.006489,
+  "cap_usd": 1.5,
+  "coins": {
+   "BTC": "Unclear (model)",
+   "ETH": "with_btc"
+  }
+ }
+}

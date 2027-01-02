@@ -1,0 +1,284 @@
+{
+ "what": "Big movers, checked: the gate on the Board's top 100 (AUDIT.md 3.1 and 3.2), and for each coin past it the evidence by 9.2's rules with the coin's own candidates. Measured by code.",
+ "window": {
+  "start_utc": "2027-01-01T13:16:58Z",
+  "end_utc": "2027-01-02T13:16:58Z",
+  "hours": 24
+ },
+ "made_utc": "2027-01-02T13:21:37Z",
+ "gate": {
+  "rule": {
+   "version": "2026-10-19",
+   "source": "AUDIT.md section 3.1, the row 'Any top-100 coin', and section 3.2",
+   "move_min_pct": 10.0,
+   "vol_multiple_min": 2.5,
+   "excess_min_pts": 6.0,
+   "history_days": 30,
+   "per_slot": 8,
+   "per_day": 10
+  },
+  "board_utc": "2027-01-02T13:16:58Z",
+  "before_day": "2027-01-01",
+  "btc_24h_pct": -5.11,
+  "passed": [],
+  "over_cap": [],
+  "failed": [
+   {
+    "sym": "ZRO",
+    "name": "LayerZero",
+    "gecko_id": "layerzero",
+    "rank": 106,
+    "pos": 81,
+    "move_pct": -12.75,
+    "vol_pct": 6.91,
+    "multiple": 1.85,
+    "beta": 1.213,
+    "btc_pct": -5.11,
+    "predicted_pct": -6.2,
+    "excess_pts": -6.55,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-30",
+     "through": "2026-12-30"
+    }
+   },
+   {
+    "sym": "ENA",
+    "name": "Ethena",
+    "gecko_id": "ethena",
+    "rank": 49,
+    "pos": 40,
+    "move_pct": -12.64,
+    "vol_pct": 7.5,
+    "multiple": 1.68,
+    "beta": 0.668,
+    "btc_pct": -5.11,
+    "predicted_pct": -3.41,
+    "excess_pts": -9.23,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-30",
+     "through": "2026-12-30"
+    }
+   },
+   {
+    "sym": "TIA",
+    "name": "Celestia",
+    "gecko_id": "celestia",
+    "rank": 131,
+    "pos": 95,
+    "move_pct": -12.18,
+    "vol_pct": 5.64,
+    "multiple": 2.16,
+    "beta": 0.919,
+    "btc_pct": -5.11,
+    "predicted_pct": -4.7,
+    "excess_pts": -7.48,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-12-01",
+     "through": "2026-12-31"
+    }
+   },
+   {
+    "sym": "PIEVERSE",
+    "name": "Pieverse",
+    "gecko_id": "pieverse",
+    "rank": 56,
+    "pos": 45,
+    "move_pct": 11.48,
+    "vol_pct": 9.01,
+    "multiple": 1.27,
+    "beta": 0.035,
+    "btc_pct": -5.11,
+    "predicted_pct": -0.18,
+    "excess_pts": 11.66,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-30",
+     "through": "2026-12-30"
+    }
+   },
+   {
+    "sym": "ZEC",
+    "name": "Zcash",
+    "gecko_id": "zcash",
+    "rank": 11,
+    "pos": 10,
+    "move_pct": -11.33,
+    "vol_pct": 9.05,
+    "multiple": 1.25,
+    "beta": 0.505,
+    "btc_pct": -5.11,
+    "predicted_pct": -2.58,
+    "excess_pts": -8.75,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-12-01",
+     "through": "2026-12-31"
+    }
+   },
+   {
+    "sym": "AERO",
+    "name": "Aero",
+    "gecko_id": "aero",
+    "rank": 115,
+    "pos": 87,
+    "move_pct": -10.83,
+    "vol_pct": 5.2,
+    "multiple": 2.08,
+    "beta": 0.832,
+    "btc_pct": -5.11,
+    "predicted_pct": -4.25,
+    "excess_pts": -6.58,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-30",
+     "through": "2026-12-30"
+    }
+   },
+   {
+    "sym": "PYTH",
+    "name": "Pyth Network",
+    "gecko_id": "pyth-network",
+    "rank": 117,
+    "pos": 88,
+    "move_pct": -10.07,
+    "vol_pct": 5.21,
+    "multiple": 1.93,
+    "beta": 0.801,
+    "btc_pct": -5.11,
+    "predicted_pct": -4.09,
+    "excess_pts": -5.98,
+    "legs": {
+     "move": true,
+     "multiple": false,
+     "excess": false
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-30",
+     "through": "2026-12-30"
+    }
+   },
+   {
+    "sym": "STRK",
+    "name": "Starknet",
+    "gecko_id": "starknet",
+    "rank": 83,
+    "pos": 64,
+    "move_pct": -8.95,
+    "vol_pct": 21.58,
+    "multiple": 0.41,
+    "beta": -0.928,
+    "btc_pct": -5.11,
+    "predicted_pct": 4.74,
+    "excess_pts": -13.69,
+    "legs": {
+     "move": false,
+     "multiple": false,
+     "excess": true
+    },
+    "pass": false,
+    "history": {
+     "from": "2026-11-30",
+     "through": "2026-12-30"
+    }
+   }
+  ],
+  "left_out": [
+   {
+    "sym": "JUP",
+    "name": "Jupiter",
+    "gecko_id": "jupiter-exchange-solana",
+    "rank": 82,
+    "pos": 63,
+    "move_pct": -10.21,
+    "why": "the stored closes end 2026-12-04, more than two days before 2027-01-01"
+   },
+   {
+    "sym": "INJ",
+    "name": "Injective",
+    "gecko_id": "injective-protocol",
+    "rank": 100,
+    "pos": 77,
+    "move_pct": -11.15,
+    "why": "the stored closes end 2026-12-04, more than two days before 2027-01-01"
+   },
+   {
+    "sym": "STX",
+    "name": "Stacks",
+    "gecko_id": "blockstack",
+    "rank": 112,
+    "pos": 85,
+    "move_pct": -10.95,
+    "why": "the stored closes end 2026-12-17, more than two days before 2027-01-01"
+   },
+   {
+    "sym": "ETHFI",
+    "name": "Ether.fi",
+    "gecko_id": "ether-fi",
+    "rank": 114,
+    "pos": 86,
+    "move_pct": -11.25,
+    "why": "the stored closes end 2026-12-03, more than two days before 2027-01-01"
+   }
+  ],
+  "own_card": [],
+  "log": [
+   "movers: a crash day by the audit's numbers (Bitcoin -5.11%): 1 of the 7 measured coins past 10% moved with the market",
+   "movers: left out JUP -10.21%: the stored closes end 2026-12-04, more than two days before 2027-01-01; never estimated",
+   "movers: left out INJ -11.15%: the stored closes end 2026-12-04, more than two days before 2027-01-01; never estimated",
+   "movers: left out STX -10.95%: the stored closes end 2026-12-17, more than two days before 2027-01-01; never estimated",
+   "movers: left out ETHFI -11.25%: the stored closes end 2026-12-03, more than two days before 2027-01-01; never estimated",
+   "movers: 8 coin(s) passed one leg and failed another (the per-coin log ran through 2026-11-02)",
+   "movers: no top-100 coin passed the gate (16 measured, 4 left out for history)"
+  ],
+  "crash": {
+   "day": true,
+   "why": [
+    "Bitcoin -5.11%"
+   ],
+   "btc_pct": -5.11,
+   "market_pct": -4.37,
+   "past_move": 11,
+   "measured_past_move": 7,
+   "with_market": 1
+  },
+  "used_today": 0
+ },
+ "coins": {},
+ "shared": {},
+ "date_et": "2027-01-02",
+ "slot": "morning"
+}
